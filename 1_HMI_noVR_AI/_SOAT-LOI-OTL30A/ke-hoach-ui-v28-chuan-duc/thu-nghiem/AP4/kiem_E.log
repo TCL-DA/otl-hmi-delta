@@ -1,4 +1,4 @@
-DAT DIAScreen dịch được — {'build': 'F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL-30A-AI-1006-v28-AP4E', 'sap_khi_dong': False}
+DAT DIAScreen dịch được — {'build': 'F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL-30A-AI-1006-v28-AP4E'}
 DAT màn 1 mở (W40022 = 1)
 DAT màn 1: Vận hành -> 2 (W40022 = 2)
 DAT màn 1: Mở làm nóng lồng -> 14 (W40022 = 14)
@@ -19,5 +19,5 @@ DAT màn 30 mở (W40022 = 30)
 DAT màn 30: $M14 nhập 60 -> 60
 DAT mã 410 -> $990 = 410, cờ $991 = 1
 DAT xác nhận -> $990 = 0, $991 = 0
-DAT ô ⚠ màn 2 đổi giữa có mã / hết mã (vùng khác [912, 13, 1009, 43])
+DAT ô ⚠ màn 2 đổi giữa có mã / hết mã (vùng khác [912, 13, 1009, 42])
 KET QUA dot E cham: 23/23 dat

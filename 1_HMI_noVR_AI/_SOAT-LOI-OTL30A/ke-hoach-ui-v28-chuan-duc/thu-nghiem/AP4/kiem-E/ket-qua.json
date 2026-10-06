@@ -2,7 +2,7 @@
  {
   "muc": "DIAScreen dịch được",
   "dat": true,
-  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL-30A-AI-1006-v28-AP4E', 'sap_khi_dong': False}"
+  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL-30A-AI-1006-v28-AP4E'}"
  },
  {
   "muc": "màn 1 mở (W40022 = 1)",
@@ -105,13 +105,13 @@
   "ct": ""
  },
  {
-  "muc": "ô ⚠ màn 2 đổi giữa có mã / hết mã (vùng khác [912, 13, 1009, 43])",
+  "muc": "ô ⚠ màn 2 đổi giữa có mã / hết mã (vùng khác [912, 13, 1009, 42])",
   "dat": true,
   "ct": ""
  },
  {
   "muc": "thu lai C.man",
   "dat": true,
-  "ct": "[(2, 1), (2, 23)]"
+  "ct": "[(2, 1), (2, 23), (2, 1), (2, 6)]"
  }
 ]

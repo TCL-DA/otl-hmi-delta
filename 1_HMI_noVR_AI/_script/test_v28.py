@@ -959,6 +959,37 @@ def don_vi_l42():
         goi='AP4', mong='MACRO chung sai luật', trong='chạm ô cấm')
 
 
+def don_vi_l45():
+    """L45: luật canh_bao_chot mở rộng — dòng mới cho 15 mã FW-01 (chữ đúng bảng chủ máy duyệt) + chỉ chốt mã 401…414, 417.
+    Từ v26 (dòng cuối 275): dòng mới 276…290 (413 = 282, 420 = 289), dòng chờ xác nhận 291…293."""
+    import ui_g4e as G4E
+
+    def dong_moi(sua=None):
+        def f(k):
+            G4E.noi_dong_moi(k)
+            if sua:
+                a, b = W._sec(k.ini, 'Alarm')
+                k.ini = k.ini[:a] + sua(bytes(k.ini[a:b])) + k.ini[b:]
+        return f
+    _thu_gac('L45: 15 dòng mới + 3 dòng chờ xác nhận (413, 414, 417)', dong_moi(), goi='AP4', khong='', tho=True)
+    _thu_gac('L45: chữ dòng 413 khác bảng đã duyệt', dong_moi(lambda blk: W.setstr(blk, 'wMessageLen282-001', '413 - Báo cháy (chữ tự sửa)')),
+             goi='AP4', mong='CẢNH BÁO', trong='khác bảng', tho=True)
+    _thu_gac('L45: dòng mới mã 51 không khai', dong_moi(lambda blk: W.setk(blk, 'AlarmTriggerMax276-001', 51)),
+             goi='AP4', mong='CẢNH BÁO', trong='không khai', tho=True)
+    _thu_gac('L45: dòng mới đổi toán tử kích', dong_moi(lambda blk: W.setk(blk, 'AlarmTriggerOperator276-001', 4)),
+             goi='AP4', mong='CẢNH BÁO', trong='khác dòng mẫu', tho=True)
+    _thu_gac('L45: dòng 420 (thông tin) tô đỏ', dong_moi(lambda blk: blk.replace(b'\r\nAlarmMemLen289=', b'\r\nAlarmColor289=192\r\nAlarmMemLen289=')),
+             goi='AP4', mong='CẢNH BÁO', trong='màu', tho=True)
+
+    def chot_420(blk):                                         # thêm dòng chờ xác nhận cho mã 420 (không thuộc danh sách chốt)
+        d = G4E._so_lai(G4E._dong(blk, 289), 289, 294)
+        d = W.setk(d, 'AlarmVar294', '$990')
+        for lg in ('000', '001'):
+            d = W.setstr(d, 'wMessageLen294-%s' % lg, '420 - CHO XAC NHAN - x')
+        return blk.rstrip(b'\r\n') + d + blk[len(blk.rstrip(b'\r\n')):]
+    _thu_gac('L45: dòng chờ xác nhận cho mã 420', dong_moi(chot_420), goi='AP4', mong='CẢNH BÁO', trong='không thuộc danh sách mã được chốt', tho=True)
+
+
 def don_vi():
     don_vi_kit()
     don_vi_gac()
@@ -969,6 +1000,7 @@ def don_vi():
     don_vi_l30()
     don_vi_l40()
     don_vi_l42()
+    don_vi_l45()
     don_vi_kieu()
     return luu_kq('don-vi')
 

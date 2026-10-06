@@ -1297,7 +1297,7 @@
  {
   "muc": "bộ gác bắt: canh_bao_chot: dòng chốt đọc $991 thay vì ô chốt",
   "dat": true,
-  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 276: AlarmVar=$991, phải là ô chốt $990'])"
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 276: AlarmVar=$991, phải là ô chốt $990 (hoặc {Link2}1@W40041 cho dòng mới)'])"
  },
  {
   "muc": "bộ gác bắt: canh_bao_chot: dòng chốt chép dòng 21 (mã thường 28)",
@@ -1413,6 +1413,36 @@
   "muc": "bộ gác bắt: CAN-03: ngưỡng 2400 nhưng ghi thêm W40001 (gói AP4)",
   "dat": true,
   "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['có lệnh GAN ghi {Link2}1@W40001 (1 ô) chạm ô cấm {Link2}1@W40001'])"
+ },
+ {
+  "muc": "bộ gác cho qua: L45: 15 dòng mới + 3 dòng chờ xác nhận (413, 414, 417)",
+  "dat": true,
+  "chi_tiet": "['ALM-05d']"
+ },
+ {
+  "muc": "bộ gác bắt: L45: chữ dòng 413 khác bảng đã duyệt",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"dòng 282: chữ vi '413 - Báo cháy (chữ tự sửa)' khác bảng đã duyệt '413 - BÁO CHÁY: BT tăng trên 500 °"
+ },
+ {
+  "muc": "bộ gác bắt: L45: dòng mới mã 51 không khai",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 276: dòng mới mã 51 không khai trong dong_moi của mục'])"
+ },
+ {
+  "muc": "bộ gác bắt: L45: dòng mới đổi toán tử kích",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"dòng 276: khác dòng mẫu 37 ở ['AlarmTriggerOperator-001']\"])"
+ },
+ {
+  "muc": "bộ gác bắt: L45: dòng 420 (thông tin) tô đỏ",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 289: màu 192 khác dòng mẫu (None)'])"
+ },
+ {
+  "muc": "bộ gác bắt: L45: dòng chờ xác nhận cho mã 420",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"dòng 294: mã 420 không thuộc danh sách mã được chốt ['401', '402', '403', '404', '405', '406', '407',"
  },
  {
   "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",

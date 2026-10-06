@@ -1,5 +1,5 @@
 {
- "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co)",
+ "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co); AP4 L45 06/10/2026 (15 dong canh bao FW-01, chot 401..414 + 417)",
  "nguon": {
   "file": "OTL-30A-AI-1002-v26.dpa",
   "sha256_16": "7351ef51786ad029"
@@ -1697,13 +1697,122 @@
  "canh_bao_chot": [
   {
    "ma": "ALM-05d",
-   "yeu_cau": "R-ALM-05 (DNTD-08, L39)",
+   "yeu_cau": "R-ALM-05 (DNTD-08, L39); L45: bang chu 15 ma FW-01 + chi chot ma loi 401..414, 417",
    "goi": "AP4",
    "o_chot": "$990",
    "nguon_var": "{Link2}1@W40041",
    "ma_tu": 401,
    "ma_den": 430,
-   "ly_do": "dong \"CHO XAC NHAN\" kich theo o chot $990 (macro ALM-05m), ban sao dong ma nghiem trong dang co o v26 (401...412); 413...430 chua co dong nguon -> chua chot duoc (viec FW-01 / HMI 15 dong)"
+   "ly_do": "dong \"CHO XAC NHAN\" kich theo o chot $990 (macro ALM-05m) cho ma loi 401...414, 417; 15 dong moi cho ma firmware FW-01 (45...50, 413...421) chu dung bang chu may duyet L45 (bao-cao/AP4_bang-chu-15-ma-FW01.md); ma canh bao / thong tin 415, 416, 418...421 chi hien o bang, khong chot",
+   "dong_moi": [
+    {
+     "ma": 45,
+     "mau_dong": 37,
+     "en": "045 - Waiting for ET and BT to converge after cooling",
+     "vi": "045 - Đang chờ ET và BT hội tụ sau khi làm nguội"
+    },
+    {
+     "ma": 46,
+     "mau_dong": 37,
+     "en": "046 - Purging the combustion chamber before ignition",
+     "vi": "046 - Thổi sạch buồng đốt trước khi mồi lửa"
+    },
+    {
+     "ma": 47,
+     "mau_dong": 37,
+     "en": "047 - Precision mode: holding target ±1 °C",
+     "vi": "047 - Chế độ chính xác: giữ nhiệt đích ±1 °C"
+    },
+    {
+     "ma": 48,
+     "mau_dong": 37,
+     "en": "048 - WARNING: preheat state check failed - forced to safe values",
+     "vi": "048 - CẢNH BÁO: trạng thái làm nóng sai - đã đưa về giá trị an toàn"
+    },
+    {
+     "ma": 49,
+     "mau_dong": 37,
+     "en": "049 - Flame lost while heating - retrying ignition",
+     "vi": "049 - Mất tín hiệu lửa giữa lúc đốt - đang mồi lại"
+    },
+    {
+     "ma": 50,
+     "mau_dong": 37,
+     "en": "050 - WARNING: BT / ET jumped over 50 °C in 5 s",
+     "vi": "050 - CẢNH BÁO: cảm biến BT / ET nhảy bất thường > 50 °C / 5 s"
+    },
+    {
+     "ma": 413,
+     "mau_dong": 275,
+     "en": "413 - FIRE ALARM: BT rising over 500 °C/min - burner shut off",
+     "vi": "413 - BÁO CHÁY: BT tăng trên 500 °C/phút - đã tắt lửa"
+    },
+    {
+     "ma": 414,
+     "mau_dong": 275,
+     "en": "414 - Flame wait too long - gas cut, batch cancelled",
+     "vi": "414 - Chờ lửa quá lâu - đã cắt gas, huỷ mẻ"
+    },
+    {
+     "ma": 415,
+     "mau_dong": 37,
+     "en": "415 - TP window missed - TP taken from recorded low (estimate)",
+     "vi": "415 - Lỡ cửa sổ bắt TP - TP lấy theo đáy đã ghi (ước lượng)"
+    },
+    {
+     "ma": 416,
+     "mau_dong": 37,
+     "en": "416 - Development too long - check drop temperature",
+     "vi": "416 - Pha phát triển quá dài - kiểm nhiệt xả"
+    },
+    {
+     "ma": 417,
+     "mau_dong": 275,
+     "en": "417 - Drop door did not close - stopped, no new charge",
+     "vi": "417 - Cửa xả không đóng lại - đã dừng, không nạp mẻ mới"
+    },
+    {
+     "ma": 418,
+     "mau_dong": 37,
+     "en": "418 - Preheat running - air auto-tuning cancelled",
+     "vi": "418 - Đang sấy lồng - đã huỷ tự dò gió"
+    },
+    {
+     "ma": 419,
+     "mau_dong": 37,
+     "en": "419 - Air feed-forward table full - sweep data incomplete",
+     "vi": "419 - Bảng học gió đã đầy - dữ liệu quét bị thiếu"
+    },
+    {
+     "ma": 420,
+     "mau_dong": 37,
+     "en": "420 - BT stalled near drop temp - adding gas",
+     "vi": "420 - BT đứng sát nhiệt xả - đang bù thêm gas"
+    },
+    {
+     "ma": 421,
+     "mau_dong": 37,
+     "en": "421 - Gas at max, BT not rising - check gas / burner, consider manual drop",
+     "vi": "421 - Bù hết mức mà BT không lên - kiểm gas / béc, cân nhắc xả tay"
+    }
+   ],
+   "ma_chot": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    417
+   ]
   }
  ]
 }

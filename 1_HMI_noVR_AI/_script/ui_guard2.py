@@ -548,7 +548,10 @@ def _bv_alm(d):
 
 
 def _kiem_canh_bao_chot(a, b, m):
-    """Luật canh_bao_chot. Trả (lỗi, các mã đã chốt)."""
+    """Luật canh_bao_chot. Trả (lỗi, các mã đã chốt).
+    L45: phần nối có thể có hai loại dòng — (1) DÒNG MỚI cho mã firmware chưa có dòng (m['dong_moi'] = [{ma, en, vi, mau_dong}]): AlarmVar =
+    nguon_var, bản sao dòng mẫu 'mau_dong' của nguồn chỉ khác mã kích (AlarmTriggerMax-001), chữ hai ngôn ngữ ĐÚNG TỪNG CHỮ khai trong mục,
+    màu = màu dòng mẫu; (2) DÒNG CHỜ XÁC NHẬN: AlarmVar = o_chot, bản sao dòng (nguồn hoặc dòng mới) cùng mã, mã thuộc m['ma_chot'] nếu khai."""
     if b[:len(a)] != a:
         n = next((i for i in range(min(len(a), len(b))) if a[i] != b[i]), min(len(a), len(b)))
         return ['phần cũ của khối [Alarm] bị đổi từ byte %d: %r' % (n, b[max(0, n - 30):n + 30])], []
@@ -563,14 +566,17 @@ def _kiem_canh_bao_chot(a, b, m):
         loi.append('%d byte không thuộc khoá hay chuỗi nào trong phần nối' % la)
     o_chot, nv = m['o_chot'], m['nguon_var']
     ma_tu, ma_den = int(m['ma_tu']), int(m['ma_den'])
+    ma_chot = {str(x) for x in m['ma_chot']} if m.get('ma_chot') else None
+    khai_moi = {str(x['ma']): x for x in m.get('dong_moi', [])}
     theo_ma = {}
     for so_, kv in nguon.items():
         d = dict(kv)
         mx = d.get('AlarmTriggerMax-001', '')
         if d.get('AlarmVar') == nv and mx.isdigit() and ma_tu <= int(mx) <= ma_den:
             theo_ma.setdefault(mx, (so_, d))
+    ma_nguon = {dict(kv).get('AlarmTriggerMax-001') for kv in nguon.values() if dict(kv).get('AlarmVar') == nv}
     cuoi = max(int(x) for x in nguon) if nguon else 0
-    da = []
+    da, da_moi = [], []
     for i, (so_, kv) in enumerate(sorted(moi.items(), key=lambda x: int(x[0]))):
         noi = 'dòng %s' % so_
         if int(so_) != cuoi + 1 + i:
@@ -578,13 +584,39 @@ def _kiem_canh_bao_chot(a, b, m):
         if len({k for k, _v in kv}) != len(kv):
             loi.append('%s: khoá lặp' % noi)
         d = dict(kv)
-        if d.get('AlarmVar') != o_chot:
-            loi.append('%s: AlarmVar=%s, phải là ô chốt %s' % (noi, d.get('AlarmVar'), o_chot))
         ma = d.get('AlarmTriggerMax-001', '')
+        if d.get('AlarmVar') == nv:                           # (1) dòng mới cho mã firmware chưa có dòng
+            km = khai_moi.get(ma)
+            if km is None:
+                loi.append('%s: dòng mới mã %s không khai trong dong_moi của mục' % (noi, ma))
+                continue
+            if ma in ma_nguon or ma in da_moi:
+                loi.append('%s: mã %s đã có dòng' % (noi, ma))
+            mau = dict(nguon.get('%03d' % int(km['mau_dong']), []))
+            if not mau:
+                loi.append('%s: dòng mẫu %s không có ở nguồn' % (noi, km['mau_dong']))
+                continue
+            kh = sorted(set(_bv_alm(dict(d, **{'AlarmTriggerMax-001': '_'})).items()) ^ set(_bv_alm(dict(mau, **{'AlarmTriggerMax-001': '_'})).items()))
+            if kh:
+                loi.append('%s: khác dòng mẫu %s ở %s' % (noi, km['mau_dong'], sorted({k for k, _v in kh})[:4]))
+            if d.get('AlarmColor') != mau.get('AlarmColor'):
+                loi.append('%s: màu %s khác dòng mẫu (%s)' % (noi, d.get('AlarmColor'), mau.get('AlarmColor')))
+            for lg, ten_ in (('000', 'en'), ('001', 'vi')):
+                chu = W.getstr(b[len(a):], 'wMessageLen%s-%s' % (so_, lg)) or ''
+                if chu != km[ten_]:
+                    loi.append('%s: chữ %s %r khác bảng đã duyệt %r' % (noi, ten_, chu[:40], km[ten_][:40]))
+            da_moi.append(ma)
+            if ma_tu <= int(ma) <= ma_den:
+                theo_ma.setdefault(ma, (so_, d))
+            continue
+        if d.get('AlarmVar') != o_chot:
+            loi.append('%s: AlarmVar=%s, phải là ô chốt %s (hoặc %s cho dòng mới)' % (noi, d.get('AlarmVar'), o_chot, nv))
         goc = theo_ma.get(ma)
         if goc is None:
             loi.append('%s: mã %s không phải mã %d…%d đang có dòng (kích theo %s) ở nguồn' % (noi, ma, ma_tu, ma_den, nv))
             continue
+        if ma_chot is not None and ma not in ma_chot:
+            loi.append('%s: mã %s không thuộc danh sách mã được chốt %s' % (noi, ma, sorted(ma_chot, key=int)[:20]))
         if ma in da:
             loi.append('%s: mã %s đã có dòng chốt' % (noi, ma))
         da.append(ma)
@@ -595,7 +627,7 @@ def _kiem_canh_bao_chot(a, b, m):
             chu = W.getstr(b[len(a):], 'wMessageLen%s-%s' % (so_, lg)) or ''
             if ma not in chu:
                 loi.append('%s: chữ ngôn ngữ %s không mang mã %s: %r' % (noi, lg, ma, chu[:40]))
-    return loi, da
+    return loi, da + ['moi:%s' % x for x in da_moi]
 
 
 # ------------------------------------------------------------------ luật giao diện mang nghĩa (review G2 lần 2: PH-60 … PH-64)

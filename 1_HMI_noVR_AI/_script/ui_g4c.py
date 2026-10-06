@@ -107,11 +107,14 @@ TAB_NK = ((444, 8, 532, 78), (546, 8, 634, 78))                  # Bảng số �
 HOP_NK = (8, 86, 1016, 508)                                      # thẻ bảng / đồ thị nhật ký (mockup C1)
 O_CHOT = '$990'
 BC_TT = K.HS + '/thu-nghiem/AP4/C-TT-01_9.5.json'               # bằng chứng chuyển 9.5 (C-TT-01)
-MACRO_CHOT = '''#v28 AP4 dot C (R-ALM-05, ALM-05m, L41): chot ma nghiem trong 401...430 vao $990 toi khi nguoi van hanh bam Xac nhan ($990 = 0)
+MACRO_CHOT = '''#v28 AP4 (R-ALM-05, ALM-05m; L45): chot MA LOI 401...414 va 417 vao $990 toi khi nguoi van hanh bam Xac nhan ($990 = 0)
 IF {Link2}1@W40041 >= 401
-	IF {Link2}1@W40041 <= 430
+	IF {Link2}1@W40041 <= 414
 		$990 = {Link2}1@W40041
 	ENDIF
+ENDIF
+IF {Link2}1@W40041 == 417
+	$990 = {Link2}1@W40041
 ENDIF
 '''
 

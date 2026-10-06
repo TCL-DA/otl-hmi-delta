@@ -15,6 +15,7 @@ CHỈ HIỂN THỊ (chạm mở màn Cảnh báo chờ ĐNTĐ-67: dải trạng 
 """
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/')
@@ -240,6 +241,52 @@ def o_canh_bao(a, s):
     k.ghi_vai(s, so, 'so-canh-bao')
 
 
+# ------------------------------------------------------------------ 15 dòng cảnh báo mã FW-01 (L45)
+def _dong(blk, so):
+    i = blk.index(b'\r\nAlarmEnable%03d=' % so)
+    j = blk.find(b'\r\nAlarmEnable%03d=' % (so + 1), i + 2)
+    return blk[i:j if j > 0 else len(blk)].rstrip(b'\r\n')
+
+
+def _so_lai(dong, cu, moi):
+    return re.sub(rb'(\r\n(?:Alarm[A-Za-z]+|wMessageLen))%03d' % cu, rb'\g<1>%03d' % moi, dong)
+
+
+def noi_dong_moi(k):
+    """L45: nối 15 dòng cho mã firmware FW-01 (45…50, 413…421) — bản sao dòng mẫu của v26, đổi mã kích + chữ ĐÚNG bảng chủ máy duyệt
+    (đọc từ mục ALM-05d của danh sách cho phép, một nguồn) — rồi dòng "CHỜ XÁC NHẬN" ($990) cho mã mới thuộc danh sách chốt (413, 414,
+    417). Số dòng nối tiếp sau dòng cuối hiện có."""
+    m = [x for x in json.load(open(K.HS + '/thiet-ke/cho-phep-doi-chuc-nang.json', encoding='utf-8'))['canh_bao_chot'] if x['ma'] == 'ALM-05d'][0]
+    goc = W.decode(K.SRC)[1]
+    ga, gb = W._sec(goc, 'Alarm')
+    gblk = bytes(goc[ga:gb])
+    k.flush()
+    a_, b_ = W._sec(k.ini, 'Alarm')
+    blk = bytes(k.ini[a_:b_])
+    so = max(int(x) for x in re.findall(rb'\r\nAlarmEnable(\d{3})=', blk)) + 1
+    moi, theo_ma = [], {}
+    for x in m['dong_moi']:
+        d = _so_lai(_dong(gblk, int(x['mau_dong'])), int(x['mau_dong']), so)
+        d = W.setk(d, 'AlarmTriggerMax%03d-001' % so, x['ma'])
+        d = W.setstr(d, 'wMessageLen%03d-000' % so, x['en'])
+        d = W.setstr(d, 'wMessageLen%03d-001' % so, x['vi'])
+        moi.append(d)
+        theo_ma[x['ma']] = (so, d)
+        so += 1
+    for ma in [x['ma'] for x in m['dong_moi'] if x['ma'] in m['ma_chot']]:
+        cu, d = theo_ma[ma]
+        d = W.setk(_so_lai(d, cu, so), 'AlarmVar%03d' % so, G4C.O_CHOT)
+        for lg, chen in (('000', 'AWAITING ACK'), ('001', 'CHỜ XÁC NHẬN')):
+            t = W.getstr(d, 'wMessageLen%03d-%s' % (so, lg))
+            ma_, _g, con = t.partition(' - ')
+            d = W.setstr(d, 'wMessageLen%03d-%s' % (so, lg), '%s - %s - %s' % (ma_, chen, con))
+        moi.append(d)
+        so += 1
+    duoi = blk[len(blk.rstrip(b'\r\n')):]
+    k.ini = k.ini[:a_] + blk.rstrip(b'\r\n') + b''.join(moi) + duoi + k.ini[b_:]
+    return len(m['dong_moi']), len(moi) - len(m['dong_moi'])
+
+
 # ------------------------------------------------------------------ bằng chứng xoá (E-XOA-01)
 def bang_chung_xoa(out):
     """Mỗi phần tử bỏ khỏi màn 1 phải còn chức năng tương đương trong bản dựng: cùng địa chỉ ghi trên màn 2 (dock / nút chế độ), cùng
@@ -313,6 +360,8 @@ def _dot_e(d, a):
         k.op('delete_element', sid='1', index=a.ix('1', p_))
     bao_ve_man_hinh(k)
     n = G3.noi_cuoi_macro(k, 'ClockMacro', MACRO_CO)
+    n1, n2 = noi_dong_moi(k)
+    a.viec.append('L45: %d dòng cảnh báo mã FW-01 + %d dòng chờ xác nhận' % (n1, n2))
     for s in MAN_CHINH:
         o_canh_bao(a, s)
     a.viec.append('đợt E: màn 1 (lưới 3×3, bỏ %d phần tử), $M14 sang màn 30, cân 2 số lẻ, 2 macro cân, bảo vệ màn hình 30 phút, '

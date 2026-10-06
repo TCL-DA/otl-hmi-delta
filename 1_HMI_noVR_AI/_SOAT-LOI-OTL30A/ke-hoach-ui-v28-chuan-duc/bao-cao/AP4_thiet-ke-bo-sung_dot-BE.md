@@ -217,3 +217,28 @@ Mã kế ĐNTĐ-68, PH-109.
 | PH-107 ngày bảng Lịch sử | **Đổi sang DD/MM/YYYY** | 11.1 màn 23 `DateFmt` 0 → 1 (mục C-CB-01 `khac`; giá trị đo ở `thi_nghiem_ngay_53.py`) — `ui_g4c.py`, bản AP4E dựng lại, gác 0/0/0 |
 
 Mã kế ĐNTĐ-68, PH-109. Việc kế tiếp: kiểm **panel thật** (cần lệnh nạp panel).
+
+## 13. L44–L45 (06/10/2026 chiều) — nạp panel thật + 15 mã FW-01
+
+**L44 — nạp bản AP4E lên panel thật** (chủ máy: panel ở xưởng 169.254.116.153, board thật trên bàn không tải, "nạp qua dây mạng"):
+- Nạp bằng `thu-nghiem\AP4\nap_panel.py` (mở project + `WM_COMMAND ID_DOWNLOAD`, không phím / chuột). DIAScreen nạp theo đường đang cài — **USB**
+  (thanh trạng thái "Download:USB"; chủ máy có cắm sẵn). Sao lưu bản panel đang chạy trước khi nạp: `thu-nghiem\AP4\sao-luu-panel-truoc-AP4E\`
+  (BASE_HMI 02/10 16:23).
+- ⛔ **DIAScreen tự LƯU ĐÈ file .dpa** ở bước "Save all data" khi Download (mã băm `609a573d` → `0011a415`; ghi lại theo kiểu riêng: bỏ khoá giá trị
+  mặc định, đổi bFreeze / GroupID…). Bản lưu giữ ở `nap\AP4E_DIAScreen-luu_1530.dpa`, file repo trả về bằng `git checkout`. Lần sau nạp từ bản sao.
+- Xem panel trực tiếp: RealVNC Viewer + tệp `nap\panel_OTL30A.vnc` (chứa mật khẩu). Web 5800 của panel là Java applet — Chrome không chạy.
+- Kiểm trên panel thật (`kiem_panel.py`, chạm qua VNC): mọi màn đợt A–E mở đúng; bảng nhật ký 9.2 có số liệu board thật; bảng cảnh báo hiện mã thật.
+- **Lỗi nghiêm trọng gặp 1 lần: HMI SẬP "Sig 11"** (luồng PollingInvisibleVar) ngay sau khi mở màn phụ 19 trên màn 12 (lúc đó HMI đã chạy 48 phút).
+  Lặp 3 lần không ra; chạy thử lâu 45 phút (`soak_panel.py`, chuỗi 17 bước lặp) — kết quả ở `panel\soak\nhat-ky.txt`.
+- Thấy thêm (không phải lỗi bản dựng): thẻ Gió trống khi board chưa báo B10 lẫn B11 (v26 cũng trống y vậy); một lần chụp thấy nút màn nền
+  đè lên màn phụ 10 / 21 — chụp lại 3 đường không lặp → panel vẽ lại chậm, chụp trúng lúc đang vẽ.
+- Modbus TCP 502 của panel lúc từ chối lúc mở (đang sập thì đóng).
+- Chủ máy dặn: **quay clip 5 s màn chính và tự soi** sau mỗi lần nạp — `quay_clip.py` (MP4 vào `F:\Kho-anh\10_Video\HMI-v28-panel\`).
+  Clip đầu (16:07): 21 khung / 5 s, không nhấp nháy, không vẽ dở; màn đứng vì board đứng yên.
+
+**L45 — 15 mã FW-01** (chủ máy duyệt cả bảng `bao-cao\AP4_bang-chu-15-ma-FW01.md`, chỉ chốt mã lỗi):
+- Macro chốt đổi: chốt **401…414 và 417** (trước: mọi 401…430) — 415, 416, 418…421 chỉ hiện ở bảng, không bắt bấm Xác nhận.
+- 15 dòng mới (45…50, 413…421) chép dòng mẫu v26 (37 thường / 275 đỏ), chữ ĐÚNG bảng đã duyệt (đọc từ mục ALM-05d — một nguồn); 3 dòng chờ xác nhận
+  413, 414, 417. Bộ gác: luật `canh_bao_chot` mở rộng `dong_moi` + `ma_chot` (6 ca phá/đúng). `test_v28 don-vi` **300/300**; HMIApp `kiem_l45.py`
+  **10/10**, `kiem_e.py` 23/23; ảnh `kiem-L45\vi_413_chot_420_dang.png`. Mã chỉ hiện trên panel khi board chạy **FW-01** (chưa nạp board).
+- Mốc thư viện ghi lại (`script\ghi_moc_l45.py`), B0 đạt. Mã kế ĐNTĐ-68, PH-110 (PH-108 macro $M14; PH-109 thẻ Gió trống khi B10 = B11 = 0).

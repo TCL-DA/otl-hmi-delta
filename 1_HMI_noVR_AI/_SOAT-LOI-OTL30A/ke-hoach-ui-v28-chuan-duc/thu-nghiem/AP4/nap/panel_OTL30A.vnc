@@ -1,0 +1,7 @@
+[Connection]
+Host=169.254.116.153::5900
+Password=f0e43164f6c2e373
+[Options]
+WarnUnencrypted=0
+Encryption=PreferOff
+Scaling=AspectFit
