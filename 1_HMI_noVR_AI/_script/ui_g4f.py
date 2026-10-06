@@ -7,7 +7,8 @@ panel là máy phụ) có HAI vùng nhớ — ẩn / hiện đọc vùng MACRO H
   · coil do board ghi (B1, B2, B6) -> ẩn / hiện theo chúng ra rác (Kit.them_chu nay dựng bằng đèn — ui_kit_v28 L46)
 HMIApp không lộ cả hai. Sửa:
   1. macro nền: ngay sau mỗi BITON / BITOFF cờ HMI chèn '$9(20+n) = 1 / 0' (vá đúng bước ui_g3.dung sinh macro nền — NenNoiBo)
-  2. macro đồng hồ: nối CUỐI khối tính $928 (B8 theo W40023), $930 / $931 (B10 / B11 theo $M47) — cùng nguồn macro v26 dùng
+  2. macro đồng hồ: nối CUỐI khối tính $928 (B8 theo W40023), $930 / $931 (B10 / B11 theo $M47) — chép đúng từng nhánh IF của v26
+     ($M47 ngoài 0 / 1 thì cả hai giữ nguyên, như B10 / B11)
   3. lượt cuối: mọi InterLockVar / ReadVar / VisibleVar = {Link2}1@Bn (n là cờ HMI) -> '$9(20+n).0'
     python ui_g4f.py dung     # A -> … -> E -> F -> OTL-30A-AI-<MMDD>-v28-AP4F.dpa + bằng chứng + bộ gác
     python ui_g4f.py gac
@@ -24,10 +25,11 @@ import ui_g4b as G4B  # noqa: E402
 import ui_g4c as G4C  # noqa: E402
 import ui_g4d as G4D  # noqa: E402
 import ui_g4e as G4E  # noqa: E402
+import ui_macro28 as MC  # noqa: E402
 from ui_kit_v28 import W  # noqa: E402
 
 LK = '{Link2}1@B'
-CO_HMI = (3, 4, 5, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19)      # cờ do macro HMI tính (board chỉ ghi B1, B2, B6)
+CO_HMI = MC.CO_HMI_L46                                             # cờ do macro HMI tính (board chỉ ghi B1, B2, B6)
 NOI = {n: '$%d' % (920 + n) for n in CO_HMI}                      # Bn -> word nội bộ $9(20+n); phần tử đọc bit 0
 KEY = ('InterLockVar', 'ReadVar', 'VisibleVar')
 RX_LENH = re.compile(r'^(\s*)(BITON|BITOFF)\s*\(?\s*\{Link2\}1@B(\d+)\s*\)?\s*$')
@@ -37,14 +39,12 @@ IF {Link2}1@W40023 == 1
 ELSE
 	$928 = 0
 ENDIF
+IF $M47 == 0
+	$930 = 0
+	$931 = 1
+ENDIF
 IF $M47 == 1
 	$930 = 1
-ELSE
-	$930 = 0
-ENDIF
-IF $M47 == 0
-	$931 = 1
-ELSE
 	$931 = 0
 ENDIF
 '''

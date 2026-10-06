@@ -448,6 +448,10 @@ def so_hanh_vi(cay_cu, cay_moi, duoc_doi=(), dac_ta=None, toi_da=4):
             for k, v in mong.items():
                 if m3.get(k) != v and len(loi) < toi_da:
                     loi.append('%s ra %s, đặc tả %s đòi %d khi %s' % (ten(k), m3.get(k, 'không ghi'), dac_ta, v, _ta(m0)))
+            for b, s in dt.get('guong', ()):                # L46: ô gương phải ra ĐÚNG giá trị ô gốc (cả hai không ghi cũng được)
+                if m3.get(s, 'không ghi') != m3.get(b, 'không ghi') and len(loi) < toi_da:
+                    loi.append('%s ra %s, đặc tả %s đòi bằng %s (= %s) khi %s' % (ten(s), m3.get(s, 'không ghi'), dac_ta, ten(b),
+                                                                             m3.get(b, 'không ghi'), _ta(m0)))
         if e1 != e2 and len(loi) < toi_da:
             loi.append('sự kiện khác bản gốc (%s ≠ %s) khi %s' % (e2, e1, _ta(m0)))
         if m1 != m2 and len(loi) < toi_da:
@@ -486,6 +490,11 @@ def theo_dac_ta(cay_moi, dac_ta, toi_da=4):
 
 
 # ------------------------------------------------------------------ đặc tả Phụ lục C.5 (bản Rev 5 đã duyệt ở G0b)
+# L46 (đo panel thật): đèn / khoá đọc coil {Link2}1@Bn do MACRO HMI ghi luôn ra 0 -> mỗi cờ HMI có ô gương nội bộ $9(20+n), phần tử
+# đọc '$9(20+n).0'. Board chỉ ghi B1, B2, B6 (firmware Define.h:918-923) — các cờ đó giữ nguyên.
+CO_HMI_L46 = (3, 4, 5, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19)
+
+
 def _W(n):
     return ('{Link2}1@W', n)
 
@@ -546,6 +555,10 @@ DAC_TA = {
     'C5-nen-L42': {'ham': _c5_nen_l42, 'ra': (_B(3), _B(5), _B(12), _B(13), _B(14), _B(15), _B(16), _B(17), _B(18), _B(19), _W(40124)),
                    'vao': {_W(40001): (0, 1, 2), _W(40023): (0, 1, 2), _W(40119): (0, 1, 2), _W(40008): (0, 1, 2), _W(40015): (1, 2, 3),
                            _W(40082): (0, 1), _W(40083): (0, 1), _W(40070): (0, 1)}},   # miền W40084 tự sinh từ hằng số 45 / 2400 (±1)
+    'C5-nen-L46': {'ham': _c5_nen_l42, 'guong': tuple((_B(n), ('$', 920 + n)) for n in CO_HMI_L46),
+                   'ra': (_B(3), _B(5), _B(12), _B(13), _B(14), _B(15), _B(16), _B(17), _B(18), _B(19), _W(40124)),
+                   'vao': {_W(40001): (0, 1, 2), _W(40023): (0, 1, 2), _W(40119): (0, 1, 2), _W(40008): (0, 1, 2), _W(40015): (1, 2, 3),
+                           _W(40082): (0, 1), _W(40083): (0, 1), _W(40070): (0, 1)}},   # như C5-nen-L42 + mọi cờ HMI Bn có gương $9(20+n)
     'C5-start': {'ham': _c5_start, 'ra': (_W(40151), _W(40001)), 'su_kien': (('OPENSCREEN', 16),),
                  'vao': {_W(40151): (0, 1, 2), _W(40023): (0, 1, 2), _W(40119): (0, 1, 2), _W(40016): (0, 1, 2), _W(40001): (0, 1, 2)}},
 }

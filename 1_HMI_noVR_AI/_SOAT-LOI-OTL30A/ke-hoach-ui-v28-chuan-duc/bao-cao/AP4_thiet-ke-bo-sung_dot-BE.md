@@ -242,3 +242,35 @@ Mã kế ĐNTĐ-68, PH-109. Việc kế tiếp: kiểm **panel thật** (cần l
   413, 414, 417. Bộ gác: luật `canh_bao_chot` mở rộng `dong_moi` + `ma_chot` (6 ca phá/đúng). `test_v28 don-vi` **300/300**; HMIApp `kiem_l45.py`
   **10/10**, `kiem_e.py` 23/23; ảnh `kiem-L45\vi_413_chot_420_dang.png`. Mã chỉ hiện trên panel khi board chạy **FW-01** (chưa nạp board).
 - Mốc thư viện ghi lại (`script\ghi_moc_l45.py`), B0 đạt. Mã kế ĐNTĐ-68, PH-110 (PH-108 macro $M14; PH-109 thẻ Gió trống khi B10 = B11 = 0).
+
+## 14. L46 (06/10/2026 tối) — đợt F: cờ HMI sang ô gương nội bộ
+
+**Vì sao** (đo trên panel thật, bàn giao `bao-cao\AP4_L46_ban-giao-phien.md` §1): sau `{Link2}1@Bn` đèn và khoá liên động đọc vùng BOARD ghi —
+cờ do macro HMI tính (B3, B4, B5, B8, B10…B19) luôn đọc ra 0 → khoá START, chế độ, gas, xoá, nhiệt nạp **không khoá** trên máy thật
+(cả v26). Ẩn / hiện thì ngược lại: đọc coil board (B1, B2, B6) ra rác. HMIApp không lộ cả hai. Chủ máy: "sửa luôn theo hướng đó".
+
+**Đã làm (ở nhà, không panel / board):**
+- `_script\ui_g4f.py`: macro nền chèn `$9(20+n) = 1/0` ngay sau mỗi BITON / BITOFF cờ HMI; macro đồng hồ nối cuối `$928` (B8 theo W40023),
+  `$930` / `$931` (B10 / B11 theo `$M47`) — chép đúng từng nhánh IF của v26 (`$M47` ngoài 0 / 1 thì giữ nguyên, như v26); 57 khoá / đèn /
+  ẩn-hiện đổi sang `$9(20+n).0`. Chữ ẩn/hiện theo coil board dựng bằng đèn 2.1 trong suốt (`ui_kit_v28.them_chu`).
+- Bộ gác (`ui_guard2`): mục mới `co_noi_bo` L46-CO — chỉ cho **đúng cặp** Bn → `$9(20+n).0` ở khoá đọc cờ (InterLockVar / ReadVar /
+  VisibleVar), gói AP4; khoá bắt buộc của mục cũ (MOD-04a B12, MOD-06a/c B13) nhận ô gương của chính cờ đó; bản sao phần tử (C4-M11b,
+  DNTD-11b) so gốc theo cùng cặp; R-MOD-04 coi `$932.0` là cùng khoá B12 và đòi mọi nút ghi W40023 cùng một khoá; R-MOD-06 bắt cả `$933.0`.
+  PH-61: đèn trong suốt (Style 3), không State nào có ảnh, có chữ = nhãn đổi theo trạng thái → không tính che nút (như chữ 10.6).
+- `ui_macro28`: đặc tả **C5-nen-L46** = C5-nen-L42 + mỗi ô gương `$9(20+n)` phải ra ĐÚNG giá trị cờ gốc ở mọi tổ hợp đầu vào.
+- Danh sách cho phép: `script\sua_cho_phep_l46.py` (L46-CO, NEN-L46 thay CAN-03, DH-L46 nối cuối macro đồng hồ).
+
+**Kết quả:**
+- Bản `OTL-30A-AI-1006-v28-AP4F.dpa` (`python _script\ui_g4f.py dung`): bộ gác **0/0/0** (trước: 72 vi phạm).
+- `test_v28 don-vi` ****319/319** (lượt 1: 316/319 — 3 ca L42 cũ dựng macro nền không ô gương, ở gói AP4 nay bị NEN-L46 chặn trước; sửa ca cho dựng có ô gương, ca gói AP3 giữ macro không ô gương)** — 18 ca L46: đúng cặp qua / sai cặp ($924 thay $923) bị bắt / gói AP3 bị bắt; MOD-06a nhận `$933.0`, chặn `$934.0`;
+  khoá lẫn B2 + `$932.0` bị bắt; gió / trống khoá `$933.0` bị bắt; macro nền ô gương đúng qua, ghi ngược / thiếu dòng / nhầm ô bị bắt;
+  đồng hồ ghi `$929` bị bắt; khối B8 / B10 / B11 v26 và phần nối ra cùng giá trị ở 9 tổ hợp; đèn trong suốt chỉ chữ không tính che,
+  đèn mặt đặc / có ảnh vẫn bị bắt.
+- HMIApp `thu-nghiem\AP4\kiem_f.py` **16/16**: 5 trạng thái — mọi ô gương = cờ gốc, mọi cờ từng lên 1; START khoá / mở theo `$923`,
+  gas + theo `$933`, chế độ theo `$932`, nhiệt nạp theo `$928`; đèn "Locked by controller" 12:242 theo B6. (Lượt 1: 15/16 — lỗi BÀI THỬ:
+  khi ô khoá vẫn bấm phím, chạm rơi xuống ô hồ sơ; sửa cách đo = so ảnh vùng bàn phím.)
+- Chạy lại bài cũ trên AP4F: B 26/26 · C 22/22 · D 24/24 · E 23/23 · L45 10/10 (`kiem_*.py F`, kết quả ở `kiem-*-tren-F\`). Mốc `thu_vien_AP4F` (`script\ghi_moc_l46.py`), B0 đạt. Mã kế ĐNTĐ-68, PH-110.
+
+**Còn lại — chỉ làm được ở xưởng:** chép AP4F sang tên khác trước khi nạp (DIAScreen lưu đè); nạp USB, không chụp VNC lúc nạp; thử khoá thật
+(START, chế độ, gas, xoá, nhiệt nạp); bấm Start mẻ trên bàn để B2 = 1 xem đèn khoá board; quay clip + soi; `soak_panel.py`.
+Panel dự phòng đang chạy bản thử T-COIL3 — phải nạp bản chính. Board trên bàn đang FW-01 **enDebug = 1** (bản build riêng).

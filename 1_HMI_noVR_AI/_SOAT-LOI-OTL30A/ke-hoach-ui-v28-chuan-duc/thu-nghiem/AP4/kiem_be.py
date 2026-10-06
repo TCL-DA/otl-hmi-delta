@@ -192,8 +192,9 @@ def dot_b(ra):
 
 def main():
     dot = sys.argv[1] if len(sys.argv) > 1 else 'B'
-    dung = json.load(open(HERE + '/dung_AP4%s.json' % dot, encoding='utf-8'))
-    ra = HERE + '/kiem-%s' % dot
+    ban = sys.argv[2] if len(sys.argv) > 2 else dot             # L46: chạy lại bài đợt cũ trên bản dựng sau (vd 'B F' = bài B trên AP4F)
+    dung = json.load(open(HERE + '/dung_AP4%s.json' % ban, encoding='utf-8'))
+    ra = HERE + '/kiem-%s' % dot + ('' if ban == dot else '-tren-%s' % ban)
     os.makedirs(ra, exist_ok=True)
     b = t_exact.dpa_build(dung['ban'])
     if not b.get('build'):

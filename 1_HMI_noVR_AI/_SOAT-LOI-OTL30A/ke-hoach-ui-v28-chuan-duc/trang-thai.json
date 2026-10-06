@@ -251,6 +251,44 @@
    "thu-nghiem/AP4/kiem_panel.py": "7262bce75f6154b6",
    "thu-nghiem/AP4/soak_panel.py": "6c9b7213d65d8319",
    "thu-nghiem/AP4/quay_clip.py": "170f5559b649ba13"
+  },
+  "thu_vien_AP4F": {
+   "_ghi_chu": "Sau L46 (dot F: co HMI B3, B4, B5, B8, B10...B19 -> o guong $923...$939, 57 khoa / den / an-hien doi; chu an/hien theo coil board B1/B2/B6 dung bang den trong suot): ban AP4F bo gac 0/0/0; test_v28 don-vi 319/319; HMIApp kiem_f 16/16 + chay lai B, C, D, E, L45 tren AP4F. CHUA thu tren panel that. Doi tiep phai co lenh va ghi moc moi",
+   "../../_script/ui_kit_v28.py": "433bc78e2e0c516a",
+   "../../_script/ui_parts_v28.py": "1c4033c9c9356d3d",
+   "../../_script/ui_guard2.py": "eeffda9a2c3383f9",
+   "../../_script/ui_macro28.py": "ed6fdd07c5e5d1da",
+   "../../_script/mau_macro_c5.py": "0c2a6c721e2469ef",
+   "../../_script/test_v28.py": "fe662304341850ec",
+   "../../_script/ui_g3.py": "23f5e9fba8fe9091",
+   "../../_script/test_ap3.py": "51ac050bc6973124",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "c132ba5059e7a675",
+   "thiet-ke/nhan-chuc-nang.json": "a0e221b8fdba4181",
+   "thu-nghiem/AP2/che_do_ve.py": "e38a882cc5ab3e3a",
+   "../../_script/ui_g4.py": "19512d741660f699",
+   "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39",
+   "../../_script/ui_g4b.py": "83d217ea12a0c8cd",
+   "thu-nghiem/AP4/kiem_be.py": "66a46ab12fba1916",
+   "../../_script/ui_g4c.py": "3e62bca1277f8456",
+   "thu-nghiem/AP4/thi_nghiem_nut_17.py": "31acaa4ff52d5c5d",
+   "thu-nghiem/AP4/kiem_c.py": "00301dfa41484618",
+   "thu-nghiem/AP4/thi_nghiem_cot_112.py": "778117a1f9cec642",
+   "../../_script/ui_g4d.py": "028a9c78263dc524",
+   "../../_script/ui_g4e.py": "e66cf50f6dd67a08",
+   "thu-nghiem/AP4/kiem_d.py": "460dd7f8761dbfb4",
+   "thu-nghiem/AP4/kiem_e.py": "cab4569bd8e2b153",
+   "thu-nghiem/AP4/thi_nghiem_ngay_53.py": "16a60a7067467cb6",
+   "thu-nghiem/AP4/kiem_l45.py": "81425eb79d46f979",
+   "thu-nghiem/AP4/nap_panel.py": "f6ec5e9fb0117fa7",
+   "thu-nghiem/AP4/kiem_panel.py": "7262bce75f6154b6",
+   "thu-nghiem/AP4/soak_panel.py": "6c9b7213d65d8319",
+   "thu-nghiem/AP4/quay_clip.py": "170f5559b649ba13",
+   "../../_script/ui_g4f.py": "d15491c8c62a7080",
+   "thu-nghiem/AP4/kiem_f.py": "1ad874c1f8534ab6",
+   "thu-nghiem/AP4/thi_nghiem_coil.py": "835ffa173167937a",
+   "thu-nghiem/AP4/thi_nghiem_coil3.py": "da61b5edb968f55e",
+   "thu-nghiem/AP4/kiem_khoa_coil.py": "e539f6d0c269ac20",
+   "thu-nghiem/AP4/kiem_coil3.py": "6698a261dc6a0fc1"
   }
  },
  "quyet_dinh_nguon": "Chu may uy quyen cho Claude quyet (L11) va duyet (L13) ngay 04/10/2026. Ly do: SOAT-KE-HOACH-Rev2.md §3. Doi truoc cong lien quan: chu may noi la doi; sau cong: qua DNTD.",
@@ -1659,5 +1697,25 @@
     "PH-107": "doi DD/MM/YYYY: 11.1 man 23 DateFmt 1 (C-CB-01 khac)"
    }
   }
+ },
+ "ap4_dot_f_l46": {
+  "trang_thai": "DOT F DUNG XONG + KIEM DAT O NHA (L46) - CHUA thu panel that",
+  "ban": "OTL-30A-AI-1006-v28-AP4F.dpa (dung lai: python _script/ui_g4f.py dung)",
+  "kiem": "gac 0/0/0; test_v28 don-vi 319/319; HMIApp kiem_f 16/16; chay lai tren AP4F: B 26/26, C 22/22, D 24/24, E 23/23, L45 10/10; moc thu_vien_AP4F; B0 DAT",
+  "script": [
+   "_script/ui_g4f.py",
+   "script/sua_cho_phep_l46.py",
+   "script/ghi_moc_l46.py",
+   "thu-nghiem/AP4/kiem_f.py"
+  ],
+  "bao_cao": "bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §14; ban giao bao-cao/AP4_L46_ban-giao-phien.md",
+  "viec_ke": [
+   "O XUONG: chep AP4F sang ten khac truoc khi nap (DIAScreen luu de); nap USB, khong chup VNC luc nap",
+   "thu khoa that START B3/$923, che do B12/$932, gas B13/$933, xoa B4/$924, nhiet nap B8/$928; bam Start me tren ban de B2 = 1 xem den khoa board",
+   "quay clip + soi; soak_panel.py",
+   "panel du phong dang chay ban thu T-COIL3 - nap ban chinh; board tren ban enDebug=1"
+  ],
+  "cho_chu_may": [],
+  "ma_ke": "DNTD-68, PH-110"
  }
 }

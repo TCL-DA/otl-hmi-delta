@@ -1,6 +1,6 @@
 {
  "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1006-v28-AP4F.dpa",
- "sha256_16": "3fb79d52b95b712e",
+ "sha256_16": "5a2daeec7a533cae",
  "nguon_sha256_16": "7351ef51786ad029",
  "thao_tac": 10240,
  "viec": [
@@ -11,11 +11,11 @@
   "L45: 15 dòng cảnh báo mã FW-01 + 3 dòng chờ xác nhận",
   "đợt E: màn 1 (lưới 3×3, bỏ 18 phần tử), $M14 sang màn 30, cân 2 số lẻ, 2 macro cân, bảo vệ màn hình 30 phút, ô ⚠ trên 6 màn chính (macro cờ 6 dòng)",
   "xoá 388 phần tử trang trí thuần của màn 6, 12, 13, 19, 10, 21, 23, 22, 8, 11, 16, 17, 18, 20, 14, 15, 1",
-  "đợt F (L46): 57 khoá / đèn / ẩn-hiện chuyển sang cờ nội bộ $920…$939; macro đồng hồ nối 16 dòng",
+  "đợt F (L46): 57 khoá / đèn / ẩn-hiện chuyển sang cờ nội bộ $920…$939; macro đồng hồ nối 14 dòng",
   "xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2",
   "macro nền: giữ nguyên 68 bản ghi của v26, dịch mới 118 dòng",
   "macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)",
-  "ra OTL-30A-AI-1006-v28-AP4F.dpa 3fb79d52b95b712e (10240 thao tác)"
+  "ra OTL-30A-AI-1006-v28-AP4F.dpa 5a2daeec7a533cae (10240 thao tác)"
  ],
  "xoa_co_muc": [
   [

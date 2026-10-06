@@ -2,7 +2,7 @@
  "nguon": "OTL-30A-AI-1002-v26.dpa",
  "nguon_sha256_16": "7351ef51786ad029",
  "ban": "OTL-30A-AI-1006-v28-AP4F.dpa",
- "ban_sha256_16": "3fb79d52b95b712e",
+ "ban_sha256_16": "5a2daeec7a533cae",
  "goi": "AP4",
  "man_thu": [],
  "kieu": [
@@ -30,475 +30,7 @@
   "15",
   "1"
  ],
- "vi_pham_chuc_nang": [
-  [
-   "THÊM phần tử có chức năng ngoài danh sách",
-   "25:93",
-   "6.1",
-   {
-    "WriteVar": "$M11"
-   },
-   [
-    "C4-M11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:67)",
-    "VH-01: GoToScreenID=None ngoài ['2']; Active: 0 ≠ không có (gốc 5:24); BackupUnitDisplay: 0 ≠ không có (gốc 5:24)"
-   ]
-  ],
-  [
-   "THÊM phần tử có chức năng ngoài danh sách",
-   "6:326",
-   "6.1",
-   {
-    "WriteVar": "$M23"
-   },
-   [
-    "DNTD-11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:74)",
-    "NAV-03a: Active: 0 ≠ không có (gốc 2:75); BackupUnitDisplay: 0 ≠ không có (gốc 2:75); BackupUnitSrc: 0 ≠ không có (gốc 2:75)",
-    "NAV-03b: Active: 0 ≠ không có (gốc 2:87); BackupUnitDisplay: 0 ≠ không có (gốc 2:87); BackupUnitSrc: 0 ≠ không có (gốc 2:87)"
-   ]
-  ],
-  [
-   "THÊM phần tử có chức năng ngoài danh sách",
-   "12:151",
-   "6.1",
-   {
-    "WriteVar": "$M23"
-   },
-   [
-    "DNTD-11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:74)",
-    "NAV-03a: Active: 0 ≠ không có (gốc 2:75); BackupUnitDisplay: 0 ≠ không có (gốc 2:75); BackupUnitSrc: 0 ≠ không có (gốc 2:75)",
-    "NAV-03b: Active: 0 ≠ không có (gốc 2:87); BackupUnitDisplay: 0 ≠ không có (gốc 2:87); BackupUnitSrc: 0 ≠ không có (gốc 2:87)"
-   ]
-  ],
-  [
-   "THÊM phần tử có chức năng ngoài danh sách",
-   "13:326",
-   "6.1",
-   {
-    "WriteVar": "$M23"
-   },
-   [
-    "DNTD-11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:74)",
-    "NAV-03a: Active: 0 ≠ không có (gốc 2:75); BackupUnitDisplay: 0 ≠ không có (gốc 2:75); BackupUnitSrc: 0 ≠ không có (gốc 2:75)",
-    "NAV-03b: Active: 0 ≠ không có (gốc 2:87); BackupUnitDisplay: 0 ≠ không có (gốc 2:87); BackupUnitSrc: 0 ≠ không có (gốc 2:87)"
-   ]
-  ],
-  [
-   "XOÁ phần tử chưa đủ điều kiện",
-   "2:74",
-   "DNTD-11",
-   [
-    "thiếu phần tử thay thế theo mục DNTD-11b trong chính bản này"
-   ]
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:110",
-   "VisibleVar",
-   "None",
-   "$931.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:10",
-   "InterLockVar",
-   "{Link2}1@B3",
-   "$923.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:32",
-   "VisibleVar",
-   "None",
-   "$925.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:5",
-   "InterLockVar",
-   null,
-   "$932.0"
-  ],
-  [
-   "ĐỔI theo mục MOD-04a nhưng khoá chưa đúng giá trị bắt buộc",
-   "2:5",
-   "InterLockVar",
-   "$932.0",
-   "{Link2}1@B12"
-  ],
-  [
-   "XOÁ phần tử chưa đủ điều kiện",
-   "2:67",
-   "C4-M11",
-   [
-    "thiếu phần tử thay thế theo mục C4-M11b trong chính bản này"
-   ]
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:108",
-   "InterLockVar",
-   "None",
-   "$933.0"
-  ],
-  [
-   "ĐỔI theo mục MOD-06c nhưng khoá chưa đúng giá trị bắt buộc",
-   "2:108",
-   "InterLockVar",
-   "$933.0",
-   "{Link2}1@B13"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:126",
-   "InterLockVar",
-   null,
-   "$933.0"
-  ],
-  [
-   "ĐỔI theo mục MOD-06a nhưng khoá chưa đúng giá trị bắt buộc",
-   "2:126",
-   "InterLockVar",
-   "$933.0",
-   "{Link2}1@B13"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:127",
-   "InterLockVar",
-   null,
-   "$933.0"
-  ],
-  [
-   "ĐỔI theo mục MOD-06a nhưng khoá chưa đúng giá trị bắt buộc",
-   "2:127",
-   "InterLockVar",
-   "$933.0",
-   "{Link2}1@B13"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:137",
-   "VisibleVar",
-   "{Link2}1@B10",
-   "$930.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:138",
-   "VisibleVar",
-   "{Link2}1@B10",
-   "$930.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:141",
-   "VisibleVar",
-   "{Link2}1@B10",
-   "$930.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:142",
-   "VisibleVar",
-   "{Link2}1@B10",
-   "$930.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:143",
-   "VisibleVar",
-   "{Link2}1@B10",
-   "$930.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:118",
-   "VisibleVar",
-   "{Link2}1@B11",
-   "$931.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:145",
-   "VisibleVar",
-   "{Link2}1@B11",
-   "$931.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:146",
-   "VisibleVar",
-   "{Link2}1@B11",
-   "$931.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:144",
-   "VisibleVar",
-   "{Link2}1@B11",
-   "$931.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "2:147",
-   "VisibleVar",
-   "{Link2}1@B11",
-   "$931.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "6:140",
-   "InterLockVar",
-   "{Link2}1@B4",
-   "$924.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "12:32",
-   "InterLockVar",
-   "{Link2}1@B4",
-   "$924.0"
-  ],
-  [
-   "ĐỔI khoá bảo vệ ngoài danh sách",
-   "13:147",
-   "InterLockVar",
-   "{Link2}1@B4",
-   "$924.0"
-  ],
-  [
-   "MACRO chung sai luật",
-   "Application.BackgroundMacroLen",
-   [
-    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=44, {Link2}1@W40119=0 (lệnh ngoài phần được đổi đã khác)",
-    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=44, {Link2}1@W40119=1 (lệnh ngoài phần được đổi đã khác)",
-    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=44, {Link2}1@W40119=2 (lệnh ngoài phần được đổi đã khác)",
-    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=45, {Link2}1@W40119=0 (lệnh ngoài phần được đổi đã khác)"
-   ]
-  ],
-  [
-   "MACRO chung sai luật",
-   "Application.ClockMacroLen",
-   [
-    "phần nối cuối ghi $928 (1 ô, lệnh GAN) ngoài dải được khai",
-    "phần nối cuối ghi $928 (1 ô, lệnh GAN) ngoài dải được khai",
-    "phần nối cuối ghi $930 (1 ô, lệnh GAN) ngoài dải được khai",
-    "phần nối cuối ghi $930 (1 ô, lệnh GAN) ngoài dải được khai"
-   ]
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "12:222",
-   "12:242",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "12:224",
-   "12:242",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "13:345",
-   "13:361",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "13:346",
-   "13:361",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "2:11",
-   "2:256",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "2:149",
-   "2:256",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "22:18",
-   "22:34",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "22:19",
-   "22:34",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "23:18",
-   "23:34",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "23:19",
-   "23:34",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "6:345",
-   "6:361",
-   0.52
-  ],
-  [
-   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
-   "6:346",
-   "6:361",
-   0.52
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:61",
-   "VisibleVar=$925.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:71",
-   "VisibleVar=$925.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:113",
-   "VisibleVar=$937.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:122",
-   "ReadVar=$938.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:169",
-   "ReadVar=$939.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:218",
-   "VisibleVar=$933.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:221",
-   "VisibleVar=$934.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:222",
-   "VisibleVar=$930.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:224",
-   "VisibleVar=$930.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:225",
-   "VisibleVar=$931.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:232",
-   "VisibleVar=$934.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:234",
-   "ReadVar=$932.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:235",
-   "ReadVar=$932.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:238",
-   "VisibleVar=$932.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:239",
-   "ReadVar=$932.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:240",
-   "ReadVar=$923.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:241",
-   "VisibleVar=$935.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "2:242",
-   "VisibleVar=$936.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "25:99",
-   "VisibleVar=$928.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "25:93",
-   "InterLockVar=$928.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "25:103",
-   "VisibleVar=$928.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "25:104",
-   "VisibleVar=$928.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "6:326",
-   "InterLockVar=$928.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "6:331",
-   "ReadVar=$924.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "12:151",
-   "InterLockVar=$928.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "12:159",
-   "ReadVar=$924.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "13:326",
-   "InterLockVar=$928.0"
-  ],
-  [
-   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
-   "13:331",
-   "ReadVar=$924.0"
-  ]
- ],
+ "vi_pham_chuc_nang": [],
  "vi_pham_kieu": [],
  "doi_duoc_phep": [
   [
@@ -538,11 +70,27 @@
   ],
   [
    "thêm",
+   "25:93",
+   {
+    "WriteVar": "$M11"
+   },
+   "C4-M11b"
+  ],
+  [
+   "thêm",
    "24:34",
    {
     "GoToScreenID": "2"
    },
    "VH-01"
+  ],
+  [
+   "thêm",
+   "6:326",
+   {
+    "WriteVar": "$M23"
+   },
+   "DNTD-11b"
   ],
   [
    "thêm",
@@ -690,6 +238,14 @@
   ],
   [
    "thêm",
+   "12:151",
+   {
+    "WriteVar": "$M23"
+   },
+   "DNTD-11b"
+  ],
+  [
+   "thêm",
    "12:188",
    {
     "WriteVar": "$10",
@@ -777,6 +333,14 @@
     "WriteVar": "{Link2}1@W40012"
    },
    "DOCK-04g"
+  ],
+  [
+   "thêm",
+   "13:326",
+   {
+    "WriteVar": "$M23"
+   },
+   "DNTD-11b"
   ],
   [
    "thêm",
@@ -1202,6 +766,11 @@
    "TT-AP3"
   ],
   [
+   "xoá",
+   "2:74",
+   "DNTD-11"
+  ],
+  [
    "xoá trang trí",
    "2:112",
    "TT-AP3"
@@ -1231,6 +800,22 @@
    "xoá trang trí",
    "2:109",
    "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:110",
+   "VisibleVar",
+   "None",
+   "$931.0",
+   "VAC-01"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:10",
+   "InterLockVar",
+   "{Link2}1@B3",
+   "$923.0",
+   "L46"
   ],
   [
    "đổi",
@@ -1625,6 +1210,14 @@
    "DOCK-01c"
   ],
   [
+   "đổi",
+   "2:32",
+   "VisibleVar",
+   "None",
+   "$925.0",
+   "HS-01"
+  ],
+  [
    "xoá trang trí",
    "2:4",
    "TT-AP3"
@@ -1651,10 +1244,23 @@
    "MOD-04a"
   ],
   [
+   "đổi",
+   "2:5",
+   "InterLockVar",
+   null,
+   "$932.0",
+   "MOD-04a"
+  ],
+  [
    "đổi macro",
    "2:87",
    "BeforeExecMacroLen",
    "NAV-02"
+  ],
+  [
+   "xoá",
+   "2:67",
+   "C4-M11"
   ],
   [
    "xoá trang trí",
@@ -1702,6 +1308,14 @@
    "InterLockLevel",
    "1",
    "0",
+   "MOD-06c"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "InterLockVar",
+   "None",
+   "$933.0",
    "MOD-06c"
   ],
   [
@@ -1778,6 +1392,14 @@
   [
    "đổi",
    "2:126",
+   "InterLockVar",
+   null,
+   "$933.0",
+   "MOD-06a"
+  ],
+  [
+   "đổi",
+   "2:126",
    "InterLockViewMode",
    "0",
    "1",
@@ -1797,6 +1419,14 @@
    "InterLockLink",
    null,
    "1",
+   "MOD-06a"
+  ],
+  [
+   "đổi",
+   "2:127",
+   "InterLockVar",
+   null,
+   "$933.0",
    "MOD-06a"
   ],
   [
@@ -1933,6 +1563,62 @@
    "KPD-01"
   ],
   [
+   "đổi cờ sang ô gương",
+   "2:137",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:138",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:141",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:142",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:143",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:118",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:145",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0",
+   "L46"
+  ],
+  [
    "đổi",
    "2:146",
    "KeyPadBottom",
@@ -1971,6 +1657,30 @@
    "0",
    "34",
    "KPD-01"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:146",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:144",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0",
+   "L46"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "2:147",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0",
+   "L46"
   ],
   [
    "đổi",
@@ -3261,6 +2971,14 @@
     "State 0 Twinkles: 1 -> 0"
    ],
    "COL-07"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "6:140",
+   "InterLockVar",
+   "{Link2}1@B4",
+   "$924.0",
+   "L46"
   ],
   [
    "đổi",
@@ -4675,6 +4393,14 @@
    "COL-07"
   ],
   [
+   "đổi cờ sang ô gương",
+   "12:32",
+   "InterLockVar",
+   "{Link2}1@B4",
+   "$924.0",
+   "L46"
+  ],
+  [
    "đổi",
    "12:32",
    "InterLockViewMode",
@@ -5082,6 +4808,14 @@
    "xoá trang trí",
    "13:146",
    "TT-AP4B"
+  ],
+  [
+   "đổi cờ sang ô gương",
+   "13:147",
+   "InterLockVar",
+   "{Link2}1@B4",
+   "$924.0",
+   "L46"
   ],
   [
    "đổi",
@@ -6187,6 +5921,24 @@
     "moi:421"
    ],
    "ALM-05d"
+  ],
+  [
+   "đổi macro",
+   "Application.BackgroundMacroLen",
+   [
+    "NEN-L46"
+   ]
+  ],
+  [
+   "đổi macro",
+   "Application.ClockMacroLen",
+   [
+    "DNTD-07",
+    "ALM-05m",
+    "CMP-01",
+    "ALM-05h",
+    "DH-L46"
+   ]
   ],
   [
    "cấu hình",

@@ -1,0 +1,117 @@
+[
+ {
+  "muc": "DIAScreen dịch được",
+  "dat": true,
+  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL-30A-AI-1006-v28-AP4F'}"
+ },
+ {
+  "muc": "màn 1 mở (W40022 = 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1: Vận hành -> 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1: Mở làm nóng lồng -> 14 (W40022 = 14)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 1: chạm công tắc -> W40014 0 -> 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 1: B2 = 1 -> chạm không đổi W40014 (= 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 6: chạm công tắc -> W40006 0 -> 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 6: B6 = 1 -> chạm không đổi W40006 (= 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 7: chạm công tắc -> W40010 0 -> 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 8: chạm công tắc -> W40003 0 -> 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 8: B6 = 1 -> chạm không đổi W40003 (= 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 1 thẻ 5: chạm công tắc -> $M33 0 -> 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "$M32: nhập 25 -> 250 (mong 250 = 25.0 kg)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "$M32: nhập 35 bị từ chối (ngoài 0.0 … 30.0) -> 250",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "$M32: cân 15.00 kg, nhập 20 -> macro kẹp -> 150 (mong 150 = 15.0 kg; v26 so sai thang thì giữ 200)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "đèn cân: W40084 = 2300 -> W40124 = 1 (mong 1, ngưỡng 2400)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "đèn cân: W40084 = 2500 -> W40124 = 0 (mong 0, ngưỡng 2400)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 30 mở (W40022 = 30)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 30: $M14 nhập 60 -> 60",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã 410 -> $990 = 410, cờ $991 = 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "xác nhận -> $990 = 0, $991 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "ô ⚠ màn 2 đổi giữa có mã / hết mã (vùng khác [912, 13, 1009, 42])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "thu lai C.man",
+  "dat": true,
+  "ct": "[]"
+ }
+]

@@ -107,8 +107,9 @@ def anh(ra):
 
 
 def main():
-    dung = json.load(open(HERE + '/dung_AP4C.json', encoding='utf-8'))
-    ra = HERE + '/kiem-C'
+    ban = sys.argv[1] if len(sys.argv) > 1 else 'C'             # L46: chạy lại trên bản dựng sau (vd 'F')
+    dung = json.load(open(HERE + '/dung_AP4%s.json' % ban, encoding='utf-8'))
+    ra = HERE + '/kiem-C' + ('' if ban == 'C' else '-tren-%s' % ban)
     os.makedirs(ra, exist_ok=True)
     b = t_exact.dpa_build(dung['ban'])
     kiem('DIAScreen dịch được', bool(b.get('build')), {k: b.get(k) for k in ('build', 'loi', 'sap_khi_dong') if k in b})

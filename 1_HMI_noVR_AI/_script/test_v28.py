@@ -948,12 +948,16 @@ def don_vi_l42():
     _thu_gac('SCR-01: khai ở gói AP4, kiểm gói AP3', man_hinh(30), goi='AP3', mong='khoá project', tho=True)
     # ĐNTĐ-61: đèn cân thấp W40124 theo 24 kg — CAN-03 (gói AP4, thay_muc MOD-07b, đặc tả C5-nen-L42) chỉ nhận đúng ngưỡng 2400
     goc_nen = MC.chu(G.chup(K.SRC)[0]['mac_chu']['Application.BackgroundMacroLen'])
-    nen_c5 = MM.nen(goc_nen)
+    import ui_g4f as G4F                                       # L46: ở gói AP4 macro nền phải có ô gương (NEN-L46 thay CAN-03)
+    nen_c5 = G4F.chen_noi_bo(MM.nen(goc_nen))
     nguong = lambda n: (lambda k: _ghi_macro(k, [x.replace('{Link2}1@W40084 < 45', '{Link2}1@W40084 < %d' % n) for x in nen_c5], 'BackgroundMacro'))
     _thu_gac('CAN-03: macro nền ngưỡng đèn cân 2400 (gói AP4)', nguong(2400), goi='AP4', khong='')
     _thu_gac('CAN-03: ngưỡng 46 (gói AP4) vẫn bị chặn', nguong(46), goi='AP4', mong='MACRO chung sai luật', trong='W40124')
     _thu_gac('CAN-03: ngưỡng 2399 (gói AP4) bị chặn', nguong(2399), goi='AP4', mong='MACRO chung sai luật', trong='W40124')
-    _thu_gac('CAN-03: ngưỡng 2400 kiểm ở gói AP3 bị chặn', nguong(2400), goi='AP3', mong='MACRO chung sai luật', trong='W40124')
+    nen_ap3 = MM.nen(goc_nen)                                  # gói AP3 chưa có ô gương (L46) -> chặn vì ngưỡng, không vì ô gương
+    _thu_gac('CAN-03: ngưỡng 2400 kiểm ở gói AP3 bị chặn', lambda k: _ghi_macro(
+        k, [x.replace('{Link2}1@W40084 < 45', '{Link2}1@W40084 < 2400') for x in nen_ap3], 'BackgroundMacro'),
+        goi='AP3', mong='MACRO chung sai luật', trong='W40124')
     _thu_gac('CAN-03: ngưỡng 2400 nhưng ghi thêm W40001 (gói AP4)', lambda k: _ghi_macro(
         k, [x.replace('{Link2}1@W40084 < 45', '{Link2}1@W40084 < 2400') for x in nen_c5] + ['{Link2}1@W40001 = 0'], 'BackgroundMacro'),
         goi='AP4', mong='MACRO chung sai luật', trong='chạm ô cấm')
@@ -990,6 +994,89 @@ def don_vi_l45():
     _thu_gac('L45: dòng chờ xác nhận cho mã 420', dong_moi(chot_420), goi='AP4', mong='CẢNH BÁO', trong='không thuộc danh sách mã được chốt', tho=True)
 
 
+def don_vi_l46():
+    """L46 (đợt F): cờ HMI {Link2}1@Bn -> ô gương nội bộ $9(20+n).0. Bộ gác chỉ cho ĐÚNG cặp (L46-CO, gói AP4), khoá bắt buộc của
+    mục cũ (B12 / B13) nhận ô gương của chính nó; macro nền: ô gương phải bằng cờ gốc ở mọi tổ hợp (C5-nen-L46); macro đồng hồ
+    chỉ nối cuối $928 / $930 / $931 và chép đúng nhánh IF của v26; đèn trong suốt chỉ mang chữ không tính là che nút (PH-61)."""
+    import ui_g3 as G3
+    import ui_g4f as G4F
+
+    def dat(sid, pid, key, val):
+        return lambda k: _dat_tho(k, sid, pid, key, val)
+
+    def khoa(sid, pid, var, muc, xem):
+        return lambda k: k.khoa(sid, k.idx(sid, pid), var, muc=muc, xem=xem)
+    _thu_gac('L46: 2:10 khoá B3 -> $923.0 (đúng cặp)', dat('2', '10', 'InterLockVar', '$923.0'), goi='AP4', khong='', tho=True)
+    _thu_gac('L46: 2:10 khoá B3 -> $924.0 (sai cặp)', dat('2', '10', 'InterLockVar', '$924.0'), goi='AP4',
+             mong='ĐỔI khoá bảo vệ ngoài danh sách', trong='$924.0', tho=True)
+    _thu_gac('L46: 2:10 khoá B3 -> $923.0 kiểm gói AP3', dat('2', '10', 'InterLockVar', '$923.0'), goi='AP3',
+             mong='ĐỔI khoá bảo vệ ngoài danh sách', trong='$923.0', tho=True)
+    _thu_gac('L46: MOD-06a 2:126 khoá ô gương B13 ($933.0)', khoa('2', '126', '$933.0', 0, 1), goi='AP4', khong='')
+    _thu_gac('L46: MOD-06a 2:126 khoá $934.0 (không phải gương B13)', khoa('2', '126', '$934.0', 0, 1), goi='AP4',
+             mong='ĐỔI', trong='$934.0')
+    # v26 còn nút chế độ 1:3 (khoá B2; đợt E mới xoá) -> 2:5 đọc $932.0 mà 1:3 không là khoá lẫn (bản AP4F: 1:3 đã xoá, gác 0)
+    _thu_gac('L46: R-MOD-04 2:5 khoá $932.0, 1:3 vẫn B2 (khoá lẫn)', khoa('2', '5', '$932.0', 0, 0), goi='AP4',
+             mong='KHOÁ đổi chế độ không đồng bộ', trong='1:3')
+    _thu_gac('L46: gió / trống 2:129 khoá $933.0 (gương nguồn gas)', khoa('2', '129', '$933.0', 0, 1), goi='AP4',
+             mong='KHOÁ trống/gió/chân không theo nguồn gas')
+    # macro nền: chèn ô gương sau mỗi BITON / BITOFF (đúng cách ui_g4f dựng) + ngưỡng cân 2400 của CAN-03
+    goc_nen = MC.chu(G.chup(K.SRC)[0]['mac_chu']['Application.BackgroundMacroLen'])
+    nen = [x.replace('{Link2}1@W40084 < 45', '{Link2}1@W40084 < 2400') for x in G4F.chen_noi_bo(MM.nen(goc_nen))]
+
+    def nen_sua(f):
+        return lambda k: _ghi_macro(k, f(list(nen)), 'BackgroundMacro')
+
+    def doi_dau(cu, moi):
+        def f(ds):
+            i = [j for j, x in enumerate(ds) if x.strip() == cu][0]
+            ds[i] = ds[i].replace(cu, moi)
+            return ds
+        return f
+    kiem('L46: macro nền có đủ ô gương', all(any(x.strip().startswith('$%d = ' % (920 + n)) for x in nen) for n in (3, 4, 5, 12, 13, 14, 15, 16, 17, 18, 19)),
+         sorted({x.strip()[:4] for x in nen if x.strip().startswith('$9')}))
+    _thu_gac('L46: macro nền + ô gương (gói AP4)', nen_sua(lambda ds: ds), goi='AP4', khong='')
+    _thu_gac('L46: macro nền + ô gương kiểm gói AP3', nen_sua(lambda ds: ds), goi='AP3', mong='MACRO chung sai luật')
+    _thu_gac('L46: ô gương $923 ghi ngược (1 -> 0)', nen_sua(doi_dau('$923 = 1', '$923 = 0')), goi='AP4', mong='MACRO chung sai luật', trong='$923')
+    _thu_gac('L46: thiếu một dòng ô gương $935', nen_sua(lambda ds: [x for j, x in enumerate(ds) if j != [i for i, y in enumerate(ds) if y.strip() == '$935 = 0'][0]]),
+             goi='AP4', mong='MACRO chung sai luật', trong='$935')
+    _thu_gac('L46: ô gương ghi nhầm ô $926', nen_sua(doi_dau('$925 = 0', '$926 = 0')), goi='AP4', mong='MACRO chung sai luật')
+    # macro đồng hồ: chỉ nối cuối 3 ô gương; nối ô khác bị chặn
+    _thu_gac('L46: đồng hồ nối cuối ô gương B8 / B10 / B11', lambda k: G3.noi_cuoi_macro(k, 'ClockMacro', G4F.MACRO_DH), goi='AP4', khong='', tho=True)
+    _thu_gac('L46: đồng hồ nối cuối ghi $929', lambda k: G3.noi_cuoi_macro(k, 'ClockMacro', G4F.MACRO_DH + '$929 = 1\n'), goi='AP4',
+             mong='MACRO chung sai luật', trong='$929', tho=True)
+    # hành vi: khối B8 / B10 / B11 của v26 và phần nối ô gương ra cùng giá trị ở mọi tổ hợp (cả nhánh không ghi)
+    dh = MC.chu(G.chup(K.SRC)[0]['mac_chu']['Application.ClockMacroLen'])
+    i0 = [i for i, x in enumerate(dh) if x.strip() == 'IF {Link2}1@W40023 == 1'][0]
+    i1 = [i for i in range(i0, len(dh)) if dh[i].strip() == 'ENDIF'][2] + 1    # 3 khối IF: B8 · $M47 == 0 · $M47 == 1
+    f_goc = MC.bien_dich(MC.phan_tich(dh[i0:i1]))
+    f_moi = MC.bien_dich(MC.phan_tich(G4F.MACRO_DH.strip('\n').split('\n')))
+    sai = []
+    for a in (0, 1, 2):
+        for b in (0, 1, 2):
+            m1, m2 = {('{Link2}1@W', 40023): a, ('$M', 47): b}, {('{Link2}1@W', 40023): a, ('$M', 47): b}
+            f_goc(m1)
+            f_moi(m2)
+            for n in (8, 10, 11):
+                if m1.get(('{Link2}1@B', n), '-') != m2.get(('$', 920 + n), '-'):
+                    sai.append((a, b, n, m1.get(('{Link2}1@B', n), '-'), m2.get(('$', 920 + n), '-')))
+    kiem('L46: ô gương đồng hồ = khối B8 / B10 / B11 của v26 ở 9 tổ hợp', not sai and sum('@B' in x for x in dh[i0:i1]) == 6, sai[:4] or dh[i0:i1])
+    # PH-61: đèn trong suốt chỉ mang chữ (chữ ẩn/hiện theo coil board) đè nút thì không tính che; có mặt / có ảnh thì vẫn tính
+    hop = G.chup(K.SRC)[0]['el'][('2', '11')]['hop']
+
+    def den_chu(sua=None):
+        def f(k):
+            i = k.them_chu('2', hop, 'Locked', 'Khoá', hien=('{Link2}1@B6', 1))
+            if sua:
+                sua(k, i)
+        return f
+    for ten_, sua, mong in (('đèn trong suốt chỉ chữ', None, False),
+                            ('đèn mặt đặc (Style 0)', lambda k, i: k.op('set_prop', sid='2', index=i, props={'Style': 0}), True),
+                            ('đèn có ảnh ở trạng thái 1', lambda k, i: k.dat_anh('2', i, k.icon('khoa', 24, 'muc', 'card'), states=[1]), True)):
+        r = _thu_gac('L46: %s đè nút 2:11' % ten_, den_chu(sua), goi='AP4')
+        che = [v for v in r['vi_pham_chuc_nang'] if 'PH-61' in str(v[0]) and v[1] == '2:11']
+        kiem('L46 PH-61: %s đè nút 2:11 %s' % (ten_, 'bị bắt' if mong else 'không tính che'), bool(che) == mong, che[:2])
+
+
 def don_vi():
     don_vi_kit()
     don_vi_gac()
@@ -1001,6 +1088,7 @@ def don_vi():
     don_vi_l40()
     don_vi_l42()
     don_vi_l45()
+    don_vi_l46()
     don_vi_kieu()
     return luu_kq('don-vi')
 

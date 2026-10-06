@@ -377,7 +377,7 @@
  {
   "muc": "bộ gác bắt: MOD-04a-thieu-1-3",
   "dat": true,
-  "chi_tiet": "('KHOÁ đổi chế độ không đồng bộ (R-MOD-04)', ['1:3'])"
+  "chi_tiet": "('KHOÁ đổi chế độ không đồng bộ (R-MOD-04)', ['2:5={Link2}1@B12', '1:3={Link2}1@B2'])"
  },
  {
   "muc": "bộ gác bắt: MOD-04a sai chiều khoá (mức 1)",
@@ -847,7 +847,7 @@
  {
   "muc": "bộ gác cho qua: CX-01 macro đồng hồ: chốt $990 ở gói AP4",
   "dat": true,
-  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h']\"]"
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46']\"]"
  },
  {
   "muc": "bộ gác bắt: CX-01 macro đồng hồ: DỊCH LẠI cả macro rồi nối (đổi cờ dòng gốc — PH-24)",
@@ -1392,17 +1392,17 @@
  {
   "muc": "bộ gác cho qua: CAN-03: macro nền ngưỡng đèn cân 2400 (gói AP4)",
   "dat": true,
-  "chi_tiet": "[\"['CAN-03']\"]"
+  "chi_tiet": "[\"['NEN-L46']\"]"
  },
  {
   "muc": "bộ gác bắt: CAN-03: ngưỡng 46 (gói AP4) vẫn bị chặn",
   "dat": true,
-  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 0, đặc tả C5-nen-L42 đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Lin"
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 0, đặc tả C5-nen-L46 đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Lin"
  },
  {
   "muc": "bộ gác bắt: CAN-03: ngưỡng 2399 (gói AP4) bị chặn",
   "dat": true,
-  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 0, đặc tả C5-nen-L42 đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Lin"
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 0, đặc tả C5-nen-L46 đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Lin"
  },
  {
   "muc": "bộ gác bắt: CAN-03: ngưỡng 2400 kiểm ở gói AP3 bị chặn",
@@ -1443,6 +1443,101 @@
   "muc": "bộ gác bắt: L45: dòng chờ xác nhận cho mã 420",
   "dat": true,
   "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"dòng 294: mã 420 không thuộc danh sách mã được chốt ['401', '402', '403', '404', '405', '406', '407',"
+ },
+ {
+  "muc": "bộ gác cho qua: L46: 2:10 khoá B3 -> $923.0 (đúng cặp)",
+  "dat": true,
+  "chi_tiet": "['L46']"
+ },
+ {
+  "muc": "bộ gác bắt: L46: 2:10 khoá B3 -> $924.0 (sai cặp)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:10', 'InterLockVar', '{Link2}1@B3', '$924.0')"
+ },
+ {
+  "muc": "bộ gác bắt: L46: 2:10 khoá B3 -> $923.0 kiểm gói AP3",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:10', 'InterLockVar', '{Link2}1@B3', '$923.0')"
+ },
+ {
+  "muc": "bộ gác cho qua: L46: MOD-06a 2:126 khoá ô gương B13 ($933.0)",
+  "dat": true,
+  "chi_tiet": "['MOD-06a']"
+ },
+ {
+  "muc": "bộ gác bắt: L46: MOD-06a 2:126 khoá $934.0 (không phải gương B13)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:126', 'InterLockVar', None, '$934.0')"
+ },
+ {
+  "muc": "bộ gác bắt: L46: R-MOD-04 2:5 khoá $932.0, 1:3 vẫn B2 (khoá lẫn)",
+  "dat": true,
+  "chi_tiet": "('KHOÁ đổi chế độ không đồng bộ (R-MOD-04)', ['2:5=$932.0', '1:3={Link2}1@B2'])"
+ },
+ {
+  "muc": "bộ gác bắt: L46: gió / trống 2:129 khoá $933.0 (gương nguồn gas)",
+  "dat": true,
+  "chi_tiet": "('KHOÁ trống/gió/chân không theo nguồn gas (R-MOD-06)', '2:129', '$933.0')"
+ },
+ {
+  "muc": "L46: macro nền có đủ ô gương",
+  "dat": true,
+  "chi_tiet": "['$923', '$924', '$925', '$932', '$933', '$934', '$935', '$936', '$937', '$938', '$939']"
+ },
+ {
+  "muc": "bộ gác cho qua: L46: macro nền + ô gương (gói AP4)",
+  "dat": true,
+  "chi_tiet": "[\"['NEN-L46']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: L46: macro nền + ô gương kiểm gói AP3",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1,"
+ },
+ {
+  "muc": "bộ gác bắt: L46: ô gương $923 ghi ngược (1 -> 0)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['$923 ra 0, đặc tả C5-nen-L46 đòi bằng {Link2}1@B3 (= 1) khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W400"
+ },
+ {
+  "muc": "bộ gác bắt: L46: thiếu một dòng ô gương $935",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['$935 ra không ghi, đặc tả C5-nen-L46 đòi bằng {Link2}1@B15 (= 0) khi $M28=49, $M29=0, {Link2}1@W40001=0, {Lin"
+ },
+ {
+  "muc": "bộ gác bắt: L46: ô gương ghi nhầm ô $926",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['$925 ra không ghi, đặc tả C5-nen-L46 đòi bằng {Link2}1@B5 (= 0) khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link"
+ },
+ {
+  "muc": "bộ gác cho qua: L46: đồng hồ nối cuối ô gương B8 / B10 / B11",
+  "dat": true,
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: L46: đồng hồ nối cuối ghi $929",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối ghi $929 (1 ô, lệnh GAN) ngoài dải được khai'])"
+ },
+ {
+  "muc": "L46: ô gương đồng hồ = khối B8 / B10 / B11 của v26 ở 9 tổ hợp",
+  "dat": true,
+  "chi_tiet": "['IF {Link2}1@W40023 == 1', '\\tBITON ({Link2}1@B8)', 'ELSE', '\\tBITOFF ({Link2}1@B8)', 'ENDIF', '', 'IF $M47 == 0', '    BITOFF {Link2}1@B10', '    BITON  {Link2}1@B11', 'ENDIF', '', 'IF $M47 == 1', '    BITON  {Link2}1@B10', '    BITOFF {Link2}1@B11', 'ENDIF']"
+ },
+ {
+  "muc": "L46 PH-61: đèn trong suốt chỉ chữ đè nút 2:11 không tính che",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "L46 PH-61: đèn mặt đặc (Style 0) đè nút 2:11 bị bắt",
+  "dat": true,
+  "chi_tiet": "[('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:11', '2:8', 1.0)]"
+ },
+ {
+  "muc": "L46 PH-61: đèn có ảnh ở trạng thái 1 đè nút 2:11 bị bắt",
+  "dat": true,
+  "chi_tiet": "[('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:11', '2:8', 1.0)]"
  },
  {
   "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",

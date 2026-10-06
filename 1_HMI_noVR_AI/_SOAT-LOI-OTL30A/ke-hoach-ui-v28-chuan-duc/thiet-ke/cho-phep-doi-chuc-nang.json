@@ -1,5 +1,5 @@
 {
- "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co); AP4 L45 06/10/2026 (15 dong canh bao FW-01, chot 401..414 + 417)",
+ "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co); AP4 L45 06/10/2026 (15 dong canh bao FW-01, chot 401..414 + 417); AP4 L46 06/10/2026 (dot F: co HMI coil Link2 -> o guong noi bo $920..$939)",
  "nguon": {
   "file": "OTL-30A-AI-1002-v26.dpa",
   "sha256_16": "7351ef51786ad029"
@@ -1484,6 +1484,76 @@
     "dac_ta": "C5-nen-L42"
    },
    "ly_do": "nhu MOD-07b + den can thap W40124 = 1 khi va chi khi W40084 < 2400 (24 kg x100, LOADER_MIN_NETW Config.h:274-275); dac ta C5-nen-L42 chan moi nguong khac (v26: < 45 sai thang)"
+  },
+  {
+   "ma": "NEN-L46",
+   "yeu_cau": "L46 + DNTD-61 (nhu CAN-03)",
+   "goi": "AP4",
+   "noi": "Application.BackgroundMacroLen",
+   "thay_muc": "CAN-03",
+   "luat": {
+    "cam_ghi": [
+     "{Link2}1@W40001",
+     "{Link2}1@W40151"
+    ],
+    "phai_ghi": [
+     "{Link2}1@B3",
+     "{Link2}1@B5",
+     "{Link2}1@B12",
+     "{Link2}1@B13",
+     "{Link2}1@B14",
+     "{Link2}1@B15",
+     "{Link2}1@B16",
+     "{Link2}1@B17",
+     "{Link2}1@B18",
+     "{Link2}1@B19"
+    ],
+    "duoc_doi": [
+     "{Link2}1@B3",
+     "{Link2}1@B12",
+     "{Link2}1@B13",
+     "{Link2}1@W40001",
+     "{Link2}1@W40151",
+     "{Link2}1@B14",
+     "{Link2}1@B15",
+     "{Link2}1@B16",
+     "{Link2}1@B17",
+     "{Link2}1@B18",
+     "{Link2}1@B19",
+     "{Link2}1@W40124",
+     "$923",
+     "$924",
+     "$925",
+     "$928",
+     "$930",
+     "$931",
+     "$932",
+     "$933",
+     "$934",
+     "$935",
+     "$936",
+     "$937",
+     "$938",
+     "$939"
+    ],
+    "dac_ta": "C5-nen-L46"
+   },
+   "ly_do": "nhu CAN-03 + sau moi BITON / BITOFF co HMI Bn ghi o guong $9(20+n) = 1 / 0; dac ta C5-nen-L46 doi o guong ra DUNG gia tri co goc o moi to hop dau vao (ca hai khong ghi cung duoc)"
+  },
+  {
+   "ma": "DH-L46",
+   "yeu_cau": "L46",
+   "goi": "AP4",
+   "noi": "Application.ClockMacroLen",
+   "luat": {
+    "chi_noi_cuoi": true,
+    "duoc_ghi": [
+     "$928",
+     "$930",
+     "$931"
+    ]
+   },
+   "ly_do": "o guong B8 (theo W40023), B10 / B11 (theo $M47) — chep dung tung nhanh IF cua v26 o dau macro dong ho (test_v28 don_vi_l46 so hanh vi)"
   }
  ],
  "giu_nguyen": {
@@ -1813,6 +1883,30 @@
     414,
     417
    ]
+  }
+ ],
+ "co_noi_bo": [
+  {
+   "ma": "L46-CO",
+   "yeu_cau": "L46 (chu may duyet \"sua luon theo huong do\")",
+   "goi": "AP4",
+   "cap": {
+    "{Link2}1@B3": "$923.0",
+    "{Link2}1@B4": "$924.0",
+    "{Link2}1@B5": "$925.0",
+    "{Link2}1@B8": "$928.0",
+    "{Link2}1@B10": "$930.0",
+    "{Link2}1@B11": "$931.0",
+    "{Link2}1@B12": "$932.0",
+    "{Link2}1@B13": "$933.0",
+    "{Link2}1@B14": "$934.0",
+    "{Link2}1@B15": "$935.0",
+    "{Link2}1@B16": "$936.0",
+    "{Link2}1@B17": "$937.0",
+    "{Link2}1@B18": "$938.0",
+    "{Link2}1@B19": "$939.0"
+   },
+   "ly_do": "do panel that (thu-nghiem/AP4/thi_nghiem_coil*.py, kiem_khoa_coil.py, kiem_coil3.py): sau {Link2}1@Bn den / khoa doc vung board ghi -> co do macro HMI tinh luon = 0, khoa khong khoa; bit noi bo $n.0 chay dung ca an/hien, den, khoa; moi khoa / den / an-hien doc co HMI Bn doi sang o guong $9(20+n).0 — chi dung cap nay"
   }
  ]
 }

@@ -317,6 +317,23 @@ def _dung_goi(m, goi):
     return any(g in THU_TU_GOI and THU_TU_GOI.index(g) <= i for g in gs)
 
 
+KHOA_CO = ('InterLockVar', 'ReadVar', 'VisibleVar')       # L46: khoá đọc cờ — coil HMI Bn đổi được sang ô gương '$9(20+n).0'
+
+
+def _co_noi_bo(ds, goi):
+    """L46: {coil HMI '{Link2}1@Bn': '$9(20+n).0'} của các mục co_noi_bo có hiệu lực ở gói đang kiểm (rỗng = chưa áp)."""
+    cap = {}
+    for m in ds.get('co_noi_bo', []):
+        if _dung_goi(m, goi):
+            cap.update(m['cap'])
+    return cap
+
+
+def _bang(f, y, v, cap):
+    """Khoá f ra y có đúng giá trị khai v không. L46: v là coil HMI Bn thì ô gương của nó cũng đúng (chỉ khoá đọc cờ)."""
+    return str(y) == str(v) or (f in KHOA_CO and v in cap and str(y) == cap[v])
+
+
 def _lenh_macro(v):
     """{khoá macro: dãy lệnh chuẩn hoá} — bỏ macro rỗng, dòng trống, chú thích, cờ (để so 'cùng tác dụng')."""
     return {k: MC.chuan_hoa(d) for k, d in v['mac'].items() if d and MC.chuan_hoa(d)} if all(d is not None for d in v['mac'].values()) else None
@@ -372,8 +389,9 @@ def _tac_dong(v):
     return td
 
 
-def _khop_mau(A, vb, m):
-    """Phần tử mới vb có là bản sao chức năng của phần tử gốc m['nhu_pt'] không. Trả danh sách chỗ lệch (rỗng = khớp)."""
+def _khop_mau(A, vb, m, cap=None):
+    """Phần tử mới vb có là bản sao chức năng của phần tử gốc m['nhu_pt'] không. Trả danh sách chỗ lệch (rỗng = khớp).
+    cap (L46): khoá đọc cờ của gốc là coil HMI Bn mà bản sao đọc ô gương $9(20+n).0 thì coi như giống."""
     if 'nhu_mau' in m:                                       # L40: phần tử gốc ở file ví dụ Delta (đúng mã băm)
         va, loi = _pt_mau_ngoai(m['nhu_mau'])
         if loi:
@@ -385,6 +403,8 @@ def _khop_mau(A, vb, m):
         va = A['el'].get(tuple(m['nhu_pt'].split(':')))
     if va is None:
         return ['nhu_pt %s không có trong nguồn' % m['nhu_pt']]
+    if cap:
+        va = dict(va, kv={k: (cap[x] if k in KHOA_CO and x in cap and vb['kv'].get(k) == cap[x] else x) for k, x in va['kv'].items()})
     cho = m.get('khac', {})
     loi = []
     for k, ds_ in cho.items():
@@ -697,6 +717,12 @@ def _chi_hien_khi_khoa(vn, vh):
     return len(st) == 2 and st[0] == '' and not vh.get('chu')
 
 
+def _den_chi_chu(v):
+    """L46: đèn 2.x TRONG SUỐT (Style 3), không State nào có ảnh, có chữ = nhãn đổi theo trạng thái — dựng thay chữ ẩn/hiện theo
+    coil board (B1, B2, B6), vì ẩn/hiện đọc coil board ra rác trên panel thật. Như chữ 10.6: không che nút."""
+    return _g(v, 'Type') == '2' and v.get('style') == '3' and bool(v.get('anh_st')) and not any(v['anh_st']) and bool(v.get('chu'))
+
+
 def _luat_che(S):
     """PH-61 (review lần 2): hình hoặc đèn (loại 10 không phải chữ, loại 2) vẽ SAU một phần tử có tác động và che ≥ 50 % hộp của nó
     là làm mất nút bằng hình — chữ (10.6) và đèn nhỏ đặt trên nút là cách v28 dựng nhãn nên không tính."""
@@ -706,7 +732,8 @@ def _luat_che(S):
         theo_man.setdefault(sid, []).append((pid, v))
     for sid, ds_ in theo_man.items():
         nut = [(pid, v) for pid, v in ds_ if _hd(v) and _g(v, 'Type') != '9']
-        hinh = [(pid, v) for pid, v in ds_ if not _hd(v) and (_g(v, 'Type') == '2' or (_g(v, 'Type') == '10' and _g(v, 'SubType') != '6'))]
+        hinh = [(pid, v) for pid, v in ds_ if not _hd(v) and not _den_chi_chu(v)
+                and (_g(v, 'Type') == '2' or (_g(v, 'Type') == '10' and _g(v, 'SubType') != '6'))]
         for pn, vn in nut:
             dt = max(1, (vn['hop'][2] - vn['hop'][0]) * (vn['hop'][3] - vn['hop'][1]))
             for ph, vh in hinh:
@@ -839,6 +866,7 @@ def _luat_bat_buoc(A, B, ds):
     # đối tượng — không báo "mất phần tử". Lần xoá đó vẫn do luật xoá kiểm riêng (dieu_kien_may); ở đây chỉ bỏ báo trùng.
     xoa_pt = {p for x in ds.get('xoa_phan_tu', []) for p in x.get('pt', [])}
     xoa_man = {str(x['xoa_man']) for x in ds.get('xoa_phan_tu', []) if x.get('xoa_man')}
+    cap = _co_noi_bo(ds, None)
     for m in ds['doi_phan_tu']:
         if not m.get('bat_buoc'):
             continue
@@ -850,7 +878,7 @@ def _luat_bat_buoc(A, B, ds):
                     vp.append(('THIẾU thay đổi bắt buộc khi phát hành: mất phần tử (PH-64)', m['ma'], pt))
                 continue
             for f, v in m.get('khoa', {}).items():
-                if v is not None and str(_g(vb, f)) != str(v):
+                if v is not None and not _bang(f, _g(vb, f), v, cap):
                     vp.append(('THIẾU thay đổi bắt buộc khi phát hành (PH-64)', m['ma'], pt, f, _g(vb, f), v))
             for f, v in m.get('trang_thai', {}).items():
                 sai = [i for i, st in enumerate(vb['states']) if f in st and v is not None and str(st[f]) != str(v)]
@@ -891,6 +919,7 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
     doi, xoa, xoa_man = _cho_phep(ds)
     xoa_tt = {s: m for m in ds.get('xoa_trang_tri', []) if _dung_goi(m, goi) for s in m['man']}   # ĐNTĐ-21: màn đang dựng lại
     tm = _man_moi(ds, goi)                                   # L39: màn mới đã khai
+    cap = _co_noi_bo(ds, goi)                                # L46: coil HMI -> ô gương nội bộ
     # ---- phần tử THÊM (xét trước: điều kiện xoá 'can_co' cần biết mục nào đã có phần tử thay thế)
     da_them = {}
     for (sid, pid), vb in B['el'].items():
@@ -909,7 +938,7 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
         for m in ds['them_phan_tu']:
             if not _dung_goi(m, goi) or sid not in m['man']:
                 continue
-            l = _khop_mau(A, vb, m)
+            l = _khop_mau(A, vb, m, cap)
             if not l:
                 hop = m
                 break
@@ -948,17 +977,19 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
             x, y = va['kv'].get(f), vb['kv'].get(f)
             if x == y:
                 continue
-            hop = [m for m in ms if f in m.get('khoa', {}) and (m['khoa'][f] is None or str(y) == str(m['khoa'][f]))]
+            hop = [m for m in ms if f in m.get('khoa', {}) and (m['khoa'][f] is None or _bang(f, y, m['khoa'][f], cap))]
             if hop:
                 ok.append(('đổi', key, f, x, y, hop[0]['ma']))
                 da_dung[hop[0]['ma']] = hop[0]
+            elif f in KHOA_CO and x in cap and str(y) == cap[x]:
+                ok.append(('đổi cờ sang ô gương', key, f, x, y, 'L46'))   # đúng cặp Bn -> $9(20+n).0, không cặp nào khác
             else:
                 vp.append(('ĐỔI khoá bảo vệ ngoài danh sách', key, f, x, y))
         # đã đổi theo một mục thì MỌI khoá của mục đó phải ra đúng giá trị bắt buộc — kể cả khoá không đổi so với v26
         # (vd khoá B12 đặt mức 1: InterLockLevel của 2:5 trong v26 vốn đã là 1 nên không hiện ra như một khác biệt)
         for m in da_dung.values():
             for f, v in m['khoa'].items():
-                if v is not None and str(vb['kv'].get(f)) != str(v):
+                if v is not None and not _bang(f, vb['kv'].get(f), v, cap):
                     vp.append(('ĐỔI theo mục %s nhưng khoá chưa đúng giá trị bắt buộc' % m['ma'], key, f, vb['kv'].get(f), v))
         for mk in sorted(set(va['macros']) | set(vb['macros'])):
             if va['macros'].get(mk) == vb['macros'].get(mk):
@@ -1063,7 +1094,7 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
     for pt in ds['giu_nguyen']['khong_khoa_theo_nguon_gas']:
         sid, pid = pt.split(':')
         vb = B['el'].get((sid, pid))
-        if vb and _g(vb, 'InterLockVar') not in TRONG and re.search(r'@B13\b|W40015', _g(vb, 'InterLockVar')):
+        if vb and _g(vb, 'InterLockVar') not in TRONG and re.search(r'@B13\b|W40015|^\$933\.0$', _g(vb, 'InterLockVar')):
             vp.append(('KHOÁ trống/gió/chân không theo nguồn gas (R-MOD-06)', pt, _g(vb, 'InterLockVar')))
     # ---- luật địa chỉ cho MỌI phần tử của bản sửa (kể cả màn thử)
     for (sid, pid), vb in B['el'].items():
@@ -1091,9 +1122,10 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
         elif la_bit:
             vp.append(('ĐỌC bit ở phần tử không phải đèn — chưa kiểm chứng (PH-39)', noi, rv))
     viet = [(k, v) for k, v in B['el'].items() if _g(v, 'WriteVar') == '{Link2}1@W40023' and k[0] not in man_thu]
-    co_b12 = [k for k, v in viet if _g(v, 'InterLockVar') == '{Link2}1@B12']
-    if co_b12 and len(co_b12) != len(viet):
-        vp.append(('KHOÁ đổi chế độ không đồng bộ (R-MOD-04)', ['%s:%s' % k for k, v in viet if _g(v, 'InterLockVar') != '{Link2}1@B12']))
+    b12 = {'{Link2}1@B12', cap.get('{Link2}1@B12')} - {None}      # L46: ô gương $932.0 là cùng một khoá
+    co_b12 = [k for k, v in viet if _g(v, 'InterLockVar') in b12]
+    if co_b12 and (len(co_b12) != len(viet) or len({_g(v, 'InterLockVar') for k, v in viet}) != 1):
+        vp.append(('KHOÁ đổi chế độ không đồng bộ (R-MOD-04)', ['%s:%s=%s' % (k + (_g(v, 'InterLockVar'),)) for k, v in viet]))
     return vp, ok, no
 
 
