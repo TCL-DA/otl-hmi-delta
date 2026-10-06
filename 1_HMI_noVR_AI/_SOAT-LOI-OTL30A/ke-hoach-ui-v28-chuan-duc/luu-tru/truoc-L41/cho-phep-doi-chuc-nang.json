@@ -1,0 +1,1266 @@
+{
+ "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai)",
+ "nguon": {
+  "file": "OTL-30A-AI-1002-v26.dpa",
+  "sha256_16": "7351ef51786ad029"
+ },
+ "cach_doc": [
+  "Bo gac so MOI khoa cua phan tu / trang thai / man va moi muc cau hinh cua file (mac dinh chan); chi bo qua khoa chi-hien-thi (toa do, mau, font, chu, anh, bong, bo goc) va kho anh. Vi vay danh sach nay phai khai DU tung khoa doi.",
+  "pt = 'man:nPartsID' (nPartsID cua v26, khong doi khi sua).",
+  "doi_phan_tu.khoa = khoa duoc phep doi va gia tri MOI bat buoc (null = gia tri nao cung duoc). doi_phan_tu.macro + luat_macro = macro cua phan tu duoc viet lai va luat noi dung (bat buoc co luat).",
+  "doi_phan_tu.trang_thai = khoa cua State duoc phep doi va gia tri MOI bat buoc (vd COL-07: Twinkles -> 0).",
+  "them_phan_tu: phan tu moi co chuc nang phai la BAN SAO CHUC NANG cua phan tu goc 'nhu_pt' (moi khoa bao ve, macro, trang thai giong het), tru cac khoa o 'khac' voi dung gia tri cho phep. Muc chua khai nhu_pt = chua dung duoc (bo gac chan).",
+  "xoa_phan_tu.dieu_kien_may = dieu kien bo gac tu kiem: con_ban_sao (con mot phan tu khac cung man, cung chuc nang, con nguyen; khac_ban_sao = cac khoa DUOC khac giua nut bi xoa va ban sao — phai co quyet dinh cua chu may) · can_co (ma muc them_phan_tu phai co phan tu thay the trong chinh ban do; goi cua muc thay the chua toi thi ghi 'no ban giao', ban phat hanh thi la vi pham) · bang_chung (tep JSON trong ho so ghi ma muc, ket_qua = DAT, nguon_sha256_16 = ma bam nguon dang so, va cac truong bat buoc). Thieu dieu_kien_may = chan.",
+  "macro.luat: chi_noi_cuoi + duoc_ghi (phan dau trung tung byte ban goc; phan noi chi ghi vao cac dai da khai, khong lenh nhay) · cam_ghi / phai_ghi / duoc_doi / dac_ta (macro sua: khong lenh nao, ke ca FILL/BMOV theo dai, ghi vao o cam; moi o ngoai duoc_doi giu nguyen hanh vi ban goc tren toan bang chan tri; o cua dac ta ra dung dac ta) · dac_ta_dong (macro viet moi: chi ghi cac o cua dac ta, hanh vi dung dac ta). Dac ta: ui_macro28.DAC_TA (Phu luc C.5).",
+  "goi = goi duoc phep lam. Muc cua goi TRUOC van co hieu luc khi kiem goi sau; --goi bo trong = ban phat hanh."
+ ],
+ "coil_moi": {
+  "{Link2}1@B12": "khoa doi che do = (W40001 == 1) — macro nen tinh (R-MOD-04, D18). Trong trong v26; firmware chi ghi coil 1-7 (T-MODE, AP0)",
+  "{Link2}1@B13": "khoa o gas = (W40015 == 2) — macro nen tinh (R-MOD-06). Trong trong v26 (T-MODE, AP0)",
+  "{Link2}1@B14": "gio / trong dang chay theo ho so = (W40023 == 1 va W40082 != 0 va W40083 == 0) — macro nen tinh (DNTD-23, L27; NGU-NGHIA muc 8). Trong trong v26; firmware chi doc B1-B20, chi ghi coil 2-7",
+  "{Link2}1@B15": "ly do khoa START \"Chua nap ho so\" = (W40001 == 0 va W40023 == 1 va W40119 != 1) — macro nen tinh (DNTD-29, L29). Trong trong v26; firmware chi doc B1-B20, chi dung coil 1-6",
+  "{Link2}1@B16": "ly do khoa START \"Cua xa dang mo\" = (W40001 == 0 va W40008 != 0 va khong B15) — macro nen tinh (DNTD-29, L29); B3 = B15 hoac B16",
+  "{Link2}1@B17": "ho so loi giua me tu dong = (W40001 != 0 va W40023 == 1 va W40119 != 1) — macro nen tinh (DNTD-33 a, PH-77, L29)",
+  "{Link2}1@B18": "cham moc TP = (W40070 != 0) — macro nen tinh (DNTD-33 c, L29; NGU-NGHIA muc 12)",
+  "{Link2}1@B19": "cham moc Xa = (W40083 != 0) — macro nen tinh (DNTD-33 c, L29; NGU-NGHIA muc 12)"
+ },
+ "cau_hinh": [
+  {
+   "ma": "TXT-02",
+   "yeu_cau": "R-TXT-02",
+   "goi": "AP3",
+   "khoa_project": {
+    "ElementSmoothFont": "1"
+   },
+   "ly_do": "lam muot so, o nhap, nut, truc (Phu luc B, T2/T3; T-BTN)"
+  }
+ ],
+ "doi_phan_tu": [
+  {
+   "ma": "MOD-01b",
+   "yeu_cau": "R-MOD-01",
+   "goi": "AP3",
+   "pt": [
+    "1:24"
+   ],
+   "khoa": {
+    "GoToScreenID": "2"
+   },
+   "ly_do": "nut 'Auto mode' man 1 dang tro man 3; man 3 bi xoa (D4) -> tro man van hanh chung"
+  },
+  {
+   "ma": "MOD-04a",
+   "yeu_cau": "R-MOD-04; DNTD-16 phuong an B (L22)",
+   "goi": "AP3",
+   "pt": [
+    "2:5"
+   ],
+   "khoa": {
+    "InterLockLink": "1",
+    "InterLockVar": "{Link2}1@B12",
+    "InterLockLevel": "0",
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "nut che do man van hanh khoa bang coil B12 (muc 0: khoa khi coil = 1). KHONG hien bien cam 38 px cua Delta vi no de len dong ly do va nhan che do (do: -3 px va -1 px); thay bang icon khoa 24 px la den doc cung coil B12 + dong ly do 'Dang co me'",
+   "bat_buoc": "R-MOD-04"
+  },
+  {
+   "ma": "MOD-04c",
+   "yeu_cau": "R-MOD-04",
+   "goi": "AP3",
+   "pt": [
+    "1:3"
+   ],
+   "khoa": {
+    "InterLockLink": "1",
+    "InterLockVar": "{Link2}1@B12",
+    "InterLockLevel": "0",
+    "InterLockViewMode": "1"
+   },
+   "ly_do": "nut 'Switch to AUTO' man 1 doi khoa B2 sang coil B12, giu bien cam cua Delta nhu v26 (nut nay khong co dong ly do tren mat nut)",
+   "bat_buoc": "R-MOD-04"
+  },
+  {
+   "ma": "MOD-06a",
+   "yeu_cau": "R-MOD-06",
+   "goi": "AP3",
+   "pt": [
+    "2:126",
+    "2:127"
+   ],
+   "khoa": {
+    "InterLockLink": "1",
+    "InterLockVar": "{Link2}1@B13",
+    "InterLockLevel": "0",
+    "InterLockViewMode": "1"
+   },
+   "ly_do": "hai nut +/- gas khoa khi W40015 = 2, co bien cam cua Delta (C.4)",
+   "bat_buoc": "R-MOD-06"
+  },
+  {
+   "ma": "MOD-06c",
+   "yeu_cau": "R-MOD-06; DNTD-17 muc 5 (L22)",
+   "goi": "AP3",
+   "pt": [
+    "2:108"
+   ],
+   "khoa": {
+    "InterLockLink": "1",
+    "InterLockVar": "{Link2}1@B13",
+    "InterLockLevel": "0",
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "o cai gas khoa khi W40015 = 2 nhung KHONG hien bien cam (bien cam 38 px se de len so cai); bien cam o hai nut +/- va chu nguon 'Tu dong' da bao trang thai khoa",
+   "bat_buoc": "R-MOD-06"
+  },
+  {
+   "ma": "MOD-07a",
+   "yeu_cau": "R-MOD-07, R-SAF-04",
+   "goi": "AP3",
+   "pt": [
+    "2:10"
+   ],
+   "macro": [
+    "AfterExecMacroLen"
+   ],
+   "luat_macro": {
+    "AfterExecMacroLen": {
+     "dac_ta_dong": "C5-start"
+    }
+   },
+   "ly_do": "macro nut START viet lai theo Phu luc C.5: tu choi bat khi AUTO chua nap ho so, hoi ghi de khi rang thuong co o ho so, bam dung thi W40001 = 0",
+   "bat_buoc": "R-MOD-07, R-SAF-04"
+  },
+  {
+   "ma": "CUR-01",
+   "yeu_cau": "R-CUS-B8 (DNTD-09)",
+   "goi": "AP2, AP3",
+   "pt": [
+    "2:77"
+   ],
+   "khoa": {
+    "EnableAnchorLine": "1",
+    "ValueCopyAddr1": "$961",
+    "ValueCopyAddr4": "$964",
+    "ValueCopyAddr5": "$965",
+    "ValueCopyAddr6": "$966"
+   },
+   "ly_do": "con tro do thi native; the so doc $961..$966 (T-CURSOR)"
+  },
+  {
+   "ma": "COL-07",
+   "yeu_cau": "R-COL-07; DNTD-19 phuong an A (L22)",
+   "goi": "AP3, AP4, AP5",
+   "pt": [
+    "1:12",
+    "1:115",
+    "2:36",
+    "2:42",
+    "2:152",
+    "3:34",
+    "3:102",
+    "3:112",
+    "6:170",
+    "6:220",
+    "9:27",
+    "12:31",
+    "12:284",
+    "13:92",
+    "13:136"
+   ],
+   "trang_thai": {
+    "Twinkles": "0"
+   },
+   "ly_do": "bo nhap nhay cua Delta (dao mau: nen trang thanh den, vien xanh thanh tim) o 15 phan tu cua v26 dang mang Twinkles = 1; trang thai hien bang mat nut / mau / chu. Chi duoc dua ve 0, khong duoc bat them",
+   "bat_buoc": "R-COL-07, ĐNTĐ-19"
+  },
+  {
+   "ma": "VAC-01",
+   "yeu_cau": "DNTD-22 (a) (L27); Phu luc C.4",
+   "goi": "AP3",
+   "pt": [
+    "2:110"
+   ],
+   "khoa": {
+    "VisibleLink": "1",
+    "VisibleVar": "{Link2}1@B11",
+    "VisibleCondition": "1"
+   },
+   "ly_do": "so ap hut thuc W40086 vao khoi ap hut: chi hien khi B11 = 0 (dieu ap hut dang bat), cung dieu kien voi nhom ap hut cua v26 (2:144, 2:146, 2:147)"
+  },
+  {
+   "ma": "TRONG-01",
+   "yeu_cau": "DNTD-22 (b) (L27); DNTD-17 muc 4",
+   "goi": "AP3",
+   "pt": [
+    "2:19"
+   ],
+   "khoa": {
+    "DotNum": "0",
+    "GainValue": "0.0098"
+   },
+   "ly_do": "toc do trong thuc hien so nguyen (rpm): DotNum 1 -> 0, Gain 0.098 -> 0.0098 — cung do lon, bo so le"
+  },
+  {
+   "ma": "HS-01",
+   "yeu_cau": "DNTD-22 (c) (L27); mockup 01 / 02",
+   "goi": "AP3",
+   "pt": [
+    "2:32"
+   ],
+   "khoa": {
+    "VisibleLink": "1",
+    "VisibleVar": "{Link2}1@B5",
+    "VisibleCondition": "1"
+   },
+   "ly_do": "so ho so W40016 chi hien khi rang thuong (B5 = 0); khi tu dong (B5 = 1) ten ho so $M1000 hien thay"
+  },
+  {
+   "ma": "MOD-07c",
+   "yeu_cau": "R-MOD-03, R-SEM-04; DNTD-29 A (L29)",
+   "goi": "AP3",
+   "pt": [
+    "2:10"
+   ],
+   "khoa": {
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "START giu khoa chieu bat B3 cua v26 (muc 0) nhung KHONG hien bien cam 38 px cua Delta (de nhan \"Start batch\" va bi lop che dong hau qua cat — PH-71); thay bang icon khoa 24 px (den doc B3) + dong ly do \"Chua nap ho so\" (B15) / \"Cua xa dang mo\" (B16)",
+   "bat_buoc": "R-MOD-03"
+  },
+  {
+   "ma": "DOCK-03",
+   "yeu_cau": "R-MOD-03, R-SEM-04; DNTD-30 + DNTD-34 A (L29)",
+   "goi": "AP3",
+   "pt": [
+    "2:11",
+    "2:149"
+   ],
+   "khoa": {
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "Tay dao / Quat lam nguoi giu khoa B6 cua v26 (firmware ghi) nhung KHONG hien bien cam Delta; khi B6 = 1 mot dong chung \"Bo dieu khien dang khoa\" / \"Locked by controller\" che nhan hai o (duoi dock chi con 8 px — DNTD-34)",
+   "bat_buoc": "R-MOD-03"
+  },
+  {
+   "ma": "KPD-01",
+   "yeu_cau": "R-NAV-07; DNTD-32 A (L29)",
+   "goi": "AP3",
+   "pt": [
+    "2:64",
+    "2:66",
+    "2:108",
+    "2:129",
+    "2:137",
+    "2:146"
+   ],
+   "khoa": {
+    "KeyPadLeft": "110",
+    "KeyPadTop": "100",
+    "KeyPadRight": "620",
+    "KeyPadBottom": "463",
+    "TitleHeight": "34"
+   },
+   "ly_do": "ban phim so nam trong vung do thi (x 110-620, y 100-497 ke ca thanh tieu de 34 px — TitleHeight cong them duoi khung, do T-L29b), khong che BT, ET, dong ho me, chip / nut che do (R-NAV-07, PH-73). Khung do o T-L29 / T-L29b / T-L29c",
+   "bat_buoc": "R-NAV-07"
+  },
+  {
+   "ma": "NAV-02",
+   "yeu_cau": "DNTD-45 (L32, E-NAV2)",
+   "goi": "AP4",
+   "pt": [
+    "2:75",
+    "2:87"
+   ],
+   "macro": [
+    "BeforeExecMacroLen"
+   ],
+   "luat_macro": {
+    "BeforeExecMacroLen": {
+     "chi_noi_cuoi": true,
+     "duoc_ghi": [],
+     "su_kien": [
+      [
+       "CLOSESUBSCREEN",
+       5
+      ],
+      [
+       "CLOSESUBSCREEN",
+       24
+      ],
+      [
+       "CLOSESUBSCREEN",
+       25
+      ],
+      [
+       "CLOSESUBSCREEN",
+       9
+      ],
+      [
+       "CLOSESUBSCREEN",
+       30
+      ],
+      [
+       "CLOSESUBSCREEN",
+       1
+      ],
+      [
+       "CLOSESUBSCREEN",
+       10
+      ],
+      [
+       "CLOSESUBSCREEN",
+       14
+      ],
+      [
+       "CLOSESUBSCREEN",
+       19
+      ]
+     ]
+    }
+   },
+   "ly_do": "nut dieu huong man nen dong man phu cai dat truoc khi chuyen man (CloseScreen = 1 khong dong duoc man phu — skill dopsoft-dpa buttons.md) · L38: dong MOI man phu v28 (5, 24, 25, 9, 30, 1, 10, 14, 19)"
+  },
+  {
+   "ma": "KHOA-B2",
+   "yeu_cau": "R-MOD-03, R-SEM-04; DNTD-40 (L32)",
+   "goi": "AP4",
+   "pt": [
+    "25:12",
+    "25:16",
+    "25:19",
+    "25:21",
+    "25:24",
+    "25:26",
+    "9:57",
+    "9:2",
+    "9:5",
+    "9:7",
+    "9:11",
+    "9:16",
+    "9:17",
+    "9:27"
+   ],
+   "khoa": {
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "giu khoa B2 (dang co me) cua v26, an bien cam Delta; ly do = dong \"Khoa khi dang co me\" hien theo B2 + lop che lam gieng thanh o hien thi"
+  },
+  {
+   "ma": "DOT-01",
+   "yeu_cau": "NGU-NGHIA muc 2.3 #6 ($M30 thang 0,1 C); Program.h:2483 ($M44 thang 0,1 kg); DNTD-44",
+   "goi": "AP4",
+   "pt": [
+    "24:23",
+    "30:16"
+   ],
+   "khoa": {
+    "DotNum": "1"
+   },
+   "ly_do": "o nhap hien 1 so le dung thang luu (0,1 C / 0,1 kg); gia tri luu khong doi"
+  },
+  {
+   "ma": "KHOA-B2b",
+   "yeu_cau": "R-MOD-03, R-SEM-04; mockup 04 (G1), L38",
+   "goi": "AP4",
+   "pt": [
+    "6:6",
+    "6:7",
+    "6:8",
+    "6:9",
+    "6:10",
+    "6:11",
+    "6:12",
+    "6:13",
+    "6:14",
+    "6:221",
+    "12:211",
+    "12:212",
+    "12:213",
+    "12:214",
+    "12:215",
+    "12:391",
+    "12:392",
+    "12:393",
+    "12:394",
+    "12:395",
+    "13:76",
+    "13:77",
+    "13:78",
+    "13:79",
+    "13:80",
+    "13:149",
+    "13:150",
+    "13:151",
+    "13:152",
+    "13:153"
+   ],
+   "khoa": {
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "giu khoa B2 (dang co me) cua 30 nut chon ho so, an bien cam 38 px (de len so ho so); ly do = dong \"Dang co me: khong doi duoc ho so\" duoi tieu de, hien theo B2"
+  },
+  {
+   "ma": "KHOA-XOA",
+   "yeu_cau": "R-MOD-03, R-SEM-04; DNTD-16 B (cach lam), L38",
+   "goi": "AP4",
+   "pt": [
+    "6:140",
+    "6:141",
+    "12:32",
+    "12:36",
+    "13:147",
+    "13:148"
+   ],
+   "khoa": {
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "nut Xoa ho so (B4) / Xoa toan bo (B2) giu khoa cua v26, an bien cam 38 px (de len hai dong chu cua nut 70 px — soi anh L38); thay bang icon khoa 24 px giua nut = den doc chinh coil khoa"
+  }
+ ],
+ "xoa_phan_tu": [
+  {
+   "ma": "MOD-01a",
+   "yeu_cau": "R-MOD-01 (D4)",
+   "goi": "AP3",
+   "xoa_man": "3",
+   "dieu_kien": "khong con cho nao tro toi man 3 sau khi doi 1:24",
+   "dieu_kien_may": {
+    "khong_con_tro_toi": true
+   }
+  },
+  {
+   "yeu_cau": "R-NAV-04, D3",
+   "goi": "AP3",
+   "dieu_kien": "nut icon con lai phai con nguyen va chi khac nut nhan o dung cac khoa da khai",
+   "ma": "DOCK-01",
+   "pt": [
+    "2:40",
+    "2:46",
+    "2:7"
+   ],
+   "dieu_kien_may": {
+    "con_ban_sao": true
+   },
+   "ly_do": "nut nhan doi cua o lenh may, ban sao dung nghia cua nut icon 2:39, 2:45, 2:2 — gop thanh MOT o 88 x 70"
+  },
+  {
+   "yeu_cau": "R-NAV-04, D3; DNTD-18 phuong an A (L22)",
+   "goi": "AP3",
+   "dieu_kien": "nut icon con lai phai con nguyen va chi khac nut nhan o dung cac khoa da khai",
+   "ma": "DOCK-01b",
+   "pt": [
+    "2:150",
+    "2:63"
+   ],
+   "dieu_kien_may": {
+    "con_ban_sao": true,
+    "khac_ban_sao": [
+     "InterLockLink",
+     "InterLockVar",
+     "InterLockLevel",
+     "InterLockViewMode"
+    ]
+   },
+   "ly_do": "nut nhan Quat lam nguoi / Cao tron KHONG khoa, nut icon 2:149 / 2:11 khoa bang B6. Chu may quyet theo nut icon: sau khi gop, hai lenh nay luon theo khoa B6 (het loi bam vong qua nut nhan)"
+  },
+  {
+   "yeu_cau": "R-NAV-04, D3; DNTD-18 phuong an A (L22)",
+   "goi": "AP3",
+   "dieu_kien": "nut icon con lai phai con nguyen va chi khac nut nhan o dung cac khoa da khai",
+   "ma": "DOCK-01c",
+   "pt": [
+    "2:43"
+   ],
+   "dieu_kien_may": {
+    "con_ban_sao": true,
+    "khac_ban_sao": [
+     "Twinkles"
+    ]
+   },
+   "ly_do": "nut nhan Mo cua trong khong nhap nhay, nut icon 2:42 nhap nhay khi BAT (va se bo nhap nhay theo COL-07)"
+  },
+  {
+   "yeu_cau": "R-NAV-04, D3; DNTD-18 phuong an A (L22)",
+   "goi": "AP3",
+   "dieu_kien": "nut icon con lai phai con nguyen va chi khac nut nhan o dung cac khoa da khai",
+   "ma": "DOCK-01d",
+   "pt": [
+    "2:38"
+   ],
+   "dieu_kien_may": {
+    "con_ban_sao": true,
+    "khac_ban_sao": [
+     "Order"
+    ]
+   },
+   "ly_do": "nut nhan Lenh gas co Order = 0, nut icon 2:37 co Order = 1 (chua ro nghia cua khoa Order). Chu may quyet theo nut icon"
+  },
+  {
+   "ma": "DOCK-02",
+   "yeu_cau": "R-NAV-04; DNTD-18 phuong an A (L22)",
+   "goi": "AP3",
+   "pt": [
+    "2:79"
+   ],
+   "ly_do": "nhan doi cua nut Cai dat ($10): macro cung day lenh voi 2:75; 2:75 co SetLowSecurity = 1, 2:79 = 0. Chu may quyet theo nut icon 2:75",
+   "dieu_kien": "nut icon 2:75 con nguyen",
+   "dieu_kien_may": {
+    "con_ban_sao": true,
+    "khac_ban_sao": [
+     "SetLowSecurity"
+    ]
+   }
+  },
+  {
+   "ma": "SRC-01",
+   "yeu_cau": "NGU-NGHIA muc 8; R-MOD-06",
+   "goi": "AP3",
+   "pt": [
+    "2:152"
+   ],
+   "ly_do": "nut 3 trang thai ghi W40015 (nguon gas do firmware ghi, Modbus_Master.h:663-665) -> thay bang chu nguon chi hien thi",
+   "dieu_kien": "AP3 xac minh tren board ao: HMI ghi W40015 bi firmware ghi lai; khong dung thi lap DNTD",
+   "dieu_kien_may": {
+    "bang_chung": {
+     "tep": "thu-nghiem/AP3/SRC-01_W40015.json",
+     "truong": [
+      "firmware",
+      "cach_do",
+      "so_do"
+     ]
+    }
+   }
+  },
+  {
+   "ma": "DNTD-11",
+   "yeu_cau": "DNTD-11",
+   "goi": "AP3, AP4",
+   "pt": [
+    "2:74"
+   ],
+   "ly_do": "o nhap nhiet nap $M23 roi sang man ho so; man van hanh chi hien thi",
+   "dieu_kien": "AP4 them o nhap $M23 (khoa B8) o man ho so trong CUNG ban phat hanh",
+   "dieu_kien_may": {
+    "can_co": "DNTD-11b"
+   }
+  },
+  {
+   "ma": "C4-M11",
+   "yeu_cau": "Phu luc C.4",
+   "goi": "AP3, AP4",
+   "pt": [
+    "2:67"
+   ],
+   "ly_do": "o nhap so me $M11 -> hang moc chi hien thi 'Me x/y'; chinh o man Cai dat",
+   "dieu_kien": "AP4 them o nhap $M11 o man cai dat trong CUNG ban phat hanh",
+   "dieu_kien_may": {
+    "can_co": "C4-M11b"
+   }
+  },
+  {
+   "ma": "CAN-01",
+   "yeu_cau": "DNTD-43 (L32), PH-84",
+   "goi": "AP4",
+   "pt": [
+    "30:4",
+    "30:6",
+    "30:8",
+    "30:10",
+    "30:12",
+    "30:14"
+   ],
+   "ly_do": "o nhap $M38..$M43 (nguong / dung sai can) firmware 3.13 khong doc o dau ca (chi $M44)",
+   "dieu_kien": "grep firmware: khong cho nao doc wThreshold*_R, dif*_R",
+   "dieu_kien_may": {
+    "bang_chung": {
+     "tep": "thu-nghiem/AP4/CAN-01_M38-M43.json",
+     "truong": [
+      "firmware",
+      "cach_do",
+      "so_do"
+     ]
+    }
+   }
+  }
+ ],
+ "them_phan_tu": [
+  {
+   "ma": "NAV-01",
+   "yeu_cau": "R-NAV-01, R-NAV-03",
+   "goi": "AP3",
+   "man": [
+    "2"
+   ],
+   "nhu_pt": "2:87",
+   "khac": {
+    "GoToScreenID": [
+     "23",
+     "10"
+    ]
+   },
+   "ly_do": "muc dieu huong 'Canh bao' o thanh duoi = ban sao nut chuyen man 2:87 (khong khoa, khong macro), chi khac dich · L33 (DNTD-45): mang Before Execute CLOSESUBSCREEN cho 5 man phu cai dat",
+   "luat_macro": {
+    "BeforeExecMacroLen": {
+     "chi_noi_cuoi": true,
+     "duoc_ghi": [],
+     "su_kien": [
+      [
+       "CLOSESUBSCREEN",
+       5
+      ],
+      [
+       "CLOSESUBSCREEN",
+       24
+      ],
+      [
+       "CLOSESUBSCREEN",
+       25
+      ],
+      [
+       "CLOSESUBSCREEN",
+       9
+      ],
+      [
+       "CLOSESUBSCREEN",
+       30
+      ],
+      [
+       "CLOSESUBSCREEN",
+       1
+      ],
+      [
+       "CLOSESUBSCREEN",
+       10
+      ],
+      [
+       "CLOSESUBSCREEN",
+       14
+      ],
+      [
+       "CLOSESUBSCREEN",
+       19
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "ma": "DNTD-11b",
+   "yeu_cau": "DNTD-11",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13"
+   ],
+   "nhu_pt": "2:74",
+   "khac": {},
+   "ly_do": "o nhap nhiet nap $M23 o man ho so = ban sao chuc nang cua 2:74: cung gioi han 0..250, 1 so le, khoa B8 muc 0 (khoa khi AUTO), co bien cam · L38: ca 3 trang ho so (cot phai mockup 04 giong nhau)"
+  },
+  {
+   "ma": "C4-M11b",
+   "yeu_cau": "Phu luc C.4",
+   "goi": "AP4",
+   "man": [
+    "5",
+    "24",
+    "25"
+   ],
+   "nhu_pt": "2:67",
+   "khac": {
+    "InterLockViewMode": [
+     "0"
+    ]
+   },
+   "ly_do": "o nhap so me $M11 o man cai dat = ban sao chuc nang cua 2:67: gioi han 1..15, khoa B8 muc 1 · L33: dat o man 25 (cho trong cua luoi 3x3), an bien cam Delta (DNTD-40)"
+  },
+  {
+   "ma": "ALM-05b",
+   "yeu_cau": "R-ALM-05 (DNTD-08)",
+   "goi": "AP4",
+   "man": [
+    "23",
+    "22"
+   ],
+   "ly_do": "nut 'Xac nhan da xem' xoa o chot canh bao nghiem trong $990 (T-ALM); nut dat gia tri 1.7 nhap tu vi du Delta (L40, thi_nghiem_nut_17.py), khong khoa lien dong: xac nhan luc nao cung duoc, ma con thi macro chot lai",
+   "nhu_mau": {
+    "tep": "C:/ProgramData/Delta Industrial Automation/DIAStudio/DIAScreen 1.8/ScrEditApp/Example/1/Alarm function/Alarm function - EN.dpa",
+    "sha256_16": "ae60464b551a5f77",
+    "man": "8",
+    "chi_so": 26
+   },
+   "khac": {
+    "WriteVar": [
+     "$990"
+    ],
+    "SetValue": [
+     "0"
+    ]
+   }
+  },
+  {
+   "ma": "VH-01",
+   "yeu_cau": "R-NAV-01; DNTD-46 (L33)",
+   "goi": "AP4",
+   "man": [
+    "5",
+    "24",
+    "25",
+    "9",
+    "30",
+    "19"
+   ],
+   "nhu_pt": "5:24",
+   "khac": {
+    "GoToScreenID": [
+     "2"
+    ]
+   },
+   "ly_do": "nut 'Van hanh' tren man phu cai dat = ban sao nut Exit 5:24 (goto, CloseScreen = 1), chi khac dich: man 2"
+  },
+  {
+   "ma": "NAV-03a",
+   "yeu_cau": "R-NAV-01; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:75",
+   "khac": {
+    "Twinkles": null
+   },
+   "luat_macro": {
+    "BeforeExecMacroLen": {
+     "chi_noi_cuoi": true,
+     "duoc_ghi": [],
+     "su_kien": [
+      [
+       "CLOSESUBSCREEN",
+       5
+      ],
+      [
+       "CLOSESUBSCREEN",
+       24
+      ],
+      [
+       "CLOSESUBSCREEN",
+       25
+      ],
+      [
+       "CLOSESUBSCREEN",
+       9
+      ],
+      [
+       "CLOSESUBSCREEN",
+       30
+      ],
+      [
+       "CLOSESUBSCREEN",
+       1
+      ],
+      [
+       "CLOSESUBSCREEN",
+       10
+      ],
+      [
+       "CLOSESUBSCREEN",
+       14
+      ],
+      [
+       "CLOSESUBSCREEN",
+       19
+      ]
+     ]
+    }
+   },
+   "ly_do": "muc \"Cai dat\" cua thanh duoi tren man chinh ho so / canh bao = ban sao chuc nang 2:75 (macro $10 mo man phu 1 + NAV-02)"
+  },
+  {
+   "ma": "NAV-03b",
+   "yeu_cau": "R-NAV-01; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:87",
+   "khac": {
+    "Twinkles": null
+   },
+   "luat_macro": {
+    "BeforeExecMacroLen": {
+     "chi_noi_cuoi": true,
+     "duoc_ghi": [],
+     "su_kien": [
+      [
+       "CLOSESUBSCREEN",
+       5
+      ],
+      [
+       "CLOSESUBSCREEN",
+       24
+      ],
+      [
+       "CLOSESUBSCREEN",
+       25
+      ],
+      [
+       "CLOSESUBSCREEN",
+       9
+      ],
+      [
+       "CLOSESUBSCREEN",
+       30
+      ],
+      [
+       "CLOSESUBSCREEN",
+       1
+      ],
+      [
+       "CLOSESUBSCREEN",
+       10
+      ],
+      [
+       "CLOSESUBSCREEN",
+       14
+      ],
+      [
+       "CLOSESUBSCREEN",
+       19
+      ]
+     ]
+    }
+   },
+   "ly_do": "muc \"Ho so\" = ban sao chuc nang 2:87 (-> man 6)"
+  },
+  {
+   "ma": "NAV-03c",
+   "yeu_cau": "R-NAV-01; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:87",
+   "khac": {
+    "Twinkles": null,
+    "GoToScreenID": [
+     "23"
+    ]
+   },
+   "luat_macro": {
+    "BeforeExecMacroLen": {
+     "chi_noi_cuoi": true,
+     "duoc_ghi": [],
+     "su_kien": [
+      [
+       "CLOSESUBSCREEN",
+       5
+      ],
+      [
+       "CLOSESUBSCREEN",
+       24
+      ],
+      [
+       "CLOSESUBSCREEN",
+       25
+      ],
+      [
+       "CLOSESUBSCREEN",
+       9
+      ],
+      [
+       "CLOSESUBSCREEN",
+       30
+      ],
+      [
+       "CLOSESUBSCREEN",
+       1
+      ],
+      [
+       "CLOSESUBSCREEN",
+       10
+      ],
+      [
+       "CLOSESUBSCREEN",
+       14
+      ],
+      [
+       "CLOSESUBSCREEN",
+       19
+      ]
+     ]
+    }
+   },
+   "ly_do": "muc \"Canh bao\" = ban sao chuc nang 2:87 chi khac dich (23), nhu NAV-01"
+  },
+  {
+   "ma": "DOCK-04a",
+   "yeu_cau": "R-NAV-01, R-NAV-06; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:37",
+   "khac": {
+    "Twinkles": null
+   },
+   "ly_do": "o lenh may cua dock tren man chinh ho so / canh bao = ban sao chuc nang 2:37 (AP3: an bien cam B6 voi 2:149, 2:11)"
+  },
+  {
+   "ma": "DOCK-04b",
+   "yeu_cau": "R-NAV-01, R-NAV-06; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:39",
+   "khac": {
+    "Twinkles": null
+   },
+   "ly_do": "o lenh may cua dock tren man chinh ho so / canh bao = ban sao chuc nang 2:39 (AP3: an bien cam B6 voi 2:149, 2:11)"
+  },
+  {
+   "ma": "DOCK-04c",
+   "yeu_cau": "R-NAV-01, R-NAV-06; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:42",
+   "khac": {
+    "Twinkles": null
+   },
+   "ly_do": "o lenh may cua dock tren man chinh ho so / canh bao = ban sao chuc nang 2:42 (AP3: an bien cam B6 voi 2:149, 2:11)"
+  },
+  {
+   "ma": "DOCK-04d",
+   "yeu_cau": "R-NAV-01, R-NAV-06; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:45",
+   "khac": {
+    "Twinkles": null
+   },
+   "ly_do": "o lenh may cua dock tren man chinh ho so / canh bao = ban sao chuc nang 2:45 (AP3: an bien cam B6 voi 2:149, 2:11)"
+  },
+  {
+   "ma": "DOCK-04e",
+   "yeu_cau": "R-NAV-01, R-NAV-06; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:149",
+   "khac": {
+    "Twinkles": null,
+    "InterLockViewMode": [
+     "0"
+    ]
+   },
+   "ly_do": "o lenh may cua dock tren man chinh ho so / canh bao = ban sao chuc nang 2:149 (AP3: an bien cam B6 voi 2:149, 2:11)"
+  },
+  {
+   "ma": "DOCK-04f",
+   "yeu_cau": "R-NAV-01, R-NAV-06; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:11",
+   "khac": {
+    "Twinkles": null,
+    "InterLockViewMode": [
+     "0"
+    ]
+   },
+   "ly_do": "o lenh may cua dock tren man chinh ho so / canh bao = ban sao chuc nang 2:11 (AP3: an bien cam B6 voi 2:149, 2:11)"
+  },
+  {
+   "ma": "DOCK-04g",
+   "yeu_cau": "R-NAV-01, R-NAV-06; mockup 04 / 06 (G1)",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "23"
+   ],
+   "nhu_pt": "2:2",
+   "khac": {
+    "Twinkles": null
+   },
+   "ly_do": "o lenh may cua dock tren man chinh ho so / canh bao = ban sao chuc nang 2:2 (AP3: an bien cam B6 voi 2:149, 2:11)"
+  },
+  {
+   "ma": "VH-02",
+   "yeu_cau": "DNTD-47 (L35)",
+   "goi": "AP4",
+   "man": [
+    "19"
+   ],
+   "nhu_pt": "5:24",
+   "khac": {
+    "GoToScreenID": [
+     "6"
+    ]
+   },
+   "ly_do": "nut \"Truoc\" tren man phu 19 = ban sao nut Exit 5:24 (goto, CloseScreen = 1) chi khac dich: man ho so 6. v26 man 19 khong co nut dong (chi nut X he thong cua Delta, HMIApp khong ve)"
+  }
+ ],
+ "macro": [
+  {
+   "ma": "MOD-07b",
+   "yeu_cau": "R-MOD-07, R-SAF-04, R-MOD-04, R-MOD-06, DNTD-23, DNTD-29, DNTD-33 (L29)",
+   "goi": "AP3",
+   "noi": "Application.BackgroundMacroLen",
+   "luat": {
+    "cam_ghi": [
+     "{Link2}1@W40001",
+     "{Link2}1@W40151"
+    ],
+    "phai_ghi": [
+     "{Link2}1@B3",
+     "{Link2}1@B5",
+     "{Link2}1@B12",
+     "{Link2}1@B13",
+     "{Link2}1@B14",
+     "{Link2}1@B15",
+     "{Link2}1@B16",
+     "{Link2}1@B17",
+     "{Link2}1@B18",
+     "{Link2}1@B19"
+    ],
+    "duoc_doi": [
+     "{Link2}1@B3",
+     "{Link2}1@B12",
+     "{Link2}1@B13",
+     "{Link2}1@W40001",
+     "{Link2}1@W40151",
+     "{Link2}1@B14",
+     "{Link2}1@B15",
+     "{Link2}1@B16",
+     "{Link2}1@B17",
+     "{Link2}1@B18",
+     "{Link2}1@B19"
+    ],
+    "dac_ta": "C5-nen"
+   },
+   "ly_do": "macro nen theo Phu luc C.5: CHI TINH KHOA B3, B5, B12, B13 (dung dac ta o moi to hop); KHONG BAO GIO ghi W40001, W40151 (ke ca FILL/BMOV theo dai). duoc_doi = cac o ma lenh ghi duoc phep them / bot; bo cac lenh ghi do o ca hai ban thi phan con lai (W40016, W40017, W40201.., B4, B5, W40103.., $M28, W40124) phai giu nguyen hanh vi ban goc, ca dieu kien bao quanh · L29: them 5 coil hien thi B15..B19 (ly do khoa START, ho so loi giua me, cham moc TP / Xa) — dung dac ta C5-nen o moi to hop",
+   "bat_buoc": "R-MOD-07"
+  },
+  {
+   "ma": "DNTD-07",
+   "yeu_cau": "R-SEM-07 (DNTD-07)",
+   "goi": "AP3",
+   "noi": "Application.ClockMacroLen",
+   "luat": {
+    "chi_noi_cuoi": true,
+    "duoc_ghi": [
+     "$970..$977",
+     "$980..$986"
+    ]
+   },
+   "ly_do": "noi macro bao mat nhip board vao CUOI macro dong ho, khong dich lai ca macro (PH-24). O nho theo T-HB2: $970 co, $971..$977 bien dem, $980..$986 GETSYSTEMTIME"
+  },
+  {
+   "ma": "ALM-05m",
+   "yeu_cau": "R-ALM-05 (DNTD-08)",
+   "goi": "AP4",
+   "noi": "Application.ClockMacroLen",
+   "luat": {
+    "chi_noi_cuoi": true,
+    "duoc_ghi": [
+     "$990"
+    ]
+   },
+   "ly_do": "macro chot ma nghiem trong vao $990 (T-ALM)"
+  },
+  {
+   "ma": "CMP-01",
+   "yeu_cau": "DNTD-63 (L35)",
+   "goi": "AP4",
+   "noi": "Application.ClockMacroLen",
+   "luat": {
+    "chi_noi_cuoi": true,
+    "duoc_ghi": [
+     "$3041..$3044"
+    ]
+   },
+   "ly_do": "macro dong ho tinh co bit 0 cua $3041..$3044 = giai doan say kho / Maillard / phat trien / tong da co so lieu me (W40074+75, 77+78, 80+81, 68+69 > 0); man 19 che o so bang \"--:--\" khi bit = 0"
+  }
+ ],
+ "giu_nguyen": {
+  "so_man": [
+   "6",
+   "12",
+   "13"
+  ],
+  "khong_khoa_theo_nguon_gas": [
+   "2:129",
+   "2:133",
+   "2:134",
+   "2:137",
+   "2:141",
+   "2:142",
+   "2:144",
+   "2:146",
+   "2:147"
+  ],
+  "ghi_chu": "R-MOD-08: firmware doc the SD theo SCRNUM 6/12/13. R-MOD-06: o +/- trong, gio, chan khong KHONG khoa theo W40015 (nguon rieng cho FW-02)."
+ },
+ "ghi_chu_bat_buoc": "PH-64 (L24, 05/10/2026): mục có 'bat_buoc' (ghi yêu cầu gốc) là thay đổi BỊ ĐÒI — ui_guard2 --phat-hanh báo vi phạm khi bản phát hành chưa áp. Các mục khác chỉ là thay đổi được phép.",
+ "xoa_trang_tri": [
+  {
+   "ma": "TT-AP3",
+   "yeu_cau": "DNTD-21 (L27); Phu luc C.4",
+   "goi": "AP3",
+   "man": [
+    "2"
+   ],
+   "ly_do": "man 2 duoc dung lai theo mockup 01 / 02: khung, chu, vach, cham, thang cua v26 khong con cho trong bo cuc G1. Chi phan tu TRANG TRI THUAN (ui_guard2._trang_tri_thuan) duoc xoa"
+  },
+  {
+   "ma": "TT-AP4A",
+   "yeu_cau": "DNTD-39..42 (L32); luat DNTD-21",
+   "goi": "AP4",
+   "man": [
+    "5",
+    "24",
+    "25",
+    "9",
+    "30"
+   ],
+   "ly_do": "man 5, 24, 25, 9, 30 dung lai theo mockup G1 (03) va mockup AP4 dot A: khung, chu, vach cua v26 khong con cho"
+  },
+  {
+   "ma": "TT-AP4B",
+   "yeu_cau": "mockup 04 (G1), mockup B1 (L35); luat DNTD-21",
+   "goi": "AP4",
+   "man": [
+    "6",
+    "12",
+    "13",
+    "19"
+   ],
+   "ly_do": "man ho so va man so sanh dung lai theo mockup: khung, chu, vach cua v26 khong con cho"
+  }
+ ],
+ "dia_chi_moi": {
+  "{Link2}1@W40094": "co showPointDry: START = 1 va da qua buoc nap — thanh tien trinh, cham moc Nap (DNTD-04; NGU-NGHIA muc 6)",
+  "{Link2}1@W40095": "co showPointMaillard: da qua DE — thanh tien trinh, cham moc DE (DNTD-04)",
+  "{Link2}1@W40096": "co showPointDEV: da qua FCs — thanh tien trinh, cham moc FCs, DEV (DNTD-04)",
+  "$961": "gia tri gas tai con tro do thi (CUR-01 ValueCopyAddr1; DNTD-09)",
+  "$964": "gia tri RoR tai con tro do thi (CUR-01 ValueCopyAddr4; DNTD-09)",
+  "$965": "gia tri ET tai con tro do thi (CUR-01 ValueCopyAddr5; DNTD-09)",
+  "$966": "gia tri BT tai con tro do thi (CUR-01 ValueCopyAddr6; DNTD-09)",
+  "$3041.0": "bit an/hien \"--:--\" cua man 19 (DNTD-63, CMP-01)",
+  "$3042.0": "bit an/hien \"--:--\" cua man 19 (DNTD-63, CMP-01)",
+  "$3043.0": "bit an/hien \"--:--\" cua man 19 (DNTD-63, CMP-01)",
+  "$3044.0": "bit an/hien \"--:--\" cua man 19 (DNTD-63, CMP-01)"
+ },
+ "ghi_chu_dia_chi_moi": "DNTD-25 (L28, 05/10/2026): dia chi ma phan tu hien thi MOI duoc doc du v26 chua phan tu nao doc (luat PH-63 cua ui_guard2). Firmware ghi W40094-96 (Program.h); $961..$966 do do thi 2:77 chep gia tri con tro (CUR-01).",
+ "doi_man": [
+  {
+   "ma": "MP-01",
+   "yeu_cau": "DNTD-45 (L32, E-NAV / E-NAV2)",
+   "goi": "AP4",
+   "man": [
+    "5",
+    "24",
+    "25",
+    "9",
+    "30",
+    "19"
+   ],
+   "khoa": {
+    "Width": "1024",
+    "Height": "514",
+    "CenterSubScreen": "0",
+    "SubScreenX": "0",
+    "SubScreenY": "0"
+   },
+   "ly_do": "man phu cai dat 1024 x 514 o (0, 0): thanh duoi (dieu huong + dock) cua man nen lo ra va cham duoc (E-NAV)"
+  },
+  {
+   "ma": "TB-01",
+   "yeu_cau": "DNTD-47, DNTD-50 (L35); soi anh man 19 L38",
+   "goi": "AP4",
+   "man": [
+    "19",
+    "8",
+    "11",
+    "14",
+    "20"
+   ],
+   "khoa": {
+    "IsUseTitleBar": "0"
+   },
+   "ly_do": "tat thanh tieu de he thong cua Delta (nut — / X): runtime ve thanh xam o mep tren va day ca man phu xuong ~40 px, che thanh duoi. Man nao cung co nut dong rieng cua v28 (Van hanh / Truoc / Huy / Dung do)"
+  }
+ ],
+ "them_man": [
+  {
+   "ma": "C-MAN-01",
+   "yeu_cau": "L39 (DNTD-65, PH-102, PH-104); mockup C1",
+   "goi": "AP4",
+   "man": [
+    "21"
+   ],
+   "nhu_man": "10",
+   "khac": {},
+   "ly_do": "tab \"Do thi\" cua so lieu me: man rieng chep tu man 10 (bang 9.2 v26), vi 9.x khong co khoa an/hien (PH-104)"
+  },
+  {
+   "ma": "C-MAN-02",
+   "yeu_cau": "L39 (DNTD-65, PH-103, PH-104); mockup 06",
+   "goi": "AP4",
+   "man": [
+    "22"
+   ],
+   "nhu_man": "23",
+   "khac": {},
+   "ly_do": "tab thu hai cua man canh bao / nhat ky: man rieng chep tu man 23 (nhat ky thao tac 9.5 v26) (PH-104)"
+  }
+ ],
+ "canh_bao_chot": [
+  {
+   "ma": "ALM-05d",
+   "yeu_cau": "R-ALM-05 (DNTD-08, L39)",
+   "goi": "AP4",
+   "o_chot": "$990",
+   "nguon_var": "{Link2}1@W40041",
+   "ma_tu": 401,
+   "ma_den": 430,
+   "ly_do": "dong \"CHO XAC NHAN\" kich theo o chot $990 (macro ALM-05m), ban sao dong ma nghiem trong dang co o v26 (401...412); 413...430 chua co dong nguon -> chua chot duoc (viec FW-01 / HMI 15 dong)"
+  }
+ ]
+}

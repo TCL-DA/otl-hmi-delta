@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 332, in <module>
+    dung_c()
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 317, in dung_c
+    o, h = G3.dung(out=G4B.out_cua('C'), them=chuoi_c, ra_json=G4B.RA + '/dung_AP4C.json')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Project/113_HMI/1_HMI_noVR_AI/_script\ui_g3.py", line 468, in dung
+    them(d)
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 290, in chuoi_c
+    dot_c(d, a)
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 276, in dot_c
+    man_23(a, ini_nguon)
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 210, in man_23
+    dau_canh_bao(a, s, 0)
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 194, in dau_canh_bao
+    hang_tab(a, sid, [(h, g, e, v) for h, g, (e, v) in zip(L['cb.tab'], (23, 10, 22), TAB_CB)], mo)
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 146, in hang_tab
+    (tab_mo(a, sid, hop, en, vi) if j == mo else nut_tab(a, sid, hop, goto, en, vi))
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Project\113_HMI\1_HMI_noVR_AI\_script\ui_g4c.py", line 133, in nut_tab
+    P.o_tab(k, sid, i, hop, en, vi)
+  File "F:\Project/113_HMI/1_HMI_noVR_AI/_script\ui_parts_v28.py", line 354, in o_tab
+    _vua_nut(w, vai, en, vi)
+  File "F:\Project/113_HMI/1_HMI_noVR_AI/_script\ui_parts_v28.py", line 70, in _vua_nut
+    raise K.LoiKit('chữ nút %r rộng ~%d px > %d px (nút %d px trừ lề): đổi chữ hoặc nới nút' % (t, r, w - 2 * LE, w))
+ui_kit_v28.LoiKit: chữ nút 'Số liệu\r\nmẻ' rộng ~96 px > 86 px (nút 102 px trừ lề): đổi chữ hoặc nới nút

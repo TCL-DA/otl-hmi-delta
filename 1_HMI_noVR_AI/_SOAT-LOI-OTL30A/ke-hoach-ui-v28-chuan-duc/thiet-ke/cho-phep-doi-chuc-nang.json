@@ -1,5 +1,5 @@
 {
- "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai)",
+ "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01)",
  "nguon": {
   "file": "OTL-30A-AI-1002-v26.dpa",
   "sha256_16": "7351ef51786ad029"
@@ -315,6 +315,10 @@
       [
        "CLOSESUBSCREEN",
        19
+      ],
+      [
+       "CLOSESUBSCREEN",
+       21
       ]
      ]
     }
@@ -416,6 +420,18 @@
     "InterLockViewMode": "0"
    },
    "ly_do": "nut Xoa ho so (B4) / Xoa toan bo (B2) giu khoa cua v26, an bien cam 38 px (de len hai dong chu cua nut 70 px — soi anh L38); thay bang icon khoa 24 px giua nut = den doc chinh coil khoa"
+  },
+  {
+   "ma": "C-NK-01",
+   "yeu_cau": "DNTD-49 (L35)",
+   "goi": "AP4",
+   "pt": [
+    "10:2"
+   ],
+   "khoa": {
+    "GoToScreenID": "9"
+   },
+   "ly_do": "nut quay lai cua man 10 ve man 9 (noi mo man 10), v26 ve man 5 (PH-93)"
   }
  ],
  "xoa_phan_tu": [
@@ -582,6 +598,26 @@
      ]
     }
    }
+  },
+  {
+   "ma": "C-TT-01",
+   "yeu_cau": "L39 (PH-103, PH-104); mockup 06",
+   "goi": "AP4",
+   "pt": [
+    "23:1"
+   ],
+   "ly_do": "nhat ky thao tac 9.5 chuyen sang man 22 (tab Thao tac, chep nguyen man 23 — C-MAN-02); man 23 thanh tab Canh bao",
+   "dieu_kien": "man 22 con phan tu 9.5 cung van tay 23:1 cua v26; man 23 co nut tab toi 22",
+   "dieu_kien_may": {
+    "bang_chung": {
+     "tep": "thu-nghiem/AP4/C-TT-01_9.5.json",
+     "truong": [
+      "ban",
+      "cach_do",
+      "so_do"
+     ]
+    }
+   }
   }
  ],
  "them_phan_tu": [
@@ -640,6 +676,10 @@
       [
        "CLOSESUBSCREEN",
        19
+      ],
+      [
+       "CLOSESUBSCREEN",
+       21
       ]
      ]
     }
@@ -709,7 +749,9 @@
     "25",
     "9",
     "30",
-    "19"
+    "19",
+    "10",
+    "21"
    ],
    "nhu_pt": "5:24",
    "khac": {
@@ -727,7 +769,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:75",
    "khac": {
@@ -773,6 +816,10 @@
       [
        "CLOSESUBSCREEN",
        19
+      ],
+      [
+       "CLOSESUBSCREEN",
+       21
       ]
      ]
     }
@@ -787,7 +834,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:87",
    "khac": {
@@ -833,6 +881,10 @@
       [
        "CLOSESUBSCREEN",
        19
+      ],
+      [
+       "CLOSESUBSCREEN",
+       21
       ]
      ]
     }
@@ -847,7 +899,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:87",
    "khac": {
@@ -896,6 +949,10 @@
       [
        "CLOSESUBSCREEN",
        19
+      ],
+      [
+       "CLOSESUBSCREEN",
+       21
       ]
      ]
     }
@@ -910,7 +967,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:37",
    "khac": {
@@ -926,7 +984,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:39",
    "khac": {
@@ -942,7 +1001,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:42",
    "khac": {
@@ -958,7 +1018,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:45",
    "khac": {
@@ -974,7 +1035,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:149",
    "khac": {
@@ -993,7 +1055,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:11",
    "khac": {
@@ -1012,7 +1075,8 @@
     "6",
     "12",
     "13",
-    "23"
+    "23",
+    "22"
    ],
    "nhu_pt": "2:2",
    "khac": {
@@ -1034,6 +1098,80 @@
     ]
    },
    "ly_do": "nut \"Truoc\" tren man phu 19 = ban sao nut Exit 5:24 (goto, CloseScreen = 1) chi khac dich: man ho so 6. v26 man 19 khong co nut dong (chi nut X he thong cua Delta, HMIApp khong ve)"
+  },
+  {
+   "ma": "C-TAB-01",
+   "yeu_cau": "L39 (DNTD-65, PH-104); mockup 06, C1",
+   "goi": "AP4",
+   "man": [
+    "10",
+    "21",
+    "23",
+    "22"
+   ],
+   "nhu_pt": "5:24",
+   "khac": {
+    "GoToScreenID": [
+     "21",
+     "10",
+     "22",
+     "23"
+    ]
+   },
+   "ly_do": "nut tab (Bang so / Do thi tren 10, 21; Canh bao / So lieu me / Thao tac tren 23, 22) = ban sao nut Exit 5:24 (goto, CloseScreen = 1) chi khac dich; tab dang mo la khoi + chu tinh (khong phai nut)"
+  },
+  {
+   "ma": "C-NK-01b",
+   "yeu_cau": "DNTD-49 (L35)",
+   "goi": "AP4",
+   "man": [
+    "21"
+   ],
+   "nhu_pt": "10:2",
+   "khac": {
+    "GoToScreenID": [
+     "9"
+    ]
+   },
+   "ly_do": "nut \"Truoc\" cua man 21 (tab Do thi) = nut 10:2 chep theo man, cung doi dich ve man 9 nhu C-NK-01"
+  },
+  {
+   "ma": "C-DT-01",
+   "yeu_cau": "L39 (DNTD-65, PH-102); mockup C1",
+   "goi": "AP4",
+   "man": [
+    "21"
+   ],
+   "nhu_pt": "2:77",
+   "khac": {},
+   "ly_do": "tab Do thi = ban sao chuc nang do thi 9.1 man 2 (ReadBuffer = 1: cung bo dem voi bang 9.2 man 10), bo con tro CUR-01 (tra ve dung khoa v26)"
+  },
+  {
+   "ma": "C-CB-01",
+   "yeu_cau": "L39 (PH-103); mockup 06",
+   "goi": "AP4",
+   "man": [
+    "23"
+   ],
+   "nhu_pt": "1:32",
+   "khac": {},
+   "ly_do": "bang \"Lich su\" man canh bao = ban sao bang 11.1 man 1 (dai 11.1 man 1 bo o dot E), phong to"
+  },
+  {
+   "ma": "C-CB-02",
+   "yeu_cau": "L39 (PH-103); mockup 06; T-ALM2 (AP0)",
+   "goi": "AP4",
+   "man": [
+    "23"
+   ],
+   "nhu_mau": {
+    "tep": "C:/ProgramData/Delta Industrial Automation/DIAStudio/DIAScreen 1.8/ScrEditApp/Example/1/Alarm function/Alarm function - EN.dpa",
+    "sha256_16": "ae60464b551a5f77",
+    "man": "8",
+    "chi_so": 22
+   },
+   "khac": {},
+   "ly_do": "bang \"Dang co\" = bang 11.2 nhap tu vi du Delta (v26 khong co 11.2) — cach da dat o T-ALM2 (AP0, HMIApp)"
   }
  ],
  "macro": [
@@ -1172,6 +1310,16 @@
     "19"
    ],
    "ly_do": "man ho so va man so sanh dung lai theo mockup: khung, chu, vach cua v26 khong con cho"
+  },
+  {
+   "ma": "TT-AP4C",
+   "yeu_cau": "mockup C1, 06; luat DNTD-21",
+   "goi": "AP4",
+   "man": [
+    "10",
+    "23"
+   ],
+   "ly_do": "man nhat ky va man canh bao dung lai theo mockup: khung, chu cua v26 khong con cho"
   }
  ],
  "dia_chi_moi": {
@@ -1199,7 +1347,8 @@
     "25",
     "9",
     "30",
-    "19"
+    "19",
+    "10"
    ],
    "khoa": {
     "Width": "1024",
@@ -1236,8 +1385,24 @@
     "21"
    ],
    "nhu_man": "10",
-   "khac": {},
-   "ly_do": "tab \"Do thi\" cua so lieu me: man rieng chep tu man 10 (bang 9.2 v26), vi 9.x khong co khoa an/hien (PH-104)"
+   "khac": {
+    "Width": [
+     "1024"
+    ],
+    "Height": [
+     "514"
+    ],
+    "CenterSubScreen": [
+     "0"
+    ],
+    "SubScreenX": [
+     "0"
+    ],
+    "SubScreenY": [
+     "0"
+    ]
+   },
+   "ly_do": "tab \"Do thi\" cua so lieu me: man rieng chep tu man 10 (bang 9.2 v26), vi 9.x khong co khoa an/hien (PH-104) · L41: kich thuoc man phu nhu MP-01"
   },
   {
    "ma": "C-MAN-02",
