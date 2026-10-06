@@ -1,0 +1,38 @@
+{
+ "chay-0": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": []
+ },
+ "chay-1": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": []
+ },
+ "anh-0": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": []
+ },
+ "anh-1": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": []
+ }
+}

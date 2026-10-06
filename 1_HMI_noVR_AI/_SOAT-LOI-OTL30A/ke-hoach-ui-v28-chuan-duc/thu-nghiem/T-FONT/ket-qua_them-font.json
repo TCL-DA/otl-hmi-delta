@@ -1,0 +1,472 @@
+{
+ "che_do_font_mo_phong": "them-font",
+ "font": [
+  {
+   "idx": 0,
+   "font": "Arial",
+   "x": 10,
+   "y": 6,
+   "w": 1004,
+   "h": 30,
+   "muc": {
+    "x0": 10,
+    "y0": 12,
+    "x1": 649,
+    "y1": 29,
+    "rong": 640,
+    "cao": 18,
+    "so_diem": 2115,
+    "net_trung_vi": 2,
+    "so_mau": null
+   }
+  },
+  {
+   "idx": 1,
+   "font": "Tahoma",
+   "x": 10,
+   "y": 40,
+   "w": 1004,
+   "h": 30,
+   "muc": {
+    "x0": 10,
+    "y0": 45,
+    "x1": 685,
+    "y1": 63,
+    "rong": 676,
+    "cao": 19,
+    "so_diem": 2257,
+    "net_trung_vi": 2,
+    "so_mau": null
+   }
+  },
+  {
+   "idx": 2,
+   "font": "Verdana",
+   "x": 10,
+   "y": 74,
+   "w": 1004,
+   "h": 30,
+   "muc": {
+    "x0": 11,
+    "y0": 80,
+    "x1": 701,
+    "y1": 97,
+    "rong": 691,
+    "cao": 18,
+    "so_diem": 1404,
+    "net_trung_vi": 1,
+    "so_mau": null
+   }
+  },
+  {
+   "idx": 3,
+   "font": "Segoe UI",
+   "x": 10,
+   "y": 108,
+   "w": 1004,
+   "h": 30,
+   "muc": {
+    "x0": 11,
+    "y0": 113,
+    "x1": 553,
+    "y1": 131,
+    "rong": 543,
+    "cao": 19,
+    "so_diem": 1290,
+    "net_trung_vi": 1,
+    "so_mau": null
+   }
+  },
+  {
+   "idx": 4,
+   "font": "Bahnschrift",
+   "x": 10,
+   "y": 142,
+   "w": 1004,
+   "h": 30,
+   "muc": {
+    "x0": 11,
+    "y0": 148,
+    "x1": 553,
+    "y1": 165,
+    "rong": 543,
+    "cao": 18,
+    "so_diem": 1739,
+    "net_trung_vi": 2,
+    "so_mau": null
+   }
+  },
+  {
+   "idx": 5,
+   "font": "Noto Sans",
+   "x": 10,
+   "y": 176,
+   "w": 1004,
+   "h": 30,
+   "muc": {
+    "x0": 11,
+    "y0": 181,
+    "x1": 568,
+    "y1": 200,
+    "rong": 558,
+    "cao": 20,
+    "so_diem": 1695,
+    "net_trung_vi": 1,
+    "so_mau": null
+   }
+  },
+  {
+   "idx": 6,
+   "font": "DeltaSans SemiBold",
+   "x": 10,
+   "y": 210,
+   "w": 1004,
+   "h": 30,
+   "muc": {
+    "x0": 11,
+    "y0": 216,
+    "x1": 760,
+    "y1": 233,
+    "rong": 750,
+    "cao": 18,
+    "so_diem": 1430,
+    "net_trung_vi": 1,
+    "so_mau": null
+   }
+  }
+ ],
+ "dam": [
+  {
+   "idx": 7,
+   "loai": "chu tinh 10.6",
+   "co": 40,
+   "dam": 1,
+   "x": 10,
+   "y": 250,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 12,
+    "y0": 274,
+    "x1": 111,
+    "y1": 302,
+    "rong": 100,
+    "cao": 29,
+    "so_diem": 1307,
+    "net_trung_vi": 6,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 8,
+   "loai": "chu tinh 10.6",
+   "co": 48,
+   "dam": 1,
+   "x": 260,
+   "y": 250,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 262,
+    "y0": 271,
+    "x1": 383,
+    "y1": 305,
+    "rong": 122,
+    "cao": 35,
+    "so_diem": 1876,
+    "net_trung_vi": 7,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 9,
+   "loai": "chu tinh 10.6",
+   "co": 56,
+   "dam": 1,
+   "x": 510,
+   "y": 250,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 512,
+    "y0": 271,
+    "x1": 633,
+    "y1": 305,
+    "rong": 122,
+    "cao": 35,
+    "so_diem": 1876,
+    "net_trung_vi": 7,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 10,
+   "loai": "chu tinh 10.6",
+   "co": 40,
+   "dam": 0,
+   "x": 10,
+   "y": 332,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 11,
+    "y0": 356,
+    "x1": 120,
+    "y1": 384,
+    "rong": 110,
+    "cao": 29,
+    "so_diem": 927,
+    "net_trung_vi": 4,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 11,
+   "loai": "chu tinh 10.6",
+   "co": 48,
+   "dam": 0,
+   "x": 260,
+   "y": 332,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 262,
+    "y0": 353,
+    "x1": 392,
+    "y1": 387,
+    "rong": 131,
+    "cao": 35,
+    "so_diem": 1375,
+    "net_trung_vi": 5,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 12,
+   "loai": "chu tinh 10.6",
+   "co": 56,
+   "dam": 0,
+   "x": 510,
+   "y": 332,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 512,
+    "y0": 353,
+    "x1": 642,
+    "y1": 387,
+    "rong": 131,
+    "cao": 35,
+    "so_diem": 1375,
+    "net_trung_vi": 5,
+    "so_mau": null
+   },
+   "so_mau": 2
+  }
+ ],
+ "so": [
+  {
+   "idx": 13,
+   "loai": "o so 5.1 doc W40061",
+   "co": 40,
+   "dam": 1,
+   "x": 10,
+   "y": 416,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 11,
+    "y0": 440,
+    "x1": 106,
+    "y1": 468,
+    "rong": 96,
+    "cao": 29,
+    "so_diem": 1242,
+    "net_trung_vi": 6,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 14,
+   "loai": "o so 5.1 doc W40061",
+   "co": 48,
+   "dam": 1,
+   "x": 260,
+   "y": 416,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 262,
+    "y0": 437,
+    "x1": 378,
+    "y1": 471,
+    "rong": 117,
+    "cao": 35,
+    "so_diem": 1779,
+    "net_trung_vi": 7,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 15,
+   "loai": "o so 5.1 doc W40061",
+   "co": 56,
+   "dam": 1,
+   "x": 510,
+   "y": 416,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 512,
+    "y0": 437,
+    "x1": 628,
+    "y1": 471,
+    "rong": 117,
+    "cao": 35,
+    "so_diem": 1779,
+    "net_trung_vi": 7,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 16,
+   "loai": "o so 5.1 doc W40061",
+   "co": 40,
+   "dam": 0,
+   "x": 10,
+   "y": 498,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 11,
+    "y0": 522,
+    "x1": 106,
+    "y1": 550,
+    "rong": 96,
+    "cao": 29,
+    "so_diem": 904,
+    "net_trung_vi": 4,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 17,
+   "loai": "o so 5.1 doc W40061",
+   "co": 48,
+   "dam": 0,
+   "x": 260,
+   "y": 498,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 261,
+    "y0": 520,
+    "x1": 378,
+    "y1": 554,
+    "rong": 118,
+    "cao": 35,
+    "so_diem": 1159,
+    "net_trung_vi": 4,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 18,
+   "loai": "o so 5.1 doc W40061",
+   "co": 56,
+   "dam": 0,
+   "x": 510,
+   "y": 498,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 511,
+    "y0": 520,
+    "x1": 628,
+    "y1": 554,
+    "rong": 118,
+    "cao": 35,
+    "so_diem": 1159,
+    "net_trung_vi": 4,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 19,
+   "loai": "o so 5.1 font Bahnschrift",
+   "co": 48,
+   "dam": 1,
+   "x": 770,
+   "y": 250,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 772,
+    "y0": 274,
+    "x1": 868,
+    "y1": 307,
+    "rong": 97,
+    "cao": 34,
+    "so_diem": 1583,
+    "net_trung_vi": 7,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 20,
+   "loai": "o so 5.1 font Noto Sans",
+   "co": 48,
+   "dam": 1,
+   "x": 770,
+   "y": 332,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 772,
+    "y0": 353,
+    "x1": 889,
+    "y1": 388,
+    "rong": 118,
+    "cao": 36,
+    "so_diem": 1780,
+    "net_trung_vi": 7,
+    "so_mau": null
+   },
+   "so_mau": 2
+  },
+  {
+   "idx": 21,
+   "loai": "o so 5.1 font Segoe UI",
+   "co": 48,
+   "dam": 1,
+   "x": 770,
+   "y": 414,
+   "w": 240,
+   "h": 78,
+   "muc": {
+    "x0": 772,
+    "y0": 439,
+    "x1": 893,
+    "y1": 472,
+    "rong": 122,
+    "cao": 34,
+    "so_diem": 1759,
+    "net_trung_vi": 8,
+    "so_mau": null
+   },
+   "so_mau": 2
+  }
+ ]
+}

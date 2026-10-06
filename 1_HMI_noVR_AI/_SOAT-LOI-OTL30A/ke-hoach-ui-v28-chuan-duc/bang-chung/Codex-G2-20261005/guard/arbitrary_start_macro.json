@@ -1,0 +1,29 @@
+{
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "ban": "arbitrary_start_macro.dpa",
+ "goi": "AP3",
+ "man_thu": [],
+ "kieu": [],
+ "vi_pham_chuc_nang": [],
+ "vi_pham_kieu": [],
+ "doi_duoc_phep": [
+  [
+   "đổi",
+   "2:10",
+   "macros",
+   {
+    "BeforeExecMacroLen": "",
+    "AfterExecMacroLen": "23bf3f03c3f8"
+   },
+   {
+    "BeforeExecMacroLen": "",
+    "AfterExecMacroLen": "06201a5ad725"
+   },
+   "MOD-07a"
+  ]
+ ],
+ "so_phan_tu": [
+  1222,
+  1222
+ ]
+}

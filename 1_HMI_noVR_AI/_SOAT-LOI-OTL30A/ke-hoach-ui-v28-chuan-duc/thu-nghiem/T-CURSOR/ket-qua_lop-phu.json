@@ -1,0 +1,47 @@
+{
+ "v26": {
+  "so_diem_doi": 27,
+  "hop_vung_tren_y<75": null,
+  "so_diem_vung_tren": 0,
+  "hop_vung_duoi": [
+   61,
+   145,
+   66,
+   280
+  ],
+  "so_diem_vung_duoi": 27,
+  "gia_tri_chep": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "T-CURSOR": {
+  "so_diem_doi": 523,
+  "hop_vung_tren_y<75": [
+   66,
+   37,
+   310,
+   72
+  ],
+  "so_diem_vung_tren": 278,
+  "hop_vung_duoi": [
+   61,
+   75,
+   66,
+   483
+  ],
+  "so_diem_vung_duoi": 245,
+  "gia_tri_chep": [
+   400,
+   0,
+   0,
+   300,
+   2300,
+   1600
+  ]
+ }
+}

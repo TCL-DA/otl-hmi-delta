@@ -1,0 +1,22 @@
+﻿('F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/OTL30A-T-REPORT2.dpa', 'dacadabde9f57ffb')
+python : Traceback (most recent call last):
+At line:1 char:518
++ ... S='ignore'; python thi_nghiem_report2.py *> T-REPORT2\log.txt; Get-Co ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File 
+"F:\Project\113_HMI\1_HMI_noVR_AI\_SOAT-LOI-OTL30A\ke-hoach-ui-v28-chuan-duc\thu-nghiem\AP4\thi_nghiem_report2.py", 
+line 49, in <module>
+    main()
+  File 
+"F:\Project\113_HMI\1_HMI_noVR_AI\_SOAT-LOI-OTL30A\ke-hoach-ui-v28-chuan-duc\thu-nghiem\AP4\thi_nghiem_report2.py", 
+line 35, in main
+    b = t_exact.dpa_build(OUT)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Project\112_Quanly\mcp-dpa\t_exact.py", line 71, in dpa_build
+    dia_compile.compile_dpa(path, d, log=logs.append)
+  File "F:\Project/112_Quanly/mcp-dpa/emu\dia_compile.py", line 187, in compile_dpa
+    raise RuntimeError("không thấy kết quả biên dịch sau %ds" % wait_build)
+RuntimeError: không thấy kết quả biên dịch sau 420s

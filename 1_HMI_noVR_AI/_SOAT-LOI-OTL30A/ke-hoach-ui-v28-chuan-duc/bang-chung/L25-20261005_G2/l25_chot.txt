@@ -1,0 +1,10 @@
+6d8979e57bcc4167 *ui_kit_v28.py
+c71fbc2cf0324232 *ui_parts_v28.py
+218c19295ff67eba *ui_guard2.py
+b0b8b5891738862f *ui_macro28.py
+c72e247a196c1550 *mau_macro_c5.py
+f5c08d989fd8d30c *test_v28.py
+f36a89e3e803a40c *v28_layout.py
+e09d4d6b6f60e5a4 *../_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thiet-ke/cho-phep-doi-chuc-nang.json
+3cf5b2ebe58bb111 *../_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thiet-ke/nhan-chuc-nang.json
+067a08a7046a5620 *../_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP2/che_do_ve.py

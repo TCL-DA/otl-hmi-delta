@@ -1,0 +1,108 @@
+{
+ "ma": "SRC-01",
+ "ket_qua": "DAT",
+ "nguon_sha256_16": "7351ef51786ad029",
+ "firmware": "board ảo otl_fw_sim_fw01.exe (998f26ac5a990693) — mã nguồn commit ca36125 (FW-01)",
+ "cach_do": "HMIApp chạy bản biên dịch v26 + board ảo; ghi W40015 từ phía HMI qua link (như nút 2:152 ghi), đọc lại mỗi 0,1 s trong 4 s; đo lúc máy rảnh (firmware giữ 0) và lúc đang có mẻ trước nạp (firmware giữ 2)",
+ "so_do": [
+  {
+   "luc": "máy rảnh",
+   "truoc": 0,
+   "HMI_ghi": 1,
+   "sau_4s": 0,
+   "firmware_ghi_lai_sau_s": 0.1,
+   "day_gia_tri": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dat": true
+  },
+  {
+   "luc": "máy rảnh",
+   "truoc": 0,
+   "HMI_ghi": 2,
+   "sau_4s": 0,
+   "firmware_ghi_lai_sau_s": 0.1,
+   "day_gia_tri": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dat": true
+  },
+  {
+   "luc": "đang có mẻ, trước nạp",
+   "truoc": 2,
+   "HMI_ghi": 0,
+   "sau_4s": 2,
+   "firmware_ghi_lai_sau_s": 0.2,
+   "day_gia_tri": [
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "dat": true
+  },
+  {
+   "luc": "đang có mẻ, trước nạp",
+   "truoc": 2,
+   "HMI_ghi": 1,
+   "sau_4s": 2,
+   "firmware_ghi_lai_sau_s": 0.1,
+   "day_gia_tri": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "dat": true
+  }
+ ],
+ "nhat_ky": [
+  "  19.7  board ảo: {\"t_ms\": 13995, \"bt\": 30.0, \"et\": 30.0, \"drum_wall\": 30.0, \"gas_pct\": 0.0, \"air_pct\": 40.0, \"flame\": 0, \"beans_kg\": 0.0}",
+  "  23.7  máy rảnh: trước 0, HMI ghi 1 -> sau 4 s = 0 (về giá trị firmware sau 0.1 s)",
+  "  27.7  máy rảnh: trước 0, HMI ghi 2 -> sau 4 s = 0 (về giá trị firmware sau 0.1 s)",
+  "  29.7  bấm START rang thường (W40001 = 1); chờ firmware cầm gas (W40015 = 2)",
+  "  30.2  W40015 = 2 sau 1 s",
+  "  34.3  đang có mẻ, trước nạp: trước 2, HMI ghi 0 -> sau 4 s = 2 (về giá trị firmware sau 0.2 s)",
+  "  38.3  đang có mẻ, trước nạp: trước 2, HMI ghi 1 -> sau 4 s = 2 (về giá trị firmware sau 0.1 s)"
+ ],
+ "luc": "2026-10-05 15:32",
+ "ma_nguon": "include/Modbus_Master.h:663-664 — firmware chi so naviSourceGAS voi ban chep cua HMI (CONTROL_NAVI_R_CP) roi ghi lai; khong cho nao doc CONTROL_NAVI_R lam lenh (grep CONTROL_NAVI: 5 dong)"
+}

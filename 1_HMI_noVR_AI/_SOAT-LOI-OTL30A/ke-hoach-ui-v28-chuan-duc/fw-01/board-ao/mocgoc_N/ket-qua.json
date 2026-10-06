@@ -1,0 +1,69 @@
+{
+ "exe": "F:\\Project\\100_OTL_06ALS - CMS - Cacao\\tools\\fw_sim\\out\\otl_fw_sim_mocgoc.exe",
+ "nhan": "mocgoc",
+ "kich_ban": "N",
+ "day_ma": [
+  [
+   5.1,
+   0
+  ],
+  [
+   5.2,
+   2
+  ],
+  [
+   5.8,
+   302
+  ],
+  [
+   6.4,
+   305
+  ],
+  [
+   6.5,
+   308
+  ],
+  [
+   6.6,
+   3
+  ],
+  [
+   22.5,
+   52
+  ],
+  [
+   23.5,
+   55
+  ],
+  [
+   24.5,
+   163
+  ],
+  [
+   90.6,
+   164
+  ]
+ ],
+ "nhat_ky": [
+  "   5.1  STT = 0",
+  "   5.2  STT = 2",
+  "   5.8  STT = 302",
+  "   6.4  STT = 305",
+  "   6.5  STT = 308",
+  "   6.6  STT = 3",
+  "  19.1  board ao: {\"t_ms\": 13999, \"bt\": 30.0, \"et\": 30.0, \"drum_wall\": 30.0, \"gas_pct\": 0.0, \"air_pct\": 40.0, \"flame\": 0, \"beans_kg\": 0.0, \"hopper_kg\": 30.0, \"drum_hz\": 4200, \"drum_hz_set\": 4200, \"vac_pa\": -49.0}",
+  "  22.2  B1..B8 luc NGHI = [0, 0, 0, 1, 0, 0, 0, 0]",
+  "  22.2  >>> N: bam START rang thuong (W40001 = 1), lua binh thuong",
+  "  22.5  STT = 52",
+  "  23.5  STT = 55",
+  "  24.5  STT = 163",
+  "  30.2  B1..B8 luc DANG RANG = [0, 1, 0, 1, 0, 0, 0, 0]",
+  "  90.2  board ao: gas 32 %, lua 1, BT 45.3",
+  "  90.2  W40001 (START) = 1 ; W40002 (gas) = 1 ; W40015 (nguon gas) = 2",
+  "  90.2  >>> bam STOP (W40001 = 0)",
+  "  90.6  STT = 164",
+  "  96.3  B1..B8 sau STOP = [0, 0, 0, 1, 0, 0, 0, 0] ; W40002 (gas) = 0",
+  "  96.4  DAY MA: 0 2 302 305 308 3 52 55 163 164",
+  "  96.4  MA DA THAY: 0 2 3 52 55 163 164 302 305 308"
+ ]
+}

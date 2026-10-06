@@ -1,0 +1,40 @@
+{
+ "ma": "AP2",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-AP2.dpa",
+ "sha256_16": "69ae7820c7bbe8e7",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": [
+   "90",
+   "91"
+  ],
+  "chu_tinh": "chay",
+  "khoa_lien_dong_man_90": {
+   "17": [
+    "{Link2}1@B13",
+    "0",
+    "1"
+   ],
+   "19": [
+    "{Link2}1@B13",
+    "0",
+    "1"
+   ],
+   "18": [
+    "{Link2}1@B13",
+    "0",
+    "0"
+   ],
+   "49": [
+    "{Link2}1@B12",
+    "0",
+    "0"
+   ],
+   "53": [
+    "{Link2}1@B3",
+    "0",
+    "1"
+   ]
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "ma": "KPD",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-KPD.dpa",
+ "sha256_16": "ce4b024002afc0d3",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": "2",
+  "idx": 14,
+  "o": "$M23",
+  "cu": {
+   "KeyPadLeft": "0",
+   "KeyPadTop": "0",
+   "KeyPadRight": "0",
+   "KeyPadBottom": "0",
+   "TitleHeight": "0"
+  },
+  "moi": {
+   "KeyPadLeft": 60,
+   "KeyPadTop": 120,
+   "KeyPadRight": 420,
+   "KeyPadBottom": 560
+  }
+ }
+}

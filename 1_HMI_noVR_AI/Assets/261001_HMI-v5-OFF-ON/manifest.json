@@ -1,0 +1,194 @@
+[
+  {
+    "icon": "01_back",
+    "label": "Back",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "02_profile",
+    "label": "Open profile",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "03_loader",
+    "label": "Loader",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "04_destoner",
+    "label": "Destoner",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "05_afterburner",
+    "label": "Afterburner",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "06_drum-air",
+    "label": "Drum + Air",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "07_mixer",
+    "label": "Mixer",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "08_cooling",
+    "label": "Cooling",
+    "state": "OFF",
+    "color": "#000000",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "01_back",
+    "label": "Back",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "02_profile",
+    "label": "Open profile",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "03_loader",
+    "label": "Loader",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "04_destoner",
+    "label": "Destoner",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "05_afterburner",
+    "label": "Afterburner",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "06_drum-air",
+    "label": "Drum + Air",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "07_mixer",
+    "label": "Mixer",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  },
+  {
+    "icon": "08_cooling",
+    "label": "Cooling",
+    "state": "ON",
+    "color": "#D32F2F",
+    "sizes": [
+      64,
+      96,
+      128,
+      256
+    ]
+  }
+]

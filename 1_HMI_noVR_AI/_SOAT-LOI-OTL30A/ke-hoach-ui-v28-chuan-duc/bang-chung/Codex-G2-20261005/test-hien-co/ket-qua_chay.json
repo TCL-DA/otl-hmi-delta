@@ -1,0 +1,87 @@
+[
+ {
+  "muc": "chữ nguồn gas đổi khi W40015 0 -> 1 (đèn kiểu word)",
+  "dat": true,
+  "chi_tiet": "ô (872, 156, 926, 178)"
+ },
+ {
+  "muc": "chữ nguồn gas đổi khi coil B13 = 1 (chữ tĩnh ẩn/hiện theo coil, che đèn)",
+  "dat": true,
+  "chi_tiet": "ô (872, 156, 926, 178)"
+ },
+ {
+  "muc": "chạm [+] gas khi chưa khoá: $M36 đổi",
+  "dat": true,
+  "chi_tiet": "55 -> 60"
+ },
+ {
+  "muc": "chạm [+] gas khi B13 = 1: $M36 giữ nguyên (R-MOD-06)",
+  "dat": true,
+  "chi_tiet": "60 -> 60"
+ },
+ {
+  "muc": "chạm [+] trống khi B13 = 1: $M34 vẫn đổi (không khoá theo gas)",
+  "dat": true,
+  "chi_tiet": "75 -> 80"
+ },
+ {
+  "muc": "chạm nút chế độ khi B12 = 1: W40023 giữ 0 (R-MOD-04)",
+  "dat": true,
+  "chi_tiet": "0"
+ },
+ {
+  "muc": "chạm vào đèn nhãn trên nút chế độ (B12 = 0): W40023 đổi — đèn không chặn chạm",
+  "dat": true,
+  "chi_tiet": "1"
+ },
+ {
+  "muc": "chạm vào nhãn ô lệnh Nạp liệu: W40007 đổi — chữ tĩnh không chặn chạm",
+  "dat": true,
+  "chi_tiet": "0 -> 1"
+ },
+ {
+  "muc": "chạm vào nhãn mục Cảnh báo: sang màn 23",
+  "dat": true,
+  "chi_tiet": "23"
+ },
+ {
+  "muc": "[chay] đổi sang tiếng Việt bằng W40057 = 1: màn 91 đổi chữ",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "[chay] 90 a EN: 43 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] 90 b EN: 45 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] 90 a VI: 44 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] 90 b VI: 45 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] 91 EN: 18 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] 91 VI: 18 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] đổi sang tiếng Việt bằng W40057 = 1: màn 91 đổi chữ",
+  "dat": true,
+  "chi_tiet": ""
+ }
+]

@@ -1,0 +1,41 @@
+da dung OTL30A-T-FNT.dpa 73be91c0e175faa9 - 40 bien the
+S00  Arial                      thuong  EN (114, 12)  VI (143, 18)
+S01  Arial                      dam     EN (105, 12)  VI (136, 18)
+S10  Arial Narrow               thuong  EN (114, 11)  VI (143, 16)
+S11  Arial Narrow               dam     EN (113, 11)  VI (143, 16)
+S20  Times New Roman            thuong  EN (120, 11)  VI (149, 17)
+S21  Times New Roman            dam     EN (119, 11)  VI (143, 17)
+S30  Tahoma                     thuong  EN (114, 13)  VI (146, 16)
+S31  Tahoma                     dam     EN (119, 13)  VI (146, 16)
+S40  Segoe UI                   thuong  EN (95, 12)  VI (121, 16)
+S41  Segoe UI                   dam     EN (90, 12)  VI (116, 16)
+S50  Calibri                    thuong  EN (90, 11)  VI (109, 14)
+S51  Calibri                    dam     EN (90, 11)  VI (110, 14)
+S60  Bahnschrift Condensed      thuong  EN (66, 11)  VI (82, 17)
+S61  Bahnschrift Condensed      dam     EN (64, 11)  VI (80, 18)
+S70  Bahnschrift SemiCondensed  thuong  EN (78, 11)  VI (94, 17)
+S71  Bahnschrift SemiCondensed  dam     EN (75, 11)  VI (91, 18)
+S80  Verdana                    thuong  EN (116, 13)  VI (148, 16)
+S81  Verdana                    dam     EN (114, 13)  VI (143, 16)
+S90  Roboto Condensed           thuong  EN (110, 10)  VI (134, 17)
+S91  Roboto Condensed           dam     EN (110, 10)  VI (134, 15)
+D00  Arial                      thuong  den EN rong 76 cao 12
+D01  Arial                      dam     den EN rong 87 cao 12
+D10  Arial Narrow               thuong  den EN rong 65 cao 11
+D11  Arial Narrow               dam     den EN rong 70 cao 11
+D20  Times New Roman            thuong  den EN rong 70 cao 11
+D21  Times New Roman            dam     den EN rong 79 cao 11
+D30  Tahoma                     thuong  den EN rong 81 cao 13
+D31  Tahoma                     dam     den EN rong 95 cao 13
+D40  Segoe UI                   thuong  den EN rong 80 cao 12
+D41  Segoe UI                   dam     den EN rong 89 cao 12
+D50  Calibri                    thuong  den EN rong 73 cao 11
+D51  Calibri                    dam     den EN rong 80 cao 11
+D60  Bahnschrift Condensed      thuong  den EN rong 81 cao 13
+D61  Bahnschrift Condensed      dam     den EN rong 95 cao 13
+D70  Bahnschrift SemiCondensed  thuong  den EN rong 81 cao 13
+D71  Bahnschrift SemiCondensed  dam     den EN rong 95 cao 13
+D80  Verdana                    thuong  den EN rong 91 cao 13
+D81  Verdana                    dam     den EN rong 104 cao 13
+D90  Roboto Condensed           thuong  den EN rong 83 cao 12
+D91  Roboto Condensed           dam     den EN rong 94 cao 12

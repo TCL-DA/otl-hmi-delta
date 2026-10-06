@@ -1,0 +1,55 @@
+{
+ "ma": "ARC",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-ARC.dpa",
+ "sha256_16": "8d6878ed5489b2bd",
+ "validate_ok": true,
+ "ghi_chu": {
+  "pie_13_2": {
+   "idx": 0,
+   "x": 40,
+   "y": 40,
+   "w": 220,
+   "h": 220,
+   "doc": "$940"
+  },
+  "pie_vong": {
+   "idx": 1,
+   "x": 300,
+   "y": 40,
+   "w": 220,
+   "h": 220,
+   "doc": "$940"
+  },
+  "dia_che": {
+   "idx": 2,
+   "x": 345,
+   "y": 85,
+   "w": 130,
+   "h": 130
+  },
+  "meter_4_1": {
+   "idx": 3,
+   "x": 40,
+   "y": 300,
+   "w": 280,
+   "h": 120,
+   "doc": "$941"
+  },
+  "meter_4_2": {
+   "idx": 4,
+   "x": 360,
+   "y": 300,
+   "w": 220,
+   "h": 176,
+   "doc": "$942"
+  },
+  "meter_4_3": {
+   "idx": 5,
+   "x": 620,
+   "y": 300,
+   "w": 220,
+   "h": 176,
+   "doc": "$943"
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP2/../OTL30A-T-PH39.dpa",
+ "sha256_16": "3075ceef366385da",
+ "man": "92",
+ "bien_the": [
+  {
+   "ma": "V0",
+   "xy": [
+    20,
+    40
+   ],
+   "ReadVar": "{Link2}1@W40015",
+   "MemLen": 1,
+   "ReadMemType": null,
+   "du_doan": "nhận — đèn word như v26 (mốc đầu)"
+  },
+  {
+   "ma": "V1",
+   "xy": [
+    120,
+    70
+   ],
+   "ReadVar": "{Link2}1@B13",
+   "MemLen": 0,
+   "ReadMemType": null,
+   "du_doan": "nhận — coil của link, kiểu bit"
+  },
+  {
+   "ma": "V2",
+   "xy": [
+    220,
+    40
+   ],
+   "ReadVar": "{Link2}1@B13",
+   "MemLen": 1,
+   "ReadMemType": null,
+   "du_doan": "LỖI — coil nhưng kiểu word (lần dịch 1)"
+  },
+  {
+   "ma": "V3",
+   "xy": [
+    320,
+    70
+   ],
+   "ReadVar": "{Link2}1@W40015.1",
+   "MemLen": 0,
+   "ReadMemType": null,
+   "du_doan": "LỖI — link Modbus Slave không có bit-trong-word (lần dịch 3)"
+  },
+  {
+   "ma": "V4",
+   "xy": [
+    420,
+    40
+   ],
+   "ReadVar": "$995.0",
+   "MemLen": 0,
+   "ReadMemType": null,
+   "du_doan": "nhận — bit của ô nhớ trong như ví dụ Delta"
+  },
+  {
+   "ma": "V5",
+   "xy": [
+    520,
+    70
+   ],
+   "ReadVar": "$995",
+   "MemLen": 1,
+   "ReadMemType": null,
+   "du_doan": "nhận — word ô nhớ trong"
+  },
+  {
+   "ma": "V6",
+   "xy": [
+    620,
+    40
+   ],
+   "ReadVar": "{Link2}1@W40015",
+   "MemLen": 0,
+   "ReadMemType": null,
+   "du_doan": "? — word nhưng kiểu bit"
+  },
+  {
+   "ma": "V7",
+   "xy": [
+    720,
+    70
+   ],
+   "ReadVar": "{Link2}1@B13",
+   "MemLen": 0,
+   "ReadMemType": 1,
+   "du_doan": "nhận — như V1, ReadMemType = 1 (xem khoá này có nghĩa không)"
+  },
+  {
+   "ma": "V8",
+   "xy": [
+    820,
+    40
+   ],
+   "ReadVar": "$995",
+   "MemLen": 0,
+   "ReadMemType": null,
+   "du_doan": "? — word ô nhớ trong nhưng kiểu bit"
+  },
+  {
+   "ma": "V9",
+   "xy": [
+    920,
+    70
+   ],
+   "ReadVar": "{Link2}1@W40015",
+   "MemLen": 1,
+   "ReadMemType": null,
+   "du_doan": "nhận — mốc cuối"
+  }
+ ],
+ "ket_qua": {
+  "V0": "nhận",
+  "V1": "nhận",
+  "V2": "LỖI: Element address input error",
+  "V3": "LỖI: Element address input error",
+  "V4": "nhận",
+  "V5": "nhận",
+  "V6": "LỖI: Element address input error",
+  "V7": "nhận",
+  "V8": "LỖI: Element address input error",
+  "V9": "nhận"
+ }
+}

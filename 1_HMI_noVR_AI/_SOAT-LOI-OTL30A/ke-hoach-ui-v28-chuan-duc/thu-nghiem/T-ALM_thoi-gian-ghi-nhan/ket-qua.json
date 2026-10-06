@@ -1,0 +1,102 @@
+[
+ {
+  "giu_s": 0.3,
+  "nen_do_den": [
+   0,
+   9638
+  ],
+  "sau_do_den": [
+   0,
+   9739
+  ],
+  "ghi_nhan_401": false
+ },
+ {
+  "giu_s": 0.61,
+  "nen_do_den": [
+   0,
+   9988
+  ],
+  "sau_do_den": [
+   0,
+   9988
+  ],
+  "ghi_nhan_401": false
+ },
+ {
+  "giu_s": 1.01,
+  "nen_do_den": [
+   0,
+   9988
+  ],
+  "sau_do_den": [
+   0,
+   9988
+  ],
+  "ghi_nhan_401": false
+ },
+ {
+  "giu_s": 1.2,
+  "nen_do_den": [
+   0,
+   9988
+  ],
+  "sau_do_den": [
+   524,
+   9638
+  ],
+  "ghi_nhan_401": true
+ },
+ {
+  "giu_s": 1.5,
+  "nen_do_den": [
+   524,
+   9638
+  ],
+  "sau_do_den": [
+   524,
+   9638
+  ],
+  "ghi_nhan_401": true
+ },
+ {
+  "giu_s": 2.0,
+  "nen_do_den": [
+   0,
+   9988
+  ],
+  "sau_do_den": [
+   524,
+   9638
+  ],
+  "ghi_nhan_401": true
+ },
+ {
+  "giu_s": 3.0,
+  "nen_do_den": [
+   0,
+   9988
+  ],
+  "sau_do_den": [
+   524,
+   9638
+  ],
+  "ghi_nhan_401": true
+ },
+ {
+  "giu_s": 1.0,
+  "roi_sang": 23,
+  "sau_do_den": [
+   0,
+   9802
+  ]
+ },
+ {
+  "giu_s": 2.0,
+  "roi_sang": 23,
+  "sau_do_den": [
+   0,
+   9802
+  ]
+ }
+]

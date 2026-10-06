@@ -1,0 +1,14 @@
+[
+ {
+  "W40084_tho": 500,
+  "y_nghia": "5,00 kg neu thang x100 (firmware hien tai)",
+  "M32_sau_khi_nhap_6.5": 65,
+  "W40124_den_can_thap": 0
+ },
+ {
+  "W40084_tho": 50,
+  "y_nghia": "0,50 kg neu x100 / 5,0 kg neu x10 (HMI gia dinh)",
+  "M32_sau_khi_nhap_6.5": 50,
+  "W40124_den_can_thap": 0
+ }
+]

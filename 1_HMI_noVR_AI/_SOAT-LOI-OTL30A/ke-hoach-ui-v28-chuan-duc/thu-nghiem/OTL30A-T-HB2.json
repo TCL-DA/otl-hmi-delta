@@ -1,0 +1,16 @@
+{
+ "ma": "HB2",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-HB2.dpa",
+ "sha256_16": "0c7852cbb6eec071",
+ "validate_ok": true,
+ "ghi_chu": {
+  "o_nho": {
+   "$970": "co mat nhip",
+   "$971": "giay rang lan truoc",
+   "$975": "giay he thong luc doi",
+   "$976": "so giay dung yen (mod 60)",
+   "$977": "chot dung yen >= 3 s"
+  },
+  "dong_them": 27
+ }
+}

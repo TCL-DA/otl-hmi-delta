@@ -1,0 +1,2795 @@
+{
+  "status": "proposed_logical_geometry_not_element_manifest",
+  "coordinate_system": "local_content_half_open",
+  "source_sha256": "7351ef51786ad0292dbd87e8cfabab3ff9b80ad801e1df4b9d681d608a703201",
+  "screens": [
+    {
+      "sid": 1,
+      "w": 700,
+      "h": 510
+    },
+    {
+      "sid": 2,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 3,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 5,
+      "w": 960,
+      "h": 600
+    },
+    {
+      "sid": 6,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 8,
+      "w": 480,
+      "h": 224
+    },
+    {
+      "sid": 9,
+      "w": 960,
+      "h": 600
+    },
+    {
+      "sid": 10,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 11,
+      "w": 480,
+      "h": 224
+    },
+    {
+      "sid": 12,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 13,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 14,
+      "w": 480,
+      "h": 360
+    },
+    {
+      "sid": 15,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 16,
+      "w": 480,
+      "h": 240
+    },
+    {
+      "sid": 17,
+      "w": 480,
+      "h": 224
+    },
+    {
+      "sid": 18,
+      "w": 480,
+      "h": 224
+    },
+    {
+      "sid": 19,
+      "w": 974,
+      "h": 510
+    },
+    {
+      "sid": 20,
+      "w": 480,
+      "h": 248
+    },
+    {
+      "sid": 23,
+      "w": 1024,
+      "h": 600
+    },
+    {
+      "sid": 24,
+      "w": 960,
+      "h": 600
+    },
+    {
+      "sid": 25,
+      "w": 960,
+      "h": 600
+    },
+    {
+      "sid": 30,
+      "w": 960,
+      "h": 600
+    }
+  ],
+  "targets": [
+    {
+      "sid": 2,
+      "role": "trend",
+      "x": 16,
+      "y": 112,
+      "w": 744,
+      "h": 380,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "mode_title",
+      "x": 16,
+      "y": 0,
+      "w": 160,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "milestone_0",
+      "x": 16,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "milestone_1",
+      "x": 140,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "milestone_2",
+      "x": 264,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "milestone_3",
+      "x": 388,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "milestone_4",
+      "x": 512,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "milestone_5",
+      "x": 636,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "footer_0_icon",
+      "x": 16,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_0_label",
+      "x": 16,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_1_icon",
+      "x": 116,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_1_label",
+      "x": 116,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_2_icon",
+      "x": 216,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_2_label",
+      "x": 216,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_3_icon",
+      "x": 316,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_3_label",
+      "x": 316,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_4_icon",
+      "x": 416,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_4_label",
+      "x": 416,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_5_icon",
+      "x": 516,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_5_label",
+      "x": 516,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_6_icon",
+      "x": 616,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_6_label",
+      "x": 616,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_7_icon",
+      "x": 716,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_7_label",
+      "x": 716,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_8_icon",
+      "x": 816,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_8_label",
+      "x": 816,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_9_icon",
+      "x": 916,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": false,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "footer_9_label",
+      "x": 916,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": false,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "charge_entry",
+      "x": 784,
+      "y": 36,
+      "w": 104,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "start",
+      "x": 896,
+      "y": 36,
+      "w": 104,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "bt",
+      "x": 776,
+      "y": 88,
+      "w": 232,
+      "h": 52,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "et",
+      "x": 776,
+      "y": 140,
+      "w": 232,
+      "h": 52,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "rpm_vacuum",
+      "x": 776,
+      "y": 192,
+      "w": 232,
+      "h": 44,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "time",
+      "x": 776,
+      "y": 236,
+      "w": 232,
+      "h": 40,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "drum",
+      "x": 776,
+      "y": 276,
+      "w": 232,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "air",
+      "x": 776,
+      "y": 340,
+      "w": 232,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "gas",
+      "x": 776,
+      "y": 404,
+      "w": 232,
+      "h": 88,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 2,
+      "role": "drum_minus",
+      "x": 784,
+      "y": 296,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "drum_entry",
+      "x": 836,
+      "y": 296,
+      "w": 84,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "drum_plus",
+      "x": 928,
+      "y": 296,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "air_minus",
+      "x": 784,
+      "y": 360,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "air_entry",
+      "x": 836,
+      "y": 360,
+      "w": 84,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "air_plus",
+      "x": 928,
+      "y": 360,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "gas_minus",
+      "x": 784,
+      "y": 448,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "gas_entry",
+      "x": 836,
+      "y": 448,
+      "w": 84,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "gas_plus",
+      "x": 928,
+      "y": 448,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 2,
+      "role": "gas_mode",
+      "x": 896,
+      "y": 404,
+      "w": 104,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "trend",
+      "x": 16,
+      "y": 112,
+      "w": 744,
+      "h": 380,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "mode_title",
+      "x": 16,
+      "y": 0,
+      "w": 160,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "milestone_0",
+      "x": 16,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "milestone_1",
+      "x": 140,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "milestone_2",
+      "x": 264,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "milestone_3",
+      "x": 388,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "milestone_4",
+      "x": 512,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "milestone_5",
+      "x": 636,
+      "y": 44,
+      "w": 124,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "footer_0_icon",
+      "x": 16,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_0_label",
+      "x": 16,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_1_icon",
+      "x": 116,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_1_label",
+      "x": 116,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_2_icon",
+      "x": 216,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_2_label",
+      "x": 216,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_3_icon",
+      "x": 316,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_3_label",
+      "x": 316,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_4_icon",
+      "x": 416,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_4_label",
+      "x": 416,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_5_icon",
+      "x": 516,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_5_label",
+      "x": 516,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_6_icon",
+      "x": 616,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_6_label",
+      "x": 616,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_7_icon",
+      "x": 716,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_7_label",
+      "x": 716,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_8_icon",
+      "x": 816,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_8_label",
+      "x": 816,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_9_icon",
+      "x": 916,
+      "y": 504,
+      "w": 92,
+      "h": 44,
+      "touch": false,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "footer_9_label",
+      "x": 916,
+      "y": 548,
+      "w": 92,
+      "h": 44,
+      "touch": false,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "charge_entry",
+      "x": 784,
+      "y": 36,
+      "w": 104,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "start",
+      "x": 896,
+      "y": 36,
+      "w": 104,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 3,
+      "role": "bt",
+      "x": 776,
+      "y": 88,
+      "w": 232,
+      "h": 52,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "et",
+      "x": 776,
+      "y": 140,
+      "w": 232,
+      "h": 52,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "rpm_vacuum",
+      "x": 776,
+      "y": 192,
+      "w": 232,
+      "h": 44,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "time",
+      "x": 776,
+      "y": 236,
+      "w": 232,
+      "h": 40,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "drum",
+      "x": 776,
+      "y": 276,
+      "w": 232,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "air",
+      "x": 776,
+      "y": 340,
+      "w": 232,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "gas",
+      "x": 776,
+      "y": 404,
+      "w": 232,
+      "h": 88,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 3,
+      "role": "gas_mode",
+      "x": 896,
+      "y": 404,
+      "w": 104,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "back",
+      "x": 628,
+      "y": 6,
+      "w": 60,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "alarm",
+      "x": 12,
+      "y": 64,
+      "w": 676,
+      "h": 56,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 1,
+      "role": "action_0",
+      "x": 12,
+      "y": 128,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "action_1",
+      "x": 149,
+      "y": 128,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "action_2",
+      "x": 286,
+      "y": 128,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "action_3",
+      "x": 423,
+      "y": 128,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "action_4",
+      "x": 560,
+      "y": 128,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "weight",
+      "x": 12,
+      "y": 192,
+      "w": 396,
+      "h": 160,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 1,
+      "role": "profile",
+      "x": 416,
+      "y": 192,
+      "w": 128,
+      "h": 160,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 1,
+      "role": "cooling",
+      "x": 552,
+      "y": 192,
+      "w": 136,
+      "h": 160,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 1,
+      "role": "auto_loader",
+      "x": 24,
+      "y": 308,
+      "w": 112,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_0_label",
+      "x": 12,
+      "y": 360,
+      "w": 106,
+      "h": 52,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_0_icon",
+      "x": 12,
+      "y": 412,
+      "w": 106,
+      "h": 86,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_1_label",
+      "x": 126,
+      "y": 360,
+      "w": 106,
+      "h": 52,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_1_icon",
+      "x": 126,
+      "y": 412,
+      "w": 106,
+      "h": 86,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_2_label",
+      "x": 240,
+      "y": 360,
+      "w": 106,
+      "h": 52,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_2_icon",
+      "x": 240,
+      "y": 412,
+      "w": 106,
+      "h": 86,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_3_label",
+      "x": 354,
+      "y": 360,
+      "w": 106,
+      "h": 52,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_3_icon",
+      "x": 354,
+      "y": 412,
+      "w": 106,
+      "h": 86,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_4_label",
+      "x": 468,
+      "y": 360,
+      "w": 106,
+      "h": 52,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_4_icon",
+      "x": 468,
+      "y": 412,
+      "w": 106,
+      "h": 86,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_5_label",
+      "x": 582,
+      "y": 360,
+      "w": 106,
+      "h": 52,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 1,
+      "role": "device_5_icon",
+      "x": 582,
+      "y": 412,
+      "w": 106,
+      "h": 86,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "back",
+      "x": 528,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "next",
+      "x": 668,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "exit",
+      "x": 808,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "card_0",
+      "x": 24,
+      "y": 96,
+      "w": 912,
+      "h": 176,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 5,
+      "role": "field_0_0",
+      "x": 40,
+      "y": 192,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "field_0_1",
+      "x": 344,
+      "y": 192,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "field_0_2",
+      "x": 648,
+      "y": 192,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "card_1",
+      "x": 24,
+      "y": 284,
+      "w": 912,
+      "h": 176,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 5,
+      "role": "field_1_0",
+      "x": 40,
+      "y": 380,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "field_1_1",
+      "x": 344,
+      "y": 380,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "field_1_2",
+      "x": 648,
+      "y": 380,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "accounts",
+      "x": 528,
+      "y": 504,
+      "w": 192,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 5,
+      "role": "logout",
+      "x": 732,
+      "y": 504,
+      "w": 192,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "back",
+      "x": 528,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "next",
+      "x": 668,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "exit",
+      "x": 808,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "card_0",
+      "x": 24,
+      "y": 96,
+      "w": 912,
+      "h": 144,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 24,
+      "role": "field_0_0",
+      "x": 40,
+      "y": 176,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "field_0_1",
+      "x": 344,
+      "y": 176,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "field_0_2",
+      "x": 648,
+      "y": 176,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "card_1",
+      "x": 24,
+      "y": 252,
+      "w": 912,
+      "h": 144,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 24,
+      "role": "field_1_0",
+      "x": 40,
+      "y": 332,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "field_1_1",
+      "x": 344,
+      "y": 332,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "field_1_2",
+      "x": 648,
+      "y": 332,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "card_2",
+      "x": 24,
+      "y": 408,
+      "w": 912,
+      "h": 144,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 24,
+      "role": "field_2_0",
+      "x": 40,
+      "y": 488,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "field_2_1",
+      "x": 344,
+      "y": 488,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 24,
+      "role": "field_2_2",
+      "x": 648,
+      "y": 488,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "back",
+      "x": 528,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "next",
+      "x": 668,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "exit",
+      "x": 808,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "card_0",
+      "x": 24,
+      "y": 96,
+      "w": 912,
+      "h": 144,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 25,
+      "role": "field_0_0",
+      "x": 40,
+      "y": 176,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "field_0_1",
+      "x": 344,
+      "y": 176,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "field_0_2",
+      "x": 648,
+      "y": 176,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "card_1",
+      "x": 24,
+      "y": 252,
+      "w": 912,
+      "h": 144,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 25,
+      "role": "field_1_0",
+      "x": 40,
+      "y": 332,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "field_1_1",
+      "x": 344,
+      "y": 332,
+      "w": 256,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "card_2",
+      "x": 24,
+      "y": 408,
+      "w": 912,
+      "h": 144,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 25,
+      "role": "field_2_0",
+      "x": 40,
+      "y": 494,
+      "w": 112,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "field_2_1",
+      "x": 344,
+      "y": 494,
+      "w": 112,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 25,
+      "role": "field_2_2",
+      "x": 648,
+      "y": 494,
+      "w": 112,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "table",
+      "x": 16,
+      "y": 16,
+      "w": 688,
+      "h": 528,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 6,
+      "role": "select_0",
+      "x": 600,
+      "y": 58,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_1",
+      "x": 600,
+      "y": 106,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_2",
+      "x": 600,
+      "y": 154,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_3",
+      "x": 600,
+      "y": 202,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_4",
+      "x": 600,
+      "y": 250,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_5",
+      "x": 600,
+      "y": 298,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_6",
+      "x": 600,
+      "y": 346,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_7",
+      "x": 600,
+      "y": 394,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_8",
+      "x": 600,
+      "y": 442,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "select_9",
+      "x": 600,
+      "y": 490,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "refresh",
+      "x": 888,
+      "y": 16,
+      "w": 48,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "return",
+      "x": 944,
+      "y": 16,
+      "w": 48,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "page_next",
+      "x": 920,
+      "y": 372,
+      "w": 72,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "compare",
+      "x": 736,
+      "y": 440,
+      "w": 256,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "delete",
+      "x": 736,
+      "y": 496,
+      "w": 124,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "delete_all",
+      "x": 868,
+      "y": 496,
+      "w": 124,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 6,
+      "role": "progress",
+      "x": 16,
+      "y": 560,
+      "w": 992,
+      "h": 28,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 12,
+      "role": "table",
+      "x": 16,
+      "y": 16,
+      "w": 688,
+      "h": 528,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 12,
+      "role": "select_0",
+      "x": 600,
+      "y": 58,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_1",
+      "x": 600,
+      "y": 106,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_2",
+      "x": 600,
+      "y": 154,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_3",
+      "x": 600,
+      "y": 202,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_4",
+      "x": 600,
+      "y": 250,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_5",
+      "x": 600,
+      "y": 298,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_6",
+      "x": 600,
+      "y": 346,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_7",
+      "x": 600,
+      "y": 394,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_8",
+      "x": 600,
+      "y": 442,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "select_9",
+      "x": 600,
+      "y": 490,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "refresh",
+      "x": 888,
+      "y": 16,
+      "w": 48,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "return",
+      "x": 944,
+      "y": 16,
+      "w": 48,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "page_back",
+      "x": 736,
+      "y": 372,
+      "w": 64,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "page_next",
+      "x": 920,
+      "y": 372,
+      "w": 72,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "compare",
+      "x": 736,
+      "y": 440,
+      "w": 256,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "delete",
+      "x": 736,
+      "y": 496,
+      "w": 124,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "delete_all",
+      "x": 868,
+      "y": 496,
+      "w": 124,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 12,
+      "role": "progress",
+      "x": 16,
+      "y": 560,
+      "w": 992,
+      "h": 28,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 13,
+      "role": "table",
+      "x": 16,
+      "y": 16,
+      "w": 688,
+      "h": 528,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 13,
+      "role": "select_0",
+      "x": 600,
+      "y": 58,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_1",
+      "x": 600,
+      "y": 106,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_2",
+      "x": 600,
+      "y": 154,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_3",
+      "x": 600,
+      "y": 202,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_4",
+      "x": 600,
+      "y": 250,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_5",
+      "x": 600,
+      "y": 298,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_6",
+      "x": 600,
+      "y": 346,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_7",
+      "x": 600,
+      "y": 394,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_8",
+      "x": 600,
+      "y": 442,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "select_9",
+      "x": 600,
+      "y": 490,
+      "w": 96,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "refresh",
+      "x": 888,
+      "y": 16,
+      "w": 48,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "return",
+      "x": 944,
+      "y": 16,
+      "w": 48,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "page_back",
+      "x": 736,
+      "y": 372,
+      "w": 64,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "compare",
+      "x": 736,
+      "y": 440,
+      "w": 256,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "delete",
+      "x": 736,
+      "y": 496,
+      "w": 124,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "delete_all",
+      "x": 868,
+      "y": 496,
+      "w": 124,
+      "h": 48,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 13,
+      "role": "progress",
+      "x": 16,
+      "y": 560,
+      "w": 992,
+      "h": 28,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 8,
+      "role": "message",
+      "x": 72,
+      "y": 20,
+      "w": 384,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 8,
+      "role": "delete",
+      "x": 24,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 8,
+      "role": "cancel",
+      "x": 248,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 11,
+      "role": "message",
+      "x": 72,
+      "y": 20,
+      "w": 384,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 11,
+      "role": "delete",
+      "x": 24,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 11,
+      "role": "cancel",
+      "x": 248,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 16,
+      "role": "message",
+      "x": 72,
+      "y": 56,
+      "w": 384,
+      "h": 44,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 16,
+      "role": "profile_number",
+      "x": 72,
+      "y": 112,
+      "w": 96,
+      "h": 36,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 16,
+      "role": "yes",
+      "x": 24,
+      "y": 168,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 16,
+      "role": "no",
+      "x": 248,
+      "y": 168,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 17,
+      "role": "message",
+      "x": 72,
+      "y": 24,
+      "w": 384,
+      "h": 80,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 17,
+      "role": "ok",
+      "x": 136,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 18,
+      "role": "message",
+      "x": 72,
+      "y": 24,
+      "w": 384,
+      "h": 80,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 18,
+      "role": "ok",
+      "x": 136,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 20,
+      "role": "message",
+      "x": 24,
+      "y": 24,
+      "w": 432,
+      "h": 64,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 20,
+      "role": "progress",
+      "x": 24,
+      "y": 104,
+      "w": 432,
+      "h": 24,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 20,
+      "role": "close",
+      "x": 136,
+      "y": 168,
+      "w": 208,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 14,
+      "role": "progress",
+      "x": 24,
+      "y": 248,
+      "w": 432,
+      "h": 24,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 14,
+      "role": "start",
+      "x": 24,
+      "y": 288,
+      "w": 432,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 14,
+      "role": "temperature",
+      "x": 24,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 14,
+      "role": "temperature_minus",
+      "x": 24,
+      "y": 150,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 14,
+      "role": "temperature_entry",
+      "x": 76,
+      "y": 144,
+      "w": 84,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 14,
+      "role": "temperature_plus",
+      "x": 168,
+      "y": 150,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 14,
+      "role": "time",
+      "x": 248,
+      "y": 144,
+      "w": 208,
+      "h": 56,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 14,
+      "role": "time_minus",
+      "x": 248,
+      "y": 150,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 14,
+      "role": "time_entry",
+      "x": 300,
+      "y": 144,
+      "w": 84,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 14,
+      "role": "time_plus",
+      "x": 392,
+      "y": 150,
+      "w": 44,
+      "h": 44,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 10,
+      "role": "back",
+      "x": 864,
+      "y": 12,
+      "w": 144,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 10,
+      "role": "table",
+      "x": 16,
+      "y": 88,
+      "w": 992,
+      "h": 496,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 23,
+      "role": "back",
+      "x": 864,
+      "y": 12,
+      "w": 144,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 23,
+      "role": "table",
+      "x": 16,
+      "y": 88,
+      "w": 992,
+      "h": 496,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 15,
+      "role": "card",
+      "x": 272,
+      "y": 88,
+      "w": 480,
+      "h": 424,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 15,
+      "role": "logo_container",
+      "x": 392,
+      "y": 120,
+      "w": 240,
+      "h": 72,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 15,
+      "role": "login",
+      "x": 336,
+      "y": 368,
+      "w": 352,
+      "h": 64,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 19,
+      "role": "table_header",
+      "x": 24,
+      "y": 72,
+      "w": 926,
+      "h": 44,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 19,
+      "role": "phase_0",
+      "x": 24,
+      "y": 124,
+      "w": 926,
+      "h": 56,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 19,
+      "role": "phase_1",
+      "x": 24,
+      "y": 188,
+      "w": 926,
+      "h": 56,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 19,
+      "role": "phase_2",
+      "x": 24,
+      "y": 252,
+      "w": 926,
+      "h": 56,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 19,
+      "role": "phase_3",
+      "x": 24,
+      "y": 316,
+      "w": 926,
+      "h": 56,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 9,
+      "role": "lock",
+      "x": 528,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "scale",
+      "x": 668,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "back",
+      "x": 808,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "system_card",
+      "x": 24,
+      "y": 96,
+      "w": 912,
+      "h": 288,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 9,
+      "role": "vacuum_card",
+      "x": 24,
+      "y": 396,
+      "w": 912,
+      "h": 180,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 9,
+      "role": "system_40_132",
+      "x": 40,
+      "y": 164,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "system_336_132",
+      "x": 336,
+      "y": 164,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "system_632_132",
+      "x": 632,
+      "y": 164,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "system_40_252",
+      "x": 40,
+      "y": 284,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "system_336_252",
+      "x": 336,
+      "y": 284,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "system_632_252",
+      "x": 632,
+      "y": 284,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "min",
+      "x": 40,
+      "y": 492,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "max",
+      "x": 336,
+      "y": 492,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 9,
+      "role": "tune",
+      "x": 632,
+      "y": 492,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "back",
+      "x": 808,
+      "y": 16,
+      "w": 128,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "card",
+      "x": 24,
+      "y": 96,
+      "w": 912,
+      "h": 480,
+      "touch": false,
+      "collision_group": ""
+    },
+    {
+      "sid": 30,
+      "role": "field_40_196",
+      "x": 40,
+      "y": 196,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "field_336_196",
+      "x": 336,
+      "y": 196,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "field_632_196",
+      "x": 632,
+      "y": 196,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "field_40_332",
+      "x": 40,
+      "y": 332,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "field_336_332",
+      "x": 336,
+      "y": 332,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "field_632_332",
+      "x": 632,
+      "y": 332,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    },
+    {
+      "sid": 30,
+      "role": "vacuum",
+      "x": 40,
+      "y": 468,
+      "w": 272,
+      "h": 56,
+      "touch": true,
+      "collision_group": "buttons"
+    }
+  ],
+  "verification": {
+    "bounds_errors": 0,
+    "touch_under_44px": 0,
+    "interactive_overlap_in_defined_groups": 0,
+    "notes": "Ch? ki?m c?c h?p nh?m/component ?? xu?t ?? li?t k?; ch?a ki?m to?n b?1222 ph?n t?, m?i State, popup native hay glyph Delta."
+  }
+}

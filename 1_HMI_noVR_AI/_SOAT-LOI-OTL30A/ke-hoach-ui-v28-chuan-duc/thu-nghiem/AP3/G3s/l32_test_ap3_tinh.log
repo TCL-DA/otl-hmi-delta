@@ -1,0 +1,25 @@
+﻿bản kiểm: OTL-30A-AI-1006-v28-AP3b.dpa 7305dcc22786f6ff
+DAT [P02] dpa_validate: cấu trúc đúng + đóng gói lại trùng từng byte — {'ok': True, 'errors': [], 'screens': 21, 'repack_identical': True}
+DAT [P01] bộ gác gói AP3: 0 vi phạm chức năng (vân tay mặc định chặn) · 0 vi phạm kiểu màn 2 — 0 chức năng · 0 kiểu · 270 đổi được phép
+DAT [P01] nợ bàn giao đúng 2 mục đã biết (DNTD-11 2:74, C4-M11 2:67 — phần thay ở AP4) — ["('DNTD-11', '2:74', 'phần tử thay thế theo mục DNTD-11b (gói AP4) phải có trước khi phát hành')", "('C4-M11', '2:67', 'phần tử thay thế theo mục C4-M11b (gói AP4) phải có trước khi phát hành')"]
+DAT [P01] lượt phát hành: mục bắt buộc trong phạm vi AP3 (màn 2, 1:3, 1:24) đã áp đủ — []
+CHO [P01] lượt phát hành: mục bắt buộc báo "mất phần tử" cho phần tử đã XOÁ theo mục được duyệt (hạn chế của luật PH-64 — ghi nhận) — []
+CHO [P01] lượt phát hành: mục bắt buộc của các màn làm ở AP4 (ghi nhận) — ['COL-07 1:12 State [1] Twinkles 0', 'COL-07 1:115 State [1] Twinkles 0', 'COL-07 6:170 State [0] Twinkles 0', 'COL-07 6:220 State [0] Twinkles 0', 'COL-07 9:27 State [1] Twinkles 0', 'COL-07 12:31 State [0] Twinkles 0', 'COL-07 12:284 State [0] Twinkles 0', 'COL-07 13:92 State [0] Twinkles 0', 'COL
+CHO [P01] lượt phát hành: vi phạm khác (ghi nhận — màn 1 của v26 làm lại ở AP4 đợt E) — [('CỠ < 16', 32), ('KHE 8 px < 14', 20), ('CHỮ ĐỎ ngoài lỗi/dừng/kênh ET (D1)', 6), ('TƯƠNG PHẢN 4.28 < 4.5', 6), ('Ô CHẠM 106x24 < 70', 6), ('Ô CHẠM 128x56 < 70', 5), ('KHE 6 px < 14', 5), ('TƯƠNG PHẢN 4.11 < 4.5', 4)]
+DAT [P03] DIAScreen dịch bản AP3 và đóng không sập (dia_compile_check) — OK | canh bao kho anh: 0 | sap trong log: 0 (29 s)
+DAT [P03] bản dịch cho HMIApp: có thư mục build, không sập lúc mở DIAScreen, không cảnh báo kho ảnh — {'build': 'F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL-30A-AI-1006-v28-AP3b', 'cache': True, 'sap_khi_dong': None, 'canh_bao_kho_anh': None, 'loi': None}
+DAT [P04] exact lint EN: màn 2 — 0 lỗi ở các mã đo chắc (X2, X5–X8, X10) — []
+CHO [P04] exact lint EN: màn 2 — 3 mục theo MÔ HÌNH chữ vẽ lúc chạy (X1, X3, X4, X9) — phải đối chiếu ảnh thật ở phần hmi — [('X3_CHU_DE_CHU', None, None, None), ('X3_CHU_DE_CHU', None, None, None), ('X9_SO_DE_CHU', 'Profile invalid', None, None)]
+CHO [P04] exact lint EN: màn 2 — 2 mục có lý do thiết kế đã duyệt (ghi nhận) — [('X9_SO_DE_CHU', 'BOARD CONNECTION LOST', 'ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET'), ('X9_SO_DE_CHU', 'BOARD CONNECTION LOST', 'ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET')]
+DAT [P04] exact lint EN: màn 1 không thêm lỗi so với v26 (màn 1 làm lại ở AP4 đợt E) — []
+DAT [P04] exact lint VI: màn 2 — 0 lỗi ở các mã đo chắc (X2, X5–X8, X10) — []
+CHO [P04] exact lint VI: màn 2 — 3 mục theo MÔ HÌNH chữ vẽ lúc chạy (X1, X3, X4, X9) — phải đối chiếu ảnh thật ở phần hmi — [('X3_CHU_DE_CHU', None, None, None), ('X3_CHU_DE_CHU', None, None, None), ('X9_SO_DE_CHU', 'Hồ sơ lỗi', None, None)]
+CHO [P04] exact lint VI: màn 2 — 2 mục có lý do thiết kế đã duyệt (ghi nhận) — [('X9_SO_DE_CHU', 'MẤT KẾT NỐI BOARD', 'ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET'), ('X9_SO_DE_CHU', 'MẤT KẾT NỐI BOARD', 'ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET')]
+DAT [P04] exact lint VI: màn 1 không thêm lỗi so với v26 (màn 1 làm lại ở AP4 đợt E) — []
+DAT [P04] màn 2: 0 chuỗi chỉ có một ngôn ngữ (EN/VI) — []
+DAT [P04] màn 1: không thêm chuỗi thiếu ngôn ngữ so với v26 — []
+DAT [P10] màn 2: 0 State có Twinkles ≠ 0 (ĐNTĐ-19, ĐNTĐ-20) — []
+CHO [P10] toàn project: State còn nhấp nháy ở các màn làm lại ở AP4 (ghi nhận) — 9 State: ['1:115/1', '1:12/1', '6:220/0', '6:170/0', '9:27/1', '12:284/0', '12:31/0', '13:136/0', '13:92/0']
+DAT [P10] màn 2: mọi phần tử có khoá liên động có chữ lý do gần đó (7 phần tử khoá) — []
+CHO [P10] phần tử ghi W40151 / W40001 trong cả project (ghi nhận cho kịch bản 3) — ['2:10']
+KET QUA tinh: 14 đạt · 0 không đạt · 9 chờ FW-02 / ghi nhận

@@ -1,0 +1,63 @@
+{
+  "pham_vi": "Chỉ đọc DPA, ảnh PIL trong RAM, không GUI, không ghi hồ sơ AP2",
+  "blank_image_false_pass": {
+    "do_le_count": 0,
+    "thieu_count": 0,
+    "kiem_result": [
+      {
+        "muc": "PROBE_BLANK: 0 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)",
+        "dat": true,
+        "chi_tiet": "[]"
+      }
+    ],
+    "stdout": "DAT PROBE_BLANK: 0 chữ đo trên ảnh thật — lề mực ngang ≥ 8, dọc ≥ 2 (3b)"
+  },
+  "edge_ink_excluded": {
+    "target_key": "90:1",
+    "target_hop": [
+      738,
+      13,
+      902,
+      43
+    ],
+    "cases": {
+      "edge_margin_1": {
+        "target_hit": [],
+        "all_count": 0
+      },
+      "control_margin_7": {
+        "target_hit": [
+          [
+            "90:1",
+            "MANUAL ROAST / AUTO ROAST",
+            "chip-che-do",
+            [
+              7,
+              153,
+              12,
+              13
+            ]
+          ]
+        ],
+        "all_count": 1
+      }
+    }
+  },
+  "wrap_upper_bound_gap": {
+    "input": "WWWWW",
+    "box_width": 80,
+    "rong_dong_contract": 72,
+    "avg_width": 71.25,
+    "upper_width": 76.0,
+    "ngat_dong_returned": [
+      "WWWWW"
+    ],
+    "accepted_despite_upper_gt_contract": true
+  },
+  "interlock_link_not_reenabled": {
+    "InterLockLink": "0",
+    "InterLockVar": "{Link2}1@B12",
+    "InterLockLevel": "0",
+    "InterLockViewMode": "1"
+  }
+}

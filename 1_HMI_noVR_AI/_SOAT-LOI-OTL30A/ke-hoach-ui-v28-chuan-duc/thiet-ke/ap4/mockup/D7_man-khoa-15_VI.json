@@ -1,0 +1,245 @@
+{
+ "ten": "D7_man-khoa-15_VI",
+ "mo_ta": "Màn 15 — màn khoá: không thanh điều hướng, chạm để đăng nhập (cấp 1) rồi về màn vận hành (vi)",
+ "kich_thuoc": [
+  1024,
+  600
+ ],
+ "loi_ve": [],
+ "phan_tu": [
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    8,
+    600,
+    44
+   ],
+   "muc": [
+    8,
+    17.0,
+    108.0,
+    35.0
+   ],
+   "chu": "OTL-30A",
+   "co": 24,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "page",
+   "vai": "tieu-de",
+   "rong": 100.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    44,
+    600,
+    66
+   ],
+   "muc": [
+    8,
+    49.0,
+    128.5,
+    61.0
+   ],
+   "chu": "Máy rang cà phê",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "page",
+   "vai": "nhan",
+   "rong": 120.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    262,
+    110,
+    762,
+    470
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    262,
+    190,
+    762,
+    226
+   ],
+   "muc": [
+    396.8,
+    199.0,
+    627.2,
+    217.0
+   ],
+   "chu": "Màn hình đang khoá",
+   "co": 24,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "tieu-de",
+   "rong": 230.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    262,
+    232,
+    762,
+    256
+   ],
+   "muc": [
+    405.8,
+    238.0,
+    618.2,
+    250.0
+   ],
+   "chu": "Đăng nhập để vận hành máy.",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "giai-thich",
+   "rong": 212.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    387,
+    290,
+    637,
+    360
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    387,
+    290,
+    637,
+    360
+   ],
+   "ten": "dang-nhap",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    439,
+    290,
+    637,
+    360
+   ],
+   "muc": [
+    447,
+    318.2,
+    619.0,
+    331.8
+   ],
+   "chu": "Chạm để đăng nhập",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header",
+   "nen": "header",
+   "vai": "nut",
+   "rong": 172.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    262,
+    380,
+    762,
+    404
+   ],
+   "muc": [
+    383.8,
+    386.0,
+    640.2,
+    398.0
+   ],
+   "chu": "Đăng nhập xong: về màn vận hành.",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "giai-thich",
+   "rong": 256.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    522,
+    320,
+    592
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    56,
+    528,
+    320,
+    558
+   ],
+   "muc": [
+    56,
+    536.2,
+    128.0,
+    549.8
+   ],
+   "chu": "07:45:12",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "gia-tri",
+   "rong": 72.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    56,
+    560,
+    320,
+    584
+   ],
+   "muc": [
+    56,
+    566.0,
+    137.0,
+    578.0
+   ],
+   "chu": "06/10/2026",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "gia-tri",
+   "rong": 81.0
+  }
+ ]
+}

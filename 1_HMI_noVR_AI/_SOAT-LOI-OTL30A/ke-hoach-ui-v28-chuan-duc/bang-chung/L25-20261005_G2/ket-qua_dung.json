@@ -1,0 +1,92 @@
+[
+ {
+  "muc": "[chay] dựng bản thử + dpa_validate",
+  "dat": true,
+  "chi_tiet": "OTL30A-T-AP2.dpa 5328f2058938451e, 1003 thao tác"
+ },
+ {
+  "muc": "[chay] bản đối chứng không chữ OTL30A-T-AP2-0.dpa 03b4f579402b8bd8: 63 phần tử hết chữ nhìn thấy (chuỗi rỗng; ảnh chữ thì chữ trùng màu nền); so với bản thử KHÔNG khác một khoá chức năng nào",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] ui_guard2 cho qua đúng CUR-01 + TXT-02",
+  "dat": true,
+  "chi_tiet": "['CUR-01', 'TXT-02']"
+ },
+ {
+  "muc": "[chay] 5 thành phần có khoá: file đã lưu ghi đủ InterLockLink=1, coil, chiều khoá, chế độ biển cấm (CX-08)",
+  "dat": true,
+  "chi_tiet": "['{Link2}1@B12', '{Link2}1@B13', '{Link2}1@B3']"
+ },
+ {
+  "muc": "[chay] PH-60 mọi nhãn nút / ô nhập của màn 90 thuộc chức năng của nó (v26 + nhan-chuc-nang.json)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] PH-60 tráo ảnh mặt nút tăng / giảm gas trên bản thử: bộ gác bắt",
+  "dat": true,
+  "chi_tiet": "['ẢNH MẶT dùng cho cả nút tăng (1.8) lẫn nút giảm (1.9) (PH-60)']"
+ },
+ {
+  "muc": "[chay] PH-67 nhãn \"Charge\" trùng màu thẻ: --phat-hanh tự kiểm kiểu màn có đổi (['90']) và bắt TƯƠNG PHẢN; không --phat-hanh thì không tự kiểm",
+  "dat": true,
+  "chi_tiet": "([('TƯƠNG PHẢN 1.00 < 4.5', '90:104', 'Charge', '#FFFFFF', '#FFFFFF')], ['90'], [])"
+ },
+ {
+  "muc": "[chay] ui_guard2 phần kiểu màn 90/91: 0 vi phạm",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] dựng bản thử + dpa_validate",
+  "dat": true,
+  "chi_tiet": "OTL30A-T-AP2A.dpa 3041975dd90439df, 1010 thao tác"
+ },
+ {
+  "muc": "[anh] bản đối chứng không chữ OTL30A-T-AP2A-0.dpa c5055da805fa8f89: 63 phần tử hết chữ nhìn thấy (chuỗi rỗng; ảnh chữ thì chữ trùng màu nền); so với bản thử KHÔNG khác một khoá chức năng nào",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] ui_guard2 cho qua đúng CUR-01 + TXT-02",
+  "dat": true,
+  "chi_tiet": "['CUR-01', 'TXT-02']"
+ },
+ {
+  "muc": "[anh] 5 thành phần có khoá: file đã lưu ghi đủ InterLockLink=1, coil, chiều khoá, chế độ biển cấm (CX-08)",
+  "dat": true,
+  "chi_tiet": "['{Link2}1@B12', '{Link2}1@B13', '{Link2}1@B3']"
+ },
+ {
+  "muc": "[anh] PH-60 mọi nhãn nút / ô nhập của màn 90 thuộc chức năng của nó (v26 + nhan-chuc-nang.json)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] PH-60 tráo ảnh mặt nút tăng / giảm gas trên bản thử: bộ gác bắt",
+  "dat": true,
+  "chi_tiet": "['ẢNH MẶT dùng cho cả nút tăng (1.8) lẫn nút giảm (1.9) (PH-60)']"
+ },
+ {
+  "muc": "[anh] PH-67 nhãn \"Charge\" trùng màu thẻ: --phat-hanh tự kiểm kiểu màn có đổi (['90']) và bắt TƯƠNG PHẢN; không --phat-hanh thì không tự kiểm",
+  "dat": true,
+  "chi_tiet": "([('TƯƠNG PHẢN 1.00 < 4.5', '90:104', 'Charge', '#FFFFFF', '#FFFFFF')], ['90'], [])"
+ },
+ {
+  "muc": "[anh] ui_guard2 phần kiểu: không có loại vi phạm nào ngoài LỀ CHỮ",
+  "dat": true,
+  "chi_tiet": "[]"
+ }
+]

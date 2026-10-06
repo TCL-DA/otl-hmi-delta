@@ -1,0 +1,44 @@
+{
+ "CURVE4": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-CURVE4",
+  "cache": false,
+  "giay": 32.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000057",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "CURVE5": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-CURVE5",
+  "cache": false,
+  "giay": 37.5,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000057",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ }
+}

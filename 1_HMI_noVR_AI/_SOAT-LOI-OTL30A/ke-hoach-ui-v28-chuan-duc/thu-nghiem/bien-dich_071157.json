@@ -1,0 +1,107 @@
+{
+ "SVG": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-SVG",
+  "cache": false,
+  "giay": 34.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000047",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "BTN": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-BTN",
+  "cache": false,
+  "giay": 34.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000047",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "BTN0": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-BTN0",
+  "cache": false,
+  "giay": 30.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000048",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "ALM": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-ALM",
+  "cache": false,
+  "giay": 38.8,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000048",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "SCRIM": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-SCRIM",
+  "cache": false,
+  "giay": 29.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000049",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ }
+}

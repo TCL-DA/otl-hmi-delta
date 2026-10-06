@@ -1,0 +1,16 @@
+{
+ "ma": "CURVE3",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-CURVE3.dpa",
+ "sha256_16": "505f49e3b9fea1c5",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": "2",
+  "idx": 21,
+  "khoa": {
+   "EnableTimeLapseCurve": [
+    "0",
+    1
+   ]
+  }
+ }
+}

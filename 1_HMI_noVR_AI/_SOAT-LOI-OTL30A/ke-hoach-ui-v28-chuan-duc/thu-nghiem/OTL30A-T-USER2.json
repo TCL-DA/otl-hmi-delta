@@ -1,0 +1,24 @@
+{
+ "ma": "USER2",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-USER2.dpa",
+ "sha256_16": "920035145ee96749",
+ "validate_ok": true,
+ "ghi_chu": {
+  "lua": {
+   "lua_file": "Main",
+   "old_lines": 17,
+   "new_lines": 23,
+   "note": "Chua thu tren HMI that - mo bang DIAScreen, bam Compile truoc khi nap."
+  },
+  "o_hien_ten": {
+   "man": "2",
+   "idx": 137,
+   "x": 560,
+   "y": 4,
+   "w": 130,
+   "h": 27,
+   "doc": "$960"
+  },
+  "tai_khoan_thu": "thu / cap 2 (tao bang Lua, chi ton tai trong bo nho mo phong)"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "CURSOR": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-CURSOR",
+  "cache": false,
+  "giay": 35.5,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000050",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "KPD": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-KPD",
+  "cache": false,
+  "giay": 32.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000050",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "MODE": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-MODE",
+  "cache": false,
+  "giay": 33.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000051",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "MODEB": {
+  "build": null,
+  "cache": null,
+  "giay": 135.4,
+  "sap_khi_dong": null,
+  "canh_bao_kho_anh": null,
+  "loi": "không thấy kết quả biên dịch sau 100s",
+  "hop_thoai": [
+   "  hộp thoại khi biên dịch: 'DIAScreen' ['Find 1 error(s)! 119 warning(s); please refer to the output table for correction.'] ['OK']"
+  ]
+ },
+ "USER": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-USER",
+  "cache": false,
+  "giay": 34.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000051",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "HB": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-HB",
+  "cache": false,
+  "giay": 34.3,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000051",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ }
+}

@@ -1,0 +1,382 @@
+[
+ {
+  "ma": "P02",
+  "muc": "dpa_validate: cấu trúc đúng + đóng gói lại trùng từng byte",
+  "ket_qua": "DAT",
+  "chi_tiet": {
+   "ok": true,
+   "errors": [],
+   "screens": 21,
+   "repack_identical": true
+  }
+ },
+ {
+  "ma": "P01",
+  "muc": "bộ gác gói AP3: 0 vi phạm chức năng (vân tay mặc định chặn) · 0 vi phạm kiểu màn 2",
+  "ket_qua": "DAT",
+  "chi_tiet": "0 chức năng · 0 kiểu · 237 đổi được phép"
+ },
+ {
+  "ma": "P01",
+  "muc": "nợ bàn giao đúng 2 mục đã biết (DNTD-11 2:74, C4-M11 2:67 — phần thay ở AP4)",
+  "ket_qua": "DAT",
+  "chi_tiet": [
+   "('DNTD-11', '2:74', 'phần tử thay thế theo mục DNTD-11b (gói AP4) phải có trước khi phát hành')",
+   "('C4-M11', '2:67', 'phần tử thay thế theo mục C4-M11b (gói AP4) phải có trước khi phát hành')"
+  ]
+ },
+ {
+  "ma": "P01",
+  "muc": "lượt phát hành: mục bắt buộc trong phạm vi AP3 (màn 2, 1:3, 1:24) đã áp đủ",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P01",
+  "muc": "lượt phát hành: mục bắt buộc báo \"mất phần tử\" cho phần tử đã XOÁ theo mục được duyệt (hạn chế của luật PH-64 — ghi nhận)",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   "COL-07 2:152",
+   "COL-07 3:34",
+   "COL-07 3:102",
+   "COL-07 3:112"
+  ]
+ },
+ {
+  "ma": "P01",
+  "muc": "lượt phát hành: mục bắt buộc của các màn làm ở AP4 (ghi nhận)",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   "COL-07 1:12 State [1] Twinkles 0",
+   "COL-07 1:115 State [1] Twinkles 0",
+   "COL-07 6:170 State [0] Twinkles 0",
+   "COL-07 6:220 State [0] Twinkles 0",
+   "COL-07 9:27 State [1] Twinkles 0",
+   "COL-07 12:31 State [0] Twinkles 0",
+   "COL-07 12:284 State [0] Twinkles 0",
+   "COL-07 13:92 State [0] Twinkles 0",
+   "COL-07 13:136 State [0] Twinkles 0"
+  ]
+ },
+ {
+  "ma": "P01",
+  "muc": "lượt phát hành: vi phạm khác (ghi nhận — màn 1 của v26 làm lại ở AP4 đợt E)",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   [
+    "CỠ < 16",
+    32
+   ],
+   [
+    "KHE 8 px < 14",
+    20
+   ],
+   [
+    "CHỮ ĐỎ ngoài lỗi/dừng/kênh ET (D1)",
+    6
+   ],
+   [
+    "TƯƠNG PHẢN 4.28 < 4.5",
+    6
+   ],
+   [
+    "Ô CHẠM 106x24 < 70",
+    6
+   ],
+   [
+    "Ô CHẠM 128x56 < 70",
+    5
+   ],
+   [
+    "KHE 6 px < 14",
+    5
+   ],
+   [
+    "TƯƠNG PHẢN 4.11 < 4.5",
+    4
+   ]
+  ]
+ },
+ {
+  "ma": "P03",
+  "muc": "DIAScreen dịch bản AP3 và đóng không sập (dia_compile_check)",
+  "ket_qua": "DAT",
+  "chi_tiet": "OK | canh bao kho anh: 0 | sap trong log: 0 (39 s)"
+ },
+ {
+  "ma": "P03",
+  "muc": "bản dịch cho HMIApp: có thư mục build, không sập lúc mở DIAScreen, không cảnh báo kho ảnh",
+  "ket_qua": "DAT",
+  "chi_tiet": {
+   "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL-30A-AI-1005-v28-AP3",
+   "cache": true,
+   "sap_khi_dong": null,
+   "canh_bao_kho_anh": null,
+   "loi": null
+  }
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint EN: màn 2 — 0 lỗi ở các mã đo chắc (X2, X5–X8, X10)",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint EN: màn 2 — 4 mục theo MÔ HÌNH chữ vẽ lúc chạy (X1, X3, X4, X9) — phải đối chiếu ảnh thật ở phần hmi",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Gas\r\ncommand",
+    {
+     "trai": 22,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     312,
+     551,
+     80,
+     38
+    ]
+   ],
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Drum\r\ndrop",
+    {
+     "trai": 7,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     516,
+     551,
+     80,
+     38
+    ]
+   ],
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Tray\r\ndischarge",
+    {
+     "trai": 23,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     618,
+     551,
+     80,
+     38
+    ]
+   ],
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Cooling\r\nfan",
+    {
+     "trai": 11,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     720,
+     551,
+     80,
+     38
+    ]
+   ]
+  ]
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint EN: màn 2 — 3 mục có lý do thiết kế đã duyệt (ghi nhận)",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   [
+    "X4_CHU_DE_LEN_NUT_O",
+    "Profile",
+    "thay nhau hiện theo B5"
+   ],
+   [
+    "X9_SO_DE_CHU",
+    "BOARD CONNECTION LOST",
+    "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   ],
+   [
+    "X9_SO_DE_CHU",
+    "BOARD CONNECTION LOST",
+    "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   ]
+  ]
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint EN: màn 1 không thêm lỗi so với v26 (màn 1 làm lại ở AP4 đợt E)",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint VI: màn 2 — 0 lỗi ở các mã đo chắc (X2, X5–X8, X10)",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint VI: màn 2 — 4 mục theo MÔ HÌNH chữ vẽ lúc chạy (X1, X3, X4, X9) — phải đối chiếu ảnh thật ở phần hmi",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Mở cửa\r\ntrống",
+    {
+     "trai": 17,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     516,
+     551,
+     80,
+     38
+    ]
+   ],
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Mở cửa\r\nxả khay",
+    {
+     "trai": 27,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     618,
+     551,
+     80,
+     38
+    ]
+   ],
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Quạt\r\nlàm nguội",
+    {
+     "trai": 24,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     720,
+     551,
+     80,
+     38
+    ]
+   ],
+   [
+    "X1_CHU_TRAN_KHUNG",
+    "Buồng\r\nđốt khói",
+    {
+     "trai": 23,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    [
+     924,
+     551,
+     80,
+     38
+    ]
+   ]
+  ]
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint VI: màn 2 — 3 mục có lý do thiết kế đã duyệt (ghi nhận)",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   [
+    "X4_CHU_DE_LEN_NUT_O",
+    "Hồ sơ",
+    "thay nhau hiện theo B5"
+   ],
+   [
+    "X9_SO_DE_CHU",
+    "MẤT KẾT NỐI BOARD",
+    "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   ],
+   [
+    "X9_SO_DE_CHU",
+    "MẤT KẾT NỐI BOARD",
+    "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   ]
+  ]
+ },
+ {
+  "ma": "P04",
+  "muc": "exact lint VI: màn 1 không thêm lỗi so với v26 (màn 1 làm lại ở AP4 đợt E)",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P04",
+  "muc": "màn 2: 0 chuỗi chỉ có một ngôn ngữ (EN/VI)",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P04",
+  "muc": "màn 1: không thêm chuỗi thiếu ngôn ngữ so với v26",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P10",
+  "muc": "màn 2: 0 State có Twinkles ≠ 0 (ĐNTĐ-19, ĐNTĐ-20)",
+  "ket_qua": "DAT",
+  "chi_tiet": []
+ },
+ {
+  "ma": "P10",
+  "muc": "toàn project: State còn nhấp nháy ở các màn làm lại ở AP4 (ghi nhận)",
+  "ket_qua": "CHO",
+  "chi_tiet": "9 State: ['1:115/1', '1:12/1', '6:220/0', '6:170/0', '9:27/1', '12:284/0', '12:31/0', '13:136/0', '13:92/0']"
+ },
+ {
+  "ma": "P10",
+  "muc": "màn 2: mọi phần tử có khoá liên động có chữ lý do gần đó (7 phần tử khoá)",
+  "ket_qua": "LOI",
+  "chi_tiet": [
+   [
+    "2:10",
+    "B3",
+    "biển cấm"
+   ],
+   [
+    "2:11",
+    "B6",
+    "biển cấm"
+   ],
+   [
+    "2:149",
+    "B6",
+    "biển cấm"
+   ]
+  ]
+ },
+ {
+  "ma": "P10",
+  "muc": "phần tử ghi W40151 / W40001 trong cả project (ghi nhận cho kịch bản 3)",
+  "ket_qua": "CHO",
+  "chi_tiet": [
+   "2:10"
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+{
+ "exe": "F:\\Project\\100_OTL_06ALS - CMS - Cacao\\tools\\fw_sim\\out\\otl_fw_sim_fw01.exe",
+ "nhan": "fw01",
+ "kich_ban": "AC",
+ "day_ma": [
+  [
+   5.6,
+   0
+  ],
+  [
+   5.7,
+   2
+  ],
+  [
+   6.3,
+   302
+  ],
+  [
+   6.9,
+   305
+  ],
+  [
+   7.0,
+   308
+  ],
+  [
+   7.1,
+   3
+  ],
+  [
+   31.1,
+   163
+  ],
+  [
+   32.1,
+   26
+  ],
+  [
+   327.9,
+   164
+  ],
+  [
+   347.9,
+   163
+  ],
+  [
+   508.7,
+   164
+  ],
+  [
+   510.8,
+   401
+  ],
+  [
+   542.1,
+   31
+  ]
+ ],
+ "nhat_ky": [
+  "   5.6  STT = 0",
+  "   5.7  STT = 2",
+  "   6.3  STT = 302",
+  "   6.9  STT = 305",
+  "   7.0  STT = 308",
+  "   7.1  STT = 3",
+  "  19.6  board ao: {\"t_ms\": 14004, \"bt\": 30.0, \"et\": 30.0, \"drum_wall\": 30.0, \"gas_pct\": 0.0, \"air_pct\": 40.0, \"flame\": 0, \"beans_kg\": 0.0, \"hopper_kg\": 30.0, \"drum_hz\": 4200, \"drum_hz_set\": 4200, \"vac_pa\": -49.0}",
+  "  19.6  >>> bam LAM NONG (W40040 = 1)",
+  "  31.1  STT = 163",
+  "  32.1  STT = 26",
+  " 319.6  toi giai doan dot: False",
+  " 327.7  >>> C: gia lap MAT LUA (flame_fault = 1)",
+  " 327.9  STT = 164",
+  " 347.7  ma 49 (mat lua giua chung) len HMI: False",
+  " 347.7  >>> tra lua lai (flame_fault = 0); cho dot lai",
+  " 347.9  STT = 163",
+  " 503.8  >>> A: BT tang vot tu 102.8 C, +12 C moi 0,5 s",
+  " 508.7  STT = 164",
+  " 510.8  STT = 401",
+  " 540.9  sau cat lua: {\"t_ms\": 535296, \"bt\": 137.6, \"et\": 115.4, \"drum_wall\": 93.4, \"gas_pct\": 20.0, \"air_pct\": 20.0, \"flame\": 0, \"beans_kg\": 0.0, \"hopper_kg\": 30.0, \"drum_hz\": 4200, \"drum_hz_set\": 4200, \"vac_pa\": -27.0}",
+  " 542.1  STT = 31",
+  " 545.0  DAY MA: 0 2 302 305 308 3 163 26 164 163 164 401 31",
+  " 545.0  MA DA THAY: 0 2 3 26 31 163 164 302 305 308 401"
+ ]
+}

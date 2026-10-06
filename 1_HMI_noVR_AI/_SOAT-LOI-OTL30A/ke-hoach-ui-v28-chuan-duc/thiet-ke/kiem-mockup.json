@@ -1,0 +1,92 @@
+{
+ "ket_qua": [
+  {
+   "ten": "01_van-hanh_rang-thuong_VI",
+   "chu": 83,
+   "o_cham": 24,
+   "loi": [],
+   "ngoai_le": [
+    "ABW-01",
+    "ABW-02"
+   ],
+   "cho_duyet": [
+    "K12 chu cach bien khung 5.0 px ngang / 5.5 px doc (can >= 8 / >= 4): \"Thực 48.5 rpm\" -> ngoai le da duyet DNTD-14 (G1)"
+   ]
+  },
+  {
+   "ten": "02_van-hanh_rang-tu-dong_EN",
+   "chu": 92,
+   "o_cham": 23,
+   "loi": [],
+   "ngoai_le": [
+    "ABW-01",
+    "ABW-02"
+   ],
+   "cho_duyet": []
+  },
+  {
+   "ten": "03_cai-dat-5_VI",
+   "chu": 48,
+   "o_cham": 20,
+   "loi": [],
+   "ngoai_le": [],
+   "cho_duyet": []
+  },
+  {
+   "ten": "04_ho-so-6_VI",
+   "chu": 71,
+   "o_cham": 40,
+   "loi": [],
+   "ngoai_le": [
+    "ABW-03"
+   ],
+   "cho_duyet": []
+  },
+  {
+   "ten": "05_hop-xac-nhan-xoa_VI",
+   "chu": 77,
+   "o_cham": 42,
+   "loi": [],
+   "ngoai_le": [
+    "ABW-03"
+   ],
+   "cho_duyet": []
+  },
+  {
+   "ten": "06_canh-bao_VI",
+   "chu": 41,
+   "o_cham": 15,
+   "loi": [],
+   "ngoai_le": [],
+   "cho_duyet": [
+    "K12 chu cach bien khung 6.0 px ngang / 11.0 px doc (can >= 8 / >= 4): \"Cảnh báo\" -> ngoai le da duyet DNTD-14 (G1)"
+   ]
+  }
+ ],
+ "K9_khung_co_dinh": true,
+ "K10_mu_mau_lech_RGB": {
+  "protan: ch-bt ~ ch-et": 165,
+  "protan: ch-bt ~ ch-gas": 115,
+  "protan: ch-et ~ ch-gas": 58,
+  "protan: ch-bt ~ ch-ror": 179,
+  "protan: state-run ~ state-fault": 48,
+  "protan: state-run ~ state-warn": 100,
+  "protan: state-fault ~ state-warn": 144,
+  "deutan: ch-bt ~ ch-et": 205,
+  "deutan: ch-bt ~ ch-gas": 149,
+  "deutan: ch-et ~ ch-gas": 60,
+  "deutan: ch-bt ~ ch-ror": 169,
+  "deutan: state-run ~ state-fault": 28,
+  "deutan: state-run ~ state-warn": 130,
+  "deutan: state-fault ~ state-warn": 115
+ },
+ "ABW": {
+  "ABW-01": "chu truc do thi co 12 (gioi han phan tu do thi Delta); ap ca cho 3 chu don vi truc (duyet G1)",
+  "ABW-02": "vung cham con tro do thi cach gieng nguong DE/FCs 8 px (< 14 px)",
+  "ABW-03": "o nhap ten ho so cao 44 px (< 56 px): 10 ho so moi trang la rang buoc firmware (R-MOD-08)"
+ },
+ "cho_duyet": {
+  "nut|Cảnh báo|1": "DNTD-14",
+  "bo3|Thực 48.5 rpm|0": "DNTD-14"
+ }
+}

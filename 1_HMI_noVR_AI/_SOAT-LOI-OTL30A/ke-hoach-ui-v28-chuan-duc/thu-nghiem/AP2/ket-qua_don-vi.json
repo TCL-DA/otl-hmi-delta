@@ -1,0 +1,1302 @@
+[
+ {
+  "muc": "kiem_co(16, thường, nhan) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(18, đậm, nut) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(12, thường, truc) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(18, thường, nhan) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(26, đậm, so-the) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(12, thường, nhan) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(14, thường, nhan) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(64, đậm, pv) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "hex_mau COLORREF",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "ngat_dong: 'Gas command' giới hạn 72 -> 2 dòng tại dấu cách",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "ngat_dong: giữ chỗ \\r\\n có sẵn",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "ngat_dong: 'command' cận trên đúng 72 px vừa giới hạn 72 (không nới, không siết)",
+  "dat": true,
+  "chi_tiet": "72.0"
+ },
+ {
+  "muc": "Kit từ chối: dòng một từ dài hơn hộp ('Afterburner' ảnh chữ, hộp 80)",
+  "dat": true,
+  "chi_tiet": "dòng 'Afterburner' rộng tới 92 px > giới hạn 72 px (hộp 80 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "muc": "Kit từ chối: CX-07: 'WWWWW' cận trên 76 px với giới hạn dòng 72 (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "dòng 'WWWWW' rộng tới 76 px > giới hạn 72 px (hộp 80 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "muc": "Kit từ chối: CX-07: nhánh đã có \\r\\n vẫn giữ giới hạn dòng ('Gas\\r\\nWWWWW')",
+  "dat": true,
+  "chi_tiet": "dòng 'WWWWW' rộng tới 76 px > giới hạn 72 px (hộp 80 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "muc": "Kit từ chối: CX-07: ảnh chữ 'Gas\\r\\ncommand' cận trên 79,8 px với giới hạn 72",
+  "dat": true,
+  "chi_tiet": "dòng 'command' rộng tới 79 px > giới hạn 72 px (hộp 80 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "muc": "CX-07: cùng chuỗi qua khi nơi gọi KHAI RÕ giới hạn 80",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "CX-07: dòng có \\r\\n còn vượt thì ngắt tiếp ở dấu cách",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "Kit từ chối: xuống dòng bằng \\n đứng một mình",
+  "dat": true,
+  "chi_tiet": "xuống dòng cứng phải là \\r\\n (đo AP2: \\n đứng một mình không ngắt dòng): 'Drum\\ndrop'"
+ },
+ {
+  "muc": "rong_chu: ảnh chữ thường rộng hơn vẽ lúc chạy",
+  "dat": true,
+  "chi_tiet": "76.7 > 67.5"
+ },
+ {
+  "muc": "ĐNTĐ-15 (A): Kit28() mặc định vẽ chữ tĩnh lúc chạy",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "nen_duoi: chữ trong khối trắng -> #FFFFFF",
+  "dat": true,
+  "chi_tiet": "pid 20"
+ },
+ {
+  "muc": "nen_duoi: chữ vắt qua mép khối -> không có một màu",
+  "dat": true,
+  "chi_tiet": "chồng một phần lên pid 73"
+ },
+ {
+  "muc": "chữ mượt dạng ảnh: cả 6 khoá màu = màu nền (PH-40)",
+  "dat": true,
+  "chi_tiet": "{'FgColor': '0', 'BgColor': '0', 'FgFillColor': '0', 'FgFillEndColor': '0', 'FgFillStopColor0': '0', 'FgFillStopColor1': '0'}"
+ },
+ {
+  "muc": "Kit từ chối: Arial Narrow cho chữ tĩnh dạng ảnh (PH-41)",
+  "dat": true,
+  "chi_tiet": "Arial Narrow không có tác dụng với chữ tĩnh dạng ảnh (PH-41): 'Fan'"
+ },
+ {
+  "muc": "Kit từ chối: chữ một dòng không vừa hộp (mot_dong)",
+  "dat": true,
+  "chi_tiet": "dòng 'command' rộng tới 79 px > giới hạn 50 px (hộp 50 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "muc": "Kit từ chối: 2 dòng trong hộp cao 20",
+  "dat": true,
+  "chi_tiet": "dòng 'command' rộng tới 79 px > giới hạn 72 px (hộp 72 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "muc": "Kit từ chối: Arial Narrow cho chữ có dấu, chữ vẽ lúc chạy (PH-37)",
+  "dat": true,
+  "chi_tiet": "Arial Narrow không có chữ có dấu tiếng Việt (PH-37): ['Quạt làm nguội']"
+ },
+ {
+  "muc": "chữ vẽ lúc chạy: hep='en' -> UseBMPText=0, khe EN Arial Narrow, khe VI Arial",
+  "dat": true,
+  "chi_tiet": "('0', 'Arial Narrow', 'Arial')"
+ },
+ {
+  "muc": "Kit từ chối: CX-07: o_lenh bản ảnh chữ, lề mặc định 8 ('Gas\\r\\ncommand')",
+  "dat": true,
+  "chi_tiet": "dòng 'command' rộng tới 79 px > giới hạn 72 px (hộp 80 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "muc": "CX-07: o_lenh bản ảnh chữ dựng được khi nơi gọi khai rõ le_nhan=4",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "Kit từ chối: lưu khi hai ảnh chữ trùng nhau khác căn lề (PH-43)",
+  "dat": true,
+  "chi_tiet": "chữ tĩnh dạng ảnh trùng chuỗi + kiểu nhưng khác căn lề — DIAScreen dùng chung ảnh chữ (PH-43): [(0, 'rpm', [('2', '8', '33'), ('2', '9', '36')]), (1, 'rpm', [('2', '8', '33'), ('2', '9', '36')])]"
+ },
+ {
+  "muc": "Kit: đèn đọc coil -> kiểu bit MemLen=0 (PH-39)",
+  "dat": true,
+  "chi_tiet": "MemLen=0 ReadMemType=1"
+ },
+ {
+  "muc": "Kit: đèn đọc word -> MemLen=1 (PH-39)",
+  "dat": true,
+  "chi_tiet": "MemLen=1 ReadMemType=0"
+ },
+ {
+  "muc": "Kit từ chối: đèn đọc bit-trong-word của link (PH-39)",
+  "dat": true,
+  "chi_tiet": "link Modbus Slave không có bit-trong-word: {Link2}1@W40015.1 (PH-39) — dùng coil {Link2}1@B<n>"
+ },
+ {
+  "muc": "Kit từ chối: ô số đọc bit (PH-39)",
+  "dat": true,
+  "chi_tiet": "chỉ đèn (Type 2) đọc được địa chỉ bit: {Link2}1@B13 (PH-39)"
+ },
+ {
+  "muc": "CX-08: co_khoa() coi InterLockLink=0 là KHÔNG khoá",
+  "dat": true,
+  "chi_tiet": "0"
+ },
+ {
+  "muc": "CX-08: khoa() trên phần tử đã có InterLockVar + Link=0 -> Link=1, đủ 4 khoá đúng thứ tự v26",
+  "dat": true,
+  "chi_tiet": "['InterLockLink', 'InterLockVar', 'InterLockLevel', 'InterLockViewMode']"
+ },
+ {
+  "muc": "CX-08: khoa() trên phần tử chưa có khoá -> chèn đủ, đúng thứ tự",
+  "dat": true,
+  "chi_tiet": "['InterLockLink', 'InterLockVar', 'InterLockLevel', 'InterLockViewMode']"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: khoá bằng địa chỉ word",
+  "dat": true,
+  "chi_tiet": "khoá liên động chỉ nhận coil của link, dạng {Link2}1@B<n>: '{Link2}1@W40015'"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: khoá bằng bit ô nhớ trong (chưa đo)",
+  "dat": true,
+  "chi_tiet": "khoá liên động chỉ nhận coil của link, dạng {Link2}1@B<n>: '$995.0'"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: mức khoá ngoài 0/1",
+  "dat": true,
+  "chi_tiet": "muc và xem của khoá liên động phải là 0 hoặc 1: 2, 1"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: khoá phần tử không có giao diện khoá (chữ tĩnh 2:27)",
+  "dat": true,
+  "chi_tiet": "phần tử 2/4 không có giao diện khoá liên động (InterLockLevel, InterLockViewMode)"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: set_prop đặt khoá chưa có trong phần tử (sẽ nối vào cuối khối)",
+  "dat": true,
+  "chi_tiet": "màn 2 phần tử 91 chưa có khoá ReadVar: đặt thẳng sẽ nối khoá vào CUỐI khối (sau thân macro) — dùng khoa(), dat_doc() hoặc chen_khoa()"
+ },
+ {
+  "muc": "CX-08: dat_doc() trên nút chỉ ghi -> chèn ReadMemType, ReadLink=1, ReadVar ngay trước WriteMemType",
+  "dat": true,
+  "chi_tiet": "['ReadMemType', 'ReadLink', 'ReadVar', 'WriteMemType']"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: nut_che_do khi nút chưa có khoá liên động",
+  "dat": true,
+  "chi_tiet": "nut_che_do: phần tử 90/2 chưa có khoá liên động hiệu lực — gọi k.khoa() trước"
+ },
+ {
+  "muc": "Kit từ chối: ĐNTĐ-16: nut_che_do khi khoá còn hiện biển cấm Delta (xem=1)",
+  "dat": true,
+  "chi_tiet": "nut_che_do: khoá phải đặt với xem=0 (ẩn biển cấm Delta) và phải có đèn icon khoá khoa_idx đọc coil {Link2}1@B12 (ĐNTĐ-16)"
+ },
+ {
+  "muc": "Kit từ chối: ĐNTĐ-16: nut_che_do thiếu đèn icon khoá",
+  "dat": true,
+  "chi_tiet": "nut_che_do: khoá phải đặt với xem=0 (ẩn biển cấm Delta) và phải có đèn icon khoá khoa_idx đọc coil {Link2}1@B12 (ĐNTĐ-16)"
+ },
+ {
+  "muc": "Kit từ chối: ĐNTĐ-16: nut_che_do với đèn icon khoá đọc coil khác",
+  "dat": true,
+  "chi_tiet": "nut_che_do: đèn icon khoá phải đọc đúng coil khoá {Link2}1@B12"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: bo_cong_tru(khoa=True) khi ô cài chưa khoá",
+  "dat": true,
+  "chi_tiet": "bo_cong_tru(gas, khoa=True): ba phần tử [−] · ô · [+] phải khoá CÙNG coil, cùng chiều bằng k.khoa() trước khi dựng: [('{Link2}1@B13', '0', '1'), None, ('{Link2}1@B13', '0', '1')]"
+ },
+ {
+  "muc": "Kit từ chối: CX-08: bo_cong_tru(khoa=True) khi ba phần tử khoá khác coil",
+  "dat": true,
+  "chi_tiet": "bo_cong_tru(gas, khoa=True): ba phần tử [−] · ô · [+] phải khoá CÙNG coil, cùng chiều bằng k.khoa() trước khi dựng: [('{Link2}1@B13', '0', '1'), ('{Link2}1@B12', '0', '1'), ('{Link2}1@B13', '0', '1')]"
+ },
+ {
+  "muc": "bộ gác cho qua: khong-doi",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác cho qua: doi-chi-hien-thi + them-chu-den-o-so",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: PH-60 dời nút Nạp liệu đè lên chữ \"TP\" có sẵn của v26: nút mang nhãn lạ",
+  "dat": true,
+  "chi_tiet": "('NHÃN không thuộc chức năng của nút (PH-60)', '2:39', '{Link2}1@W40007', [':', 'tp'])"
+ },
+ {
+  "muc": "bộ gác cho qua: CUR-01",
+  "dat": true,
+  "chi_tiet": "['CUR-01']"
+ },
+ {
+  "muc": "bộ gác bắt: CUR-01-sai-dia-chi",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:77', 'ValueCopyAddr1', 'None', '$962')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 kênh chép đồ thị 10 (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:77', 'ValueCopyAddr10', 'None', '{Link2}1@W40001')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 kênh chép đồ thị 60",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:77', 'ValueCopyAddr60', 'None', '{Link2}1@W40001')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 bật đường 10 của đồ thị",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:77', 'CurveEnable10', '0', '1')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 tắt đường 1 của đồ thị",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:77', 'CurveEnable1', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 MemPos1 của đồ thị",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:77', 'MemPos1', '7', '20')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 TriggerVar của ô gas 2:108 (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:108', 'TriggerVar', 'None', '{Link2}1@W40001')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 WriteLink của START 2:10 (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:10', 'WriteLink', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 SetLowSecurity của nút 2:75",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:75', 'SetLowSecurity', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 giới hạn MaxValue của ô gas",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:108', 'MaxValue', '100', '120')"
+ },
+ {
+  "muc": "bộ gác bắt: doi-dia-chi-ghi",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:39', 'WriteVar', '{Link2}1@W40007', '{Link2}1@W40099')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 ẩn biển cấm của nút 1:3 (InterLockViewMode)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '1:3', 'InterLockViewMode', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 khoá LẠ thêm vào phần tử (mặc định chặn)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:39', 'KhoaLaChuaBiet', None, '1')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 Value của State",
+  "dat": true,
+  "chi_tiet": "('ĐỔI trạng thái ngoài danh sách (số State / Value / Twinkles / khoá bảo vệ)', '2:5', ['State 1 Value: 1 -> 7'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 khoá cấp màn (ScreenProtect)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá cấp màn', '2', 'ScreenProtect', '0', '1')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 bảng cảnh báo (mục Alarm)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI mục cấu hình', 'Alarm#1')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-02 màn khởi động (mục Application)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI mục Application ngoài macro chung và khoá project đã khai', 'f891c5d29af4', 'f202d4e239cd')"
+ },
+ {
+  "muc": "bộ gác cho qua: MOD-04a-du",
+  "dat": true,
+  "chi_tiet": "['MOD-04a', 'MOD-04c']"
+ },
+ {
+  "muc": "bộ gác cho qua: MOD-04a kiểm ở gói SAU (AP4) vẫn qua (PH-50)",
+  "dat": true,
+  "chi_tiet": "['MOD-04a', 'MOD-04c']"
+ },
+ {
+  "muc": "bộ gác bắt: MOD-04a-sai-goi",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:5', 'InterLockLevel', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: MOD-04a-thieu-1-3",
+  "dat": true,
+  "chi_tiet": "('KHOÁ đổi chế độ không đồng bộ (R-MOD-04)', ['1:3'])"
+ },
+ {
+  "muc": "bộ gác bắt: MOD-04a sai chiều khoá (mức 1)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI theo mục MOD-04a nhưng khoá chưa đúng giá trị bắt buộc', '2:5', 'InterLockLevel', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-16: nút chế độ 2:5 khoá mà còn hiện biển cấm Delta",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:5', 'InterLockViewMode', '0', '1')"
+ },
+ {
+  "muc": "bộ gác bắt: CUR-01 áp thiếu (chỉ bật con trỏ, không đặt ô chép)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI theo mục CUR-01 nhưng khoá chưa đúng giá trị bắt buộc', '2:77', 'ValueCopyAddr1', 'None', '$961')"
+ },
+ {
+  "muc": "bộ gác cho qua: MOD-06a đủ ba phần tử gas (ô cài ẩn biển cấm — ĐNTĐ-17 mục 5)",
+  "dat": true,
+  "chi_tiet": "['MOD-06a', 'MOD-06c']"
+ },
+ {
+  "muc": "bộ gác bắt: MOD-06a ô cài gas còn hiện biển cấm (trái ĐNTĐ-17 mục 5)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI theo mục MOD-06c nhưng khoá chưa đúng giá trị bắt buộc', '2:108', 'InterLockViewMode', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: MOD-06a nút [+] gas ẩn biển cấm",
+  "dat": true,
+  "chi_tiet": "('ĐỔI theo mục MOD-06a nhưng khoá chưa đúng giá trị bắt buộc', '2:126', 'InterLockViewMode', '0', '1')"
+ },
+ {
+  "muc": "bộ gác bắt: khoa-trong-theo-gas",
+  "dat": true,
+  "chi_tiet": "('KHOÁ trống/gió/chân không theo nguồn gas (R-MOD-06)', '2:129', '{Link2}1@B13')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-08 InterLockLink=0 khi có InterLockVar",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:10', 'InterLockLink', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-08 InterLockLink=0 khi có InterLockVar",
+  "dat": true,
+  "chi_tiet": "('KHOÁ InterLockLink=0 trong khi InterLockVar có địa chỉ (v26: luôn 1) (CX-08)', '2:10', '{Link2}1@B3')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-08 khoá liên động không phải coil",
+  "dat": true,
+  "chi_tiet": "('KHOÁ LIÊN ĐỘNG không phải coil của link — chưa kiểm chứng (CX-08)', '2:10', '$995.0')"
+ },
+ {
+  "muc": "bộ gác bắt: den-coil-kieu-word",
+  "dat": true,
+  "chi_tiet": "('ĐÈN địa chỉ bit nhưng MemLen=1 — DIAScreen không dịch (PH-39)', '2:36', '{Link2}1@B13')"
+ },
+ {
+  "muc": "bộ gác bắt: den-word-kieu-bit",
+  "dat": true,
+  "chi_tiet": "('ĐÈN địa chỉ word nhưng MemLen=0 — DIAScreen không dịch (PH-39)', '2:36', '{Link2}1@W40060')"
+ },
+ {
+  "muc": "bộ gác bắt: bit-trong-word-link",
+  "dat": true,
+  "chi_tiet": "('ĐỊA CHỈ bit-trong-word của link Modbus Slave — DIAScreen không dịch (PH-39)', '2:36', 'ReadVar={Link2}1@W40015.1')"
+ },
+ {
+  "muc": "bộ gác bắt: o-so-doc-bit",
+  "dat": true,
+  "chi_tiet": "('ĐỌC bit ở phần tử không phải đèn — chưa kiểm chứng (PH-39)', '2:22', '{Link2}1@B13')"
+ },
+ {
+  "muc": "bộ gác cho qua: muot-project",
+  "dat": true,
+  "chi_tiet": "['TXT-02']"
+ },
+ {
+  "muc": "bộ gác bắt: muot-project-sai-goi",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá project', 'ElementSmoothFont', '0', '1')"
+ },
+ {
+  "muc": "bộ gác bắt: them-nut-ghi",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '2:8', '1.5', {'WriteVar': '{Link2}1@W40151', 'macro': ['AfterExecMacroLen']}, [\"NAV-01: GoToScreenID=None ngoài ['23', '10'"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-03 ô $M23 mới ở màn 6, đúng bản sao 2:74",
+  "dat": true,
+  "chi_tiet": "['DNTD-11b']"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M23 mới, sai gói (AP3)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, [])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M23 mới, sai màn (5)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '5:29', '6.1', {'WriteVar': '$M23'}, [\"C4-M11b: InterLockViewMode=1 ngoài ['0']; DotNum: 1 ≠ 0 (gốc 2:67); InterLockLevel: 0"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M23 mới THIẾU khoá B8 (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockLevel: 1 ≠ 0 (gốc 2:74); InterLockVar: None ≠ {Link2}1@B8 (gốc 2:"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M23 mới SAI CHIỀU khoá (mức 1)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockLevel: 1 ≠ 0 (gốc 2:74)'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M23 mới ẩn biển cấm",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockViewMode: 0 ≠ 1 (gốc 2:74)'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M23 mới đổi giới hạn (MaxValue 300)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: MaxValue: 300 ≠ 250 (gốc 2:74)'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M23 mới đổi địa chỉ khoá (B2)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockVar: {Link2}1@B2 ≠ {Link2}1@B8 (gốc 2:74)'])"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-03 ô $M11 mới ở màn 5, bản sao 2:67 ẩn biển cấm",
+  "dat": true,
+  "chi_tiet": "['C4-M11b']"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 ô $M11 mới ở màn 5 còn biển cấm Delta (trái ĐNTĐ-40)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '5:29', '6.1', {'WriteVar': '$M11'}, [\"C4-M11b: InterLockViewMode=1 ngoài ['0']\", \"VH-01: GoToScreenID=None ngoài ['2']; Act"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-03 mục điều hướng Cảnh báo (bản sao 2:87, đích 23)",
+  "dat": true,
+  "chi_tiet": "['NAV-01']"
+ },
+ {
+  "muc": "bộ gác bắt: PH-60 mục điều hướng Cảnh báo còn mang chữ \"loop.\" của nút gốc 2:87",
+  "dat": true,
+  "chi_tiet": "('NHÃN không thuộc chức năng của nút (PH-60)', '2:8', 'GoTo:23', ['loop.'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 mục điều hướng trỏ màn ngoài danh sách (5)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '2:8', '1.10', {'GoToScreenID': '5'}, [\"NAV-01: GoToScreenID=5 ngoài ['23', '10']\"])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 nút ghi $990 khi mục ALM-05b chưa khai phần tử gốc",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '23:3', '1.5', {'WriteVar': '$990', 'macro': ['AfterExecMacroLen']}, ['ALM-05b: mục ALM-05b chưa khai nhu_pt (phần tử gốc để"
+ },
+ {
+  "muc": "bộ gác bắt: CX-03 đèn mới mang khoá ghi",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '2:8', '2.1', {'WriteVar': '{Link2}1@W40001'}, [\"NAV-01: GoToScreenID=None ngoài ['23', '10']; CancelActBit: không có ≠ None"
+ },
+ {
+  "muc": "bộ gác bắt: xoa-ngoai-ds",
+  "dat": true,
+  "chi_tiet": "('MẤT phần tử ngoài danh sách', '2:39', '1.5', '{Link2}1@W40007')"
+ },
+ {
+  "muc": "bộ gác cho qua: xoa-DOCK-01 (2:40 còn bản sao 2:39)",
+  "dat": true,
+  "chi_tiet": "['DOCK-01']"
+ },
+ {
+  "muc": "bộ gác bắt: xoa-DOCK-01-sai-goi",
+  "dat": true,
+  "chi_tiet": "('MẤT phần tử ngoài danh sách (sai gói)', '2:40', '1.5', '{Link2}1@W40007')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá 2:40 rồi đổi luôn bản sao 2:39",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:40', 'DOCK-01', ['không còn bản sao chức năng trên màn 2 (gần nhất 2:39 — bản sao 2:39 không còn nguyên ở bản sửa)'])"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-18 (A): xoá nút nhãn 2:150 — nút icon 2:149 khoá B6, theo nút icon",
+  "dat": true,
+  "chi_tiet": "['DOCK-01b']"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-18 (A): xoá nút nhãn 2:63 — nút icon 2:11 khoá B6, theo nút icon",
+  "dat": true,
+  "chi_tiet": "['DOCK-01b']"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-18 (A): xoá nút nhãn 2:43 — nút icon 2:42 nhấp nháy, theo nút icon",
+  "dat": true,
+  "chi_tiet": "['DOCK-01c']"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-18 (A): xoá nút nhãn 2:38 — khác Order, theo nút icon",
+  "dat": true,
+  "chi_tiet": "['DOCK-01d']"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-18 (A): xoá nút nhãn 2:79 — khác SetLowSecurity, theo nút icon",
+  "dat": true,
+  "chi_tiet": "['DOCK-02']"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-18 (A): xoá nút nhãn 2:46 — bản sao đúng nghĩa, theo nút icon",
+  "dat": true,
+  "chi_tiet": "['DOCK-01']"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-18 (A): xoá nút nhãn 2:7 — bản sao đúng nghĩa, theo nút icon",
+  "dat": true,
+  "chi_tiet": "['DOCK-01']"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-18: xoá 2:150 rồi BỎ khoá B6 của nút icon 2:149",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:150', 'DOCK-01b', ['không còn bản sao chức năng trên màn 2 (gần nhất 2:149 — bản sao 2:149 không còn nguyên ở bản sửa)'])"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-18: xoá 2:150 rồi BỎ khoá B6 của nút icon 2:149",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:149', 'InterLockVar', '{Link2}1@B6', 'None')"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-18: xoá 2:79 rồi đổi SetLowSecurity của nút icon 2:75",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:79', 'DOCK-02', ['không còn bản sao chức năng trên màn 2 (gần nhất 2:75 — bản sao 2:75 không còn nguyên ở bản sửa)'])"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-18: xoá 2:79 rồi đổi SetLowSecurity của nút icon 2:75",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:75', 'SetLowSecurity', '1', '0')"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-18: xoá 2:38 khi nút icon 2:37 đổi địa chỉ ghi",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:38', 'DOCK-01d', ['không còn bản sao chức năng trên màn 2 (gần nhất 2:37 — bản sao 2:37 không còn nguyên ở bản sửa)'])"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-19 (A): bỏ Twinkles của nút 2:42 và đèn 2:36",
+  "dat": true,
+  "chi_tiet": "['COL-07']"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-19: bỏ Twinkles ở gói AP2 (mục COL-07 thuộc AP3)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI trạng thái ngoài danh sách (số State / Value / Twinkles / khoá bảo vệ)', '2:42', ['State 1 Twinkles: 1 -> 0'])"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-19: BẬT nhấp nháy ở phần tử khác (2:39)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI trạng thái ngoài danh sách (số State / Value / Twinkles / khoá bảo vệ)', '2:39', ['State 1 Twinkles: 0 -> 1'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá màn 3 khi 1:24 còn trỏ tới (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('THAM CHIẾU tới màn không còn', '1:24', 'GoToScreenID', '3')"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-04 xoá màn 3 sau khi đổi 1:24 sang màn 2 (MOD-01a + MOD-01b)",
+  "dat": true,
+  "chi_tiet": "['MOD-01a', 'MOD-01b']"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-04 xoá ô $M23 ở AP3, ô thay thế thuộc AP4 -> NỢ bàn giao",
+  "dat": true,
+  "chi_tiet": "['DNTD-11']"
+ },
+ {
+  "muc": "bộ gác ghi 1 nợ bàn giao: CX-04 xoá ô $M23 ở AP3, ô thay thế thuộc AP4 -> NỢ bàn giao",
+  "dat": true,
+  "chi_tiet": "[('DNTD-11', '2:74', 'phần tử thay thế theo mục DNTD-11b (gói AP4) phải có trước khi phát hành')]"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá ô $M23, kiểm ở AP4 mà chưa có ô thay thế",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:74', 'DNTD-11', ['thiếu phần tử thay thế theo mục DNTD-11b trong chính bản này'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá ô $M23, bản phát hành chưa có ô thay thế",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:74', 'DNTD-11', ['thiếu phần tử thay thế theo mục DNTD-11b trong chính bản này'])"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-04 xoá ô $M23 + có ô thay thế đúng ở màn 6",
+  "dat": true,
+  "chi_tiet": "['DNTD-11', 'DNTD-11b']"
+ },
+ {
+  "muc": "bộ gác ghi 0 nợ bàn giao: CX-04 xoá ô $M23 + có ô thay thế đúng ở màn 6",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá ô $M23 + ô thay thế THIẾU khoá",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:74', 'DNTD-11', ['thiếu phần tử thay thế theo mục DNTD-11b trong chính bản này'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá ô $M23 + ô thay thế THIẾU khoá",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockVar: None ≠ {Link2}1@B8 (gốc 2:74)'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá 2:152 (SRC-01) khi CHƯA có tệp bằng chứng",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:152', 'SRC-01', ['chưa có tệp bằng chứng thu-nghiem/AP3/SRC-01_W40015.json'])"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-04 xoá 2:152 với bằng chứng đủ, đúng mã nguồn",
+  "dat": true,
+  "chi_tiet": "['SRC-01']"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá 2:152 với bằng chứng đo trên nguồn KHÁC",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:152', 'SRC-01', [\"bằng chứng đo trên nguồn '0000000000000000', không phải nguồn đang so 7351ef51786ad029\"])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá 2:152 với bằng chứng kết quả không đạt",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:152', 'SRC-01', [\"bằng chứng ghi ket_qua = 'KHONG DAT', không phải DAT\"])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá 2:152 với bằng chứng thiếu trường firmware",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:152', 'SRC-01', ['bằng chứng thiếu trường firmware'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-04 xoá 2:152 với bằng chứng ghi mã mục khác",
+  "dat": true,
+  "chi_tiet": "('XOÁ phần tử chưa đủ điều kiện', '2:152', 'SRC-01', [\"bằng chứng ghi mã 'DOCK-02', không phải SRC-01\"])"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-01 macro nền ĐÚNG Phụ lục C.5 (mau_macro_c5)",
+  "dat": true,
+  "chi_tiet": "[\"['MOD-07b']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền đúng nhưng sai gói (AP2)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI macro chung ngoài danh sách', 'Application.BackgroundMacroLen')"
+ },
+ {
+  "muc": "bộ gác bắt: macro-nen-ghi-W40001",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['có lệnh GAN ghi {Link2}1@W40001 (1 ô) chạm ô cấm {Link2}1@W40001', 'không lệnh nào ghi {Link2}1@B3 (chú thích"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền FILL theo DẢI phủ W40001 (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['có lệnh FILL ghi {Link2}1@W40000 (2 ô) chạm ô cấm {Link2}1@W40001'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền BMOV theo dải phủ W40001",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['có lệnh BMOV ghi {Link2}1@W39999 (3 ô) chạm ô cấm {Link2}1@W40001'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền ghi W40151",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['có lệnh GAN ghi {Link2}1@W40151 (1 ô) chạm ô cấm {Link2}1@W40151'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền bỏ hết IF/ELSE/ENDIF (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@B18 ra 1, đặc tả C5-nen đòi 0 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W4"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền: B12/B13 chỉ có trong CHÚ THÍCH (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['không lệnh nào ghi {Link2}1@B12 (chú thích không tính)', 'không lệnh nào ghi {Link2}1@B13 (chú thích không tí"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền đổi MỘT điều kiện ngoài phần được đổi (W40084 < 46)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 1, bản gốc ra 0 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền kiểu cũ (lọc dòng ghi W40001, B3 vẫn theo số màn)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@B3 ra không ghi, đặc tả C5-nen đòi 0 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Lin"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền: đang có mẻ mà không mở khoá nút dừng (R-SAF-04)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@B3 ra không ghi, đặc tả C5-nen đòi 0 khi $M28=49, $M29=0, {Link2}1@W40001=1, {Link2}1@W40008=0, {Lin"
+ },
+ {
+  "muc": "bộ gác bắt: macro-nen-mat-dong-goc (chỉ còn khối khoá)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['không lệnh nào ghi {Link2}1@B5 (chú thích không tính)', 'không lệnh nào ghi {Link2}1@B14 (chú thích không tín"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro nền: câu chữ một đằng, mã lệnh một nẻo",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', [\"dòng 150: chữ '{Link2}1@W40124 = 0' không khớp mã/toán hạng đang lưu\"])"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-01 macro START ĐÚNG Phụ lục C.5 (mau_macro_c5)",
+  "dat": true,
+  "chi_tiet": "['MOD-07a']"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro START tuỳ ý: W40001 = 1 (ca của Codex)",
+  "dat": true,
+  "chi_tiet": "('MACRO phần tử sai luật', '2:10', 'AfterExecMacroLen', ['{Link2}1@W40001 ra 1, đặc tả C5-start đòi 0 khi {Link2}1@W40001=0, {Link2}1@W40016=0, {Link2}1@W40023=0, {Link2}"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro START bỏ nhánh dừng (W40151 = 0 -> W40001 = 0)",
+  "dat": true,
+  "chi_tiet": "('MACRO phần tử sai luật', '2:10', 'AfterExecMacroLen', ['{Link2}1@W40001 ra 1, đặc tả C5-start đòi 0 khi {Link2}1@W40001=1, {Link2}1@W40016=0, {Link2}1@W40023=0, {Link2}"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro START không từ chối khi AUTO chưa nạp hồ sơ",
+  "dat": true,
+  "chi_tiet": "('MACRO phần tử sai luật', '2:10', 'AfterExecMacroLen', ['{Link2}1@W40001 ra 1, đặc tả C5-start đòi 0 khi {Link2}1@W40001=0, {Link2}1@W40016=0, {Link2}1@W40023=1, {Link2}"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro START ghi thêm ô khác (W40016)",
+  "dat": true,
+  "chi_tiet": "('MACRO phần tử sai luật', '2:10', 'AfterExecMacroLen', ['ghi {Link2}1@W40016 (1 ô, lệnh GAN) ngoài đặc tả C5-start'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro START mở màn khác (17)",
+  "dat": true,
+  "chi_tiet": "('MACRO phần tử sai luật', '2:10', 'AfterExecMacroLen', ['OPENSCREEN(17) ngoài đặc tả C5-start'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro START đúng nhưng sai gói (AP2)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI macro phần tử ngoài danh sách', '2:10', 'AfterExecMacroLen')"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 đổi macro của phần tử KHÔNG có mục cho phép (2:75)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI macro phần tử ngoài danh sách', '2:75', 'AfterExecMacroLen')"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-01 macro đồng hồ: NỐI CUỐI khối báo mất nhịp ($970, $980..$986)",
+  "dat": true,
+  "chi_tiet": "[\"['DNTD-07']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro đồng hồ: phần nối cuối ghi W40001",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối ghi {Link2}1@W40001 (1 ô, lệnh GAN) ngoài dải được khai'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro đồng hồ: GETSYSTEMTIME 7 ô tràn khỏi dải ($985)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối ghi $985 (7 ô, lệnh TIME) ngoài dải được khai'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro đồng hồ: phần nối cuối mở màn",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối có OPENSCREEN(2) ngoài danh sách'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro đồng hồ: chốt $990 ở gói AP3 (mục ALM-05m thuộc AP4)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối ghi $990 (1 ô, lệnh GAN) ngoài dải được khai'])"
+ },
+ {
+  "muc": "bộ gác cho qua: CX-01 macro đồng hồ: chốt $990 ở gói AP4",
+  "dat": true,
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 macro đồng hồ: DỊCH LẠI cả macro rồi nối (đổi cờ dòng gốc — PH-24)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['không chỉ nối cuối: 1 dòng đầu khác bản gốc (so cả mã, toán hạng, cờ)'])"
+ },
+ {
+  "muc": "bộ gác bắt: CX-01 đổi macro khởi động (không có mục cho phép)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI macro chung ngoài danh sách', 'Application.InitialMacroLen')"
+ },
+ {
+  "muc": "bộ gác chặn cả 11 bản phá do Codex dựng (bang-chung/Codex-G2-20261005/guard)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: PH-60 tráo nhãn giữa hai nút lệnh 2:43 (W40008) và 2:38 (W40002)",
+  "dat": true,
+  "chi_tiet": "('NHÃN không thuộc chức năng của nút (PH-60)', '2:43', '{Link2}1@W40008', ['bật lửa', 'ignition'])"
+ },
+ {
+  "muc": "bộ gác cho qua: PH-60 nhãn nút đổi sang nhãn khác của CÙNG chức năng ở v26 (đảo hai thứ tiếng \"Drop\" / \"Mở trống\")",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: PH-60 nút tăng 2:126 mang dấu \"-\", nút giảm 2:127 mang dấu \"+\"",
+  "dat": true,
+  "chi_tiet": "('DẤU trên nút ngược chiều tác dụng (1.8) (PH-60)', '2:126', ['-'])"
+ },
+ {
+  "muc": "bộ gác bắt: PH-61 đẩy nút chế độ 2:5 ra ngoài màn (X = 3000)",
+  "dat": true,
+  "chi_tiet": "('PHẦN TỬ có tác động nằm ngoài màn 1024x600 (PH-61)', '2:5', (3000, 0, 3126, 35), '{Link2}1@W40023|1.5')"
+ },
+ {
+  "muc": "bộ gác bắt: PH-61 thu nút chế độ 2:5 còn 1 × 1 px",
+  "dat": true,
+  "chi_tiet": "('PHẦN TỬ có tác động nhỏ hơn 20 px (PH-61)', '2:5', (700, 0, 701, 1), '{Link2}1@W40023|1.5')"
+ },
+ {
+  "muc": "bộ gác bắt: PH-61 đặt nút tăng gas 2:126 đè lên nút giảm 2:127 (cùng địa chỉ $M36, khác tác dụng)",
+  "dat": true,
+  "chi_tiet": "('HAI phần tử có tác động KHÁC nhau chồng lên nhau (PH-61)', '2:126', '2:127', '$M36|1.8', '$M36|1.9')"
+ },
+ {
+  "muc": "bộ gác cho qua: PH-61 đổi chỗ toạ độ nút tăng và giảm (mặt nút đi theo chức năng — bố cục tự do)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: PH-61 hình 10.2 mới vẽ đè kín nút chế độ 2:5",
+  "dat": true,
+  "chi_tiet": "('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:5', '2:8', 1.0)"
+ },
+ {
+  "muc": "bộ gác bắt: PH-63 thêm đèn đọc W40300 (địa chỉ chưa khai)",
+  "dat": true,
+  "chi_tiet": "('PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)', '2:8', 'ReadVar={Link2}1@W40300')"
+ },
+ {
+  "muc": "bộ gác cho qua: PH-63 thêm đèn đọc W40023 (địa chỉ v26 đã dùng)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: PH-62 phần tử giả trùng nPartsID 126, đứng trước phần tử thật, ghi W40001",
+  "dat": true,
+  "chi_tiet": "('TRÙNG nPartsID trong một màn — vân tay không thấy phần tử thứ hai (PH-62)', '2:126')"
+ },
+ {
+  "muc": "bộ gác bắt: PH-64 v26 nguyên vẹn kiểm như BẢN PHÁT HÀNH (chưa có khoá B12, chưa bỏ Twinkles, macro chưa viết lại)",
+  "dat": true,
+  "chi_tiet": "('THIẾU thay đổi bắt buộc khi phát hành (PH-64)', 'MOD-04a', '2:5', 'InterLockLink', None, '1')"
+ },
+ {
+  "muc": "bộ gác bắt: PH-64 v26 nguyên vẹn kiểm như BẢN PHÁT HÀNH (chưa có khoá B12, chưa bỏ Twinkles, macro chưa viết lại)",
+  "dat": true,
+  "chi_tiet": "('THIẾU thay đổi bắt buộc khi phát hành: macro chưa viết lại (PH-64)', 'MOD-07a', '2:10', 'AfterExecMacroLen')"
+ },
+ {
+  "muc": "bộ gác cho qua: PH-64 v26 nguyên vẹn KHÔNG ở chế độ phát hành: không đòi",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "PH-64 danh sách cho phép đánh dấu đúng 10 mục bắt buộc (R-MOD-03, 04, 06, 07, R-COL-07, R-NAV-07 — L29 thêm DOCK-03, KPD-01, MOD-07c)",
+  "dat": true,
+  "chi_tiet": "['COL-07', 'DOCK-03', 'KPD-01', 'MOD-04a', 'MOD-04c', 'MOD-06a', 'MOD-06c', 'MOD-07a', 'MOD-07b', 'MOD-07c']"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-21 xoá chữ trang trí 2:29 \"Bean temperature\" ở màn 2, gói AP3",
+  "dat": true,
+  "chi_tiet": "['TT-AP3']"
+ },
+ {
+  "muc": "ĐNTĐ-21 lần xoá đó được ghi là \"xoá trang trí\" theo mục TT-AP3",
+  "dat": true,
+  "chi_tiet": "[('xoá trang trí', '2:29', 'TT-AP3')]"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-21 xoá khung 10.2 (2:20), vạch 10.1 (2:49), chấm 10.3 (2:98), thang 10.7 (2:73) ở màn 2, gói AP3",
+  "dat": true,
+  "chi_tiet": "['TT-AP3']"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-21 xoá chữ trang trí 2:29 ở gói AP2 (mục TT-AP3 chưa có hiệu lực)",
+  "dat": true,
+  "chi_tiet": "('MẤT phần tử ngoài danh sách', '2:29', '10.6', None)"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-21 xoá chữ trang trí trên màn 5 (màn không khai dựng lại ở AP3)",
+  "dat": true,
+  "chi_tiet": "('MẤT phần tử ngoài danh sách', '5:1', '10.2', None)"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-21 xoá chữ CÓ ẩn/hiện theo coil (2:138, B10) — không phải trang trí thuần",
+  "dat": true,
+  "chi_tiet": "('MẤT phần tử ngoài danh sách', '2:138', '10.6', None)"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-21 xoá ô số BT 2:22 (đọc W40061) — mang số liệu",
+  "dat": true,
+  "chi_tiet": "('MẤT phần tử ngoài danh sách', '2:22', '5.1', '{Link2}1@W40061')"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-21 xoá đèn 2:36 (đọc W40060)",
+  "dat": true,
+  "chi_tiet": "('MẤT phần tử ngoài danh sách', '2:36', '2.1', '{Link2}1@W40060')"
+ },
+ {
+  "muc": "ĐNTĐ-21 màn 2 của v26: 75 phần tử trang trí thuần; 4 chữ có ẩn/hiện (118, 138, 143, 145) không thuộc luật",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-22a số áp hút thực 2:110 chỉ hiện theo B11 (VAC-01)",
+  "dat": true,
+  "chi_tiet": "['VAC-01']"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-22a 2:110 ẩn/hiện theo coil KHÁC (B10)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:110', 'VisibleVar', 'None', '{Link2}1@B10')"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-22a 2:110 theo B11 nhưng đảo điều kiện hiện (VisibleCondition 0)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:110', 'VisibleCondition', '1', '0')"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-22b tốc độ trống thực 2:19 số nguyên: DotNum 0 + Gain 0.0098 (TRONG-01)",
+  "dat": true,
+  "chi_tiet": "['TRONG-01']"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-22b 2:19 đổi DotNum mà QUÊN Gain (hiện sai 10 lần — A4 của sổ lỗi)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI theo mục TRONG-01 nhưng khoá chưa đúng giá trị bắt buộc', '2:19', 'GainValue', '0.098', '0.0098')"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-22c số hồ sơ 2:32 chỉ hiện khi rang thường (B5 = 0) (HS-01)",
+  "dat": true,
+  "chi_tiet": "['HS-01']"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-22 đổi ẩn/hiện của ô số KHÁC không có mục (2:22 BT theo B5)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:22', 'VisibleVar', 'None', '{Link2}1@B5')"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-23 macro nền C.5 có khối B14 (tự động + đã nạp + chưa xả)",
+  "dat": true,
+  "chi_tiet": "[\"['MOD-07b']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-23 macro nền KHÔNG tính B14",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['không lệnh nào ghi {Link2}1@B14 (chú thích không tính)'])"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-23 macro nền không bao giờ bật B14 (sai đặc tả)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@B14 ra 0, đặc tả C5-nen đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W4"
+ },
+ {
+  "muc": "ĐNTĐ-23 danh sách cho phép: B14 là coil mới; MOD-07b phải ghi và được đổi B14",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-24 nhãn \"Vacuum\" / \"Áp hút\" (hiện theo B11) trong ô áp hút đặt $M48",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-24 chữ nguồn \"Profile\" / \"Hồ sơ\" (hiện theo B11) trong ô áp hút đặt $M48",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-24 nhãn \"Air\" / \"Gió\" (hiện theo B11) đặt nhầm vào ô áp hút $M48",
+  "dat": true,
+  "chi_tiet": "('NHÃN không thuộc chức năng của nút (PH-60)', '2:146', '$M48', ['air', 'gió'])"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-24 nhãn \"Vacuum\" LUÔN HIỆN trên chỗ ô gió và ô áp hút thay nhau: sai khi ô gió đang hiện",
+  "dat": true,
+  "chi_tiet": "('NHÃN không thuộc chức năng của nút (PH-60)', '2:137', '$M35', ['vacuum', 'áp hút'])"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-25a đèn mới đọc W40094 (cờ mốc đã khai ở dia_chi_moi)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-25a đèn mới đọc W40096 (cờ mốc đã khai ở dia_chi_moi)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác cho qua: ĐNTĐ-25a ô số mới đọc $966 (số con trỏ đã khai)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-25a đèn mới đọc W40097 (sát bên, CHƯA khai)",
+  "dat": true,
+  "chi_tiet": "('PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)', '2:8', 'ReadVar={Link2}1@W40097')"
+ },
+ {
+  "muc": "bộ gác bắt: ĐNTĐ-25a ô số mới đọc $967 (CHƯA khai)",
+  "dat": true,
+  "chi_tiet": "('PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)', '2:8', 'ReadVar=$967')"
+ },
+ {
+  "muc": "ĐNTĐ-25b luật kiểu KHÔNG báo chồng ô chạm cho cặp cùng có ẩn/hiện",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "ĐNTĐ-25b luật kiểu VẪN báo chồng ô chạm khi một nút luôn hiện",
+  "dat": true,
+  "chi_tiet": "['HAI Ô CHẠM chồng nhau']"
+ },
+ {
+  "muc": "ĐNTĐ-27 từ điển nhãn của nút START có \"Gas stays ON\" / \"Gas KHÔNG tắt\"",
+  "dat": true,
+  "chi_tiet": "['Start batch', 'Bắt đầu mẻ', 'Stop program', 'Dừng chương trình', 'Gas will shut off', 'Gas sẽ tắt', 'Gas stays ON', 'Gas KHÔNG tắt', 'No profile loaded', 'Chưa nạp hồ sơ', 'Drop door open', 'Cửa xả đang mở']"
+ },
+ {
+  "muc": "bộ gác cho qua: L29 macro nền C.5 có khối B15–B19",
+  "dat": true,
+  "chi_tiet": "[\"['MOD-07b']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: L29 macro nền KHÔNG tính B15–B19",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['không lệnh nào ghi {Link2}1@B15 (chú thích không tính)', 'không lệnh nào ghi {Link2}1@B16 (chú thích không tí"
+ },
+ {
+  "muc": "bộ gác bắt: L29 macro nền tự động + đã nạp + cửa xả mở mà không bật B16 (sai đặc tả)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@B16 ra 0, đặc tả C5-nen đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=1, {Link2}1@W4"
+ },
+ {
+  "muc": "bộ gác bắt: L29 macro nền bật nhầm B19 thay B18 khi qua TP",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@B18 ra không ghi, đặc tả C5-nen đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Li"
+ },
+ {
+  "muc": "L29 đặc tả C5-nen: rảnh, tự động, chưa nạp",
+  "dat": true,
+  "chi_tiet": "{15: 1, 16: 0, 17: 0, 3: 1}"
+ },
+ {
+  "muc": "L29 đặc tả C5-nen: rảnh, tự động, đã nạp, cửa xả mở",
+  "dat": true,
+  "chi_tiet": "{15: 0, 16: 1, 3: 1}"
+ },
+ {
+  "muc": "L29 đặc tả C5-nen: rảnh, rang thường, cửa xả mở",
+  "dat": true,
+  "chi_tiet": "{15: 0, 16: 1, 3: 1}"
+ },
+ {
+  "muc": "L29 đặc tả C5-nen: đang có mẻ tự động, hồ sơ mất hợp lệ",
+  "dat": true,
+  "chi_tiet": "{15: 0, 16: 0, 17: 1, 3: 0}"
+ },
+ {
+  "muc": "L29 đặc tả C5-nen: qua TP, đã xả",
+  "dat": true,
+  "chi_tiet": "{18: 1, 19: 1}"
+ },
+ {
+  "muc": "L29 đặc tả C5-nen: B3 = B15 hoặc B16 ở mọi tổ hợp (1944)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác cho qua: L29 MOD-07c START 2:10 ẩn biển cấm Delta (InterLockViewMode 0), giữ B3",
+  "dat": true,
+  "chi_tiet": "['MOD-07c']"
+ },
+ {
+  "muc": "bộ gác bắt: L29 START 2:10 đổi coil khoá sang B12",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:10', 'InterLockVar', '{Link2}1@B3', '{Link2}1@B12')"
+ },
+ {
+  "muc": "bộ gác cho qua: L29 dải khoá đọc B6 che 2:11 (State 0 trong suốt) — chỉ hiện khi nút đã khoá",
+  "dat": true,
+  "chi_tiet": "['DOCK-03']"
+ },
+ {
+  "muc": "bộ gác bắt: L29 dải đọc B12 (KHÔNG phải coil khoá của 2:11) che 2:11",
+  "dat": true,
+  "chi_tiet": "('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:11', '2:8', 0.65)"
+ },
+ {
+  "muc": "bộ gác bắt: L29 dải đọc B6 nhưng State 0 cũng có ảnh (luôn che)",
+  "dat": true,
+  "chi_tiet": "('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:11', '2:8', 0.65)"
+ },
+ {
+  "muc": "bộ gác bắt: L29 Tay đảo 2:11 đổi coil khoá B6 -> B12",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:11', 'InterLockVar', '{Link2}1@B6', '{Link2}1@B12')"
+ },
+ {
+  "muc": "bộ gác cho qua: L29 KPD-01 khung bàn phím của 2:64 đúng giá trị",
+  "dat": true,
+  "chi_tiet": "['KPD-01']"
+ },
+ {
+  "muc": "bộ gác bắt: L29 khung bàn phím 2:64 lệch (KeyPadLeft 256 — che thẻ BT)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI theo mục KPD-01 nhưng khoá chưa đúng giá trị bắt buộc', '2:64', 'KeyPadLeft', '256', '110')"
+ },
+ {
+  "muc": "bộ gác bắt: L29 khung bàn phím đặt cho ô số 2:22 (không có mục)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:22', 'KeyPadLeft', None, '110')"
+ },
+ {
+  "muc": "ĐNTĐ-36 Kit.khoi có viền + bo: lớp trong lùi 1 px, r − 1, không viền, antialiasing 1, EnableCustomRadius 0",
+  "dat": true,
+  "chi_tiet": "['301', '7', '0', '1']"
+ },
+ {
+  "muc": "ĐNTĐ-36 lớp ngoài: hộp đủ, tô màu viền, không viền phần tử, vẽ DƯỚI lớp trong",
+  "dat": true,
+  "chi_tiet": "((300, 300, 400, 360), '12893881', 137, 138)"
+ },
+ {
+  "muc": "ĐNTĐ-36 nét mảnh (bo 0) vẫn MỘT lớp có viền (PH-49)",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "ĐNTĐ-36 Kit.lop kéo lớp ngoài xuống ngay dưới lớp trong",
+  "dat": true,
+  "chi_tiet": "['8', '9', '20']"
+ },
+ {
+  "muc": "ĐNTĐ-36 khung chứa của lớp trong = hộp lớp ngoài (đo lề chữ R-QA-04)",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "ĐNTĐ-29 từ điển nhãn START có hai lý do khoá EN/VI",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "PH-76 COL-07 không báo \"mất phần tử\" cho 2:152 đã xoá theo SRC-01",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "PH-76 vẫn báo \"mất phần tử\" cho 2:5",
+  "dat": true,
+  "chi_tiet": "['MẤT phần tử ngoài danh sách', 'THIẾU thay đổi bắt buộc khi phát hành: mất phần tử (PH-64)', 'THIẾU thay đổi bắt buộc khi phát hành (PH-64)']"
+ },
+ {
+  "muc": "PH-75 lint: 'Gas\\r\\ncommand' căn giữa hộp 80 px — mực nằm trong hộp",
+  "dat": true,
+  "chi_tiet": "(105, 104, 174, 134)"
+ },
+ {
+  "muc": "PH-75 lint: 'Gascommandxx\\r\\nGas' căn giữa hộp 80 px — dòng dài hơn hộp VẪN bị coi là tràn",
+  "dat": true,
+  "chi_tiet": "(82, 104, 197, 134)"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",
+  "dat": true,
+  "chi_tiet": "[('MÀU DẢI NỀN chữ mượt ≠ màu nền dưới (PH-40)', '90:3', ['FgColor'], '#FFFFFF', 'pid 2')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: CỠ 18 kiểu thường",
+  "dat": true,
+  "chi_tiet": "[('CỠ 18 kiểu thường (PH-38)', '90:4', 'Label b')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: ARIAL NARROW không có tác dụng",
+  "dat": true,
+  "chi_tiet": "[('ARIAL NARROW không có tác dụng với chữ tĩnh dạng ảnh (PH-41)', '90:5', 'Label c')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: CHỮ DÀI HƠN HỘP",
+  "dat": true,
+  "chi_tiet": "[('CHỮ DÀI HƠN HỘP — Delta ngắt giữa từ (PH-42)', '90:6', 'A very long label that c', 260)]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: XUỐNG DÒNG không phải",
+  "dat": true,
+  "chi_tiet": "[('XUỐNG DÒNG không phải \\\\r\\\\n (PH-42)', '90:7', 'Line 1\\nLine 2')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: LỀ CHỮ",
+  "dat": true,
+  "chi_tiet": "[('LỀ CHỮ 4.0 px < 8 (R-QA-04)', '90:8', 'Label f')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: Ô CHẠM 60x60",
+  "dat": true,
+  "chi_tiet": "[('Ô CHẠM 60x60 < 70', '90:9', None)]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: CHỮ NÚT căn",
+  "dat": true,
+  "chi_tiet": "[('CHỮ NÚT căn trên/dưới chạm viền (PH-44)', '90:10', 'Low')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: dải 40 px",
+  "dat": true,
+  "chi_tiet": "[('PHẦN TỬ trong dải 40 px của đồ thị (ĐNTĐ-09)', '90:11', '12')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: HÌNH 10.2 rộng/cao 1 px",
+  "dat": true,
+  "chi_tiet": "[('HÌNH 10.2 rộng/cao 1 px không viền — runtime không vẽ (PH-49)', '90:13', (720, 100, 721, 300))]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: NHẤP NHÁY kiểu Delta",
+  "dat": true,
+  "chi_tiet": "[('NHẤP NHÁY kiểu Delta = đảo màu, cấm trên màn v28 (R-COL-07, PH-57)', '90:14', 'State 1')]"
+ }
+]

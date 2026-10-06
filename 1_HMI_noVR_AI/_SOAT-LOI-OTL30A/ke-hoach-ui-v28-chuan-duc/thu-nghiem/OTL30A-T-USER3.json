@@ -1,0 +1,24 @@
+{
+ "ma": "USER3",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-USER3.dpa",
+ "sha256_16": "7e0c36d5c5234696",
+ "validate_ok": true,
+ "ghi_chu": {
+  "dong_macro_them": [
+   "if CurrentUserLevel == 0",
+   "FILLASC($960, \"Default user\")",
+   "else ",
+   "BMOV($960, ACCOUNT, 20)",
+   "ENDIF"
+  ],
+  "o_hien_ten": {
+   "man": "2",
+   "idx": 137,
+   "x": 560,
+   "y": 4,
+   "w": 130,
+   "h": 27,
+   "doc": "$960"
+  }
+ }
+}

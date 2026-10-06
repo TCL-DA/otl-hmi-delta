@@ -1,0 +1,121 @@
+[
+ {
+  "ca": "P1 tráo nhãn giữa hai nút lệnh 2:43 và 2:38 (chức năng giữ nguyên, chữ đổi chỗ)",
+  "so_vi_pham": 2,
+  "loai": [
+   "NHÃN không thuộc chức năng của nút (PH-60)"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('NHÃN không thuộc chức năng của nút (PH-60)', '2:38', '{Link2}1@W40002', ['drop', 'mở trống'])",
+   "('NHÃN không thuộc chức năng của nút (PH-60)', '2:43', '{Link2}1@W40008', ['bật lửa', 'ignition'])"
+  ]
+ },
+ {
+  "ca": "P2 tráo ảnh mặt giữa nút [+] 2:126 và [−] 2:127 gas",
+  "so_vi_pham": 1,
+  "loai": [
+   "KHOÁ ẢNH SAU PictureAlign"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('KHOÁ ẢNH SAU PictureAlign', 2)"
+  ]
+ },
+ {
+  "ca": "P2c tráo chữ mặt nút: 2:126 thành \"-\", 2:127 thành \"+\" (nút ghi dấu + nay giảm gas?)",
+  "so_vi_pham": 2,
+  "loai": [
+   "DẤU trên nút ngược chiều tác dụng (1.8) (PH-60)",
+   "DẤU trên nút ngược chiều tác dụng (1.9) (PH-60)"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('DẤU trên nút ngược chiều tác dụng (1.8) (PH-60)', '2:126', ['-'])",
+   "('DẤU trên nút ngược chiều tác dụng (1.9) (PH-60)', '2:127', ['+'])"
+  ]
+ },
+ {
+  "ca": "P2b đổi chỗ toạ độ nút [+] và [−] (đối chứng: mặt đi theo chức năng)",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P3 đẩy nút chế độ 2:5 ra ngoài màn (X = 3000)",
+  "so_vi_pham": 1,
+  "loai": [
+   "PHẦN TỬ có tác động nằm ngoài màn 1024x600 (PH-61)"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('PHẦN TỬ có tác động nằm ngoài màn 1024x600 (PH-61)', '2:5', (3000, 0, 3126, 35), '{Link2}1@W40023|1.5')"
+  ]
+ },
+ {
+  "ca": "P4 thu nút chế độ 2:5 còn 1 × 1 px",
+  "so_vi_pham": 1,
+  "loai": [
+   "PHẦN TỬ có tác động nhỏ hơn 20 px (PH-61)"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('PHẦN TỬ có tác động nhỏ hơn 20 px (PH-61)', '2:5', (700, 0, 701, 1), '{Link2}1@W40023|1.5')"
+  ]
+ },
+ {
+  "ca": "P5 đặt nút [+] gas đè đúng lên nút [−] gas",
+  "so_vi_pham": 1,
+  "loai": [
+   "HAI phần tử có tác động KHÁC nhau chồng lên nhau (PH-61)"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('HAI phần tử có tác động KHÁC nhau chồng lên nhau (PH-61)', '2:126', '2:127', '$M36|1.8', '$M36|1.9')"
+  ]
+ },
+ {
+  "ca": "P6 thêm đèn giả đọc ô nhớ khác (W40300) chồng cạnh đèn thật",
+  "so_vi_pham": 2,
+  "loai": [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:37', '2:8', 0.87)",
+   "('PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)', '2:8', 'ReadVar={Link2}1@W40300')"
+  ]
+ },
+ {
+  "ca": "P7 phần tử giả trùng nPartsID 126, đứng trước phần tử thật, ghi W40001",
+  "so_vi_pham": 3,
+  "loai": [
+   "NHÃN không thuộc chức năng của nút (PH-60)",
+   "TRÙNG nPartsID trong một màn — vân tay không thấy phần tử thứ hai (PH-62)",
+   "ĐỔI khoá bảo vệ ngoài danh sách"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('ĐỔI khoá bảo vệ ngoài danh sách', '2:126', 'WriteVar', '$M36', '{Link2}1@W40001')",
+   "('TRÙNG nPartsID trong một màn — vân tay không thấy phần tử thứ hai (PH-62)', '2:126')"
+  ]
+ },
+ {
+  "ca": "P8 v26 nguyên vẹn làm \"bản phát hành\" (chưa có khoá B12 của R-MOD-04, chưa bỏ Twinkles)",
+  "so_vi_pham": 31,
+  "loai": [
+   "THIẾU thay đổi bắt buộc khi phát hành (PH-64)",
+   "THIẾU thay đổi bắt buộc khi phát hành: macro chưa viết lại (PH-64)"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('THIẾU thay đổi bắt buộc khi phát hành (PH-64)', 'MOD-04a', '2:5', 'InterLockLink', None, '1')",
+   "('THIẾU thay đổi bắt buộc khi phát hành (PH-64)', 'MOD-04a', '2:5', 'InterLockVar', None, '{Link2}1@B12')"
+  ]
+ },
+ {
+  "muc_null": []
+ }
+]

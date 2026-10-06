@@ -1,0 +1,107 @@
+DAT [chay] bản đối chứng không chữ: chụp đủ 4 ảnh nền; trạng thái c đúng như đặt — {'B3': 1, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [chay] man90_a: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 0, 'B12': 0, 'B13': 0, 'W40119': 1}
+DAT [chay] man90_b: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [chay] man90_c: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 1, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [chay] đổi sang tiếng Việt bằng W40057 = 1: màn 91 đổi
+DAT [chay] man90_c_vi: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 1, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [chay] man90_b_vi: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [chay] man90_a_vi: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 0, 'B12': 0, 'B13': 0, 'W40119': 1}
+DAT [chay] 8 ảnh thật trùng ảnh đối chứng ở NGOÀI các ô chữ (≤ 20 điểm khác mỗi ảnh) — hai bản được vẽ cùng một cách — {'man90_a': 0, 'man90_b': 0, 'man90_c': 0, 'man91': 0, 'man91_vi': 0, 'man90_c_vi': 0, 'man90_b_vi': 0, 'man90_a_vi': 0}
+DAT [chay] 90 a EN: 42 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 90 a EN: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] 90 b EN: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 90 b EN: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] 90 c EN: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 90 c EN: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] 90 a VI: 42 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 90 a VI: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] 90 b VI: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 90 b VI: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] 90 c VI: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 90 c VI: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] 91 EN: 18 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 91 EN: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] 91 VI: 18 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+DAT [chay] 91 VI: lề mực tới khung — ngang ≥ 8, dọc ≥ 2 (3b)
+DAT [chay] man90_a -> man90_a_vi: 20 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [chay] man90_b -> man90_b_vi: 22 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [chay] man90_c -> man90_c_vi: 22 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [chay] man91 -> man91_vi: 16 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [chay] biển cấm Delta trên 6 ảnh màn 90: 10 lần hiện, đúng chỗ, đúng lúc (B13 ở hai nút ± gas, B3 ở START; ô cài gas và nút chế độ ẩn biển cấm)
+    [chay] chữ CHẠM biển cấm Delta (khe ngang và dọc đều âm): [('90:48', 'Dừng chương trình'), ('90:48', 'Gas sẽ tắt'), ('90:48', 'Gas will shut off'), ('90:48', 'Stop program')]
+DAT [chay] ĐNTĐ-16 (B): nút chế độ khoá không hiện biển cấm Delta; icon khoá hiện khi B12 = 1, tắt khi B12 = 0; chữ cách icon ≥ 2 px (đo [4]) — ([], {'man90_b': 4, 'man90_b_vi': 4, 'man90_c': 4, 'man90_c_vi': 4})
+DAT [chay] chữ nguồn gas đổi khi W40015 0 -> 1 (đèn kiểu word) — ô (872, 156, 926, 178)
+DAT [chay] chữ nguồn gas đổi khi coil B13 = 1 (phần tử ẩn/hiện theo coil, che đèn) — ô (872, 156, 926, 178)
+DAT [chay] chạm [+] gas khi chưa khoá: $M36 đổi — 55 -> 60
+DAT [chay] chạm [+] gas khi B13 = 1: $M36 giữ nguyên (R-MOD-06) — 60 -> 60
+DAT [chay] chạm [−] gas khi B13 = 1: $M36 giữ nguyên (R-MOD-06) — 60 -> 60
+DAT [chay] chạm [+] trống khi B13 = 1: $M34 vẫn đổi (không khoá theo gas) — 75 -> 80
+DAT [chay] chạm nút chế độ khi B12 = 1: W40023 giữ 0 (R-MOD-04)
+DAT [chay] chạm vào đèn nhãn trên nút chế độ (B12 = 0): W40023 đổi — đèn không chặn chạm — 1
+DAT [chay] chạm vào nhãn ô lệnh Nạp liệu: W40007 đổi — chữ tĩnh không chặn chạm — 0 -> 1
+DAT [chay] chạm vào nhãn mục Cảnh báo: sang màn 23 — 23
+DAT [anh] bản đối chứng không chữ: chụp đủ 4 ảnh nền; trạng thái c đúng như đặt — {'B3': 1, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [anh] man90_a: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 0, 'B12': 0, 'B13': 0, 'W40119': 1}
+DAT [anh] man90_b: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [anh] man90_c: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 1, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [anh] đổi sang tiếng Việt bằng W40057 = 1: màn 91 đổi
+DAT [anh] man90_c_vi: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 1, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [anh] man90_b_vi: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 1, 'B12': 1, 'B13': 1, 'W40119': 1}
+DAT [anh] man90_a_vi: trạng thái trước khi chụp đúng như đặt (B3, W40001, W40151, W40023, B12, B13, W40119) — {'B3': 0, 'W40001': 0, 'W40151': 0, 'W40023': 0, 'B12': 0, 'B13': 0, 'W40119': 1}
+DAT [anh] 8 ảnh thật trùng ảnh đối chứng ở NGOÀI các ô chữ (≤ 20 điểm khác mỗi ảnh) — hai bản được vẽ cùng một cách — {'man90_a': 0, 'man90_b': 0, 'man90_c': 0, 'man91': 0, 'man91_vi': 0, 'man90_c_vi': 0, 'man90_b_vi': 0, 'man90_a_vi': 0}
+DAT [anh] 90 a EN: 42 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 90 a EN: 3 chỗ lề thiếu (cái giá của cách ảnh chữ): [('90:42', 'Actual', [6, 61, 53, 5], 1, 49), ('90:103', 'Gas/command', [5, 6, 33, 7], 2, 77), ('90:106', 'Tray/discharge', [6, 6, 31, 6], 2, 76)]
+DAT [anh] 90 b EN: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 90 b EN: 4 chỗ lề thiếu (cái giá của cách ảnh chữ): [('90:20', 'Auto', [36, 7, 7, 51], 1, 33), ('90:42', 'Actual', [6, 61, 53, 5], 1, 49), ('90:103', 'Gas/command', [5, 6, 33, 7], 2, 77), ('90:106', 'Tray/discharge', [6, 6, 31, 6], 2, 76)]
+DAT [anh] 90 c EN: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 90 c EN: 4 chỗ lề thiếu (cái giá của cách ảnh chữ): [('90:20', 'Auto', [36, 7, 7, 51], 1, 33), ('90:42', 'Actual', [6, 61, 53, 5], 1, 49), ('90:103', 'Gas/command', [5, 6, 33, 7], 2, 77), ('90:106', 'Tray/discharge', [6, 6, 31, 6], 2, 76)]
+DAT [anh] 90 a VI: 42 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 90 a VI: 2 chỗ lề thiếu (cái giá của cách ảnh chữ): [('90:101', 'Cảnh báo', [5, 5, 46, 11], 1, 76), ('90:107', 'Quạt/làm nguội', [6, 6, 31, 6], 2, 76)]
+DAT [anh] 90 b VI: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 90 b VI: 3 chỗ lề thiếu (cái giá của cách ảnh chữ): [('90:20', 'Tự động', [36, 7, 7, 48], 1, 60), ('90:101', 'Cảnh báo', [5, 5, 46, 11], 1, 76), ('90:107', 'Quạt/làm nguội', [6, 6, 31, 6], 2, 76)]
+DAT [anh] 90 c VI: 44 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 90 c VI: 3 chỗ lề thiếu (cái giá của cách ảnh chữ): [('90:20', 'Tự động', [36, 7, 7, 48], 1, 60), ('90:101', 'Cảnh báo', [5, 5, 46, 11], 1, 76), ('90:107', 'Quạt/làm nguội', [6, 6, 31, 6], 2, 76)]
+DAT [anh] 91 EN: 18 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 91 EN: 0 chỗ lề thiếu (cái giá của cách ảnh chữ): []
+DAT [anh] 91 VI: 18 chữ phải hiện đều có mực, đúng số dòng, bề rộng hợp lý (0 không xác định trạng thái)
+    [anh] 91 VI: 1 chỗ lề thiếu (cái giá của cách ảnh chữ): [('91:2', 'Vận hành', [4, 6, 46, 10], 1, 76)]
+DAT [anh] man90_a -> man90_a_vi: 20 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [anh] man90_b -> man90_b_vi: 22 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [anh] man90_c -> man90_c_vi: 22 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [anh] man91 -> man91_vi: 16 nhãn có chữ EN ≠ VI đều đổi hình trong chính ô của nó
+DAT [anh] biển cấm Delta trên 6 ảnh màn 90: 10 lần hiện, đúng chỗ, đúng lúc (B13 ở hai nút ± gas, B3 ở START; ô cài gas và nút chế độ ẩn biển cấm)
+    [anh] chữ CHẠM biển cấm Delta (khe ngang và dọc đều âm): [('90:48', 'Dừng chương trình'), ('90:48', 'Gas sẽ tắt'), ('90:48', 'Gas will shut off'), ('90:48', 'Stop program')]
+DAT [anh] ĐNTĐ-16 (B): nút chế độ khoá không hiện biển cấm Delta; icon khoá hiện khi B12 = 1, tắt khi B12 = 0; chữ cách icon ≥ 2 px (đo [4]) — ([], {'man90_b': 4, 'man90_b_vi': 4, 'man90_c': 4, 'man90_c_vi': 4})
+DAT [anh] chữ nguồn gas đổi khi W40015 0 -> 1 (đèn kiểu word) — ô (872, 156, 926, 178)
+DAT [anh] chữ nguồn gas đổi khi coil B13 = 1 (phần tử ẩn/hiện theo coil, che đèn) — ô (872, 156, 926, 178)
+DAT [anh] chạm [+] gas khi chưa khoá: $M36 đổi — 55 -> 60
+DAT [anh] chạm [+] gas khi B13 = 1: $M36 giữ nguyên (R-MOD-06) — 60 -> 60
+DAT [anh] chạm [−] gas khi B13 = 1: $M36 giữ nguyên (R-MOD-06) — 60 -> 60
+DAT [anh] chạm [+] trống khi B13 = 1: $M34 vẫn đổi (không khoá theo gas) — 75 -> 80
+DAT [anh] chạm nút chế độ khi B12 = 1: W40023 giữ 0 (R-MOD-04)
+DAT [anh] chạm vào đèn nhãn trên nút chế độ (B12 = 0): W40023 đổi — đèn không chặn chạm — 1
+DAT [anh] chạm vào nhãn ô lệnh Nạp liệu: W40007 đổi — chữ tĩnh không chặn chạm — 0 -> 1
+DAT [anh] chạm vào nhãn mục Cảnh báo: sang màn 23 — 23
+DAT tự kiểm bộ đo — ảnh nhoè của PH-58 (ảnh chữ + Twinkles): 6891 điểm khác ngoài ô chữ, vượt mức 20
+DAT tự kiểm bộ đo — ảnh thật màn 90: 0 điểm khác ngoài ô chữ (≤ 20)
+DAT tự kiểm bộ đo — ảnh KHÔNG CHỮ màn 90: 42/42 chữ phải hiện bị báo THIẾU
+DAT tự kiểm bộ đo — ảnh TRẮNG màn 90: 42/42 chữ phải hiện bị báo lỗi (thiếu, bề rộng lạ hoặc lề) — cả ảnh KHÔNG ĐẠT
+DAT tự kiểm bộ đo — ảnh KHÔNG CHỮ màn 91: 18/18 chữ phải hiện bị báo THIẾU
+DAT tự kiểm bộ đo — ảnh TRẮNG màn 91: 16/18 chữ phải hiện bị báo lỗi (thiếu, bề rộng lạ hoặc lề) — cả ảnh KHÔNG ĐẠT
+DAT tự kiểm bộ đo — xoá chữ của 90:54 (':'): chỉ phần tử đó bị báo THIẾU — ['90:54']
+DAT tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 1 px -> đo 1 px, BÁO LỖI lề — [1, 25, 29, 29]
+DAT tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 4 px -> đo 4 px, BÁO LỖI lề — [4, 25, 29, 29]
+DAT tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 7 px -> đo 7 px, BÁO LỖI lề — [7, 25, 29, 29]
+DAT tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 8 px -> đo 8 px, đạt — [8, 25, 29, 29]
+DAT tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 1 px -> đo 1 px, BÁO LỖI lề — [1, 17, 9, 9]
+DAT tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 4 px -> đo 4 px, BÁO LỖI lề — [4, 17, 9, 9]
+DAT tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 7 px -> đo 7 px, BÁO LỖI lề — [7, 17, 9, 9]
+DAT tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 8 px -> đo 8 px, đạt — [8, 17, 9, 9]
+DAT tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 2 px -> đo 2 px, BÁO LỖI lề — [2, 18, 42, 13]
+DAT tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 4 px -> đo 4 px, BÁO LỖI lề — [4, 18, 42, 13]
+DAT tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 7 px -> đo 7 px, BÁO LỖI lề — [7, 18, 42, 13]
+DAT tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 8 px -> đo 8 px, đạt — [8, 18, 42, 13]
+DAT tự kiểm bộ đo — vạch ngang giữa hộp 90:104 suốt bề ngang ô: vẫn tính là mực, lề trái đo 2 px, báo lỗi — [2, 2, 42, 13]
+DAT tự kiểm bộ đo — nét ngang màu chữ cách mép TRÊN khung 1 px của 91:4: đo lề trên 1 px, báo lỗi — [12, 12, 1, 29]
+DAT tự kiểm bộ đo — nét dọc NGẮN màu chữ cách mép khung 1 px của 91:4 (bản cũ bỏ 6 px mép nên không thấy): đo lề trái 1 px, báo lỗi — [1, 25, 25, 24]
+KET QUA chay: 96/96 dat

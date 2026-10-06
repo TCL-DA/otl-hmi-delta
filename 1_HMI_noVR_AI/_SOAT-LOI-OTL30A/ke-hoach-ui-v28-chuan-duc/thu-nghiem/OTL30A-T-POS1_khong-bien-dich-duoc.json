@@ -1,0 +1,18 @@
+{
+ "ma": "POS",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-POS.dpa",
+ "sha256_16": "2a2f5b0fe872def4",
+ "validate_ok": true,
+ "ghi_chu": {
+  "hinh_dong_7_2": {
+   "idx": 0,
+   "x": 100,
+   "y": 100,
+   "w": 80,
+   "h": 64,
+   "state": "$950",
+   "XVar": "$951",
+   "YVar": "$952"
+  }
+ }
+}

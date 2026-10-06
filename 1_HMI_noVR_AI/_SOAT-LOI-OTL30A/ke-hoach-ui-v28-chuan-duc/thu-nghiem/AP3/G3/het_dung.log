@@ -1,0 +1,20 @@
+DAT [chay] dựng bản thử + dpa_validate — OTL30A-T-AP2.dpa 5328f2058938451e, 1003 thao tác
+DAT [chay] bản đối chứng không chữ OTL30A-T-AP2-0.dpa 03b4f579402b8bd8: 63 phần tử hết chữ nhìn thấy (chuỗi rỗng; ảnh chữ thì chữ trùng màu nền); so với bản thử KHÔNG khác một khoá chức năng nào
+DAT [chay] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)
+DAT [chay] ui_guard2 cho qua đúng CUR-01 + TXT-02 — ['CUR-01', 'TXT-02']
+DAT [chay] 5 thành phần có khoá: file đã lưu ghi đủ InterLockLink=1, coil, chiều khoá, chế độ biển cấm (CX-08) — ['{Link2}1@B12', '{Link2}1@B13', '{Link2}1@B3']
+DAT [chay] PH-60 mọi nhãn nút / ô nhập của màn 90 thuộc chức năng của nó (v26 + nhan-chuc-nang.json)
+DAT [chay] PH-60 tráo ảnh mặt nút tăng / giảm gas trên bản thử: bộ gác bắt — ['ẢNH MẶT dùng cho cả nút tăng (1.8) lẫn nút giảm (1.9) (PH-60)']
+DAT [chay] PH-67 nhãn "Charge" trùng màu thẻ: --phat-hanh tự kiểm kiểu màn có đổi (['90']) và bắt TƯƠNG PHẢN; không --phat-hanh thì không tự kiểm — ([('TƯƠNG PHẢN 1.00 < 4.5', '90:104', 'Charge', '#FFFFFF', '#FFFFFF')], ['90'], [])
+DAT [chay] ui_guard2 phần kiểu màn 90/91: 0 vi phạm
+DAT [anh] dựng bản thử + dpa_validate — OTL30A-T-AP2A.dpa 3041975dd90439df, 1010 thao tác
+DAT [anh] bản đối chứng không chữ OTL30A-T-AP2A-0.dpa c5055da805fa8f89: 63 phần tử hết chữ nhìn thấy (chuỗi rỗng; ảnh chữ thì chữ trùng màu nền); so với bản thử KHÔNG khác một khoá chức năng nào
+DAT [anh] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)
+DAT [anh] ui_guard2 cho qua đúng CUR-01 + TXT-02 — ['CUR-01', 'TXT-02']
+DAT [anh] 5 thành phần có khoá: file đã lưu ghi đủ InterLockLink=1, coil, chiều khoá, chế độ biển cấm (CX-08) — ['{Link2}1@B12', '{Link2}1@B13', '{Link2}1@B3']
+DAT [anh] PH-60 mọi nhãn nút / ô nhập của màn 90 thuộc chức năng của nó (v26 + nhan-chuc-nang.json)
+DAT [anh] PH-60 tráo ảnh mặt nút tăng / giảm gas trên bản thử: bộ gác bắt — ['ẢNH MẶT dùng cho cả nút tăng (1.8) lẫn nút giảm (1.9) (PH-60)']
+DAT [anh] PH-67 nhãn "Charge" trùng màu thẻ: --phat-hanh tự kiểm kiểu màn có đổi (['90']) và bắt TƯƠNG PHẢN; không --phat-hanh thì không tự kiểm — ([('TƯƠNG PHẢN 1.00 < 4.5', '90:104', 'Charge', '#FFFFFF', '#FFFFFF')], ['90'], [])
+DAT [anh] ui_guard2 phần kiểu: không có loại vi phạm nào ngoài LỀ CHỮ
+    [anh] 10 chỗ lề chữ < 8 px (ghi anh_le-chu-thieu.json): [('LỀ CHỮ 7.4 px < 8 (R-QA-04)', 'Actual'), ('LỀ CHỮ 7.4 px < 8 (R-QA-04)', 'Actual'), ('LỀ CHỮ 5.4 px < 8 (R-QA-04)', 'Actual'), ('LỀ CHỮ 6.8 px < 8 (R-QA-04)', 'rpm'), ('LỀ CHỮ 6.8 px < 8 (R-QA-04)', 'rpm'), ('LỀ CHỮ 5.2 px < 8 (R-QA-04)', 'Cảnh báo'), ('LỀ CHỮ 5.7 px < 8 (R-QA-04)', 'Gas\r\ncommand'), ('LỀ CHỮ 6.2 px < 8 (R-QA-04)', 'Tray\r\ndischarge')]
+KET QUA dung: 18/18 dat

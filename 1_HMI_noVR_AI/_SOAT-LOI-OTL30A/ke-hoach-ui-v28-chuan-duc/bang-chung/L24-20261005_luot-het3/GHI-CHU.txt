@@ -1,0 +1,8 @@
+Luot 3 cua "test_v28.py het" (05/10/2026 ~13:40, ma da chot L24): HMIApp 78/93.
+Anh cua luot nay DA BI GHI DE do loi thao tac cua Claude (lenh cp chep anh cua luot chay rieng sau do vao thu muc nay) - da xoa cac ban bi ghi de.
+Phan loai che do ve da in TRUOC khi bi ghi de (che_do_ve.py, diem x=600 y=86..87):
+  chay_0_man90_a/b/c (phien doi chung, phien HMIApp dau tien ngay sau buoc bien dich DIAScreen): X
+  chay_man90_* (9 anh, phien that): S
+  anh_0_man90_* va anh_man90_* (12 anh): S
+=> phien doi chung khac che do voi phien that -> 6898..7019 diem khac ngoai o chu (PH-59).
+Con giu: l24_het3.log

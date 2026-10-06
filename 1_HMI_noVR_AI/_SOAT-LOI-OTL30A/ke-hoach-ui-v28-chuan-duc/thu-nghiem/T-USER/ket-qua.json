@@ -1,0 +1,105 @@
+{
+ "buoc": [
+  {
+   "buoc": "khoi dong",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 0,
+   "nhip_dem": 15,
+   "ten": "",
+   "W40057": 0
+  },
+  {
+   "buoc": "2 s sau (nhip dem phai tang neu Lua dang chay)",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 0,
+   "nhip_dem": 19,
+   "ten": "",
+   "W40057": 0
+  },
+  {
+   "buoc": "ghi W40057 = cap 1 << 8",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 0,
+   "nhip_dem": 23,
+   "ten": "",
+   "W40057": 256
+  },
+  {
+   "buoc": "ghi W40057 = cap 2 << 8",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 0,
+   "nhip_dem": 27,
+   "ten": "",
+   "W40057": 512
+  },
+  {
+   "buoc": "ghi W40057 = cap 3 << 8",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 0,
+   "nhip_dem": 31,
+   "ten": "",
+   "W40057": 768
+  },
+  {
+   "buoc": "ghi W40057 = cap 0 << 8",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 0,
+   "nhip_dem": 35,
+   "ten": "",
+   "W40057": 0
+  },
+  {
+   "buoc": "W40041 = 401 (co canh bao dang hoat dong)",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 0,
+   "nhip_dem": 41,
+   "ten": "",
+   "W40057": 0
+  },
+  {
+   "buoc": "W40041 = 0",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 1,
+   "nhip_dem": 47,
+   "ten": "",
+   "W40057": 0
+  },
+  {
+   "buoc": "sau khi cham TOUCH TO LOGIN",
+   "ret": 1,
+   "level": 0,
+   "do_dai_ten": 0,
+   "ACCOUNT_LEVEL": 0,
+   "ALARM_COUNT": 1,
+   "nhip_dem": 57,
+   "ten": "",
+   "W40057": 0
+  }
+ ],
+ "lua_dang_chay": true,
+ "trang_thai_lua_60000": null
+}

@@ -1,0 +1,403 @@
+{
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-RT.dpa",
+ "sha256_16": "0e188f00bba75129",
+ "man": "92",
+ "bien_the": [
+  {
+   "ma": "a-anh",
+   "pid": "2",
+   "hop": [
+    20,
+    10,
+    220,
+    32
+   ],
+   "ghi": "Arial thường",
+   "bmp": 1
+  },
+  {
+   "ma": "a-chay",
+   "pid": "3",
+   "hop": [
+    350,
+    10,
+    550,
+    32
+   ],
+   "ghi": "Arial thường",
+   "bmp": 0
+  },
+  {
+   "ma": "a-chay-Fg-do",
+   "pid": "4",
+   "hop": [
+    680,
+    10,
+    880,
+    32
+   ],
+   "ghi": "Arial thường",
+   "bmp": 0
+  },
+  {
+   "ma": "b-anh",
+   "pid": "5",
+   "hop": [
+    20,
+    60,
+    220,
+    82
+   ],
+   "ghi": "Arial Narrow thường (khe EN)",
+   "bmp": 1
+  },
+  {
+   "ma": "b-chay",
+   "pid": "6",
+   "hop": [
+    350,
+    60,
+    550,
+    82
+   ],
+   "ghi": "Arial Narrow thường (khe EN)",
+   "bmp": 0
+  },
+  {
+   "ma": "b-chay-Fg-do",
+   "pid": "7",
+   "hop": [
+    680,
+    60,
+    880,
+    82
+   ],
+   "ghi": "Arial Narrow thường (khe EN)",
+   "bmp": 0
+  },
+  {
+   "ma": "c-anh",
+   "pid": "8",
+   "hop": [
+    20,
+    110,
+    220,
+    132
+   ],
+   "ghi": "Arial đậm",
+   "bmp": 1
+  },
+  {
+   "ma": "c-chay",
+   "pid": "9",
+   "hop": [
+    350,
+    110,
+    550,
+    132
+   ],
+   "ghi": "Arial đậm",
+   "bmp": 0
+  },
+  {
+   "ma": "c-chay-Fg-do",
+   "pid": "10",
+   "hop": [
+    680,
+    110,
+    880,
+    132
+   ],
+   "ghi": "Arial đậm",
+   "bmp": 0
+  },
+  {
+   "ma": "d-anh",
+   "pid": "11",
+   "hop": [
+    20,
+    160,
+    220,
+    182
+   ],
+   "ghi": "Arial Narrow đậm (khe EN)",
+   "bmp": 1
+  },
+  {
+   "ma": "d-chay",
+   "pid": "12",
+   "hop": [
+    350,
+    160,
+    550,
+    182
+   ],
+   "ghi": "Arial Narrow đậm (khe EN)",
+   "bmp": 0
+  },
+  {
+   "ma": "d-chay-Fg-do",
+   "pid": "13",
+   "hop": [
+    680,
+    160,
+    880,
+    182
+   ],
+   "ghi": "Arial Narrow đậm (khe EN)",
+   "bmp": 0
+  },
+  {
+   "ma": "e-anh",
+   "pid": "14",
+   "hop": [
+    20,
+    210,
+    80,
+    230
+   ],
+   "ghi": "căn trái",
+   "bmp": 1
+  },
+  {
+   "ma": "e-chay",
+   "pid": "15",
+   "hop": [
+    350,
+    210,
+    410,
+    230
+   ],
+   "ghi": "căn trái",
+   "bmp": 0
+  },
+  {
+   "ma": "e-chay-Fg-do",
+   "pid": "16",
+   "hop": [
+    680,
+    210,
+    740,
+    230
+   ],
+   "ghi": "căn trái",
+   "bmp": 0
+  },
+  {
+   "ma": "f-anh",
+   "pid": "17",
+   "hop": [
+    20,
+    260,
+    80,
+    280
+   ],
+   "ghi": "căn giữa",
+   "bmp": 1
+  },
+  {
+   "ma": "f-chay",
+   "pid": "18",
+   "hop": [
+    350,
+    260,
+    410,
+    280
+   ],
+   "ghi": "căn giữa",
+   "bmp": 0
+  },
+  {
+   "ma": "f-chay-Fg-do",
+   "pid": "19",
+   "hop": [
+    680,
+    260,
+    740,
+    280
+   ],
+   "ghi": "căn giữa",
+   "bmp": 0
+  },
+  {
+   "ma": "g-anh",
+   "pid": "20",
+   "hop": [
+    20,
+    310,
+    80,
+    330
+   ],
+   "ghi": "căn phải",
+   "bmp": 1
+  },
+  {
+   "ma": "g-chay",
+   "pid": "21",
+   "hop": [
+    350,
+    310,
+    410,
+    330
+   ],
+   "ghi": "căn phải",
+   "bmp": 0
+  },
+  {
+   "ma": "g-chay-Fg-do",
+   "pid": "22",
+   "hop": [
+    680,
+    310,
+    740,
+    330
+   ],
+   "ghi": "căn phải",
+   "bmp": 0
+  },
+  {
+   "ma": "h-anh",
+   "pid": "23",
+   "hop": [
+    20,
+    360,
+    92,
+    398
+   ],
+   "ghi": "dài hơn hộp 72: tự ngắt",
+   "bmp": 1
+  },
+  {
+   "ma": "h-chay",
+   "pid": "24",
+   "hop": [
+    350,
+    360,
+    422,
+    398
+   ],
+   "ghi": "dài hơn hộp 72: tự ngắt",
+   "bmp": 0
+  },
+  {
+   "ma": "h-chay-Fg-do",
+   "pid": "25",
+   "hop": [
+    680,
+    360,
+    752,
+    398
+   ],
+   "ghi": "dài hơn hộp 72: tự ngắt",
+   "bmp": 0
+  },
+  {
+   "ma": "i-anh",
+   "pid": "26",
+   "hop": [
+    20,
+    410,
+    104,
+    448
+   ],
+   "ghi": "xuống dòng cứng, hộp 84",
+   "bmp": 1
+  },
+  {
+   "ma": "i-chay",
+   "pid": "27",
+   "hop": [
+    350,
+    410,
+    434,
+    448
+   ],
+   "ghi": "xuống dòng cứng, hộp 84",
+   "bmp": 0
+  },
+  {
+   "ma": "i-chay-Fg-do",
+   "pid": "28",
+   "hop": [
+    680,
+    410,
+    764,
+    448
+   ],
+   "ghi": "xuống dòng cứng, hộp 84",
+   "bmp": 0
+  },
+  {
+   "ma": "j-anh",
+   "pid": "29",
+   "hop": [
+    20,
+    460,
+    220,
+    482
+   ],
+   "ghi": "dấu tiếng Việt ở cả hai khe",
+   "bmp": 1
+  },
+  {
+   "ma": "j-chay",
+   "pid": "30",
+   "hop": [
+    350,
+    460,
+    550,
+    482
+   ],
+   "ghi": "dấu tiếng Việt ở cả hai khe",
+   "bmp": 0
+  },
+  {
+   "ma": "j-chay-Fg-do",
+   "pid": "31",
+   "hop": [
+    680,
+    460,
+    880,
+    482
+   ],
+   "ghi": "dấu tiếng Việt ở cả hai khe",
+   "bmp": 0
+  },
+  {
+   "ma": "k-anh",
+   "pid": "32",
+   "hop": [
+    20,
+    510,
+    220,
+    534
+   ],
+   "ghi": "dấu tiếng Việt đậm",
+   "bmp": 1
+  },
+  {
+   "ma": "k-chay",
+   "pid": "33",
+   "hop": [
+    350,
+    510,
+    550,
+    534
+   ],
+   "ghi": "dấu tiếng Việt đậm",
+   "bmp": 0
+  },
+  {
+   "ma": "k-chay-Fg-do",
+   "pid": "34",
+   "hop": [
+    680,
+    510,
+    880,
+    534
+   ],
+   "ghi": "dấu tiếng Việt đậm",
+   "bmp": 0
+  }
+ ]
+}

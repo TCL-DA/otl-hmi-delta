@@ -1,0 +1,1164 @@
+{
+ "ho_so": "HMI OTL-30A v28 — chuan Duc",
+ "rev": 8,
+ "ngay_chot": "2026-10-05",
+ "rev_ghi_chu": "Rev 7 -> Rev 8 (05/10 14:30): lenh L25 — rut lai ket luan PH-58 (PH-68); muc 14 (bo do HMIApp hai che do ve, PH-67, G2 co dieu kien); script/sua_rev8.py (6 phep sua), tu kiem 5/5. Truoc do: Rev 6 -> Rev 7 (05/10 13:54): lenh L24 — DNTD-20 A (khong nhap nhay, canh bao chua xac nhan = bieu tuong dac + chu); script/sua_rev7.py (8 phep sua: KE-HOACH 6, 00 2), tu kiem 5/5; 65 yeu cau giu nguyen. Truoc do: Rev 5 -> Rev 6 (05/10 12:05): lenh L22 — chu may quyet DNTD-15 (A), 16 (B), 17 (ca 5), 18 (A), 19 (A); script/sua_rev6.py (15 phep sua: KE-HOACH 7, 00 4, PHU-LUC-C 4), kiem_rev6.py 16/16; so yeu cau giu 65; thiet ke G1 khong doi. Truoc do: Rev 4 -> Rev 5 (04/10 22:44): cong G1 dat (lenh L18 'duyet G1'); ap 5 de nghi DNTD-10..14 (luoi 5.4, R-TXT-05, R-ICO-01, R-NAV-04, R-QA-04, cong G0b/G1, so tay B0/AP1/AP2, NGU-NGHIA muc 8); so yeu cau giu 65; script/sua_rev5.py (50 phep sua: KE-HOACH 33, 00 13, NGU-NGHIA 4); script/kiem_rev5.py dat 24/24 muc; ban Rev 4 luu o luu-tru/Rev4; thiet ke dong bang (moc_goc.thiet_ke_G1). | Rev 3 -> Rev 4 (04/10 20:33): cong G0 dat (lenh L16); ap 9 de nghi DNTD-01..09 sau thu kha thi AP0; yeu cau 64 -> 65 (them R-ALM-05); sua KE-HOACH, PHU-LUC-B, 00 bang script/sua_rev4.py (83 phep sua, moi phep khop dung 1 vi tri); script/kiem_rev4.py dat 46/46 muc; ban Rev 3 luu o luu-tru/Rev3. | Truoc do: Rev 2 (03/10 23:48) -> Rev 3 (04/10 00:41): soat lai 26 diem (SOAT-KE-HOACH-Rev2.md), quyet dinh D1-D20 da chot va duoc chu may duyet, yeu cau 58 -> 64, luoi o cham 70 px, goi AP0-P / FW-01 / FW-02",
+ "cho_phep_thi_cong": true,
+ "goi_duoc_phep": [
+  "FW-01",
+  "AP0",
+  "AP0b",
+  "AP1",
+  "AP2",
+  "AP3"
+ ],
+ "lenh_thi_cong": {
+  "L14": "lam het, lam di  (04/10/2026) => hieu la ca 3 goi vua de nghi: FW-01, AP0, AP0b. KHONG gom: nap board/panel that, commit, AP0-P, AP1 tro di (phai qua cong G0/G0b)",
+  "L15": "lam tiep di  (04/10/2026, phien moi, kem anh chup phan tom tat luc luu phien) => lam 4 viec con no cua AP0: 15 bien ban, bao cao G0, ghi 9 DNTD, bao cao roi DUNG o cong G0 va G0b. KHONG gom: nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP1 tro di, FW-02",
+  "L16": "ok cho phep do, lam tiep di  (04/10/2026) => hieu la: duyet cong G0, duyet ca 9 de nghi DNTD-01..09 (Claude da de nghi duyet ca 9), cho sua HO SO thanh Rev 4. Lenh khong neu ten goi ke tiep nen KHONG mo goi nao (Q1): AP1 con can cong G0b + lenh 'lam AP1'. KHONG gom: nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, FW-02",
+  "L17": "hoi di  (04/10/2026) => Claude hoi 7 cau cua cong G0b + cau quyet cong (3 luot hoi). Chu may tra loi va chon 'Duyet G0b, lam AP1' => cong G0b DAT; mo goi AP1 (thiet ke + mockup, khong dung file .dpa that; dung o cong G1). KHONG gom: nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP2 tro di, FW-02",
+  "L18": "duyet G1  (04/10/2026) => chu may duyet cong G1: 6 mockup, DNTD-12..14 theo phuong an Claude de nghi (DNTD-14: chap nhan 6 px cho 'Canh bao' dang mo; toc do trong thu so nguyen o AP2, khong duoc thi chap nhan 5 px), ABW-01 mo rong, ABW-02, ABW-03, chu moi (phu luc A bao cao G1); cho dong bang thiet ke va sua HO SO thanh Rev 5. Lenh khong neu goi ke tiep nen KHONG mo AP2 (Q1). KHONG gom: nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP2 tro di, FW-02",
+  "L19": "lam AP2  (04/10/2026) => mo goi AP2 (thu vien thanh phan: ui_kit_v28, ui_parts_v28, ui_guard2, danh sach cho phep doi chuc nang, test_v28 tren ban sao v26, thanh phan do thi + CURSOR-PROOF 17-18, thu so nguyen toc do trong); dung o cong G2 (Codex review). KHONG gom: nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP3 tro di, FW-02, sua file v27 hay v26",
+  "L20": "Cho sua, lam tiep AP2  (04/10/2026, tra loi cau hoi loi chan PH-39) => cho sua loi dia chi trong thu vien roi chay tiep buoc 4-6 cua AP2, dung o cong G2",
+  "L21": "cho phep do  (05/10/2026, tra loi de nghi cua Claude sau khi soat review G2 cua Codex) => cho sua 8 muc CX-01..CX-08 trong thu vien AP2 (ui_guard2, ui_kit_v28, ui_parts_v28, test_v28, danh sach cho phep doi chuc nang), them ca pha cua Codex + ca dung vao bo test, chay lai du bon phan, dung o cong G2 cho Codex review lai. KHONG gom: quyet DNTD-15/16/17, sua ho so Rev 5, AP3 tro di, nap board/panel, commit, sua cong cu MCP",
+  "L22": "cai gi can toi quyet thi hoi di  (05/10/2026) => Claude hoi 7 cau; chu may chon: DNTD-15 A (chu tinh ve luc chay), DNTD-16 B (nut che do an bien cam Delta, icon khoa 24 px + dong ly do; START giu bien cam), DNTD-17 duyet ca 5, DNTD-18 A (gop nut nhan doi theo nut icon), DNTD-19 A (khong nhap nhay), PH-52 'Cho sua, kem test' (sua dpa_writer._rebuild_screen), thoi diem 'Ap ngay, Codex review mot lan' => lap ho so Rev 6, sua thu vien AP2 theo quyet dinh, chay lai bon phan test, dung o cong G2 cho Codex review ban da ap. KHONG gom: AP3 tro di, nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, FW-02, sua v26/v27",
+  "L23": "codex hit limit roi, nen ban review luon di  (05/10/2026) => Claude review G2 lan 2 thay Codex (tu review; khong thay duoc review doc lap). Hieu hep: chi review va ghi phat hien, KHONG sua thu vien / ho so (Q4). KHONG gom: sua bo gac, AP3 tro di, nap, commit",
+  "L24": "can toi quyet gi thi hoi di  (05/10/2026) => Claude hoi 4 cau; chu may chon: sua bo gac ca 5 muc PH-60..64 + dua ca pha vao test; DNTD-20 A; PH-65 dua thu vien vao moc goc KHI G2 dat; cong G2: 'claude tu review di, do toi het han codex roi'. KHONG gom: duyet G2 thay chu may, sua bo do HMIApp (PH-59/68), AP3 tro di, nap, commit, AP0-P, FW-02, sua v26/v27",
+  "L25": "hoi di  (05/10/2026) => Claude hoi 4 cau; chu may chon: G2 duyet CO DIEU KIEN (dat khi bo do da sua va hai luot het lien nhau deu dat; khi do dong bang thu vien — PH-65); sua bo do chiu hai che do ve (PH-59, PH-68); PH-67 ep phan chu vo hinh bang cong cu; lam xong thi DUNG, bao chu may. KHONG gom: AP3 tro di, nap, commit, AP0-P, FW-02, sua v26/v27",
+  "L26": "con gi hoi di  (05/10/2026) => chu may chon: (1) lam AP3, dung o cong G3; (2) va rieng v27 them 15 dong canh bao (file moi, khong ghi de v27, khong nap); (3) commit phan FW-01 (soat diff, khong git add -A, lan thay doi khac thi bao truoc, khong push, khong nap); (4) gom file .bak vao mot thu muc (khong xoa). KHONG gom: nap board/panel, push, AP4 tro di, AP0-P, FW-02, sua v26/v27, sua thu vien dong bang khi chua ghi moc moi",
+  "L27": "(tra loi 5 cau hoi trong AP3, 05/10/2026) => DNTD-21 A: luat 'trang tri thuan' trong bo gac; DNTD-22 A: them 3 muc doi khoa (2:110 theo B11, 2:19 so nguyen, 2:32 theo che do); DNTD-23 A: them 1 coil tinh trong macro nen, mo rong MOD-07b; DNTD-24 A: 'Ap hut'/'Vacuum', Pa, bo sung tu dien nhan; moc thu vien moi ghi o G3. Commit FW-01: hai commit tach hai lop. => duoc sua thu vien da dong bang CHO DUNG 4 de nghi nay. KHONG gom: nap, push, AP4 tro di",
+  "L28": "(tra loi 4 cau hoi sau loi chan AP3.4, 05/10/2026) => DNTD-25 A: khai 7 dia chi doc moi (W40094-96, $961, $964, $965, $966) + mien cap o cung co an/hien trong luat chong o cham; DNTD-26 A: den lua = icon lua doi nen trong o Lenh gas; DNTD-27 A: 'Gas KHONG tat'/'Gas stays ON' khi $M37 = 0 + tu dien nhan; DNTD-28 A: lop mat ket noi che hang so BT/ET. Duoc sua thu vien cho dung DNTD-25, 27. KHONG gom: nap, push, AP4 tro di"
+ },
+ "ghi_chu": "Chi chu may duoc doi cho_phep_thi_cong/goi_duoc_phep (bang lenh 'lam <goi>'). Script thi cong phai doc file nay va DUNG neu goi khong nam trong goi_duoc_phep. Quyet dinh da chot KHONG thay cho lenh 'lam'.",
+ "lenh_chu_may_04_10": {
+  "L11": "quyet gium luon di, doc lai ke hoach 1 lan nua di xem co gi bat on ko, chuan duc",
+  "L12": "tiep di",
+  "L13": "bat tay vao sua di, duyet  => duyet bien ban soat + 20 quyet dinh; lenh sua HO SO thanh Rev 3; KHONG phai lenh thi cong goi nao"
+ },
+ "quy_trinh": {
+  "Q1": "Chi lam khi co lenh 'lam' cho dung goi",
+  "Q2": "Dieu kien vao: lenh + quyet dinh can + hash khop + da doc so loi + test mcp-dpa xanh",
+  "Q3": "Lam dung so tay, dung thu tu, moi buoc 1 dong nhat ky",
+  "Q4": "CAM vua lam vua sua: phat hien -> PH-xx khong sua; loi chan -> dung goi; lech ke hoach -> DNTD-xx hoi chu may",
+  "Q5": "Lam xong 100% -> kiem du -> bao cao -> chu may ra lenh sua -> vong sua theo loai loi -> hoi quy toan bo",
+  "Q6": "Dung o moi cong G0, G0-P, G0b, G1-G5",
+  "Q7": "Khong ghi de nguon; khong nap panel/board neu khong co lenh; $M rieng v28-thi-cong / v28-thu",
+  "Q8": "Chi bao xong bang ket qua do tren tung man; ghi muc bang chung E0-E5"
+ },
+ "moc_goc": {
+  "nguon_v26": {
+   "file": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1002-v26.dpa",
+   "sha256_16": "7351ef51786ad029"
+  },
+  "hien_trang_v27": {
+   "file": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1002-v27.dpa",
+   "sha256_16": "801db5371e62a714"
+  },
+  "hmiapp_100": {
+   "file": "C:/Program Files (x86)/Delta Industrial Automation/DIAStudio/DIAScreen 1.8/ScrEditApp/Emulator/100_Series/100/HMIApp.exe",
+   "sha256_16": "b13ad61ead3f9fec"
+  },
+  "firmware": {
+   "nhanh": "feat/roast-lab-datasource",
+   "commit": "ca36125",
+   "chua_commit": [
+    "include/Program.h (chi lech kieu xuong dong, khong doi noi dung)"
+   ],
+   "tren_may_that": "ban 02/10 — chieu khoa B2/B6 nguoc; ban sua 03/10 chua nap",
+   "sau_FW-01": "04/10 01:50 — goi FW-01 da sua Define.h, MachineStatus.h, Config.h (ma bam ben duoi la SAU khi sua; truoc khi sua: Define 4c10d6b085c27384, MachineStatus 9dec939794433eb7, Config ef22d9ed572958a3 — luu o 112_Quanly/_backup/261004_FW-01_truoc-khi-sua). Ban ung vien v3.13.0-rc1: 112_Quanly/43_Update_CMS_26/041026 (bin HMI-cu 964a5eb33602717f, HMI-co-M53 5e715bd0a13b4a65). CHUA nap, CHUA commit.",
+   "file_da_doc_sha256_16": {
+    "include/Modbus_Master.h": "f2a323d80a9ae2f1",
+    "include/Program.h": "84bf548d8d43b2b7",
+    "include/AnalogConfig.h": "23b1655619d049eb",
+    "include/Define.h": "0b4854c2e05bf218",
+    "include/PC_Link.h": "a261c9daf02770d8",
+    "include/MachineStatus.h": "7e5d38a431015040",
+    "include/Config.h": "d0dfb1db0217d4bd",
+    "include/Preheat.h": "abe663f66148285e",
+    "include/IOConfig.h": "fa32a2afeda14771",
+    "include/PC_Link_Map.h": "e2c6cc0ef5218f98"
+   },
+   "commit_ghi_chu": "05/10/2026 (L27): 8a8deed = lop 02-03/10 (cau hinh M03 + chieu khoa B2/B6); ca36125 = FW-01. Truoc do: 9581e14. Chua push, chua nap"
+  },
+  "ho_so_sha256_16": {
+   "00_HO-SO-CHUAN-BI.md": "a8934d4ed3a0592e",
+   "KE-HOACH-v28.md": "37999f713c5e2a2a",
+   "SOAT-KE-HOACH-Rev2.md": "ff7e9786f3770d54",
+   "PHU-LUC-A_phan-tich-giao-dien-Sang.md": "ed4a24d9295f641c",
+   "PHU-LUC-B_nang-luc-Delta-binary.md": "ffbc62a009e1856e",
+   "PHU-LUC-C_che-do-rang-man-chung.md": "d8bb507cd68ba866",
+   "PHU-LUC-D_y-kien-Codex.md": "bfc8e2c99545340d"
+  },
+  "ho_so_rev": "ma bam ho_so_sha256_16 la cua Rev 8 (00, KE-HOACH doi o Rev 8 — Rev 7: 00 51fa156805ef319e, KE-HOACH 8325011d24820c1a; PHU-LUC-C giu Rev 6 d8bb507cd68ba866; PHU-LUC-B Rev 4; con lai Rev 3)",
+  "luu_tru_rev2": "luu-tru/Rev2/ (00, KE-HOACH, PHU-LUC-C, trang-thai.json, NHAT-KY — ma bam khop moc goc Rev 2)",
+  "luu_tru_rev3": "luu-tru/Rev3/ (00, KE-HOACH, PHU-LUC-B, trang-thai.json, NHAT-KY — 3 file ho so khop moc goc Rev 3)",
+  "luu_tru_rev4": "luu-tru/Rev4/ (00 06e3b4002852a724, KE-HOACH 1ba7341df5bd3d76, NGU-NGHIA e325d53a9332ad97 — khop moc Rev 4 va G0b; trang-thai.json 68f0bec5b98dbf3f, NHAT-KY b80572789616b2d3 luc sao luu 22:44)",
+  "thiet_ke_G1": {
+   "_ghi_chu": "Thiet ke dong bang o cong G1 (04/10/2026, lenh L18); doi phai qua DNTD; B0 kiem tu Rev 5. Ma bam gop: icon 210 PNG f34abcff650323d1, 12 file mockup (PNG + JSON) 75802a7304ceb7fb, 13 SVG tu ve b46a4883f3f73910, 9 file UI/UX Pro Max 78eb4a8572f880e4",
+   "thiet-ke/tokens.json": "4651f18bb8e920b7",
+   "../../_script/v28_layout.py": "f36a89e3e803a40c",
+   "thiet-ke/NGU-NGHIA.md": "f8d4dc10bbe97e42",
+   "thiet-ke/STYLEGUIDE.md": "d6a5578ecfe591f0",
+   "thiet-ke/kiem_mockup.py": "ac31b658fd686b9a",
+   "thiet-ke/icons/ve_icon.py": "327954d17378bd4b",
+   "thiet-ke/icons/to-tong-hop.png": "a646c45a9e1aa587",
+   "thiet-ke/mockup/01_van-hanh_rang-thuong_VI.png": "604b36f0807b4840",
+   "thiet-ke/mockup/02_van-hanh_rang-tu-dong_EN.png": "69232d6d29454ee4",
+   "thiet-ke/mockup/03_cai-dat-5_VI.png": "90202fcc8373d42f",
+   "thiet-ke/mockup/04_ho-so-6_VI.png": "48d595bf71ac42d6",
+   "thiet-ke/mockup/05_hop-xac-nhan-xoa_VI.png": "641771f328181010",
+   "thiet-ke/mockup/06_canh-bao_VI.png": "532423f5a508c9b1"
+  },
+  "luu_tru_rev5": "luu-tru/Rev5/ (00, KE-HOACH, PHU-LUC-C — khop moc goc Rev 5; trang-thai.json, NHAT-KY luc sao luu 05/10 ~11:50)",
+  "luu_tru_rev6": "luu-tru/Rev6/ (00, KE-HOACH — khop moc goc Rev 6; trang-thai.json, NHAT-KY luc sao luu 05/10 ~13:30)",
+  "luu_tru_rev7": "luu-tru/Rev7/ (00, KE-HOACH — khop moc goc Rev 7; trang-thai.json, NHAT-KY luc sao luu 05/10 ~14:05)",
+  "thu_vien_G2": {
+   "_ghi_chu": "PH-65 (L24, L25): thu vien AP2 + hai danh sach + bo xep che do ve dong bang khi cong G2 dat (05/10/2026 14:30) — ma da chay hai luot test_v28 het deu dat. Doi phai co lenh cua chu may va ghi moc moi; B0 kiem tu Rev 8",
+   "../../_script/ui_kit_v28.py": "6d8979e57bcc4167",
+   "../../_script/ui_parts_v28.py": "c71fbc2cf0324232",
+   "../../_script/ui_guard2.py": "218c19295ff67eba",
+   "../../_script/ui_macro28.py": "b0b8b5891738862f",
+   "../../_script/mau_macro_c5.py": "c72e247a196c1550",
+   "../../_script/test_v28.py": "f5c08d989fd8d30c",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "e09d4d6b6f60e5a4",
+   "thiet-ke/nhan-chuc-nang.json": "3cf5b2ebe58bb111",
+   "thu-nghiem/AP2/che_do_ve.py": "067a08a7046a5620"
+  },
+  "thu_vien_G3": {
+   "_ghi_chu": "Dung o cong G3 05/10/2026 18:41 (lenh L26; L27 DNTD-24): thu vien AP2 sua theo L27 (DNTD-21..24) va L28 (DNTD-25, 27) + ui_g3.py, test_ap3.py cua AP3. test_v28 het tren thu vien da doi: don-vi 230/230, dung 18/18, bien-dich 11/11, chay 100/100; test_ap3: tinh 13/1, hmi 39/8, board 19/1. Doi tiep phai co lenh cua chu may va ghi moc moi; B0 kiem moc nay thay thu_vien_G2",
+   "../../_script/ui_kit_v28.py": "6d8979e57bcc4167",
+   "../../_script/ui_parts_v28.py": "c71fbc2cf0324232",
+   "../../_script/ui_guard2.py": "69b668a84c26f78c",
+   "../../_script/ui_macro28.py": "b8aca47a553bf820",
+   "../../_script/mau_macro_c5.py": "786577073cbf1695",
+   "../../_script/test_v28.py": "dd5c1f1bb95ee826",
+   "../../_script/ui_g3.py": "65f18a09c7c88387",
+   "../../_script/test_ap3.py": "c8b777bc6e5785f8",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "0211b4ee2f513ee3",
+   "thiet-ke/nhan-chuc-nang.json": "0fb1daf30ab85f20",
+   "thu-nghiem/AP2/che_do_ve.py": "067a08a7046a5620"
+  }
+ },
+ "quyet_dinh_nguon": "Chu may uy quyen cho Claude quyet (L11) va duyet (L13) ngay 04/10/2026. Ly do: SOAT-KE-HOACH-Rev2.md §3. Doi truoc cong lien quan: chu may noi la doi; sau cong: qua DNTD.",
+ "quyet_dinh": {
+  "D1": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Dang chay = xanh la; do chi cho loi/nguy hiem va lenh dung; do thuong hieu chi o logo va man 1",
+   "ap_vao": [
+    "AP1"
+   ]
+  },
+  "D2": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "v28 = muc loi + thu voi nguoi (P14, P17); chi AP4b sang v28.1",
+   "ap_vao": [
+    "AP1",
+    "AP6"
+   ]
+  },
+  "D3": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Dock lenh may co dinh o thanh duoi; khong dung ngan keo",
+   "ap_vao": [
+    "AP1"
+   ]
+  },
+  "D4": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Xoa man 3 ngay o v28 (lui bang v27); khoa 'AUTO chua nap ho so' moi man, kiem luc bam START; Dao/Lam nguoi hien o ca hai che do",
+   "ap_vao": [
+    "AP3"
+   ]
+  },
+  "D5": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "AP4b de v28.1; v28 bat buoc R-ALM-04 (du chu cho moi ma)",
+   "ap_vao": [
+    "AP4"
+   ]
+  },
+  "D6": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "AP5 sau v28",
+   "ap_vao": []
+  },
+  "D7": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Khong lam tieng Duc; khe 0 EN, khe 1 VI, khe 3 cho ngon ngu nuoc dung may (tieng Ba Lan khi giao khach)",
+   "ap_vao": [
+    "AP0",
+    "AP7"
+   ]
+  },
+  "D8": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Nen #DADDE1 + the trang; kiem choi tren panel that",
+   "ap_vao": [
+    "AP1"
+   ]
+  },
+  "D9": {
+   "trang_thai": "DONG",
+   "noi_dung": "Gop vao D13; khoang cach thiet ke 0,5 m / 1,5 m, AP0b hoi tho de xac nhan",
+   "ap_vao": []
+  },
+  "D10": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Nhap nhay cung mau 1-2 lan/giay; vung ve do thi bang v27 (+-1 %); chu truc 12 co ABW-01; nghia nhan tra firmware o AP0b",
+   "ap_vao": [
+    "AP0b",
+    "AP1"
+   ]
+  },
+  "D11": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Mo goi FW-02 di cung v28",
+   "ap_vao": [
+    "FW-02"
+   ]
+  },
+  "D12": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Ngu nghia truoc: AP0b -> G0b -> AP1",
+   "ap_vao": [
+    "AP0b"
+   ]
+  },
+  "D13": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "BT, ET co 48 dam; khong vua o thi noi o BT va ha ET xuong 40, KHONG ha BT (co 40 chi dat 14,2' o 1,5 m; toi thieu dat 16' la co 46); dong ho me 32",
+   "ap_vao": [
+    "AP0",
+    "AP1"
+   ]
+  },
+  "D14": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Dai trang thai 40 px o goc tren phai, chi hien thi, cung vi tri tren moi man; khong co header ngang toan man",
+   "ap_vao": [
+    "AP1"
+   ]
+  },
+  "D15": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "B5, B6, B7, B10 vao v28; B8 vao v28 (T-CURSOR dat o AP0 — Rev 4, DNTD-09); B4 phan hien thi; Q01 phan giai thich; B9 theo AP5",
+   "ap_vao": [
+    "AP0b",
+    "AP1"
+   ]
+  },
+  "D16": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Mo goi FW-01 (khan, doc lap voi v28): ma 413-421 len HMI, $M53, ban sua chieu khoa 03/10, enDebug=0, commit moc goc. Uu tien cao nhat",
+   "ap_vao": [
+    "FW-01"
+   ]
+  },
+  "D17": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "v28 chi ghi chu 'Can quyen dich vu' + kiem ke tham so nhom bao ve; goi quyen rieng sau v28",
+   "ap_vao": [
+    "AP0b"
+   ]
+  },
+  "D18": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Ba luat macro: macro nen khong tu ghi W40001; nut dung me luon bam duoc khi me dang chay; khoa doi che do bang coil rieng tinh tu W40001 (khong dung B2/B3). AP0b xac minh, neu firmware co ly do giu hanh vi cu thi lap DNTD",
+   "ap_vao": [
+    "AP0",
+    "AP3"
+   ]
+  },
+  "D19": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "O cham >= 70x70 px, khe >= 14 px; ngoai le man cai dat/dich vu >= 56 px, khe >= 10 px co ABW; khong noi nao < 44 px; khong nut tron",
+   "ap_vao": [
+    "AP1",
+    "AP2"
+   ]
+  },
+  "D20": {
+   "trang_thai": "DA_QUYET",
+   "noi_dung": "Thu som tren panel that (AP0-P) sau G0, truoc AP2; can lenh rieng",
+   "ap_vao": [
+    "AP0-P"
+   ]
+  }
+ },
+ "goi_viec": {
+  "AP0": "XONG — cong G0 DAT 04/10/2026 (lenh L16). Bao cao bao-cao/G0_kha-thi.md, 15 bien ban thu-nghiem/BB_T-*.md; DNTD-01..09 da duyet va ap vao ho so Rev 4",
+  "AP0-P": "CHUA_BAT_DAU",
+  "AP0b": "XONG — cong G0b DAT 04/10/2026 (lenh L17); 7 cau tra loi o thiet-ke/NGU-NGHIA.md muc 7.1",
+  "AP1": "XONG — cong G1 DAT 04/10/2026 (lenh L18). Bao cao bao-cao/G1_thiet-ke.md; 6 mockup thiet-ke/mockup; STYLEGUIDE.md; checklist-uiux.md; BB_T-FONT4.md. Thiet ke dong bang: moc_goc.thiet_ke_G1 (B0 kiem); DNTD-12..14 da duyet va ap vao Rev 5",
+  "AP2": "XONG — cong G2 DAT 05/10/2026 14:30 (L25). Thu vien dong bang o moc_goc.thu_vien_G2",
+  "AP3": "XONG thi cong + kiem (05/10/2026) — DUNG O CONG G3, cho chu may quyet vong sua + DNTD-29..33. Ban AP3 OTL-30A-AI-1005-v28-AP3.dpa 71e424c0f22fa247",
+  "AP4": "CHUA_BAT_DAU",
+  "AP4b": "SAU_V28",
+  "AP5": "SAU_V28",
+  "AP6": "CHUA_BAT_DAU",
+  "AP7": "CHUA_BAT_DAU",
+  "FW-01": "XONG_MA_VA_MO_PHONG + DA COMMIT (8a8deed, ca36125 — L27). Ban va HMI v27a da dung + thu E3 (OTL-30A-AI-1005-v27a.dpa dc33796a3a091d34). CHUA nap board, CHUA nap panel — cho chu may",
+  "FW-02": "CHUA_BAT_DAU"
+ },
+ "luu_phien_04_10": {
+  "da_lam_xong": "viec_ke_tiep cua muc nay da lam xong luc 19:36 — xem ket_thuc_AP0_04_10",
+  "luu_luc": "2026-10-04 19:02",
+  "lenh": "luu het lai, toi se tao session moi",
+  "doc_truoc": [
+   "thu-nghiem/AP0_SO-DO-VA-KET-LUAN.md (muc 0 = viec con no)",
+   "NHAT-KY.md (AP0.0-AP0.18, PH-01..PH-33)",
+   "thiet-ke/NGU-NGHIA.md",
+   "fw-01/BAO-CAO_FW-01.md"
+  ],
+  "viec_ke_tiep": "viet 15 BB_T-*.md -> bao-cao/G0_kha-thi.md -> ghi DNTD -> cap nhat file nay -> bao cao chu may -> DUNG o cong G0 va G0b",
+  "khong_duoc_tu_lam": "nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP1 tro di, FW-02, sua bat ky PH nao, sua cong cu MCP",
+  "dntd_ke_tiep": "DNTD-01 (chua ghi dong nao)",
+  "ph_ke_tiep": "PH-34",
+  "tien_trinh_con_chay": "khong (da kiem: khong con DIAScreen, HMIApp, board ao)",
+  "sha256_16": {
+   "thu-nghiem/AP0_SO-DO-VA-KET-LUAN.md": "9aa827d8fdd7da55",
+   "thiet-ke/NGU-NGHIA.md": "329ab978ce314650",
+   "NHAT-KY.md": "224efbdcb1f14205",
+   "thu-nghiem/build_T.py": "a0b1dfe6b679d31c",
+   "thu-nghiem/chay_T.py": "ecd9006136911d92",
+   "nguon_v26": "7351ef51786ad029",
+   "hien_trang_v27": "801db5371e62a714"
+  }
+ },
+ "ket_thuc_AP0_04_10": {
+  "luc": "2026-10-04 19:36",
+  "lenh": "L15: lam tiep di",
+  "ket_qua": "AP0 XONG. 15 thu nghiem: 8 dat (FONT, ARC, ALM, MODE, USER, BTN, CURSOR, KPD), 1 dat mot phan (HB), 5 khong dat (SVG, DASH, SCRIM, POS, CURVE), 1 chi tham khao (PERF). Bang 51 ky thuat: phan tu goc 34, cach khac 8, khong lam duoc 7, chua thu 2. Khong ket qua nao chan v28.",
+  "dung_o_cong": [
+   "G0",
+   "G0b"
+  ],
+  "cho_chu_may": [
+   "duyet bao-cao/G0_kha-thi.md",
+   "quyet DNTD-01..09",
+   "cho hay khong cho sua ho so thanh Rev 4 theo DNTD duoc duyet",
+   "duyet thiet-ke/NGU-NGHIA.md + tra loi 7 cau hoi o muc 7 (cong G0b)",
+   "FW-01: nap board, commit, ban HMI va 15 dong canh bao",
+   "PH-12, PH-13, PH-14: sua ngay hay de v28"
+  ],
+  "khong_duoc_tu_lam": "nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP1 tro di, FW-02, sua bat ky PH nao, sua cong cu MCP, sua file ho so (KE-HOACH, PHU-LUC-B, 00) truoc khi DNTD duoc duyet",
+  "dntd_ke_tiep": "DNTD-10",
+  "ph_ke_tiep": "PH-36",
+  "tien_trinh_con_chay": "khong (da kiem: khong con DIAScreen, HMIApp, board ao)",
+  "sha256_16": {
+   "bao-cao/G0_kha-thi.md": "3546cebdae3524b1",
+   "NHAT-KY.md": "780d040e611412a8",
+   "thu-nghiem/AP0_SO-DO-VA-KET-LUAN.md": "9aa827d8fdd7da55",
+   "thiet-ke/NGU-NGHIA.md": "329ab978ce314650",
+   "thu-nghiem/T-FONT/zoom_dau-kep_x5.png": "5f5be28f0ddbe4db",
+   "nguon_v26": "7351ef51786ad029",
+   "hien_trang_v27": "801db5371e62a714",
+   "bien_ban": {
+    "BB_T-ALM.md": "0453f71820950c7d",
+    "BB_T-ARC.md": "49c0f2d54b9d8906",
+    "BB_T-BTN.md": "614b7c5fc82a5738",
+    "BB_T-CURSOR.md": "3a9f7af667509461",
+    "BB_T-CURVE.md": "39be2810c7334aa8",
+    "BB_T-DASH.md": "16cf7cbe5c49780b",
+    "BB_T-FONT.md": "9a919f23950e8325",
+    "BB_T-HB.md": "05bfd0fcc9d24feb",
+    "BB_T-KPD.md": "8f23108cd3644806",
+    "BB_T-MODE.md": "576d4198e0d5e963",
+    "BB_T-PERF.md": "91a750dcd85066ec",
+    "BB_T-POS.md": "c540bc77495ed478",
+    "BB_T-SCRIM.md": "0c61640a2e2b6ea5",
+    "BB_T-SVG.md": "90c0644b29ffea87",
+    "BB_T-USER.md": "f50bf7f19f0012b4"
+   }
+  }
+ },
+ "rev4_04_10": {
+  "luc": "2026-10-04 20:33",
+  "lenh": "L16: ok cho phep do, lam tiep di",
+  "da_lam": "Cong G0 dat; DNTD-01..09 duyet; ho so len Rev 4 (KE-HOACH 38 phep sua, PHU-LUC-B 29, 00 16); kiem_rev4.py dat 46/46; v26 va v27 khong doi",
+  "chua_sua": "thiet-ke/NGU-NGHIA.md giu nguyen ma bam 329ab978ce314650 vi dang cho duyet cong G0b — dong B8 o muc 6 con ghi 'Cho T-CURSOR (AP0)', cap nhat khi duyet G0b",
+  "dung_o_cong": [
+   "G0b"
+  ],
+  "cho_chu_may": [
+   "duyet thiet-ke/NGU-NGHIA.md + tra loi 7 cau hoi o muc 7 (cong G0b)",
+   "lenh 'lam AP1' (can G0b) hoac 'lam AP0-P' (can panel that)",
+   "FW-01: nap board, commit, ban HMI va 15 dong canh bao",
+   "PH-12, PH-13, PH-14: sua ngay hay de v28"
+  ],
+  "khong_duoc_tu_lam": "nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP1 tro di, FW-02, sua bat ky PH nao, sua cong cu MCP",
+  "dntd_ke_tiep": "DNTD-10",
+  "ph_ke_tiep": "PH-37",
+  "script": {
+   "script/sua_rev4.py": "ae5d6d8fff88b87f",
+   "script/kiem_rev4.py": "e9b7b2e38595cf55",
+   "script/rev3_lib.py": "9a57d5ed4b365201"
+  }
+ },
+ "cong": {
+  "G0": "DAT (04/10/2026, lenh L16; bao-cao/G0_kha-thi.md)",
+  "G0-P": "CHUA",
+  "G0b": "DAT (04/10/2026, lenh L17; thiet-ke/NGU-NGHIA.md muc 7.1)",
+  "G1": "DAT (04/10/2026, lenh L18; bao-cao/G1_thiet-ke.md)",
+  "G2": "DAT (05/10/2026 14:30, lenh L25 — duyet co dieu kien, dieu kien da thoa: bo do sua xong, hai luot het lien nhau deu dat 198/198, 18/18, 11/11, 100/100). Review: Codex lan 1 (CX-01..08), Claude tu review lan 2 (L23, L24). bao-cao/G2_review-lan2_Claude_2026-10-05.md muc 6",
+  "G3": "CHO DUYET (05/10/2026 18:41) — AP3 xong, dung o cong. De nghi cua Claude: CHUA dat tron — 8/11 ca dat (P01, P02, P03, P04, P09, P12 13/13, P19, P20); P06 (goc bo the/gieng, PH-72), P10 (ly do khoa, PH-70/71), P23 (ban phim so PH-73, man phu 1 PH-74) con loi. bao-cao/G3_man-van-hanh.md",
+  "G4": "CHUA",
+  "G5": "CHUA",
+  "nghiem_thu": "CHUA"
+ },
+ "so_lieu": {
+  "yeu_cau": 65,
+  "ca_kiem": 24,
+  "kich_ban_C6": 13,
+  "thu_nghiem_AP0": 15,
+  "man_v28": 21,
+  "rui_ro_FMEA": 17,
+  "quyet_dinh": 20
+ },
+ "tuong_thich_firmware": {
+  "v28 + firmware 02/10 (dang tren may)": "KHONG phat hanh — khoa B2 chay nguoc",
+  "v28 + FW-01": "Phat hanh duoc; gioi han: may ranh mat board chua bao; chua khoa o +- trong/gio theo nguon",
+  "v28 + FW-01 + FW-02": "Day du"
+ },
+ "phat_hien_chuan_bi": [
+  {
+   "ma": "F-01",
+   "muc_bang_chung": "E2",
+   "nguon": "include/MachineStatus.h sttIsOperatorVisible: chi nhan 401-412",
+   "noi_dung": "Ma 413 (BAO CHAY, Preheat.h:172), 414 (Program.h:1891), 415, 416, 417 (Program.h:2158), 418-421 bi loc, khong len HMI",
+   "muc": "nghiem trong",
+   "xu_ly": "FW-01 (D16 da quyet, cho lenh)"
+  },
+  {
+   "ma": "F-02",
+   "muc_bang_chung": "E2",
+   "nguon": "include/Program.h:2328",
+   "noi_dung": "Huy chuong trinh chi cat gas khi autoOff_R==1 (thiet ke co y R5) -> nhan nut dung phai dung nghia",
+   "muc": "thiet ke",
+   "xu_ly": "R-SEM-01"
+  },
+  {
+   "ma": "F-03",
+   "muc_bang_chung": "E2",
+   "nguon": "include/Config.h:610",
+   "noi_dung": "MACHINE_HAS_AUTO_ESCAPE_SWITCH 0 -> cong tac $M53 tren HMI v27 vo tac dung",
+   "muc": "chuc nang",
+   "xu_ly": "FW-01, R-CUS-B4"
+  },
+  {
+   "ma": "F-04",
+   "muc_bang_chung": "E2",
+   "nguon": "include/IOConfig.h",
+   "noi_dung": "Relay gas theo bit lenh START_GAS_BTN_R; gasSignal doc rieng -> lenh != phan hoi",
+   "muc": "ngu nghia",
+   "xu_ly": "R-SEM-02"
+  },
+  {
+   "ma": "F-05",
+   "muc_bang_chung": "E2",
+   "nguon": "OTL-30A-AI-1002-v27.dpa man 2 phan tu 95",
+   "noi_dung": "Nut MANUAL/AUTO (W40023) khong co khoa lien dong -> doi che do giua me duoc",
+   "muc": "an toan van hanh",
+   "xu_ly": "R-MOD-04 (coil rieng tu W40001), FW-02 muc 1"
+  }
+ ],
+ "phat_hien_soat_rev2": [
+  {
+   "ma": "S-01",
+   "muc": "nang",
+   "tom_tat": "O cham 9,5 mm / khe 1,7 mm < VDI/VDE 3850-3:2015 §6.2 + DIN EN ISO 9241-410 (15 mm / 3 mm)",
+   "sua": "R-NAV-04, luoi 5.4, P08, D19"
+  },
+  {
+   "ma": "S-02",
+   "muc": "nang",
+   "tom_tat": "Khoa o +- trong/gio theo W40015 (chi la nguon gas)",
+   "sua": "R-MOD-06, R-SEM-06, C.6 #13, FW-02 muc 3"
+  },
+  {
+   "ma": "S-03",
+   "muc": "nang",
+   "tom_tat": "Macro nen tu ghi W40001=0 khi W40119 ve 0 -> huy me dang chay",
+   "sua": "R-MOD-07, C.5, C.6 #10, D18, FW-02 muc 5"
+  },
+  {
+   "ma": "S-04",
+   "muc": "nang",
+   "tom_tat": "Khoa doi che do dua B2/B3; B2 nguoc chieu tren firmware 02/10",
+   "sua": "R-MOD-04 coil rieng, D18, ma tran 7.2"
+  },
+  {
+   "ma": "S-05",
+   "muc": "nang",
+   "tom_tat": "HMI khong biet khi board ngung gui (so dung hinh)",
+   "sua": "R-SEM-07, T-HB, P20, FW-02 muc 2"
+  },
+  {
+   "ma": "S-06",
+   "muc": "vua",
+   "tom_tat": "Chua phan tich panel khoi dong lai / mat truyen thong giua me",
+   "sua": "R-SAF-05, P19, C.6 #9, F13"
+  },
+  {
+   "ma": "S-07",
+   "muc": "vua",
+   "tom_tat": "Nut dung me bi khoa khi cua xa mo (B3)",
+   "sua": "R-SAF-04, C.6 #12, D18"
+  },
+  {
+   "ma": "S-08",
+   "muc": "vua",
+   "tom_tat": "29/58 yeu cau chua gan ca kiem",
+   "sua": "Bang truy vet 8.1, P19-P24"
+  },
+  {
+   "ma": "S-09",
+   "muc": "vua",
+   "tom_tat": "FMEA dung RPN thay vi AP (AIAG-VDA 2019); thieu rui ro",
+   "sua": "Cot AP, F13-F17"
+  },
+  {
+   "ma": "S-10",
+   "muc": "vua",
+   "tom_tat": "Popup/ban phim/ban tay che so quan trong (VDI/VDE 3850-3 §6.5)",
+   "sua": "R-NAV-07, T-KPD, P23"
+  },
+  {
+   "ma": "S-11",
+   "muc": "vua",
+   "tom_tat": "D2 mau thuan D15 (thu voi tho)",
+   "sua": "D2"
+  },
+  {
+   "ma": "S-12",
+   "muc": "vua",
+   "tom_tat": "Ngon ngu: hoi tieng Duc la sai dich; EU doi ngon ngu nuoc dung may",
+   "sua": "D7, T-FONT, R-QA-03"
+  },
+  {
+   "ma": "S-13",
+   "muc": "vua",
+   "tom_tat": "Thieu ma tran tuong thich HMI-firmware; moc goc thieu 5 file firmware",
+   "sua": "R-QA-05, P22, muc 7.2, moc goc Rev 3"
+  },
+  {
+   "ma": "S-14",
+   "muc": "vua",
+   "tom_tat": "Chua noi voi ke hoach FAT/SAT/phat hanh cua Codex (ho so 04)",
+   "sua": "Muc 7.1, AP7"
+  },
+  {
+   "ma": "S-15",
+   "muc": "vua",
+   "tom_tat": "Hieu nang panel that chi do o G5 (qua muon)",
+   "sua": "AP0-P, D20"
+  },
+  {
+   "ma": "S-16",
+   "muc": "vua",
+   "tom_tat": "Chua bao dam HMI co chu cho moi ma firmware",
+   "sua": "R-ALM-04, P21"
+  },
+  {
+   "ma": "S-17",
+   "muc": "vua",
+   "tom_tat": "Do thuong hieu lam vach nhan tren man van hanh",
+   "sua": "D1, token brand"
+  },
+  {
+   "ma": "S-18",
+   "muc": "vua",
+   "tom_tat": "Tham so bao ve ai cung sua duoc",
+   "sua": "AP0b kiem ke, F16, D17"
+  },
+  {
+   "ma": "S-19",
+   "muc": "nhe",
+   "tom_tat": "TK2 con dan EN 746-2",
+   "sua": "TK2"
+  },
+  {
+   "ma": "S-20",
+   "muc": "nhe",
+   "tom_tat": "R-TXT-01 vs bang 5.3 (dong ho me 48 hay 32)",
+   "sua": "R-TXT-01"
+  },
+  {
+   "ma": "S-21",
+   "muc": "nhe",
+   "tom_tat": "Muc 2 'so trung tinh' trai R-COL-05",
+   "sua": "Muc 2"
+  },
+  {
+   "ma": "S-22",
+   "muc": "nhe",
+   "tom_tat": "So goi/cong, P01-P15, G3 chua cap nhat",
+   "sua": "Muc 0, 00 §5-§6"
+  },
+  {
+   "ma": "S-23",
+   "muc": "nhe",
+   "tom_tat": "Dieu khoan EN 60204-1 theo ban 2018; thieu §10.3.3",
+   "sua": "Muc 3, R-COL-07"
+  },
+  {
+   "ma": "S-24",
+   "muc": "nhe",
+   "tom_tat": "Chua quy uoc dau thap phan",
+   "sua": "R-TXT-04, T-FONT"
+  },
+  {
+   "ma": "S-25",
+   "muc": "nhe",
+   "tom_tat": "Thu deo gang chua co tieu chi",
+   "sua": "P14"
+  },
+  {
+   "ma": "S-26",
+   "muc": "nhe",
+   "tom_tat": "Ngoai le chu truc 12 chua co bien ban lech chuan",
+   "sua": "ABW-01"
+  }
+ ],
+ "lech_chuan": [
+  {
+   "ma": "ABW-01",
+   "yeu_cau": "R-TXT-01 / EN ISO 9241-303 (16')",
+   "lech": "Chu truc do thi co 12 (12,8' o 0,5 m)",
+   "ly_do": "Gioi han phan tu do thi Delta",
+   "bien_phap_bu": "Gia tri chinh (BT/ET) hien bang so lon; truc chi de dinh huong",
+   "trang_thai": "da duyet (D10); mo rong cho 3 chu don vi truc (°C, %, phut) co 12 da duyet o G1 (L18)"
+  },
+  {
+   "ma": "ABW-02",
+   "yeu_cau": "R-NAV-04 / VDI/VDE 3850-3 (khe >= 14 px)",
+   "lech": "Vung cham phan tu do thi cach gieng nguong DE/FCs 8 px",
+   "ly_do": "Hang moc 70 px (DNTD-10) + do thi lon nhat co the (D10)",
+   "bien_phap_bu": "Cham nham do thi chi doi con tro; cham nham gieng chi mo ban phim, phai Enter moi ghi",
+   "trang_thai": "da duyet (G1, L18)"
+  },
+  {
+   "ma": "ABW-03",
+   "yeu_cau": "R-NAV-04 (ngoai le man day >= 56 px)",
+   "lech": "O ten ho so 264 x 44 px",
+   "ly_do": "10 ho so moi trang la rang buoc firmware (R-MOD-08)",
+   "bien_phap_bu": "Chon ho so bang o so 70 x 70; o ten chi dung khi doi ten, ngoai luc rang",
+   "trang_thai": "da duyet (G1, L18)"
+  }
+ ],
+ "phat_hien": [
+  "xem NHAT-KY.md muc Danh sach phat hien: PH-01..PH-38 (FW-01: 01-11, AP0b: 12-22, AP0: 23-35, Rev 4: 36, AP1: 37-38)"
+ ],
+ "de_nghi_thay_doi": [
+  {
+   "ma": "DNTD-01",
+   "tom_tat": "Bo 'net dut' khoi R-COL-06, R-CUS-B9, K28 (T-DASH khong dat)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-02",
+   "tom_tat": "Bo dong 'SVG goc' o KE-HOACH 5.5; icon PNG ve san dung co (T-SVG khong dat)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-03",
+   "tom_tat": "Hop xac nhan khong co nen mo; man phu nho (T-SCRIM khong dat)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-04",
+   "tom_tat": "Khong co nhan moc chay theo duong; hang moc co dinh + thanh tien trinh theo co W40094-96 (T-POS khong dat)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-05",
+   "tom_tat": "Chu giai do thi khong bam duoc; duong nen B9 phai thiet ke lai va thu rieng o AP5 (T-CURVE khong dat)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-06",
+   "tom_tat": "Bo DeltaSans; AP1 chon Arial hoac Noto Sans; co lon chi 40/48/64/72/96; quet co duoi 40 dau AP1 (T-FONT)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-07",
+   "tom_tat": "Bao mat nhip board tam bang macro HMI (HB2) o AP3, chi giua nap va xa; do lai de chac <= 3 s (T-HB dat mot phan)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-08",
+   "tom_tat": "Giu canh bao nghiem trong toi khi xac nhan bang macro HMI, dua vao AP4 (T-ALM dat; PH-05)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-09",
+   "tom_tat": "Con tro do thi B8 vao v28: EnableAnchorLine + ValueCopyAddr + the so rieng; chua 40 px tren cung do thi (T-CURSOR dat)",
+   "quyet_dinh": "DUYET (L16, 04/10/2026) — da ap vao Rev 4"
+  },
+  {
+   "ma": "DNTD-10",
+   "tom_tat": "O nguong DE/FCs ($M20, $M21) phai cham duoc tren man van hanh (tho co sua giua me): luoi 5.4 theo phuong an hang moc cao 70 px, vung ve do thi co the nho hon v27 toi 8,4 % — lech D10 (+-1 %). Bo cuc chot o G1",
+   "quyet_dinh": "DUYET (L17, 04/10/2026 — cau tra loi 1 cua cong G0b); ap vao thiet ke AP1; da ap vao KE-HOACH o Rev 5 (sau G1)"
+  },
+  {
+   "ma": "DNTD-11",
+   "tom_tat": "O nhap nhiet nap $M23 roi man van hanh sang man ho so; man van hanh chi hien thi nhiet nap (tho hiem khi chinh giua hai me)",
+   "quyet_dinh": "DUYET (L17, 04/10/2026 — cau tra loi 4 cua cong G0b); ap vao thiet ke AP1; da ap vao KE-HOACH o Rev 5 (sau G1)"
+  },
+  {
+   "ma": "DNTD-12",
+   "tom_tat": "Nhan nguon gio, trong khi rang tu dong: 'Ho so' / 'Profile' thay 'Tu dong (theo ho so)' (khong vua o 116 px)",
+   "quyet_dinh": "DUYET (L18, 04/10/2026) — da ap vao Rev 5 (NGU-NGHIA muc 8)"
+  },
+  {
+   "ma": "DNTD-13",
+   "tom_tat": "R-ICO-01: icon o lenh may co 24 thay 40; bo tieu chi so phu muc 0,12-0,25 (18/35 icon ngoai khoang du net dung 2 px), thay bang soat do dam deu tren to tong hop",
+   "quyet_dinh": "DUYET ca hai (L18, 04/10/2026) — da ap vao Rev 5 (R-ICO-01)"
+  },
+  {
+   "ma": "DNTD-14",
+   "tom_tat": "R-QA-04: 2 cho chu cach bien khung < 8 px: 'Canh bao' dang mo (6 px), 'Thuc 48.5 rpm' (5 px)",
+   "quyet_dinh": "DUYET theo phuong an Claude de nghi (L18, 04/10/2026): chap nhan 6 px; toc do trong thu so nguyen o AP2, khong duoc thi chap nhan 5 px — da ap vao Rev 5 (R-QA-04, so tay AP2 buoc 3c)"
+  },
+  {
+   "ma": "DNTD-15",
+   "tom_tat": "Chu tinh 10.6 cua v28 ve luc chay (UseBMPText=0 + ElementSmoothFont=1) thay cho anh chu SmoothFont=1 cua R-TXT-02/DG6. Ly do do o AP2: anh chu kieu thuong chi 2 mau, rong hon mockup 7-10 %, Arial Narrow vo hieu, dai nen theo FgColor, anh chu dung chung. Phuong an A ve luc chay (Claude de nghi; panel that chua kiem), B giu anh chu, C anh chu + font hep khac",
+   "quyet_dinh": "DUYET (L22, 05/10/2026): A — chu tinh 10.6 ve luc chay (UseBMPText=0); con no: kiem dau tieng Viet + Arial Narrow tren panel that (AP0-P) — da ap vao ho so Rev 6 va thu vien AP2"
+  },
+  {
+   "ma": "DNTD-16",
+   "tom_tat": "Bo cuc nut che do + START theo bien cam that 38 px (mockup 26 px): A dong ly do va nhan START o +1..+19 (da dung o ban thu), B khoa nut che do khong hien bien cam + icon khoa, C bo dong ly do",
+   "quyet_dinh": "DUYET (L22, 05/10/2026): B — nut che do an bien cam Delta, icon khoa 24 px doc cung coil + dong ly do; START va nut man 1 giu bien cam Delta — da ap vao ho so Rev 6 va thu vien AP2"
+  },
+  {
+   "ma": "DNTD-17",
+   "tom_tat": "5 cho ban dung lech chi tiet mockup G1: the con tro khong icon; dong Thuc o so can phai; dong hau qua START dat theo chu dai nhat; toc do trong so nguyen (bo ngoai le 5 px cua DNTD-14); o cai gas khoa khong hien bien cam",
+   "quyet_dinh": "DUYET (L22, 05/10/2026): duyet ca 5 cho lech mockup G1 — da ap vao ho so Rev 6 va thu vien AP2"
+  },
+  {
+   "ma": "DNTD-18",
+   "tom_tat": "Gop nut nhan doi cua o lenh (DOCK-01) va nut Cai dat (DOCK-02) khi nut nhan KHONG cung chuc nang voi nut icon giu lai (PH-51): 2:150, 2:63 khong khoa B6 (nut icon co); 2:43 khong nhap nhay (2:42 co); 2:38 lech Order; 2:79 lech SetLowSecurity. A gop, giu cau hinh nut icon (Claude de nghi); B giu hanh vi nut nhan; C khong gop",
+   "quyet_dinh": "DUYET (L22, 05/10/2026): A — gop nut nhan doi, giu cau hinh nut icon (khoa B6 luon ap dung; SetLowSecurity=1; Order theo nut icon) — da ap vao ho so Rev 6 va thu vien AP2"
+  },
+  {
+   "ma": "DNTD-19",
+   "tom_tat": "Nhap nhay cua phan tu v26 khi sang v28 (PH-57, PH-58; 17 State mang Twinkles): A khong nhap nhay (dang dung o ban thu); B nhap nhay cung mau bang hai mat anh + coil nhip (them chuc nang, phai vao danh sach cho phep); C giu dao mau cua Delta (trai R-COL-07; lam nhoe ca man khi co anh chu)",
+   "quyet_dinh": "DUYET (L22, 05/10/2026): A — khong nhap nhay; Twinkles cua 15 phan tu v26 dua ve 0 khi dung lai (muc COL-07) — da ap vao ho so Rev 6 va thu vien AP2"
+  },
+  {
+   "ma": "DNTD-20",
+   "tom_tat": "Canh bao CHUA XAC NHAN hien the nao khi v28 khong nhap nhay (PH-66: R-ALM-01, P10, D10 con doi nhap nhay, trai DNTD-19). A khong nhap nhay o dau ca (bieu tuong dac + chu); B ngoai le cho bieu tuong canh bao, nhap nhay cung mau bang hai mat anh + coil nhip; C giu chu cu, quyet o AP5",
+   "quyet_dinh": "DUYET A (L24, 05/10/2026): khong nhap nhay o dau; canh bao chua xac nhan = bieu tuong to dac + chu \"Chua xac nhan\" — da ap vao ho so Rev 7"
+  },
+  {
+   "ma": "DNTD-21",
+   "tom_tat": "Xoa phan tu trang tri cu tren man duoc dung lai — A: luat trang tri thuan (loai 10, khong dia chi, khong an/hien, khong macro)",
+   "quyet_dinh": "DUYET (L27, 05/10/2026) — ap trong AP3"
+  },
+  {
+   "ma": "DNTD-22",
+   "tom_tat": "Doi khoa 3 nhom phan tu hien thi cu: 2:110 an/hien theo B11; 2:19 so nguyen; 2:32 an khi tu dong — A: them 3 muc",
+   "quyet_dinh": "DUYET (L27, 05/10/2026) — ap trong AP3"
+  },
+  {
+   "ma": "DNTD-23",
+   "tom_tat": "Chu nguon Ho so cua gio/trong — A: them 1 coil tinh trong macro nen (W40023=1 & W40082!=0 & W40083=0), mo rong MOD-07b",
+   "quyet_dinh": "DUYET (L27, 05/10/2026) — ap trong AP3"
+  },
+  {
+   "ma": "DNTD-24",
+   "tom_tat": "Nhan khoi ap hut — A: Ap hut / Vacuum, Pa; bo sung tu dien nhan ($M48, chu nguon Ho so/Profile cho $M34, $M35, $M48)",
+   "quyet_dinh": "DUYET (L27, 05/10/2026) — ap trong AP3"
+  },
+  {
+   "ma": "DNTD-25",
+   "tom_tat": "Bo gac chan AP3: dia chi doc moi + cap o gio/ap hut trung cho — A: khai dia_chi_moi 7 o, mien cap cung co an/hien trong luat kieu",
+   "quyet_dinh": "DUYET (L28, 05/10/2026) — ap trong AP3"
+  },
+  {
+   "ma": "DNTD-26",
+   "tom_tat": "Den tin hieu lua W40060 (2:36) — A: icon lua trang tren nen xanh trong o Lenh gas, khong chu",
+   "quyet_dinh": "DUYET (L28, 05/10/2026) — ap trong AP3"
+  },
+  {
+   "ma": "DNTD-27",
+   "tom_tat": "Dong hau qua nut dung khi $M37 = 0 — A: \"Gas KHÔNG tắt\" / \"Gas stays ON\" + tu dien nhan",
+   "quyet_dinh": "DUYET (L28, 05/10/2026) — ap trong AP3"
+  },
+  {
+   "ma": "DNTD-28",
+   "tom_tat": "Vi tri lop MAT KET NOI BOARD — A: che hang so BT / ET",
+   "quyet_dinh": "DUYET (L28, 05/10/2026) — ap trong AP3"
+  }
+ ],
+ "g0b_04_10": {
+  "luc": "2026-10-04 21:19",
+  "lenh": "L17: hoi di",
+  "tra_loi": {
+   "1_sua_nguong_DE_FCs_giua_me": "Co sua giua me",
+   "2_khoang_cach_doc_BT_ET": "Khoang 1,5 m",
+   "3_gang_tay": "Khong deo gang",
+   "4_chinh_nhiet_nap_giua_hai_me": "Hiem khi hoac khong",
+   "5_them_buoc_xac_nhan": "Khong them gi",
+   "6_tu": "Mixer = Tay dao (chu may tu dat); Preheat = Lam nong long; Afterburner = Buong dot khoi",
+   "7_so_can": "nguyen van: 'nhu cu, ko sua gi them' => Claude hieu: giu o can, den can thap, macro kep can dich nhu v26; PH-12 khong xu ly o v28",
+   "cong_G0b": "Duyet G0b, lam AP1"
+  },
+  "da_ghi_vao": "thiet-ke/NGU-NGHIA.md muc 5, 6, 7.1, 14.2 (ban truoc: luu-tru/G0b/NGU-NGHIA_truoc-G0b.md 329ab978ce314650)",
+  "con_cho_chu_may": [
+   "PH-13, PH-14: sua ngay hay de v28",
+   "FW-01: nap board, commit, ban HMI va 15 dong canh bao"
+  ]
+ },
+ "ap1_04_10": {
+  "luc": "2026-10-04 22:35",
+  "lenh": "L17: Duyet G0b, lam AP1",
+  "ket_qua": "AP1 XONG, dung o cong G1. Kiem K1-K12 dat tren 6 mockup; 2 cho cho DNTD-14; khong con muc CRITICAL/HIGH trong bang kiem UI/UX Pro Max",
+  "ma_bam": {
+   "tokens.json": "4651f18bb8e920b7",
+   "v28_layout.py": "f36a89e3e803a40c",
+   "icon_210_png_gop": "f34abcff650323d1",
+   "svg_tu_ve_gop": "b46a4883f3f73910",
+   "mockup_12_file_gop": "75802a7304ceb7fb",
+   "kiem_mockup.py": "c3a39f3638a24a14",
+   "kiem-mockup.json": "219fdbd66e602918",
+   "STYLEGUIDE.md": "8a6d497343b883a3",
+   "checklist-uiux.md": "05250ea798374e63",
+   "BB_T-FONT4.md": "67057a32abd96315",
+   "G1_thiet-ke.md": "2c05475bf6ba31da",
+   "OTL30A-T-FONT4.dpa": "49574d83b9b25fae"
+  },
+  "phat_hien_moi": [
+   "PH-37 Arial Narrow thieu chu co dau tieng Viet",
+   "PH-38 co 18 kieu thuong trong nhu dam"
+  ],
+  "con_cho_chu_may": [
+   "G1: duyet hinh 6 mockup, DNTD-12..14, ABW-01 mo rong, ABW-02, ABW-03, chu moi (phu luc A bao cao G1)",
+   "AP2 tro di: can lenh rieng",
+   "FW-01: nap board, commit, ban HMI va 15 dong canh bao",
+   "PH-13, PH-14",
+   "AP0-P",
+   "FW-02"
+  ]
+ },
+ "g1_04_10": {
+  "luc": "2026-10-04 22:44",
+  "lenh": "L18: duyet G1",
+  "ket_qua": "Cong G1 DAT. DNTD-12..14 duyet theo phuong an Claude de nghi; ABW-01 mo rong, ABW-02, ABW-03 duyet; chu moi (phu luc A bao cao G1) duyet. Thiet ke dong bang (moc_goc.thiet_ke_G1). Ho so len Rev 5 (sua_rev5.py 50 phep sua, kiem_rev5.py 24/24)",
+  "con_cho_chu_may": [
+   "AP2 (thu vien thanh phan): can lenh 'lam AP2'",
+   "FW-01: nap board, commit, ban HMI va 15 dong canh bao",
+   "PH-13, PH-14: sua ngay hay de v28",
+   "AP0-P (can panel that)",
+   "FW-02"
+  ]
+ },
+ "ap2_05_10": {
+  "luc": "2026-10-05 02:00",
+  "lenh": "L19: lam AP2; L20: Cho sua, lam tiep AP2; 'cu lam tiep di nhe'",
+  "ket_qua": "AP2 XONG, dung o cong G2. Test: don vi 58/58, dung 8/8, bien dich 9/9, chay HMIApp 17/17. PH-39 dong (den kieu bit doc coil; link Modbus Slave khong co bit-trong-word). Chay that lo 6 loai loi hien thi (PH-40..45) -> do bang 3 thi nghiem (T-CHU, T-FNT, T-RT) va sua thu vien. Thu vien ho tro hai cach ve chu tinh: 'anh' (R-TXT-02 Rev 5, mac dinh cua Kit28) va 'chay' (UseBMPText=0, de nghi DNTD-15). Hai ban thu: OTL30A-T-AP2 (chay) va OTL30A-T-AP2A (anh)",
+  "ma_bam": {
+   "ui_kit_v28.py": "62183c74535fc857",
+   "ui_parts_v28.py": "b9c2aecb8b005837",
+   "ui_guard2.py": "667c91c6364a78b3",
+   "test_v28.py": "e7b2015b0f57a410",
+   "cho-phep-doi-chuc-nang.json": "f1bb5367958c3fb5",
+   "OTL30A-T-AP2.dpa": "75426ac0257ba07f",
+   "OTL30A-T-AP2A.dpa": "a3fdc439c0144439",
+   "OTL30A-T-PH39.dpa": "3075ceef366385da",
+   "OTL30A-T-CHU.dpa": "97ab457b5480fbe3",
+   "OTL30A-T-FNT.dpa": "73be91c0e175faa9",
+   "OTL30A-T-RT.dpa": "0e188f00bba75129",
+   "G2_review-codex.md": "6ddbd975d4407788",
+   "ket-qua_don-vi.json": "b6d16ad12d8788f9",
+   "ket-qua_chay.json": "6796c0a54beae04e",
+   "to_AP2_chay.png": "2b59590903bc4a88",
+   "to_AP2_anh.png": "ceaeca85a235a17d"
+  },
+  "phat_hien_moi": [
+   "PH-39 DONG: kieu bit/word cua den phai khop dia chi",
+   "PH-40 dai nen anh chu son bang FgColor (DG6, R-TXT-02 ghi sai khoa)",
+   "PH-41 Arial Narrow + FontRatio vo hieu voi chu tinh dang anh",
+   "PH-42 chu dai hon hop bi ngat theo ky tu; xuong dong cung la \\r\\n",
+   "PH-43 DIAScreen dung chung anh chu cho chu trung chuoi",
+   "PH-44 chu nut can tren/duoi cham vien; exact-lint mo hinh sai chu ve luc chay",
+   "PH-45 be rong chu that lech PIL; anh chu kieu thuong chi 2 mau",
+   "PH-46 macro v26 ghi de W40001, W40151, B3, B10, B11 trong ban thu",
+   "PH-47 bien cam that cua Delta 38 px (mockup 26 px)",
+   "PH-48 den mau 2:36 mang anh ngon lua; o so RoR khong dau",
+   "PH-49 hinh 10.2 khong vien day 1 px khong duoc ve"
+  ],
+  "thiet_ke_G1": "khong doi — B0 kiem 05/10: 33/33 ma bam khop",
+  "con_cho_chu_may": [
+   "G2: Codex review theo bao-cao/G2_review-codex.md muc 7",
+   "DNTD-15: cach ve chu tinh (Claude de nghi A = ve luc chay)",
+   "DNTD-16: nut che do + START voi bien cam 38 px (de nghi A)",
+   "DNTD-17: 5 cho lech nho so voi mockup (de nghi duyet)",
+   "sau khi quyet DNTD: cho hay khong cho sua ho so len Rev 6 (DG6, R-TXT-02, K8, so tay AP2/AP3)",
+   "AP3 tro di: can lenh rieng",
+   "FW-01: nap board, commit, ban HMI va 15 dong canh bao",
+   "PH-13, PH-14",
+   "AP0-P (can panel that; neu chon DNTD-15 A thi them 2 phep thu chu ve luc chay)",
+   "FW-02"
+  ],
+  "khong_duoc_tu_lam": "nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, AP3 tro di, FW-02, sua v26/v27, sua cong cu MCP, sua ho so (Rev 5 dong bang) truoc khi DNTD duoc duyet",
+  "dntd_ke_tiep": "DNTD-18",
+  "ph_ke_tiep": "PH-50",
+  "tien_trinh_con_chay": "khong (da kiem: khong con DIAScreen, HMIApp, board ao)"
+ },
+ "ap2_sua_g2_05_10": {
+  "luc": "2026-10-05 10:40",
+  "lenh": "L21: cho phep do (sua 8 muc CX-01..08 theo review G2 cua Codex; dung o cong G2)",
+  "ket_qua": "Da sua ca 8 muc. Test tren ma da chot: don vi 162/162, dung 12/12, bien dich 11/11, HMIApp 94/94; bo do tu kiem 22/22. 11 ban pha cua Codex deu bi chan. B0 DAT 33/33. Khong con DIAScreen / HMIApp chay",
+  "thay_doi_chinh": [
+   "CX-01 ui_macro28.py: doc macro bang ma lenh + toan hang; dich ghi va DAI ghi; chay het bang chan tri; dac ta C.5 (C5-nen, C5-start); macro dong ho chi noi cuoi + dai duoc ghi",
+   "CX-02 van tay MAC DINH CHAN: 279 ten khoa phan tu, Value/Twinkles/SoundIndex cua State, 37 khoa cap man, bam 50 muc cau hinh (ca bang canh bao), phan con lai cua [Application]",
+   "CX-03 phan tu moi co chuc nang = ban sao chuc nang cua phan tu goc nhu_pt (+ khac); gia tri bat buoc dung ca khi khoa khong doi",
+   "CX-04 xoa qua dieu_kien_may: tham chieu man treo, con_ban_sao, can_co (no ban giao), bang_chung gan ma bam nguon",
+   "CX-05/06 do chu bang anh DOI CHUNG KHONG CHU (OTL30A-T-AP2-0, -AP2A-0); chu phai hien tinh tu bo nho doc lai; 3 trang thai a/b/c; nhan EN/VI tung o; bien cam; cung ma tran cham cho ca hai ban",
+   "CX-07 ngat_dong so can tren voi gioi han dong o moi nhanh; o_lenh/thanh_duoi co le_nhan (ban anh chu khai ro 4)",
+   "CX-08 khoa() chi nhan coil cua link, luon ghi du 4 khoa roi doc lai; co_khoa(); thanh phan tu kiem khoa; bo gac kiem cap Link/Var"
+  ],
+  "phat_hien_moi": [
+   "PH-50 muc cho phep phai co hieu luc o goi sau",
+   "PH-51 5/8 nut nhan doi KHONG cung chuc nang voi nut icon (B6, Twinkles, Order, SetLowSecurity)",
+   "PH-52 cong cu _rebuild_screen bo mat [AuxKeyElement] cua man 1 va 30 (Kit bu bang chot(); cong cu CHUA sua)",
+   "PH-53 gia tri bat buoc chi duoc so o khoa co doi",
+   "PH-54 set_prop noi khoa chua co vao cuoi khoi, thieu ReadLink",
+   "PH-55 ca 'macro nen dung' cua test cu khong dung C.5",
+   "PH-56 bo do theo mau nhan nham vien / icon / o so",
+   "PH-57 Twinkles cua v26 = dao mau: o lenh nen den vien tim (trai R-COL-07)",
+   "PH-58 anh chu muot + mot State Twinkles=1 lam HMIApp ve nhoe ca man (E3)"
+  ],
+  "ma_bam": {
+   "ui_kit_v28.py": "e328ac48439bd7d6",
+   "ui_parts_v28.py": "b395b1c4eb34ecd5",
+   "ui_guard2.py": "c2701463426c4263",
+   "ui_macro28.py": "b0b8b5891738862f",
+   "mau_macro_c5.py": "c72e247a196c1550",
+   "test_v28.py": "63cdc76acc67cdcf",
+   "v28_layout.py": "f36a89e3e803a40c",
+   "cho-phep-doi-chuc-nang.json": "ead6121995335b1f",
+   "tokens.json": "4651f18bb8e920b7",
+   "OTL30A-T-AP2.dpa": "b2dc3530f1053ebb",
+   "OTL30A-T-AP2A.dpa": "c18b714a498534d8",
+   "OTL30A-T-AP2-0.dpa": "e4f916d8836f25ef",
+   "OTL30A-T-AP2A-0.dpa": "aec2ebffc35d57e9",
+   "ket-qua_don-vi.json": "d906adfa2345b376",
+   "ket-qua_dung.json": "8123086430b54dab",
+   "ket-qua_bien-dich.json": "417f8e2f0040bd8f",
+   "ket-qua_chay.json": "7ae499593f4f1a9b",
+   "to_AP2_chay.png": "732fd488bee534fb",
+   "to_AP2_anh.png": "b5701d35377f6f8e",
+   "do_bien-cam.json": "a8d2c75903ee296d",
+   "chay_le-chu-that.json": "496029039f5be5c4",
+   "anh_le-chu-that.json": "5810ef5420671f8c",
+   "OTL-30A-AI-1002-v26.dpa": "7351ef51786ad029",
+   "OTL30A-T-PH58.dpa": "9a77ca202e4df1c6",
+   "OTL30A-T-PH58B.dpa": "eaf2186ee13ccf86",
+   "thi_nghiem_ph58.py": "468d9f928e6cc37a",
+   "ket-qua_ph58.json": "a147bed647a2a4e4",
+   "G2_tra-loi-Codex_2026-10-05.md": "c101b5757a443dc0"
+  },
+  "cho_chu_may": "khong con — DNTD-15..19 da quyet o L22 (xem ap2_l22_05_10)",
+  "khong_duoc_lam_khi_chua_co_lenh": "AP3 tro di, nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, FW-02, sua v26/v27, sua cong cu MCP (ke ca _rebuild_screen cua PH-52), sua ho so Rev 5 truoc khi DNTD duoc duyet",
+  "dntd_ke_tiep": "DNTD-20",
+  "ph_ke_tiep": "PH-60",
+  "tien_trinh_con_chay": "khong (da kiem: khong con DIAScreen, HMIApp, board ao)"
+ },
+ "ap2_l22_05_10": {
+  "luc": "2026-10-05 12:05",
+  "lenh": "L22: cai gi can toi quyet thi hoi di (7 cau tra loi) + 'tiep di'",
+  "ket_qua": "Da ap 5 quyet dinh DNTD-15..19 vao ho so (Rev 6) va thu vien AP2; da sua cong cu theo PH-52. Test tren ma da chot: don vi 181/181, dung 12/12, bien dich 11/11. HMIApp: chay rieng 96/96 (2 luot); luot nam trong 'het' chi 77/93 vi mot phien cua ban chu ve luc chay bi ve nhoe ca man (PH-59, khong lap lai duoc: 16/16 phien thi nghiem net). B0 dat. Khong con DIAScreen / HMIApp chay",
+  "thay_doi_chinh": [
+   "DNTD-15: Kit28 mac dinh chu_tinh='chay'",
+   "DNTD-16: nut_che_do an bien cam Delta (ViewMode=0), icon khoa 24 px bang den bit doc cung coil; tu choi neu khoa con hien bien cam hoac den doc coil khac",
+   "DNTD-17: MOD-04a/04c, MOD-06a/06c trong danh sach cho phep (o cai gas khoa khong hien bien cam)",
+   "DNTD-18: DOCK-01b/01c/01d, DOCK-02 — xoa nut nhan doi lech chuc nang, giu cau hinh nut icon",
+   "DNTD-19: COL-07 dua Twinkles cua 15 phan tu ve 0; bo gac cho doi State cua phan tu cu chi qua muc trang_thai",
+   "Bo gac: phep 'ban sao con nguyen' chi bo qua khoa ma chinh muc cho phep cho doi (truoc do bo qua nham khoa InterLock)",
+   "PH-52: dpa_writer._rebuild_screen giu muc giua [Screen] va phan tu dau (6/6 ca hoi quy writer); Kit van giu chot()"
+  ],
+  "phat_hien_moi": [
+   "PH-59 mot phien HMIApp cua ban chu ve luc chay bi ve nhoe ca man, cham nhan o lenh khong an; 1 trong 3 luot; khong lap lai duoc; nguyen nhan chua ro — MO"
+  ],
+  "ma_bam": {
+   "ui_kit_v28.py": "6d8979e57bcc4167",
+   "ui_parts_v28.py": "c71fbc2cf0324232",
+   "ui_guard2.py": "40a1c7c201aa6ba4",
+   "ui_macro28.py": "b0b8b5891738862f",
+   "mau_macro_c5.py": "c72e247a196c1550",
+   "test_v28.py": "8bc11d44399a3987",
+   "v28_layout.py": "f36a89e3e803a40c",
+   "cho-phep-doi-chuc-nang.json": "7b0dd419f5f03d67",
+   "OTL30A-T-AP2.dpa": "5328f2058938451e",
+   "OTL30A-T-AP2-0.dpa": "03b4f579402b8bd8",
+   "OTL30A-T-AP2A.dpa": "3041975dd90439df",
+   "OTL30A-T-AP2A-0.dpa": "c5055da805fa8f89",
+   "ket-qua_don-vi.json": "adc76f38718cc22e",
+   "ket-qua_dung.json": "27f2a31d1aef0d35",
+   "ket-qua_bien-dich.json": "417f8e2f0040bd8f",
+   "ket-qua_chay.json": "5db5361ef9035ec4",
+   "to_AP2_chay.png": "c4fbd2b009cc9863",
+   "to_AP2_anh.png": "77983ffad55900fa",
+   "ket-qua_dntd16.json": "60c9d0a00d07e9e0",
+   "do_dntd16.py": "0ec92e8b5d9c9ea6",
+   "ket-qua_ph59.json": "db86495e045f8a49",
+   "thi_nghiem_ph59.py": "41bf56f69c4ede17",
+   "mcp-dpa/dpa_writer.py": "4f8a90875d9fd33d",
+   "mcp-dpa/test_writer_regressions.py": "def907e16bb82921",
+   "script/sua_rev6.py": "af3caf71eea2e24b",
+   "script/kiem_rev6.py": "2778b2e3d96bc171",
+   "bao-cao/G2_tra-loi-Codex_2026-10-05.md": "0ae7c98c14b5bb07"
+  },
+  "cho_chu_may": "khong co quyet dinh nao dang cho. Buoc ke: Codex review lai G2 (ban da ap). AP3 can cong G2 dat + lenh \"lam AP3\"",
+  "khong_duoc_lam_khi_chua_co_lenh": "AP3 tro di, nap board/panel, commit, ban HMI va 15 dong canh bao, AP0-P, FW-02, sua v26/v27",
+  "no_con_lai": [
+   "PH-59 mo",
+   "DNTD-15: kiem dau tieng Viet + Arial Narrow tren panel that (AP0-P)",
+   "test_writer.py 3/8 la loi co san cua cong cu (khong thuoc viec nay)",
+   "cac file .bak cua ban thu trong thu-nghiem chua xoa"
+  ],
+  "dntd_ke_tiep": "DNTD-20",
+  "ph_ke_tiep": "PH-60",
+  "tien_trinh_con_chay": "khong (da kiem)"
+ },
+ "g2_review_lan2_05_10": {
+  "luc": "2026-10-05 12:21",
+  "lenh": "L23: codex hit limit roi, nen ban review luon di",
+  "ket_qua": "G2 CHUA DAT. 10 ca pha tren ban sao v26: 8 lot (0 vi pham), 2 bi chan vi ly do phu. Khong sua gi",
+  "phat_hien": {
+   "PH-60": "cao — trao nhan / mat nut giua hai nut lenh khong bi bat (chu, anh la khoa chi-hien-thi)",
+   "PH-61": "cao — day nut ra ngoai man, thu 1x1, de nut len nut khong bi bat (toa do la khoa chi-hien-thi; phan A khong kiem hinh hoc)",
+   "PH-62": "trung binh — trung nPartsID: phan tu gia lot van tay (Kit.save co chan, bo gac thi khong)",
+   "PH-63": "trung binh — phan tu hien thi moi doc dia chi la khong bi xet",
+   "PH-64": "trung binh — bo gac khong doi thay doi bat buoc (v26 nguyen ven qua nhu ban phat hanh)",
+   "PH-65": "trung binh — B0 khong bam thu vien AP2 va danh sach cho phep",
+   "PH-66": "trung binh — Rev 6 mau thuan: R-ALM-01, P10, D10 con doi nhap nhay (loi cua Claude khi lap Rev 6) -> DNTD-20",
+   "PH-59": "mo tu L22"
+  },
+  "ma_bam": {
+   "bao-cao/G2_review-lan2_Claude_2026-10-05.md": "6254ab0332126830",
+   "pha_bo_gac.py": "706209095bbe7c21",
+   "kiem_p7.py": "db9fa7957a33c49e",
+   "ket-qua_pha.json": "143cb0ec717d0b92"
+  },
+  "cho_chu_may": "lenh cho sua bo gac theo PH-60..64 (+ them 10 ca pha vao test); quyet DNTD-20; co cho Codex review doc lap sau khi sua hay khong",
+  "khong_duoc_lam_khi_chua_co_lenh": "sua bo gac / thu vien / ho so, AP3 tro di, nap board/panel, commit, AP0-P, FW-02, sua v26/v27",
+  "dntd_ke_tiep": "DNTD-21",
+  "ph_ke_tiep": "PH-67"
+ },
+ "ap2_l24_05_10": {
+  "luc": "2026-10-05 13:54",
+  "lenh": "L24: can toi quyet gi thi hoi di (4 cau tra loi) + tiep",
+  "ket_qua": "Bo gac them phan C (PH-60..64 + luat che phu); 16 ca + 2 phep kiem moi trong test; ho so Rev 7 (DNTD-20 A). Test tren ma chot: don vi 198/198, dung 16/16, bien dich 11/11, HMIApp chay rieng 95/96 (loi con lai = phep tu kiem dua tren PH-58 da sai); trong 'het': 92/96 va 78/93 do PH-59. Review lan 2 cua Claude: 14/15 ca tan cong bi chan, Q7 lot (PH-67). B0 dat. Khong con HMIApp / DIAScreen",
+  "phat_hien_moi": [
+   "PH-59 cap nhat: hai che do ve HMIApp theo phien (S / X); bo do so khac phien",
+   "PH-67 gioi han luat nghia (thap)",
+   "PH-68 ket luan PH-58 sai; phep tu kiem PH-58 khong con dung"
+  ],
+  "loi_cua_Claude": "chep de mat anh cua luot het 3 khi luu bang chung (con nhat ky + bang phan loai)",
+  "ma_bam": {
+   "ui_kit_v28.py": "6d8979e57bcc4167",
+   "ui_parts_v28.py": "c71fbc2cf0324232",
+   "ui_guard2.py": "92a30654f2a49550",
+   "ui_macro28.py": "b0b8b5891738862f",
+   "mau_macro_c5.py": "c72e247a196c1550",
+   "test_v28.py": "84ef52297541bb59",
+   "v28_layout.py": "f36a89e3e803a40c",
+   "cho-phep-doi-chuc-nang.json": "e09d4d6b6f60e5a4",
+   "nhan-chuc-nang.json": "3cf5b2ebe58bb111",
+   "OTL30A-T-AP2.dpa": "5328f2058938451e",
+   "OTL30A-T-AP2-0.dpa": "03b4f579402b8bd8",
+   "OTL30A-T-AP2A.dpa": "3041975dd90439df",
+   "OTL30A-T-AP2A-0.dpa": "c5055da805fa8f89",
+   "ket-qua_don-vi.json": "cbf46761a5500053",
+   "ket-qua_dung.json": "637a55c0d9345fed",
+   "ket-qua_bien-dich.json": "417f8e2f0040bd8f",
+   "ket-qua_chay.json": "9a06f90ba39b4b6c",
+   "che_do_ve.py": "1606e968f1897a66",
+   "review/pha_bo_gac.py": "5d6b280b875a5820",
+   "review/pha_lan2.py": "faa5250e239eab63",
+   "review/ket-qua_pha.json": "c192c627207d4870",
+   "review/ket-qua_pha_lan2.json": "274557cd0a6f3f69",
+   "bao-cao/G2_review-lan2_Claude_2026-10-05.md": "79f0e0f69625664c",
+   "script/sua_rev7.py": "6bd7e2b23bc183d6"
+  },
+  "cho_chu_may": [
+   "duyet cong G2 (bo gac) hay chua",
+   "lenh sua bo do HMIApp theo PH-59 / PH-68 truoc AP3",
+   "khi G2 dat: dong bang ma bam thu vien vao moc goc (PH-65, da duyet o L24)"
+  ],
+  "khong_duoc_lam_khi_chua_co_lenh": "duyet G2, sua bo do, AP3 tro di, nap board/panel, commit, AP0-P, FW-02, sua v26/v27",
+  "dntd_ke_tiep": "DNTD-21",
+  "ph_ke_tiep": "PH-69",
+  "tien_trinh_con_chay": "khong (da kiem)"
+ },
+ "ap2_l25_05_10": {
+  "luc": "2026-10-05 14:30",
+  "lenh": "L25: hoi di (4 cau tra loi)",
+  "ket_qua": "Cong G2 DAT. Bo do HMIApp chiu hai che do ve; ban phat hanh tu kiem kieu moi man co doi (PH-67 c); ho so Rev 8 (rut lai PH-58). Hai luot het lien nhau tren cung ma: 198/198, 18/18, 11/11, 100/100 (luot 1: ban anh chup lai doi chung 2 lan; luot 2: 1 lan). Thu vien dong bang (moc_goc.thu_vien_G2); B0 dat. Khong con HMIApp / DIAScreen",
+  "phat_hien_cap_nhat": {
+   "PH-58": "RUT LAI (PH-68)",
+   "PH-59": "DA XU LY o bo do (so cung che do, chup lai, dung sai le doc o X); nguyen nhan chon che do chua ro",
+   "PH-65": "DONG — thu_vien_G2",
+   "PH-67": "(c) DONG bang --phat-hanh; (a)(b) gioi han da biet, bu bang soat anh P10",
+   "PH-68": "DONG — Rev 8 + phep tu kiem moi"
+  },
+  "ma_bam": {
+   "ket-qua_don-vi.json": "cbf46761a5500053",
+   "ket-qua_dung.json": "60d491c502afd83b",
+   "ket-qua_bien-dich.json": "417f8e2f0040bd8f",
+   "ket-qua_chay.json": "349828991b6076c4",
+   "ket-qua_tu-kiem-do.json": "4b998d9ec70bf27c",
+   "to_AP2_chay.png": "c4fbd2b009cc9863",
+   "to_AP2_anh.png": "d5c98db99b6ff591",
+   "l25_het1.log": "b4f567f788675963",
+   "l25_het2.log": "8915d5dff5783d94",
+   "l25_che-do-1.json": "15ff7c1e7f424d59",
+   "l25_che-do-2.json": "08f6191d67c1f9d6",
+   "OTL30A-T-AP2.dpa": "5328f2058938451e",
+   "OTL30A-T-AP2-0.dpa": "03b4f579402b8bd8",
+   "OTL30A-T-AP2A.dpa": "3041975dd90439df",
+   "OTL30A-T-AP2A-0.dpa": "c5055da805fa8f89",
+   "script/sua_rev8.py": "aecc80b1631e948c",
+   "script/b0_kiem_moc_goc.py": "29a114e4d2faf670"
+  },
+  "cho_chu_may": "lenh \"lam AP3\" (dung o cong G3). Khi AP3 can doi thu vien / danh sach: phai co lenh va ghi moc thu_vien_G2 moi",
+  "khong_duoc_lam_khi_chua_co_lenh": "AP3 tro di, nap board/panel, commit, AP0-P, FW-02, sua v26/v27, sua thu vien da dong bang",
+  "dntd_ke_tiep": "DNTD-21",
+  "ph_ke_tiep": "PH-69",
+  "tien_trinh_con_chay": "khong (da kiem)"
+ },
+ "dntd_ke_tiep": "DNTD-34",
+ "thu_vien_dang_sua": {
+  "ghi_chu": "L27, L28 (AP3): thu vien da dong bang o G2 duoc sua theo lenh cho DNTD-21..25, 27; moc_goc.thu_vien_G2 CHUA cap nhat — ghi moc moi o G3 (B0 se bao LECH cho toi luc do)",
+  "file": [
+   "ui_guard2.py",
+   "ui_macro28.py",
+   "mau_macro_c5.py",
+   "test_v28.py",
+   "cho-phep-doi-chuc-nang.json",
+   "nhan-chuc-nang.json"
+  ],
+  "ban_truoc": "luu-tru/truoc-L27/",
+  "da_ghi_moc": "moc_goc.thu_vien_G3 05/10 18:41 — doi so voi G2: ui_guard2.py, ui_macro28.py, mau_macro_c5.py, test_v28.py, cho-phep-doi-chuc-nang.json, nhan-chuc-nang.json"
+ },
+ "ap3_05_10": {
+  "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1005-v28-AP3.dpa",
+  "sha256_16": "71e424c0f22fa247",
+  "dung": "_script/ui_g3.py (python ui_g3.py dung | gac)",
+  "bo_kiem": "_script/test_ap3.py tinh | hmi | board | het; ket qua thu-nghiem/AP3/G3/",
+  "ket_qua": {
+   "tinh": "13 dat, 1 khong dat (P10 ly do khoa), 9 ghi nhan",
+   "hmi": "39 dat, 8 khong dat (P06 goc bo; P23 ban phim x6 + man phu 1)",
+   "board": "19 dat, 1 khong dat (con tro — loi cach thu, do lai dat o con_tro_210s.json va hmi), 5 ghi nhan",
+   "test_v28": "don-vi 230/230, dung 18/18, bien-dich 11/11, chay 100/100"
+  },
+  "phat_hien_moi": "PH-70..PH-80",
+  "de_nghi": "DNTD-29..33 cho chu may",
+  "firmware_ghi_nhan": "KB9: firmware HUY me + cat gas khi HMIApp bat lai (FW-02 muc 4); KB8: van nhan doi che do giua me (FW-02 muc 1); P20 ranh: cho nhip tim FW-02",
+  "chua_lam": "vong sua sau G3 (Q5) — chi lam khi co lenh; khong nap panel/board; khong commit; AP4 tro di chua duoc phep",
+  "ph_ke_tiep": "PH-81"
+ }
+}

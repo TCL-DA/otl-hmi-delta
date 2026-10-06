@@ -1,0 +1,1036 @@
+{
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-CHU.dpa",
+ "sha256_16": "97ab457b5480fbe3",
+ "man": "92",
+ "bien_the": [
+  {
+   "ma": "A0",
+   "loai": "chu",
+   "pid": "2",
+   "hop": [
+    20,
+    16,
+    170,
+    40
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FF0000",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chỉ FgColor = #FF0000"
+  },
+  {
+   "ma": "A1",
+   "loai": "chu",
+   "pid": "3",
+   "hop": [
+    185,
+    16,
+    335,
+    40
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#00C000",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chỉ BgColor = #00C000"
+  },
+  {
+   "ma": "A2",
+   "loai": "chu",
+   "pid": "4",
+   "hop": [
+    350,
+    16,
+    500,
+    40
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#0000FF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chỉ FgFillColor = #0000FF"
+  },
+  {
+   "ma": "A3",
+   "loai": "chu",
+   "pid": "5",
+   "hop": [
+    515,
+    16,
+    665,
+    40
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FF00FF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chỉ FgFillStopColor0 = #FF00FF"
+  },
+  {
+   "ma": "A4",
+   "loai": "chu",
+   "pid": "6",
+   "hop": [
+    680,
+    16,
+    830,
+    40
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#00C0C0",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chỉ FgFillStopColor1 = #00C0C0"
+  },
+  {
+   "ma": "A5",
+   "loai": "chu",
+   "pid": "7",
+   "hop": [
+    845,
+    16,
+    995,
+    40
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#C0C000"
+   },
+   "el": null,
+   "ghi": "chỉ FgFillEndColor = #C0C000"
+  },
+  {
+   "ma": "B0",
+   "loai": "chu",
+   "pid": "8",
+   "hop": [
+    20,
+    56,
+    170,
+    80
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FF0000",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FF0000",
+    "FgFillStopColor0": "#FF0000",
+    "FgFillStopColor1": "#FF0000",
+    "FgFillEndColor": "#FF0000",
+    "FillStyle": 0
+   },
+   "el": null,
+   "ghi": "Fg* đỏ, BgColor trắng, FillStyle=0"
+  },
+  {
+   "ma": "B1",
+   "loai": "chu",
+   "pid": "9",
+   "hop": [
+    185,
+    56,
+    335,
+    80
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FF0000",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FF0000",
+    "FgFillStopColor0": "#FF0000",
+    "FgFillStopColor1": "#FF0000",
+    "FgFillEndColor": "#FF0000",
+    "FgFillType": 0
+   },
+   "el": null,
+   "ghi": "Fg* đỏ, BgColor trắng, FgFillType=0"
+  },
+  {
+   "ma": "B2",
+   "loai": "chu",
+   "pid": "10",
+   "hop": [
+    350,
+    56,
+    500,
+    80
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FF0000",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FF0000",
+    "FgFillStopColor0": "#FF0000",
+    "FgFillStopColor1": "#FF0000",
+    "FgFillEndColor": "#FF0000"
+   },
+   "el": {
+    "Style": 0
+   },
+   "ghi": "Fg* đỏ, BgColor trắng, Style=0"
+  },
+  {
+   "ma": "B3",
+   "loai": "chu",
+   "pid": "11",
+   "hop": [
+    515,
+    56,
+    665,
+    80
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FF0000",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FF0000",
+    "FgFillStopColor0": "#FF0000",
+    "FgFillStopColor1": "#FF0000",
+    "FgFillEndColor": "#FF0000"
+   },
+   "el": {
+    "SmoothFont": 0
+   },
+   "ghi": "Fg* đỏ, BgColor trắng, SmoothFont=0"
+  },
+  {
+   "ma": "B4",
+   "loai": "chu",
+   "pid": "12",
+   "hop": [
+    680,
+    56,
+    830,
+    80
+   ],
+   "en": "Hgjy 16",
+   "vi": "Hgjy 16",
+   "st": {
+    "FgColor": "#FF0000",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FF0000",
+    "FgFillStopColor0": "#FF0000",
+    "FgFillStopColor1": "#FF0000",
+    "FgFillEndColor": "#FF0000"
+   },
+   "el": null,
+   "ghi": "Fg* đỏ, BgColor trắng, mặc định"
+  },
+  {
+   "ma": "C0",
+   "loai": "chu",
+   "pid": "13",
+   "hop": [
+    20,
+    100,
+    92,
+    138
+   ],
+   "en": "Gas\r\ncommand",
+   "vi": "Mở cửa\r\ntrống",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "xuống dòng '\\\\r\\\\n'"
+  },
+  {
+   "ma": "C1",
+   "loai": "chu",
+   "pid": "14",
+   "hop": [
+    120,
+    100,
+    192,
+    138
+   ],
+   "en": "Tray\r\ndischarge",
+   "vi": "Quạt\r\nlàm nguội",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "xuống dòng '\\\\r\\\\n'"
+  },
+  {
+   "ma": "C2",
+   "loai": "chu",
+   "pid": "15",
+   "hop": [
+    220,
+    100,
+    292,
+    138
+   ],
+   "en": "Drum\ndrop",
+   "vi": "Buồng\nđốt khói",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "xuống dòng '\\\\n'"
+  },
+  {
+   "ma": "C3",
+   "loai": "chu",
+   "pid": "16",
+   "hop": [
+    320,
+    100,
+    392,
+    138
+   ],
+   "en": "Gas command",
+   "vi": "Mở cửa trống",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "xuống dòng 'tự động'"
+  },
+  {
+   "ma": "D0",
+   "loai": "chu",
+   "pid": "17",
+   "hop": [
+    20,
+    160,
+    136,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 100,
+    "FontRatio1": 100,
+    "FontName0": "Arial",
+    "FontName1": "Arial",
+    "FontBold": 0
+   },
+   "el": null,
+   "ghi": "ratio 100 font Arial đậm 0"
+  },
+  {
+   "ma": "D1",
+   "loai": "chu",
+   "pid": "18",
+   "hop": [
+    144,
+    160,
+    260,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 90,
+    "FontRatio1": 90,
+    "FontName0": "Arial",
+    "FontName1": "Arial",
+    "FontBold": 0
+   },
+   "el": null,
+   "ghi": "ratio 90 font Arial đậm 0"
+  },
+  {
+   "ma": "D2",
+   "loai": "chu",
+   "pid": "19",
+   "hop": [
+    268,
+    160,
+    384,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 80,
+    "FontRatio1": 80,
+    "FontName0": "Arial",
+    "FontName1": "Arial",
+    "FontBold": 0
+   },
+   "el": null,
+   "ghi": "ratio 80 font Arial đậm 0"
+  },
+  {
+   "ma": "D3",
+   "loai": "chu",
+   "pid": "20",
+   "hop": [
+    392,
+    160,
+    508,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 70,
+    "FontRatio1": 70,
+    "FontName0": "Arial",
+    "FontName1": "Arial",
+    "FontBold": 0
+   },
+   "el": null,
+   "ghi": "ratio 70 font Arial đậm 0"
+  },
+  {
+   "ma": "D4",
+   "loai": "chu",
+   "pid": "21",
+   "hop": [
+    516,
+    160,
+    632,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 100,
+    "FontRatio1": 100,
+    "FontName0": "Arial Narrow",
+    "FontName1": "Arial Narrow",
+    "FontBold": 0
+   },
+   "el": null,
+   "ghi": "ratio 100 font Arial Narrow đậm 0"
+  },
+  {
+   "ma": "D5",
+   "loai": "chu",
+   "pid": "22",
+   "hop": [
+    640,
+    160,
+    756,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 100,
+    "FontRatio1": 100,
+    "FontName0": "Arial",
+    "FontName1": "Arial",
+    "FontBold": 1
+   },
+   "el": null,
+   "ghi": "ratio 100 font Arial đậm 1"
+  },
+  {
+   "ma": "D6",
+   "loai": "chu",
+   "pid": "23",
+   "hop": [
+    764,
+    160,
+    880,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 80,
+    "FontRatio1": 80,
+    "FontName0": "Arial",
+    "FontName1": "Arial",
+    "FontBold": 1
+   },
+   "el": null,
+   "ghi": "ratio 80 font Arial đậm 1"
+  },
+  {
+   "ma": "D7",
+   "loai": "chu",
+   "pid": "24",
+   "hop": [
+    888,
+    160,
+    1004,
+    184
+   ],
+   "en": "Afterburner",
+   "vi": "Afterburner",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 100,
+    "FontRatio1": 100,
+    "FontName0": "Arial Narrow",
+    "FontName1": "Arial Narrow",
+    "FontBold": 1
+   },
+   "el": null,
+   "ghi": "ratio 100 font Arial Narrow đậm 1"
+  },
+  {
+   "ma": "E0",
+   "loai": "chu",
+   "pid": "25",
+   "hop": [
+    20,
+    200,
+    180,
+    224
+   ],
+   "en": "Buồng đốt khói",
+   "vi": "Buồng đốt khói",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 100,
+    "FontRatio1": 100
+   },
+   "el": null,
+   "ghi": "ratio 100"
+  },
+  {
+   "ma": "E1",
+   "loai": "chu",
+   "pid": "26",
+   "hop": [
+    185,
+    200,
+    345,
+    224
+   ],
+   "en": "Buồng đốt khói",
+   "vi": "Buồng đốt khói",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 90,
+    "FontRatio1": 90
+   },
+   "el": null,
+   "ghi": "ratio 90"
+  },
+  {
+   "ma": "E2",
+   "loai": "chu",
+   "pid": "27",
+   "hop": [
+    350,
+    200,
+    510,
+    224
+   ],
+   "en": "Buồng đốt khói",
+   "vi": "Buồng đốt khói",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 85,
+    "FontRatio1": 85
+   },
+   "el": null,
+   "ghi": "ratio 85"
+  },
+  {
+   "ma": "E3",
+   "loai": "chu",
+   "pid": "28",
+   "hop": [
+    515,
+    200,
+    675,
+    224
+   ],
+   "en": "Buồng đốt khói",
+   "vi": "Buồng đốt khói",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 80,
+    "FontRatio1": 80
+   },
+   "el": null,
+   "ghi": "ratio 80"
+  },
+  {
+   "ma": "E4",
+   "loai": "chu",
+   "pid": "29",
+   "hop": [
+    680,
+    200,
+    840,
+    224
+   ],
+   "en": "Buồng đốt khói",
+   "vi": "Buồng đốt khói",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 75,
+    "FontRatio1": 75
+   },
+   "el": null,
+   "ghi": "ratio 75"
+  },
+  {
+   "ma": "E5",
+   "loai": "chu",
+   "pid": "30",
+   "hop": [
+    845,
+    200,
+    1005,
+    224
+   ],
+   "en": "Buồng đốt khói",
+   "vi": "Buồng đốt khói",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF",
+    "FontRatio0": 70,
+    "FontRatio1": 70
+   },
+   "el": null,
+   "ghi": "ratio 70"
+  },
+  {
+   "ma": "F0",
+   "loai": "an-hien",
+   "pid": "31",
+   "hop": [
+    20,
+    244,
+    170,
+    268
+   ],
+   "ghi": "VisibleCondition=0, VisibleVar=B14"
+  },
+  {
+   "ma": "F1",
+   "loai": "an-hien",
+   "pid": "32",
+   "hop": [
+    185,
+    244,
+    335,
+    268
+   ],
+   "ghi": "VisibleCondition=1, VisibleVar=B14"
+  },
+  {
+   "ma": "G0",
+   "loai": "den",
+   "pid": "33",
+   "hop": [
+    20,
+    290,
+    80,
+    310
+   ],
+   "ghi": "đèn căn r đậm 0"
+  },
+  {
+   "ma": "G1",
+   "loai": "den",
+   "pid": "34",
+   "hop": [
+    140,
+    290,
+    200,
+    310
+   ],
+   "ghi": "đèn căn c đậm 0"
+  },
+  {
+   "ma": "G2",
+   "loai": "den",
+   "pid": "35",
+   "hop": [
+    260,
+    290,
+    320,
+    310
+   ],
+   "ghi": "đèn căn l đậm 0"
+  },
+  {
+   "ma": "G3",
+   "loai": "den",
+   "pid": "36",
+   "hop": [
+    380,
+    290,
+    440,
+    310
+   ],
+   "ghi": "đèn căn r đậm 1"
+  },
+  {
+   "ma": "G4",
+   "loai": "den",
+   "pid": "37",
+   "hop": [
+    500,
+    290,
+    560,
+    310
+   ],
+   "ghi": "đèn căn c đậm 1"
+  },
+  {
+   "ma": "H0",
+   "loai": "chu",
+   "pid": "38",
+   "hop": [
+    20,
+    330,
+    80,
+    350
+   ],
+   "en": "rpm",
+   "vi": "rpm",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chữ tĩnh căn r"
+  },
+  {
+   "ma": "H1",
+   "loai": "chu",
+   "pid": "39",
+   "hop": [
+    140,
+    330,
+    200,
+    350
+   ],
+   "en": "rpm",
+   "vi": "rpm",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chữ tĩnh căn l"
+  },
+  {
+   "ma": "H2",
+   "loai": "chu",
+   "pid": "40",
+   "hop": [
+    260,
+    330,
+    320,
+    350
+   ],
+   "en": "rpm",
+   "vi": "rpm",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "chữ tĩnh căn c"
+  },
+  {
+   "ma": "H3",
+   "loai": "so",
+   "pid": "41",
+   "hop": [
+    420,
+    330,
+    480,
+    350
+   ],
+   "ghi": "ô số W40085 căn r"
+  },
+  {
+   "ma": "H4",
+   "loai": "so",
+   "pid": "42",
+   "hop": [
+    540,
+    330,
+    600,
+    350
+   ],
+   "ghi": "ô số W40085 căn l"
+  },
+  {
+   "ma": "H5",
+   "loai": "so",
+   "pid": "43",
+   "hop": [
+    660,
+    330,
+    720,
+    350
+   ],
+   "ghi": "ô số W40085 căn c"
+  },
+  {
+   "ma": "I0",
+   "loai": "chu",
+   "pid": "44",
+   "hop": [
+    20,
+    370,
+    500,
+    410
+   ],
+   "en": "Dừng chương trình",
+   "vi": "Dừng chương trình",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "vai nut"
+  },
+  {
+   "ma": "I1",
+   "loai": "chu",
+   "pid": "45",
+   "hop": [
+    20,
+    414,
+    500,
+    454
+   ],
+   "en": "Cài đặt · Thời gian",
+   "vi": "Cài đặt · Thời gian",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "vai tieu-de"
+  },
+  {
+   "ma": "I2",
+   "loai": "chu",
+   "pid": "46",
+   "hop": [
+    20,
+    458,
+    500,
+    498
+   ],
+   "en": "160",
+   "vi": "160",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "vai so-the"
+  },
+  {
+   "ma": "I3",
+   "loai": "chu",
+   "pid": "47",
+   "hop": [
+    20,
+    502,
+    500,
+    542
+   ],
+   "en": "Thời gian mở cửa nạp (s)",
+   "vi": "Thời gian mở cửa nạp (s)",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "vai nhan-dam"
+  },
+  {
+   "ma": "I4",
+   "loai": "chu",
+   "pid": "48",
+   "hop": [
+    20,
+    546,
+    500,
+    586
+   ],
+   "en": "Dữ liệu rang của hồ sơ này",
+   "vi": "Dữ liệu rang của hồ sơ này",
+   "st": {
+    "FgColor": "#FFFFFF",
+    "BgColor": "#FFFFFF",
+    "FgFillColor": "#FFFFFF",
+    "FgFillStopColor0": "#FFFFFF",
+    "FgFillStopColor1": "#FFFFFF",
+    "FgFillEndColor": "#FFFFFF"
+   },
+   "el": null,
+   "ghi": "vai nhan"
+  }
+ ]
+}

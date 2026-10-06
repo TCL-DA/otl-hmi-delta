@@ -1,0 +1,5633 @@
+{
+ "ban": "OTL-30A-AI-1006-v28-AP4A.dpa",
+ "sha256_16": "164f5b946791e60b",
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "so_thao_tac": 3275,
+ "chu_tinh": "chay",
+ "so_vai": {
+  "2:8": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:9": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "2:61": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    16,
+    11,
+    68,
+    31
+   ]
+  },
+  "2:32": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "2:71": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "2:113": {
+   "chu": "nhan-dam",
+   "mau": "state-fault",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    16,
+    11,
+    122,
+    28
+   ],
+   "vai": "ho-so-loi"
+  },
+  "2:17": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "r",
+   "hep": false
+  },
+  "2:114": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    60,
+    28,
+    70,
+    60
+   ]
+  },
+  "2:16": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "2:115": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:116": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "2:119": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    149,
+    12,
+    198,
+    32
+   ]
+  },
+  "2:120": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    136,
+    54,
+    162,
+    74
+   ]
+  },
+  "2:121": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:148": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    217,
+    12,
+    266,
+    32
+   ]
+  },
+  "2:33": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "2:51": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false
+  },
+  "2:151": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    226,
+    54,
+    232,
+    74
+   ]
+  },
+  "2:54": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:153": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:154": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "2:64": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "2:156": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    12,
+    422,
+    32
+   ]
+  },
+  "2:157": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    345,
+    33,
+    420,
+    53
+   ]
+  },
+  "2:88": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false
+  },
+  "2:158": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    370,
+    54,
+    376,
+    74
+   ]
+  },
+  "2:90": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:159": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:160": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "2:66": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "2:162": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    517,
+    12,
+    578,
+    32
+   ]
+  },
+  "2:163": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    501,
+    33,
+    576,
+    53
+   ]
+  },
+  "2:95": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false
+  },
+  "2:164": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    526,
+    54,
+    532,
+    74
+   ]
+  },
+  "2:96": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:166": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    597,
+    12,
+    648,
+    32
+   ]
+  },
+  "2:97": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "r",
+   "hep": false
+  },
+  "2:167": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    622,
+    33,
+    646,
+    53
+   ]
+  },
+  "2:85": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false
+  },
+  "2:168": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    606,
+    54,
+    612,
+    74
+   ]
+  },
+  "2:91": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:170": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    667,
+    12,
+    718,
+    32
+   ]
+  },
+  "2:101": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "2:171": {
+   "vai": "net",
+   "nen": "line-card",
+   "vien": "line-card"
+  },
+  "2:172": {
+   "vai": "net",
+   "nen": "line-card",
+   "vien": "line-card"
+  },
+  "2:173": {
+   "vai": "net",
+   "nen": "line-card",
+   "vien": "line-card"
+  },
+  "2:174": {
+   "vai": "net",
+   "nen": "line-card",
+   "vien": "line-card"
+  },
+  "2:175": {
+   "vai": "net",
+   "nen": "line-card",
+   "vien": "line-card"
+  },
+  "2:176": {
+   "vai": "net",
+   "nen": "line-card",
+   "vien": "line-card"
+  },
+  "2:180": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:181": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "2:77": {
+   "vai": "do-thi"
+  },
+  "2:182": {
+   "vai": "net",
+   "nen": "ch-bt",
+   "vien": "ch-bt"
+  },
+  "2:183": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    408,
+    132,
+    432,
+    150
+   ]
+  },
+  "2:184": {
+   "vai": "net",
+   "nen": "ch-et",
+   "vien": "ch-et"
+  },
+  "2:185": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    474,
+    132,
+    498,
+    150
+   ]
+  },
+  "2:186": {
+   "vai": "net",
+   "nen": "ch-ror",
+   "vien": "ch-ror"
+  },
+  "2:187": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    540,
+    132,
+    575,
+    150
+   ]
+  },
+  "2:188": {
+   "vai": "net",
+   "nen": "ch-gas",
+   "vien": "ch-gas"
+  },
+  "2:189": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    617,
+    132,
+    668,
+    150
+   ]
+  },
+  "2:190": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": true
+  },
+  "2:191": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": true
+  },
+  "2:192": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": true
+  },
+  "2:193": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": true
+  },
+  "2:194": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:195": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "2:196": {
+   "chu": "nhan-dam",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": true,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    740,
+    484,
+    760,
+    506
+   ]
+  },
+  "2:197": {
+   "chu": "nhan-dam",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": true,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    810,
+    484,
+    829,
+    506
+   ]
+  },
+  "2:198": {
+   "chu": "nhan-dam",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": true,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    879,
+    484,
+    908,
+    506
+   ]
+  },
+  "2:199": {
+   "chu": "nhan-dam",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": true,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    955,
+    484,
+    982,
+    506
+   ]
+  },
+  "2:201": {
+   "vai": "dai-trang-thai",
+   "nen": "header",
+   "vien": null
+  },
+  "2:200": {
+   "chu_st": {
+    "0": [
+     "nhan-dam",
+     "on-header"
+    ],
+    "1": [
+     "nhan-dam",
+     "header"
+    ]
+   },
+   "vai": "chip-che-do",
+   "mat_st": {
+    "0": "header",
+    "1": "on-header"
+   }
+  },
+  "2:202": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:203": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "2:204": {
+   "chu": "nhan-dam",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    740,
+    59,
+    862,
+    79
+   ]
+  },
+  "2:22": {
+   "chu": "pv",
+   "mau": "ch-bt",
+   "can": "c",
+   "hep": false
+  },
+  "2:205": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    740,
+    119,
+    774,
+    138
+   ]
+  },
+  "2:76": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:206": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:207": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "2:208": {
+   "chu": "nhan-dam",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    886,
+    59,
+    1008,
+    79
+   ]
+  },
+  "2:26": {
+   "chu": "pv",
+   "mau": "ch-et",
+   "can": "c",
+   "hep": false
+  },
+  "2:209": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    886,
+    119,
+    920,
+    138
+   ]
+  },
+  "2:68": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:210": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false
+  },
+  "2:127": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:126": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:212": {
+   "vai": "gieng",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:213": {
+   "vai": "gieng-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "2:108": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false
+  },
+  "2:214": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    157,
+    857,
+    177
+   ]
+  },
+  "2:215": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    904,
+    180,
+    924,
+    200
+   ]
+  },
+  "2:216": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    818,
+    203,
+    871,
+    222
+   ]
+  },
+  "2:217": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    907,
+    203,
+    923,
+    222
+   ]
+  },
+  "2:211": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "r",
+   "hep": false
+  },
+  "2:218": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "r",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    854,
+    156,
+    924,
+    178
+   ],
+   "vai": "nguon-tu-dong"
+  },
+  "2:142": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:141": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:144": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:147": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:219": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:220": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "2:137": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false
+  },
+  "2:146": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false
+  },
+  "2:143": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    241,
+    853,
+    261
+   ]
+  },
+  "2:145": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": true,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    241,
+    878,
+    261
+   ]
+  },
+  "2:138": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    904,
+    264,
+    924,
+    284
+   ]
+  },
+  "2:118": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": true,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    904,
+    264,
+    924,
+    284
+   ]
+  },
+  "2:221": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    876,
+    241,
+    923,
+    261
+   ]
+  },
+  "2:222": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false
+  },
+  "2:223": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    818,
+    287,
+    868,
+    306
+   ]
+  },
+  "2:224": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    904,
+    287,
+    920,
+    306
+   ]
+  },
+  "2:110": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": true
+  },
+  "2:225": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    904,
+    287,
+    926,
+    306
+   ]
+  },
+  "2:134": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:133": {
+   "vai": "nut-cong-tru",
+   "mat": "card"
+  },
+  "2:226": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "2:227": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "2:129": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false
+  },
+  "2:228": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    325,
+    872,
+    345
+   ]
+  },
+  "2:229": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    904,
+    348,
+    924,
+    368
+   ]
+  },
+  "2:230": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    818,
+    371,
+    869,
+    390
+   ]
+  },
+  "2:19": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false
+  },
+  "2:231": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    896,
+    371,
+    926,
+    390
+   ]
+  },
+  "2:232": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "r",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    874,
+    325,
+    923,
+    345
+   ]
+  },
+  "2:233": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false
+  },
+  "2:234": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false
+  },
+  "2:235": {
+   "vai": "icon-khoa"
+  },
+  "2:5": {
+   "vai": "nut-che-do",
+   "mat": "card"
+  },
+  "2:237": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false
+  },
+  "2:236": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false
+  },
+  "2:10": {
+   "vai": "nut-start",
+   "mat": "card"
+  },
+  "2:238": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    864,
+    451,
+    1012,
+    473
+   ],
+   "vai": "che-hau-qua"
+  },
+  "2:239": {
+   "vai": "cham-dang-chay"
+  },
+  "2:240": {
+   "vai": "icon-khoa"
+  },
+  "2:241": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    864,
+    451,
+    1012,
+    473
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "2:242": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    864,
+    451,
+    1012,
+    473
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "2:75": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "2:244": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    10,
+    565,
+    92,
+    585
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "2:87": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "2:245": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    110,
+    565,
+    192,
+    585
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "2:243": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "2:246": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    210,
+    565,
+    292,
+    585
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "2:247": {
+   "vai": "net",
+   "nen": "line-ctrl",
+   "vien": "line-ctrl"
+  },
+  "2:37": {
+   "vai": "o-lenh",
+   "mat": "card"
+  },
+  "2:248": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    2,
+    1
+   ],
+   "hop": [
+    312,
+    551,
+    392,
+    589
+   ],
+   "vai": "nhan-o-lenh"
+  },
+  "2:39": {
+   "vai": "o-lenh",
+   "mat": "card"
+  },
+  "2:249": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    414,
+    551,
+    494,
+    589
+   ],
+   "vai": "nhan-o-lenh"
+  },
+  "2:42": {
+   "vai": "o-lenh",
+   "mat": "card"
+  },
+  "2:250": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    516,
+    551,
+    596,
+    589
+   ],
+   "vai": "nhan-o-lenh"
+  },
+  "2:45": {
+   "vai": "o-lenh",
+   "mat": "card"
+  },
+  "2:251": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    618,
+    551,
+    698,
+    589
+   ],
+   "vai": "nhan-o-lenh"
+  },
+  "2:149": {
+   "vai": "o-lenh",
+   "mat": "card"
+  },
+  "2:252": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    720,
+    551,
+    800,
+    589
+   ],
+   "vai": "nhan-o-lenh"
+  },
+  "2:11": {
+   "vai": "o-lenh",
+   "mat": "card"
+  },
+  "2:253": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    822,
+    551,
+    902,
+    589
+   ],
+   "vai": "nhan-o-lenh"
+  },
+  "2:2": {
+   "vai": "o-lenh",
+   "mat": "card"
+  },
+  "2:254": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": "en",
+   "dong": [
+    1,
+    2
+   ],
+   "hop": [
+    924,
+    551,
+    1004,
+    589
+   ],
+   "vai": "nhan-o-lenh"
+  },
+  "2:36": {
+   "vai": "den-co-lua"
+  },
+  "2:255": {
+   "vai": "khoa-b6",
+   "mat_st": {
+    "1": "card"
+   }
+  },
+  "2:256": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    720,
+    553,
+    902,
+    591
+   ],
+   "vai": "ly-do-khoa",
+   "mat": "card"
+  },
+  "2:257": {
+   "chu": "nut",
+   "mau": "on-state",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    736,
+    77,
+    1012,
+    121
+   ],
+   "vai": "mat-ket-noi"
+  },
+  "5:29": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "5:30": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    10,
+    51,
+    92,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "5:24": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "5:31": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    468,
+    51,
+    548,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "5:22": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "5:32": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    566,
+    51,
+    632,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "5:23": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "5:33": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    650,
+    51,
+    716,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "5:34": {
+   "chu": "tieu-de",
+   "mau": "ink",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    106,
+    8,
+    452,
+    78
+   ]
+  },
+  "5:36": {
+   "vai": "dai-trang-thai",
+   "nen": "header",
+   "vien": null
+  },
+  "5:35": {
+   "chu_st": {
+    "0": [
+     "nhan-dam",
+     "on-header"
+    ],
+    "1": [
+     "nhan-dam",
+     "header"
+    ]
+   },
+   "vai": "chip-che-do",
+   "mat_st": {
+    "0": "header",
+    "1": "on-header"
+   }
+  },
+  "5:37": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:38": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "5:39": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    100,
+    322,
+    140
+   ]
+  },
+  "5:40": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:41": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "5:10": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "5:42": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    142,
+    152,
+    326,
+    174
+   ]
+  },
+  "5:43": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    142,
+    176,
+    326,
+    198
+   ]
+  },
+  "5:44": {
+   "vai": "icon"
+  },
+  "5:45": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    220,
+    326,
+    242
+   ]
+  },
+  "5:46": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:47": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "5:48": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    100,
+    663,
+    140
+   ]
+  },
+  "5:49": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:50": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "5:12": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "5:51": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    483,
+    152,
+    667,
+    174
+   ]
+  },
+  "5:52": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    483,
+    176,
+    667,
+    198
+   ]
+  },
+  "5:53": {
+   "vai": "icon"
+  },
+  "5:54": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    220,
+    667,
+    242
+   ]
+  },
+  "5:55": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:56": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "5:57": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    100,
+    1004,
+    140
+   ]
+  },
+  "5:58": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:59": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "5:14": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "5:60": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    152,
+    1008,
+    174
+   ]
+  },
+  "5:61": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    176,
+    1008,
+    198
+   ]
+  },
+  "5:62": {
+   "vai": "icon"
+  },
+  "5:63": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    220,
+    1008,
+    242
+   ]
+  },
+  "5:64": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:65": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "5:66": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    20,
+    270,
+    322,
+    310
+   ]
+  },
+  "5:67": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:68": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "5:17": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "5:69": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    142,
+    322,
+    326,
+    344
+   ]
+  },
+  "5:70": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    142,
+    346,
+    326,
+    368
+   ]
+  },
+  "5:71": {
+   "vai": "icon"
+  },
+  "5:72": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    390,
+    326,
+    412
+   ]
+  },
+  "5:73": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:74": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "5:75": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    361,
+    270,
+    663,
+    310
+   ]
+  },
+  "5:76": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:77": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "5:19": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "5:78": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    483,
+    322,
+    667,
+    344
+   ]
+  },
+  "5:79": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    483,
+    346,
+    667,
+    368
+   ]
+  },
+  "5:80": {
+   "vai": "icon"
+  },
+  "5:81": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    390,
+    667,
+    412
+   ]
+  },
+  "5:82": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:83": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "5:84": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    702,
+    270,
+    1004,
+    310
+   ]
+  },
+  "5:85": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:86": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "5:21": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-nguong"
+  },
+  "5:87": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    322,
+    1008,
+    344
+   ]
+  },
+  "5:88": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    824,
+    346,
+    1008,
+    368
+   ]
+  },
+  "5:89": {
+   "vai": "icon"
+  },
+  "5:90": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    390,
+    1008,
+    412
+   ]
+  },
+  "5:91": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "5:92": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "5:93": {
+   "vai": "icon"
+  },
+  "5:94": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    58,
+    462,
+    308,
+    484
+   ]
+  },
+  "5:25": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "nut-chu",
+   "chinh": false,
+   "mat": "card"
+  },
+  "5:26": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "nut-chu",
+   "chinh": false,
+   "mat": "card"
+  },
+  "24:34": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "24:35": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    10,
+    51,
+    92,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "24:33": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "24:36": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    468,
+    51,
+    548,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "24:31": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "24:37": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    566,
+    51,
+    632,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "24:32": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "24:38": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    650,
+    51,
+    716,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "24:39": {
+   "chu": "tieu-de",
+   "mau": "ink",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    106,
+    8,
+    452,
+    78
+   ]
+  },
+  "24:41": {
+   "vai": "dai-trang-thai",
+   "nen": "header",
+   "vien": null
+  },
+  "24:40": {
+   "chu_st": {
+    "0": [
+     "nhan-dam",
+     "on-header"
+    ],
+    "1": [
+     "nhan-dam",
+     "header"
+    ]
+   },
+   "vai": "chip-che-do",
+   "mat_st": {
+    "0": "header",
+    "1": "on-header"
+   }
+  },
+  "24:42": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:43": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:44": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    90,
+    322,
+    128
+   ]
+  },
+  "24:45": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:46": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:12": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:47": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    132,
+    322,
+    152
+   ]
+  },
+  "24:48": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    156,
+    322,
+    180
+   ]
+  },
+  "24:49": {
+   "vai": "icon"
+  },
+  "24:50": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    190,
+    322,
+    212
+   ]
+  },
+  "24:51": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:52": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:53": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    90,
+    663,
+    128
+   ]
+  },
+  "24:54": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:55": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:14": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:56": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    132,
+    663,
+    152
+   ]
+  },
+  "24:57": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    156,
+    663,
+    180
+   ]
+  },
+  "24:58": {
+   "vai": "icon"
+  },
+  "24:59": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    190,
+    663,
+    212
+   ]
+  },
+  "24:60": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:61": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:62": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    90,
+    1004,
+    128
+   ]
+  },
+  "24:63": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:64": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:16": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:65": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    132,
+    1004,
+    152
+   ]
+  },
+  "24:66": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    156,
+    1004,
+    180
+   ]
+  },
+  "24:67": {
+   "vai": "icon"
+  },
+  "24:68": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    190,
+    1004,
+    212
+   ]
+  },
+  "24:69": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:70": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:71": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    232,
+    322,
+    270
+   ]
+  },
+  "24:72": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:73": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:19": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:74": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    274,
+    322,
+    294
+   ]
+  },
+  "24:75": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    298,
+    322,
+    322
+   ]
+  },
+  "24:76": {
+   "vai": "icon"
+  },
+  "24:77": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    332,
+    322,
+    354
+   ]
+  },
+  "24:78": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:79": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:80": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    232,
+    663,
+    270
+   ]
+  },
+  "24:81": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:82": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:21": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:83": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    274,
+    663,
+    294
+   ]
+  },
+  "24:84": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    298,
+    663,
+    322
+   ]
+  },
+  "24:85": {
+   "vai": "icon"
+  },
+  "24:86": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    332,
+    663,
+    354
+   ]
+  },
+  "24:87": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:88": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:89": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    232,
+    1004,
+    270
+   ]
+  },
+  "24:90": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:91": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:23": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:92": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    274,
+    1004,
+    294
+   ]
+  },
+  "24:93": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    298,
+    1004,
+    322
+   ]
+  },
+  "24:94": {
+   "vai": "icon"
+  },
+  "24:95": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    332,
+    1004,
+    354
+   ]
+  },
+  "24:96": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:97": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:98": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    374,
+    322,
+    412
+   ]
+  },
+  "24:99": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:100": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:26": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:101": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    416,
+    322,
+    436
+   ]
+  },
+  "24:102": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    440,
+    322,
+    464
+   ]
+  },
+  "24:103": {
+   "vai": "icon"
+  },
+  "24:104": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    474,
+    322,
+    496
+   ]
+  },
+  "24:105": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:106": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:107": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    374,
+    663,
+    412
+   ]
+  },
+  "24:108": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:109": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:28": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:110": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    416,
+    663,
+    436
+   ]
+  },
+  "24:111": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    440,
+    663,
+    464
+   ]
+  },
+  "24:112": {
+   "vai": "icon"
+  },
+  "24:113": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    474,
+    663,
+    496
+   ]
+  },
+  "24:114": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:115": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "24:116": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    374,
+    1004,
+    412
+   ]
+  },
+  "24:117": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "24:118": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "24:30": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "24:119": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    416,
+    1004,
+    436
+   ]
+  },
+  "24:120": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    440,
+    1004,
+    464
+   ]
+  },
+  "24:121": {
+   "vai": "icon"
+  },
+  "24:122": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    474,
+    1004,
+    496
+   ]
+  },
+  "25:32": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "25:33": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    10,
+    51,
+    92,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "25:31": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "25:34": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    468,
+    51,
+    548,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "25:29": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "25:35": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    566,
+    51,
+    632,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "25:30": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "25:36": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    650,
+    51,
+    716,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "25:37": {
+   "chu": "tieu-de",
+   "mau": "ink",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    106,
+    8,
+    452,
+    78
+   ]
+  },
+  "25:39": {
+   "vai": "dai-trang-thai",
+   "nen": "header",
+   "vien": null
+  },
+  "25:38": {
+   "chu_st": {
+    "0": [
+     "nhan-dam",
+     "on-header"
+    ],
+    "1": [
+     "nhan-dam",
+     "header"
+    ]
+   },
+   "vai": "chip-che-do",
+   "mat_st": {
+    "0": "header",
+    "1": "on-header"
+   }
+  },
+  "25:40": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:41": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:42": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    90,
+    322,
+    128
+   ]
+  },
+  "25:43": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:44": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "25:45": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    130,
+    136,
+    186
+   ],
+   "vai": "che-gieng"
+  },
+  "25:12": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "25:46": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    132,
+    322,
+    152
+   ]
+  },
+  "25:47": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    156,
+    322,
+    180
+   ]
+  },
+  "25:48": {
+   "vai": "icon"
+  },
+  "25:49": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    190,
+    322,
+    212
+   ]
+  },
+  "25:50": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    190,
+    322,
+    212
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "25:51": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:52": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:53": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    90,
+    663,
+    128
+   ]
+  },
+  "25:54": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:55": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "25:14": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "25:56": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    132,
+    663,
+    152
+   ]
+  },
+  "25:57": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    156,
+    663,
+    180
+   ]
+  },
+  "25:58": {
+   "vai": "icon"
+  },
+  "25:59": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    190,
+    663,
+    212
+   ]
+  },
+  "25:60": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:61": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:62": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    90,
+    1004,
+    128
+   ]
+  },
+  "25:63": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:64": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "25:65": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    130,
+    818,
+    186
+   ],
+   "vai": "che-gieng"
+  },
+  "25:16": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "25:66": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    132,
+    1004,
+    152
+   ]
+  },
+  "25:67": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    156,
+    1004,
+    180
+   ]
+  },
+  "25:68": {
+   "vai": "icon"
+  },
+  "25:69": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    190,
+    1004,
+    212
+   ]
+  },
+  "25:70": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    190,
+    1004,
+    212
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "25:71": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:72": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:73": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    232,
+    322,
+    270
+   ]
+  },
+  "25:74": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:75": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "25:76": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    272,
+    136,
+    328
+   ],
+   "vai": "che-gieng"
+  },
+  "25:19": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "25:77": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    274,
+    322,
+    294
+   ]
+  },
+  "25:78": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    298,
+    322,
+    322
+   ]
+  },
+  "25:79": {
+   "vai": "icon"
+  },
+  "25:80": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    332,
+    322,
+    354
+   ]
+  },
+  "25:81": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    332,
+    322,
+    354
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "25:82": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:83": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:84": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    232,
+    663,
+    270
+   ]
+  },
+  "25:85": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:86": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "25:87": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    272,
+    477,
+    328
+   ],
+   "vai": "che-gieng"
+  },
+  "25:21": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "25:88": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    274,
+    663,
+    294
+   ]
+  },
+  "25:89": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    298,
+    663,
+    322
+   ]
+  },
+  "25:90": {
+   "vai": "icon"
+  },
+  "25:91": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    332,
+    663,
+    354
+   ]
+  },
+  "25:92": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    332,
+    663,
+    354
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "25:94": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:95": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:96": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    232,
+    1004,
+    270
+   ]
+  },
+  "25:97": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:98": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "25:99": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    272,
+    818,
+    328
+   ],
+   "vai": "che-gieng"
+  },
+  "25:93": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "25:100": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    274,
+    1004,
+    294
+   ]
+  },
+  "25:101": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    830,
+    298,
+    1004,
+    322
+   ]
+  },
+  "25:102": {
+   "vai": "icon"
+  },
+  "25:103": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    332,
+    1004,
+    354
+   ]
+  },
+  "25:104": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    332,
+    1004,
+    354
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "25:105": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:106": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:107": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    374,
+    322,
+    412
+   ]
+  },
+  "25:24": {
+   "chu_st": {
+    "0": [
+     "nut",
+     "ink"
+    ],
+    "1": [
+     "nut",
+     "ink"
+    ]
+   },
+   "vai": "cong-tac-cham",
+   "mat": "card"
+  },
+  "25:108": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    148,
+    416,
+    322,
+    468
+   ]
+  },
+  "25:109": {
+   "vai": "icon"
+  },
+  "25:110": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    474,
+    322,
+    496
+   ]
+  },
+  "25:111": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    474,
+    322,
+    496
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "25:112": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:113": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:114": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    374,
+    663,
+    412
+   ]
+  },
+  "25:26": {
+   "chu_st": {
+    "0": [
+     "nut",
+     "ink"
+    ],
+    "1": [
+     "nut",
+     "ink"
+    ]
+   },
+   "vai": "cong-tac-cham",
+   "mat": "card"
+  },
+  "25:115": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    489,
+    416,
+    663,
+    468
+   ]
+  },
+  "25:116": {
+   "vai": "icon"
+  },
+  "25:117": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    474,
+    663,
+    496
+   ]
+  },
+  "25:118": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    474,
+    663,
+    496
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "25:119": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "25:120": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "25:121": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    374,
+    1004,
+    412
+   ]
+  },
+  "25:28": {
+   "chu_st": {
+    "0": [
+     "nut",
+     "ink"
+    ],
+    "1": [
+     "nut",
+     "ink"
+    ]
+   },
+   "vai": "cong-tac-cham",
+   "mat": "card"
+  },
+  "25:122": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    830,
+    416,
+    1004,
+    468
+   ]
+  },
+  "25:123": {
+   "vai": "icon"
+  },
+  "25:124": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    474,
+    1004,
+    496
+   ]
+  },
+  "9:32": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "9:33": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    10,
+    51,
+    92,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "9:3": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "9:34": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    468,
+    51,
+    548,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "9:30": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "9:35": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    566,
+    51,
+    632,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "9:31": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "9:36": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    650,
+    51,
+    716,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "9:37": {
+   "chu": "tieu-de",
+   "mau": "ink",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    106,
+    8,
+    452,
+    78
+   ]
+  },
+  "9:39": {
+   "vai": "dai-trang-thai",
+   "nen": "header",
+   "vien": null
+  },
+  "9:38": {
+   "chu_st": {
+    "0": [
+     "nhan-dam",
+     "on-header"
+    ],
+    "1": [
+     "nhan-dam",
+     "header"
+    ]
+   },
+   "vai": "chip-che-do",
+   "mat_st": {
+    "0": "header",
+    "1": "on-header"
+   }
+  },
+  "9:40": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:41": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:42": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    90,
+    322,
+    128
+   ]
+  },
+  "9:43": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    66,
+    136,
+    314,
+    180
+   ]
+  },
+  "9:57": {
+   "vai": "nut-the",
+   "mat": "card"
+  },
+  "9:44": {
+   "vai": "icon"
+  },
+  "9:45": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    190,
+    322,
+    212
+   ]
+  },
+  "9:46": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    190,
+    322,
+    212
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "9:47": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:48": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:49": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    90,
+    663,
+    128
+   ]
+  },
+  "9:50": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    407,
+    136,
+    655,
+    180
+   ]
+  },
+  "9:2": {
+   "vai": "nut-the",
+   "mat": "card"
+  },
+  "9:51": {
+   "vai": "icon"
+  },
+  "9:52": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    190,
+    663,
+    212
+   ]
+  },
+  "9:53": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    190,
+    663,
+    212
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "9:54": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:55": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:56": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    90,
+    1004,
+    128
+   ]
+  },
+  "9:58": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    748,
+    136,
+    996,
+    180
+   ]
+  },
+  "9:5": {
+   "vai": "nut-the",
+   "mat": "card"
+  },
+  "9:59": {
+   "vai": "icon"
+  },
+  "9:60": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    190,
+    1004,
+    212
+   ]
+  },
+  "9:61": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    190,
+    1004,
+    212
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "9:62": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:63": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:64": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    232,
+    322,
+    270
+   ]
+  },
+  "9:65": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    66,
+    278,
+    314,
+    322
+   ]
+  },
+  "9:7": {
+   "vai": "nut-the",
+   "mat": "card"
+  },
+  "9:66": {
+   "vai": "icon"
+  },
+  "9:67": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    332,
+    322,
+    354
+   ]
+  },
+  "9:68": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    332,
+    322,
+    354
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "9:69": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:70": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:71": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    232,
+    663,
+    270
+   ]
+  },
+  "9:72": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    407,
+    278,
+    655,
+    322
+   ]
+  },
+  "9:11": {
+   "vai": "nut-the",
+   "mat": "card"
+  },
+  "9:73": {
+   "vai": "icon"
+  },
+  "9:74": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    332,
+    663,
+    354
+   ]
+  },
+  "9:75": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    332,
+    663,
+    354
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "9:76": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:77": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:78": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    232,
+    1004,
+    270
+   ]
+  },
+  "9:24": {
+   "chu_st": {
+    "0": [
+     "nut",
+     "ink"
+    ],
+    "1": [
+     "nut",
+     "ink"
+    ]
+   },
+   "vai": "cong-tac-cham",
+   "mat": "card"
+  },
+  "9:79": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    2,
+    2
+   ],
+   "hop": [
+    830,
+    274,
+    1004,
+    326
+   ]
+  },
+  "9:80": {
+   "vai": "icon"
+  },
+  "9:81": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    332,
+    1004,
+    354
+   ]
+  },
+  "9:82": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:83": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:84": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    374,
+    322,
+    412
+   ]
+  },
+  "9:85": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:86": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "9:87": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    414,
+    136,
+    470
+   ],
+   "vai": "che-gieng"
+  },
+  "9:17": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "9:88": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    416,
+    322,
+    436
+   ]
+  },
+  "9:89": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    440,
+    322,
+    464
+   ]
+  },
+  "9:90": {
+   "vai": "icon"
+  },
+  "9:91": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    474,
+    322,
+    496
+   ]
+  },
+  "9:92": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    474,
+    322,
+    496
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "9:93": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:94": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:95": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    374,
+    663,
+    412
+   ]
+  },
+  "9:96": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:97": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "9:98": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    361,
+    414,
+    477,
+    470
+   ],
+   "vai": "che-gieng"
+  },
+  "9:16": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "9:99": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    416,
+    663,
+    436
+   ]
+  },
+  "9:100": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    489,
+    440,
+    663,
+    464
+   ]
+  },
+  "9:101": {
+   "vai": "icon"
+  },
+  "9:102": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    474,
+    663,
+    496
+   ]
+  },
+  "9:103": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    389,
+    474,
+    663,
+    496
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "9:104": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "9:105": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "9:106": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    702,
+    374,
+    1004,
+    412
+   ]
+  },
+  "9:27": {
+   "chu_st": {
+    "0": [
+     "nut",
+     "ink"
+    ],
+    "1": [
+     "nut",
+     "ink"
+    ]
+   },
+   "vai": "nut-the",
+   "mat": "card"
+  },
+  "9:107": {
+   "vai": "icon"
+  },
+  "9:108": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    474,
+    1004,
+    496
+   ]
+  },
+  "9:109": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    730,
+    474,
+    1004,
+    496
+   ],
+   "vai": "ly-do-khoa"
+  },
+  "30:22": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "30:23": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    10,
+    51,
+    92,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "30:17": {
+   "vai": "dieu-huong",
+   "dang_mo": false,
+   "mat": "card"
+  },
+  "30:24": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    636,
+    51,
+    716,
+    71
+   ],
+   "vai": "nhan-dieu-huong"
+  },
+  "30:25": {
+   "chu": "tieu-de",
+   "mau": "ink",
+   "can": "l",
+   "hep": "en",
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    106,
+    8,
+    620,
+    78
+   ]
+  },
+  "30:27": {
+   "vai": "dai-trang-thai",
+   "nen": "header",
+   "vien": null
+  },
+  "30:26": {
+   "chu_st": {
+    "0": [
+     "nhan-dam",
+     "on-header"
+    ],
+    "1": [
+     "nhan-dam",
+     "header"
+    ]
+   },
+   "vai": "chip-che-do",
+   "mat_st": {
+    "0": "header",
+    "1": "on-header"
+   }
+  },
+  "30:28": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "30:29": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "30:30": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    90,
+    322,
+    128
+   ]
+  },
+  "30:31": {
+   "vai": "gieng",
+   "nen": "line-ctrl",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "30:32": {
+   "vai": "gieng-trong",
+   "nen": "well",
+   "vien": "line-ctrl",
+   "lop": "trong"
+  },
+  "30:16": {
+   "chu": "so-the",
+   "mau": "ink",
+   "can": "c",
+   "hep": false,
+   "vai": "gieng-day"
+  },
+  "30:33": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    132,
+    322,
+    152
+   ]
+  },
+  "30:34": {
+   "chu": "nut",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    148,
+    156,
+    322,
+    180
+   ]
+  },
+  "30:35": {
+   "vai": "icon"
+  },
+  "30:36": {
+   "chu": "nhan",
+   "mau": "ink-2",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    48,
+    190,
+    322,
+    212
+   ]
+  }
+ }
+}

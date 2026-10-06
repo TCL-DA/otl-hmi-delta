@@ -1,0 +1,26 @@
+{
+ "ma": "MODE2",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-MODE2.dpa",
+ "sha256_16": "92350ab1e3bae790",
+ "validate_ok": true,
+ "ghi_chu": {
+  "phan_tu": [
+   {
+    "idx": 137,
+    "x": 600,
+    "y": 2,
+    "w": 90,
+    "h": 30,
+    "VisibleCondition": 1
+   },
+   {
+    "idx": 138,
+    "x": 500,
+    "y": 2,
+    "w": 90,
+    "h": 30,
+    "VisibleCondition": 0
+   }
+  ]
+ }
+}

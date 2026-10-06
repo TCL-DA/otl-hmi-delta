@@ -1,0 +1,239 @@
+{
+ "so_cap": 8,
+ "phien": [
+  {
+   "phien": "doi-chung_01",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.2,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_01",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  },
+  {
+   "phien": "doi-chung_02",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_02",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  },
+  {
+   "phien": "doi-chung_03",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_03",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  },
+  {
+   "phien": "doi-chung_04",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.1,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_04",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  },
+  {
+   "phien": "doi-chung_05",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_05",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  },
+  {
+   "phien": "doi-chung_06",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_06",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  },
+  {
+   "phien": "doi-chung_07",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_07",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  },
+  {
+   "phien": "doi-chung_08",
+   "ban": "OTL30A-T-AP2-0",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "ead1d203d465"
+  },
+  {
+   "phien": "that_08",
+   "ban": "OTL30A-T-AP2",
+   "giay": 11.0,
+   "kich_thuoc": [
+    1024,
+    600
+   ],
+   "khac_moc_anh1": 0,
+   "khac_moc_anh2": 0,
+   "anh1_khac_anh2": 0,
+   "bam_anh1": "aba59d97578d"
+  }
+ ],
+ "nhom": {
+  "OTL30A-T-AP2-0": {
+   "ead1d203d465": [
+    "doi-chung_01",
+    "doi-chung_02",
+    "doi-chung_03",
+    "doi-chung_04",
+    "doi-chung_05",
+    "doi-chung_06",
+    "doi-chung_07",
+    "doi-chung_08"
+   ]
+  },
+  "OTL30A-T-AP2": {
+   "aba59d97578d": [
+    "that_01",
+    "that_02",
+    "that_03",
+    "that_04",
+    "that_05",
+    "that_06",
+    "that_07",
+    "that_08"
+   ]
+  }
+ }
+}

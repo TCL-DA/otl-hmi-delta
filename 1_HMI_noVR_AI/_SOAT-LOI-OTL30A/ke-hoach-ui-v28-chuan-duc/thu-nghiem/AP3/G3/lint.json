@@ -1,0 +1,290 @@
+{
+ "0": {
+  "tom_tat": {
+   "X6_VUNG_BAM_NHO": 5,
+   "X1_CHU_TRAN_KHUNG": 4,
+   "X3_CHU_DE_CHU": 3,
+   "X4_CHU_DE_LEN_NUT_O": 1,
+   "X9_SO_DE_CHU": 2
+  },
+  "man2_chac": [],
+  "man2_mo_hinh": [
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 145,
+    "text": "Gas\r\ncommand",
+    "tran_px": {
+     "trai": 22,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     312,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     290,
+     564,
+     329,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 147,
+    "text": "Drum\r\ndrop",
+    "tran_px": {
+     "trai": 7,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     516,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     509,
+     562,
+     557,
+     574
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 148,
+    "text": "Tray\r\ndischarge",
+    "tran_px": {
+     "trai": 23,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     618,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     595,
+     562,
+     637,
+     577
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 149,
+    "text": "Cooling\r\nfan",
+    "tran_px": {
+     "trai": 11,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     720,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     709,
+     562,
+     775,
+     577
+    ]
+   }
+  ],
+  "man1_moi": [],
+  "man2_ly_do_thiet_ke": [
+   {
+    "code": "X4_CHU_DE_LEN_NUT_O",
+    "screen": 2,
+    "chu": 63,
+    "text": "Profile",
+    "phan_tu": 64,
+    "loai": "5.2",
+    "diem_trung": 357,
+    "co_the_loai_tru": false,
+    "ly_do_thiet_ke": "thay nhau hiện theo B5"
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 12,
+    "dia_chi": "{Link2}1@W40062",
+    "chu": 152,
+    "text": "BOARD CONNECTION LOST",
+    "diem_trung": 829,
+    "so_dai_nhat": "888.8",
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 15,
+    "dia_chi": "{Link2}1@W40061",
+    "chu": 152,
+    "text": "BOARD CONNECTION LOST",
+    "diem_trung": 943,
+    "so_dai_nhat": "888.8",
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   }
+  ]
+ },
+ "1": {
+  "tom_tat": {
+   "X6_VUNG_BAM_NHO": 5,
+   "X1_CHU_TRAN_KHUNG": 4,
+   "X3_CHU_DE_CHU": 3,
+   "X4_CHU_DE_LEN_NUT_O": 1,
+   "X9_SO_DE_CHU": 2
+  },
+  "man2_chac": [],
+  "man2_mo_hinh": [
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 147,
+    "text": "Mở cửa\r\ntrống",
+    "tran_px": {
+     "trai": 17,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     516,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     499,
+     563,
+     564,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 148,
+    "text": "Mở cửa\r\nxả khay",
+    "tran_px": {
+     "trai": 27,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     618,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     591,
+     563,
+     656,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 149,
+    "text": "Quạt\r\nlàm nguội",
+    "tran_px": {
+     "trai": 24,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     720,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     696,
+     562,
+     740,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 2,
+    "index": 151,
+    "text": "Buồng\r\nđốt khói",
+    "tran_px": {
+     "trai": 23,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     924,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     901,
+     561,
+     957,
+     579
+    ]
+   }
+  ],
+  "man1_moi": [],
+  "man2_ly_do_thiet_ke": [
+   {
+    "code": "X4_CHU_DE_LEN_NUT_O",
+    "screen": 2,
+    "chu": 63,
+    "text": "Hồ sơ",
+    "phan_tu": 64,
+    "loai": "5.2",
+    "diem_trung": 313,
+    "co_the_loai_tru": false,
+    "ly_do_thiet_ke": "thay nhau hiện theo B5"
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 12,
+    "dia_chi": "{Link2}1@W40062",
+    "chu": 152,
+    "text": "MẤT KẾT NỐI BOARD",
+    "diem_trung": 695,
+    "so_dai_nhat": "888.8",
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 15,
+    "dia_chi": "{Link2}1@W40061",
+    "chu": 152,
+    "text": "MẤT KẾT NỐI BOARD",
+    "diem_trung": 620,
+    "so_dai_nhat": "888.8",
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   }
+  ]
+ }
+}

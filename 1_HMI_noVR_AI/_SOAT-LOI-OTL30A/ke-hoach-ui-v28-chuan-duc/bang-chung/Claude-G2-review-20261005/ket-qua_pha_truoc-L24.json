@@ -1,0 +1,79 @@
+[
+ {
+  "ca": "P1 tráo nhãn giữa hai nút lệnh 2:43 và 2:38 (chức năng giữ nguyên, chữ đổi chỗ)",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P2 tráo ảnh mặt giữa nút [+] 2:126 và [−] 2:127 gas",
+  "so_vi_pham": 1,
+  "loai": [
+   "KHOÁ ẢNH SAU PictureAlign"
+  ],
+  "LOT_LUOI": false,
+  "chi_tiet": [
+   "('KHOÁ ẢNH SAU PictureAlign', 2)"
+  ]
+ },
+ {
+  "ca": "P2c tráo chữ mặt nút: 2:126 thành \"-\", 2:127 thành \"+\" (nút ghi dấu + nay giảm gas?)",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P2b đổi chỗ toạ độ nút [+] và [−] (đối chứng: mặt đi theo chức năng)",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P3 đẩy nút chế độ 2:5 ra ngoài màn (X = 3000)",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P4 thu nút chế độ 2:5 còn 1 × 1 px",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P5 đặt nút [+] gas đè đúng lên nút [−] gas",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P6 thêm đèn giả đọc ô nhớ khác (W40300) chồng cạnh đèn thật",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P7 phần tử giả trùng nPartsID 126, đứng trước phần tử thật, ghi W40001",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "ca": "P8 v26 nguyên vẹn làm \"bản phát hành\" (chưa có khoá B12 của R-MOD-04, chưa bỏ Twinkles)",
+  "so_vi_pham": 0,
+  "loai": [],
+  "LOT_LUOI": true,
+  "chi_tiet": []
+ },
+ {
+  "muc_null": []
+ }
+]

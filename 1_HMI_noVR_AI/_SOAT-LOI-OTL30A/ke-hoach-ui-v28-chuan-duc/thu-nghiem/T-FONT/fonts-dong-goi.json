@@ -1,0 +1,53 @@
+{
+ "dpa": "OTL30A-T-FONT.dpa",
+ "font": [
+  {
+   "file": "0.ttf",
+   "bytes": 1036584,
+   "ten": "Arial / Regular"
+  },
+  {
+   "file": "1.ttf",
+   "bytes": 74264,
+   "ten": "Arial / Black"
+  },
+  {
+   "file": "2.ttf",
+   "bytes": 385024,
+   "ten": "Arial / Bold"
+  },
+  {
+   "file": "3.ttf",
+   "bytes": 111024,
+   "ten": "Arial / Narrow Bold"
+  },
+  {
+   "file": "4.ttf",
+   "bytes": 292732,
+   "ten": "Bahnschrift / Regular"
+  },
+  {
+   "file": "5.ttf",
+   "bytes": 230140,
+   "ten": "Noto Sans / Bold"
+  },
+  {
+   "file": "6.ttf",
+   "bytes": 321388,
+   "ten": "Segoe UI / Bold"
+  },
+  {
+   "file": "7.ttf",
+   "bytes": 100840,
+   "ten": "Verdana / Regular"
+  },
+  {
+   "file": "CRC.bin",
+   "bytes": 36
+  },
+  {
+   "file": "FontTable.bin",
+   "bytes": 2084
+  }
+ ]
+}

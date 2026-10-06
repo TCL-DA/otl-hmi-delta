@@ -1,0 +1,43 @@
+{
+ "ma": "BTN",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-BTN.dpa",
+ "sha256_16": "6527097f6b6623df",
+ "validate_ok": true,
+ "ghi_chu": {
+  "ElementSmoothFont": 1,
+  "nut": [
+   {
+    "idx": 1,
+    "ten": "UseBMPText=1, Arial Black 16 dam (nhu v26)",
+    "x": 50,
+    "y": 70,
+    "w": 180,
+    "h": 70
+   },
+   {
+    "idx": 3,
+    "ten": "UseBMPText=0, Arial Black 16 dam",
+    "x": 290,
+    "y": 70,
+    "w": 180,
+    "h": 70
+   },
+   {
+    "idx": 5,
+    "ten": "UseBMPText=1, Arial 24 dam",
+    "x": 530,
+    "y": 70,
+    "w": 180,
+    "h": 70
+   },
+   {
+    "idx": 7,
+    "ten": "UseBMPText=0, Arial 24 dam",
+    "x": 770,
+    "y": 70,
+    "w": 180,
+    "h": 70
+   }
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "pt": "2:10",
+  "coil": "B3",
+  "muc": "0",
+  "bien_cam": true,
+  "ly_do": []
+ },
+ {
+  "pt": "2:5",
+  "coil": "B12",
+  "muc": "0",
+  "bien_cam": false,
+  "ly_do": [
+   [
+    "2:221",
+    [
+     "",
+     "Batch running"
+    ]
+   ]
+  ]
+ },
+ {
+  "pt": "2:108",
+  "coil": "B13",
+  "muc": "0",
+  "bien_cam": false,
+  "ly_do": [
+   [
+    "2:201",
+    [
+     "Hand",
+     "PC"
+    ]
+   ],
+   [
+    "2:207",
+    [
+     "Auto"
+    ]
+   ]
+  ]
+ },
+ {
+  "pt": "2:126",
+  "coil": "B13",
+  "muc": "0",
+  "bien_cam": true,
+  "ly_do": [
+   [
+    "2:201",
+    [
+     "Hand",
+     "PC"
+    ]
+   ],
+   [
+    "2:207",
+    [
+     "Auto"
+    ]
+   ]
+  ]
+ },
+ {
+  "pt": "2:127",
+  "coil": "B13",
+  "muc": "0",
+  "bien_cam": true,
+  "ly_do": [
+   [
+    "2:201",
+    [
+     "Hand",
+     "PC"
+    ]
+   ],
+   [
+    "2:207",
+    [
+     "Auto"
+    ]
+   ]
+  ]
+ },
+ {
+  "pt": "2:11",
+  "coil": "B6",
+  "muc": "0",
+  "bien_cam": true,
+  "ly_do": []
+ },
+ {
+  "pt": "2:149",
+  "coil": "B6",
+  "muc": "0",
+  "bien_cam": true,
+  "ly_do": []
+ }
+]

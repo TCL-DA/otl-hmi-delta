@@ -1,0 +1,13 @@
+{
+ "POS3": {
+  "build": null,
+  "cache": null,
+  "giay": 115.4,
+  "sap_khi_dong": null,
+  "canh_bao_kho_anh": null,
+  "loi": "không thấy kết quả biên dịch sau 80s",
+  "hop_thoai": [
+   "  hộp thoại khi biên dịch: 'DIAScreen' ['Find 1 error(s)! 119 warning(s); please refer to the output table for correction.'] ['OK']"
+  ]
+ }
+}

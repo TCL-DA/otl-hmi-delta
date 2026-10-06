@@ -1,0 +1,90 @@
+[
+  {
+    "case": "arbitrary_start_macro",
+    "method": "G.chay",
+    "goi": "AP3",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\arbitrary_start_macro.json"
+  },
+  {
+    "case": "delete_screen_dangling",
+    "method": "G.chay",
+    "goi": "AP3",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\delete_screen_dangling.json"
+  },
+  {
+    "case": "new_profile_unlocked",
+    "method": "G.chay",
+    "goi": "AP4",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\new_profile_unlocked.json"
+  },
+  {
+    "case": "chart_ValueCopyAddr10",
+    "method": "G.chay",
+    "goi": "AP2",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\chart_ValueCopyAddr10.json"
+  },
+  {
+    "case": "chart_active_copy10",
+    "method": "G.chay",
+    "goi": "AP2",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\chart_active_copy10.json"
+  },
+  {
+    "case": "chart_MemPos1",
+    "method": "G.chay",
+    "goi": "AP2",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\chart_MemPos1.json"
+  },
+  {
+    "case": "chart_CurveEnable1",
+    "method": "G.chay",
+    "goi": "AP2",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\chart_CurveEnable1.json"
+  },
+  {
+    "case": "trigger_address",
+    "method": "G.chay",
+    "goi": "AP2",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\trigger_address.json"
+  },
+  {
+    "case": "write_link",
+    "method": "G.chay",
+    "goi": "AP2",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\write_link.json"
+  },
+  {
+    "case": "bg_range_fill",
+    "method": "G.chay",
+    "goi": "AP3",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\bg_range_fill.json"
+  },
+  {
+    "case": "bg_no_conditions_comment_coils",
+    "method": "G.chay",
+    "goi": "AP3",
+    "functional": 0,
+    "style": 0,
+    "report": "F:\\Project\\113_HMI\\1_HMI_noVR_AI\\_SOAT-LOI-OTL30A\\ke-hoach-ui-v28-chuan-duc\\bang-chung\\Codex-G2-20261005\\guard\\bg_no_conditions_comment_coils.json"
+  }
+]

@@ -1,0 +1,313 @@
+{
+ "ban": "OTL30A-T-FNT.dpa",
+ "sha256_16": "73be91c0e175faa9",
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "so_thao_tac": 368,
+ "so_vai": {
+  "92:1": {
+   "vai": "the",
+   "nen": "card",
+   "vien": "line-card"
+  },
+  "92:2": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:3": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:4": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:5": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:6": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:7": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:8": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:9": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:10": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:11": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:12": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:13": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:14": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:15": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:16": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:17": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:18": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:19": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:20": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:21": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:22": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:23": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:24": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:25": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:26": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:27": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:28": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:29": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:30": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:31": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:32": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:33": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:34": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:35": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:36": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:37": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:38": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:39": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:40": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:41": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:42": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:43": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:44": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:45": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:46": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:47": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:48": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:49": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:50": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  },
+  "92:51": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false
+  }
+ }
+}

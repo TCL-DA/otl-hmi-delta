@@ -1,0 +1,199 @@
+{
+ "A0": {
+  "ghi": "chỉ FgColor = #FF0000",
+  "dai_mau": "#FF0000 x1025"
+ },
+ "A1": {
+  "ghi": "chỉ BgColor = #00C000",
+  "dai_mau": null
+ },
+ "A2": {
+  "ghi": "chỉ FgFillColor = #0000FF",
+  "dai_mau": null
+ },
+ "A3": {
+  "ghi": "chỉ FgFillStopColor0 = #FF00FF",
+  "dai_mau": null
+ },
+ "A4": {
+  "ghi": "chỉ FgFillStopColor1 = #00C0C0",
+  "dai_mau": null
+ },
+ "A5": {
+  "ghi": "chỉ FgFillEndColor = #C0C000",
+  "dai_mau": null
+ },
+ "B0": {
+  "ghi": "Fg* đỏ, BgColor trắng, FillStyle=0",
+  "dai_mau": "#FF0000 x1025"
+ },
+ "B1": {
+  "ghi": "Fg* đỏ, BgColor trắng, FgFillType=0",
+  "dai_mau": "#FF0000 x1025"
+ },
+ "B2": {
+  "ghi": "Fg* đỏ, BgColor trắng, Style=0",
+  "dai_mau": "#FF0000 x3350"
+ },
+ "B3": {
+  "ghi": "Fg* đỏ, BgColor trắng, SmoothFont=0",
+  "dai_mau": null
+ },
+ "B4": {
+  "ghi": "Fg* đỏ, BgColor trắng, mặc định",
+  "dai_mau": "#FF0000 x1025"
+ },
+ "F0": {
+  "ghi": "VisibleCondition=0, VisibleVar=B14",
+  "hien_khi_B14_0": false,
+  "hien_khi_B14_1": true
+ },
+ "F1": {
+  "ghi": "VisibleCondition=1, VisibleVar=B14",
+  "hien_khi_B14_0": true,
+  "hien_khi_B14_1": false
+ },
+ "G0": {
+  "ghi": "đèn căn r đậm 0",
+  "muc": [
+   44,
+   294,
+   79,
+   306
+  ],
+  "le_trai": 24,
+  "le_phai": 1,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "G1": {
+  "ghi": "đèn căn c đậm 0",
+  "muc": [
+   152,
+   294,
+   187,
+   306
+  ],
+  "le_trai": 12,
+  "le_phai": 13,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "G2": {
+  "ghi": "đèn căn l đậm 0",
+  "muc": [
+   261,
+   294,
+   296,
+   306
+  ],
+  "le_trai": 1,
+  "le_phai": 24,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "G3": {
+  "ghi": "đèn căn r đậm 1",
+  "muc": [
+   400,
+   294,
+   439,
+   306
+  ],
+  "le_trai": 20,
+  "le_phai": 1,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "G4": {
+  "ghi": "đèn căn c đậm 1",
+  "muc": [
+   510,
+   294,
+   549,
+   306
+  ],
+  "le_trai": 10,
+  "le_phai": 11,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "H0": {
+  "ghi": "chữ tĩnh căn r",
+  "muc": [
+   50,
+   334,
+   78,
+   346
+  ],
+  "le_trai": 30,
+  "le_phai": 2,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "H1": {
+  "ghi": "chữ tĩnh căn l",
+  "muc": [
+   149,
+   334,
+   177,
+   346
+  ],
+  "le_trai": 9,
+  "le_phai": 23,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "H2": {
+  "ghi": "chữ tĩnh căn c",
+  "muc": [
+   280,
+   334,
+   308,
+   346
+  ],
+  "le_trai": 20,
+  "le_phai": 12,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "H3": {
+  "ghi": "ô số W40085 căn r",
+  "muc": [
+   449,
+   334,
+   479,
+   346
+  ],
+  "le_trai": 29,
+  "le_phai": 1,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "H4": {
+  "ghi": "ô số W40085 căn l",
+  "muc": [
+   540,
+   334,
+   570,
+   346
+  ],
+  "le_trai": 0,
+  "le_phai": 30,
+  "le_tren": 4,
+  "le_duoi": 4
+ },
+ "H5": {
+  "ghi": "ô số W40085 căn c",
+  "muc": [
+   674,
+   334,
+   704,
+   346
+  ],
+  "le_trai": 14,
+  "le_phai": 16,
+  "le_tren": 4,
+  "le_duoi": 4
+ }
+}

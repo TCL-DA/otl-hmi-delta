@@ -1,0 +1,16 @@
+{
+ "ma": "CURSORB",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-CURSORB.dpa",
+ "sha256_16": "f15ac877f85b2697",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": "2",
+  "idx": 21,
+  "them": {
+   "ShowDTBar": [
+    "0",
+    1
+   ]
+  }
+ }
+}

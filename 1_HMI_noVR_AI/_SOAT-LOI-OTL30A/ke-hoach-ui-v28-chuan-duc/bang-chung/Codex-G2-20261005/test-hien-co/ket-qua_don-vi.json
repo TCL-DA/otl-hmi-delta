@@ -1,0 +1,292 @@
+[
+ {
+  "muc": "kiem_co(16, thường, nhan) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(18, đậm, nut) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(12, thường, truc) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(18, thường, nhan) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(26, đậm, so-the) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(12, thường, nhan) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(14, thường, nhan) từ chối",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "kiem_co(64, đậm, pv) nhận",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "hex_mau COLORREF",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "ngat_dong: 'Gas command' ô 72 -> 2 dòng tại dấu cách",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "ngat_dong: giữ chỗ \\r\\n có sẵn",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "Kit từ chối: dòng một từ dài hơn hộp ('Afterburner' ảnh chữ, hộp 80)",
+  "dat": true,
+  "chi_tiet": "dòng 'Afterburner' rộng ~92 px > hộp 80 px: Delta sẽ ngắt GIỮA TỪ (PH-42) — đổi chữ hoặc bố cục"
+ },
+ {
+  "muc": "Kit từ chối: xuống dòng bằng \\n đứng một mình",
+  "dat": true,
+  "chi_tiet": "xuống dòng cứng phải là \\r\\n (đo AP2: \\n đứng một mình không ngắt dòng): 'Drum\\ndrop'"
+ },
+ {
+  "muc": "rong_chu: ảnh chữ thường rộng hơn vẽ lúc chạy",
+  "dat": true,
+  "chi_tiet": "76.7 > 67.5"
+ },
+ {
+  "muc": "nen_duoi: chữ trong khối trắng -> #FFFFFF",
+  "dat": true,
+  "chi_tiet": "pid 20"
+ },
+ {
+  "muc": "nen_duoi: chữ vắt qua mép khối -> không có một màu",
+  "dat": true,
+  "chi_tiet": "chồng một phần lên pid 73"
+ },
+ {
+  "muc": "chữ mượt dạng ảnh: cả 6 khoá màu = màu nền (PH-40)",
+  "dat": true,
+  "chi_tiet": "{'FgColor': '0', 'BgColor': '0', 'FgFillColor': '0', 'FgFillEndColor': '0', 'FgFillStopColor0': '0', 'FgFillStopColor1': '0'}"
+ },
+ {
+  "muc": "Kit từ chối: Arial Narrow cho chữ tĩnh dạng ảnh (PH-41)",
+  "dat": true,
+  "chi_tiet": "Arial Narrow không có tác dụng với chữ tĩnh dạng ảnh (PH-41): 'Fan'"
+ },
+ {
+  "muc": "Kit từ chối: chữ một dòng không vừa hộp (mot_dong)",
+  "dat": true,
+  "chi_tiet": "dòng 'command' rộng ~79 px > hộp 50 px: Delta sẽ ngắt GIỮA TỪ (PH-42) — đổi chữ hoặc bố cục"
+ },
+ {
+  "muc": "Kit từ chối: 2 dòng trong hộp cao 20",
+  "dat": true,
+  "chi_tiet": "dòng 'command' rộng ~79 px > hộp 72 px: Delta sẽ ngắt GIỮA TỪ (PH-42) — đổi chữ hoặc bố cục"
+ },
+ {
+  "muc": "Kit từ chối: Arial Narrow cho chữ có dấu, chữ vẽ lúc chạy (PH-37)",
+  "dat": true,
+  "chi_tiet": "Arial Narrow không có chữ có dấu tiếng Việt (PH-37): ['Quạt làm nguội']"
+ },
+ {
+  "muc": "chữ vẽ lúc chạy: hep='en' -> UseBMPText=0, khe EN Arial Narrow, khe VI Arial",
+  "dat": true,
+  "chi_tiet": "('0', 'Arial Narrow', 'Arial')"
+ },
+ {
+  "muc": "Kit từ chối: lưu khi hai ảnh chữ trùng nhau khác căn lề (PH-43)",
+  "dat": true,
+  "chi_tiet": "chữ tĩnh dạng ảnh trùng chuỗi + kiểu nhưng khác căn lề — DIAScreen dùng chung ảnh chữ (PH-43): [(0, 'rpm', [('2', '8', '33'), ('2', '9', '36')]), (1, 'rpm', [('2', '8', '33'), ('2', '9', '36')])]"
+ },
+ {
+  "muc": "Kit: đèn đọc coil -> kiểu bit MemLen=0 (PH-39)",
+  "dat": true,
+  "chi_tiet": "MemLen=0 ReadMemType=1"
+ },
+ {
+  "muc": "Kit: đèn đọc word -> MemLen=1 (PH-39)",
+  "dat": true,
+  "chi_tiet": "MemLen=1 ReadMemType=0"
+ },
+ {
+  "muc": "Kit từ chối: đèn đọc bit-trong-word của link (PH-39)",
+  "dat": true,
+  "chi_tiet": "link Modbus Slave không có bit-trong-word: {Link2}1@W40015.1 (PH-39) — dùng coil {Link2}1@B<n>"
+ },
+ {
+  "muc": "Kit từ chối: ô số đọc bit (PH-39)",
+  "dat": true,
+  "chi_tiet": "chỉ đèn (Type 2) đọc được địa chỉ bit: {Link2}1@B13 (PH-39)"
+ },
+ {
+  "muc": "bộ gác cho qua: khong-doi",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "bộ gác cho qua: CUR-01",
+  "dat": true,
+  "chi_tiet": "['CUR-01', 'CUR-01', 'CUR-01', 'CUR-01']"
+ },
+ {
+  "muc": "bộ gác bắt: CUR-01-sai-dia-chi",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách']"
+ },
+ {
+  "muc": "bộ gác cho qua: MOD-04a-du",
+  "dat": true,
+  "chi_tiet": "['MOD-04a', 'MOD-04a', 'MOD-04a', 'MOD-04a']"
+ },
+ {
+  "muc": "bộ gác bắt: MOD-04a-sai-goi",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách', 'ĐỔI khoá bảo vệ ngoài danh sách', 'ĐỔI khoá bảo vệ ngoài danh sách', 'ĐỔI khoá bảo vệ ngoài danh sách']"
+ },
+ {
+  "muc": "bộ gác bắt: MOD-04a-thieu-1-3",
+  "dat": true,
+  "chi_tiet": "['KHOÁ đổi chế độ không đồng bộ (R-MOD-04)']"
+ },
+ {
+  "muc": "bộ gác bắt: khoa-trong-theo-gas",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách', 'ĐỔI khoá bảo vệ ngoài danh sách', 'KHOÁ trống/gió/chân không theo nguồn gas (R-MOD-06)']"
+ },
+ {
+  "muc": "bộ gác bắt: doi-dia-chi-ghi",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách']"
+ },
+ {
+  "muc": "bộ gác bắt: xoa-ngoai-ds",
+  "dat": true,
+  "chi_tiet": "['MẤT phần tử ngoài danh sách']"
+ },
+ {
+  "muc": "bộ gác cho qua: xoa-DOCK-01",
+  "dat": true,
+  "chi_tiet": "['DOCK-01']"
+ },
+ {
+  "muc": "bộ gác bắt: xoa-DOCK-01-sai-goi",
+  "dat": true,
+  "chi_tiet": "['MẤT phần tử ngoài danh sách (sai gói)']"
+ },
+ {
+  "muc": "bộ gác bắt: den-coil-kieu-word",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách', 'ĐÈN địa chỉ bit nhưng MemLen=1 — DIAScreen không dịch (PH-39)']"
+ },
+ {
+  "muc": "bộ gác bắt: den-word-kieu-bit",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách', 'ĐÈN địa chỉ word nhưng MemLen=0 — DIAScreen không dịch (PH-39)']"
+ },
+ {
+  "muc": "bộ gác bắt: bit-trong-word-link",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách', 'ĐỔI khoá bảo vệ ngoài danh sách', 'ĐỊA CHỈ bit-trong-word của link Modbus Slave — DIAScreen không dịch (PH-39)', 'ĐÈN địa chỉ word nhưng MemLen=0 — DIAScreen không dịch (PH-39)']"
+ },
+ {
+  "muc": "bộ gác bắt: o-so-doc-bit",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá bảo vệ ngoài danh sách', 'ĐỌC bit ở phần tử không phải đèn — chưa kiểm chứng (PH-39)']"
+ },
+ {
+  "muc": "bộ gác bắt: them-nut-ghi",
+  "dat": true,
+  "chi_tiet": "['THÊM phần tử có chức năng ngoài danh sách']"
+ },
+ {
+  "muc": "bộ gác cho qua: muot-project",
+  "dat": true,
+  "chi_tiet": "['TXT-02']"
+ },
+ {
+  "muc": "bộ gác bắt: muot-project-sai-goi",
+  "dat": true,
+  "chi_tiet": "['ĐỔI khoá project']"
+ },
+ {
+  "muc": "bộ gác bắt: macro-nen-ghi-W40001",
+  "dat": true,
+  "chi_tiet": "['MACRO chung sai luật']"
+ },
+ {
+  "muc": "bộ gác cho qua: macro-nen-dung-luat",
+  "dat": true,
+  "chi_tiet": "[['MOD-07b']]"
+ },
+ {
+  "muc": "bộ gác bắt: macro-nen-mat-dong-goc",
+  "dat": true,
+  "chi_tiet": "['MACRO chung sai luật']"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",
+  "dat": true,
+  "chi_tiet": "[('MÀU DẢI NỀN chữ mượt ≠ màu nền dưới (PH-40)', '90:2', ['FgColor'], '#FFFFFF', 'pid 1')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: CỠ 18 kiểu thường",
+  "dat": true,
+  "chi_tiet": "[('CỠ 18 kiểu thường (PH-38)', '90:3', 'Label b')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: ARIAL NARROW không có tác dụng",
+  "dat": true,
+  "chi_tiet": "[('ARIAL NARROW không có tác dụng với chữ tĩnh dạng ảnh (PH-41)', '90:4', 'Label c')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: CHỮ DÀI HƠN HỘP",
+  "dat": true,
+  "chi_tiet": "[('CHỮ DÀI HƠN HỘP — Delta ngắt giữa từ (PH-42)', '90:5', 'A very long label that c', 260)]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: XUỐNG DÒNG không phải",
+  "dat": true,
+  "chi_tiet": "[('XUỐNG DÒNG không phải \\\\r\\\\n (PH-42)', '90:6', 'Line 1\\nLine 2')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: LỀ CHỮ",
+  "dat": true,
+  "chi_tiet": "[('LỀ CHỮ 4.0 px < 8 (R-QA-04)', '90:7', 'Label f')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: Ô CHẠM 60x60",
+  "dat": true,
+  "chi_tiet": "[('Ô CHẠM 60x60 < 70', '90:8', None)]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: CHỮ NÚT căn",
+  "dat": true,
+  "chi_tiet": "[('CHỮ NÚT căn trên/dưới chạm viền (PH-44)', '90:9', 'Low')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: dải 40 px",
+  "dat": true,
+  "chi_tiet": "[('PHẦN TỬ trong dải 40 px của đồ thị (ĐNTĐ-09)', '90:10', '11')]"
+ },
+ {
+  "muc": "bộ gác kiểu bắt: HÌNH 10.2 rộng/cao 1 px",
+  "dat": true,
+  "chi_tiet": "[('HÌNH 10.2 rộng/cao 1 px không viền — runtime không vẽ (PH-49)', '90:12', (720, 100, 721, 300))]"
+ }
+]

@@ -1,0 +1,77 @@
+{
+  "ho_so": "HMI OTL-30A v28 — chuan Duc",
+  "rev": 2,
+  "ngay_chot": "2026-10-03",
+  "rev_ghi_chu": "Rev 1 (23:25) -> Rev 2 (23:48): them y kien Codex (Phu luc D), goi AP0b, R-SEM, R-CUS, quyet dinh D12-D17, phat hien firmware F-01/F-03",
+  "cho_phep_thi_cong": false,
+  "goi_duoc_phep": [],
+  "ghi_chu": "Chi chu may duoc doi cho_phep_thi_cong/goi_duoc_phep (bang lenh 'lam <goi>'). Script thi cong phai doc file nay va DUNG neu goi khong nam trong goi_duoc_phep.",
+  "quy_trinh": {
+    "Q1": "Chi lam khi co lenh 'lam' cho dung goi",
+    "Q2": "Dieu kien vao: lenh + quyet dinh can + hash khop + da doc so loi + test mcp-dpa xanh",
+    "Q3": "Lam dung so tay, dung thu tu, moi buoc 1 dong nhat ky",
+    "Q4": "CAM vua lam vua sua: phat hien -> PH-xx khong sua; loi chan -> dung goi; lech ke hoach -> DNTD-xx hoi chu may",
+    "Q5": "Lam xong 100% -> kiem du -> bao cao -> chu may ra lenh sua -> vong sua theo loai loi -> hoi quy toan bo",
+    "Q6": "Dung o moi cong G0, G0b, G1-G5",
+    "Q7": "Khong ghi de nguon; khong nap panel/board neu khong co lenh; $M rieng v28-thi-cong / v28-thu",
+    "Q8": "Chi bao xong bang ket qua do tren tung man; ghi muc bang chung E0-E5"
+  },
+  "moc_goc": {
+    "nguon_v26": {"file": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1002-v26.dpa", "sha256_16": "7351ef51786ad029"},
+    "hien_trang_v27": {"file": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1002-v27.dpa", "sha256_16": "801db5371e62a714"},
+    "hmiapp_100": {"file": "C:/Program Files (x86)/Delta Industrial Automation/DIAStudio/DIAScreen 1.8/ScrEditApp/Emulator/100_Series/100/HMIApp.exe", "sha256_16": "b13ad61ead3f9fec"},
+    "firmware": {
+      "nhanh": "feat/roast-lab-datasource",
+      "commit": "9581e14",
+      "chua_commit": ["include/Define.h", "include/Modbus_Master.h", "include/Program.h"],
+      "file_da_doc_sha256_16": {
+        "include/Modbus_Master.h": "f2a323d80a9ae2f1",
+        "include/Program.h": "84bf548d8d43b2b7",
+        "include/AnalogConfig.h": "23b1655619d049eb",
+        "include/Define.h": "4c10d6b085c27384",
+        "include/PC_Link.h": "a261c9daf02770d8"
+      }
+    },
+    "ho_so_sha256_16": {
+      "00_HO-SO-CHUAN-BI.md": "124c356c70d82fb9",
+      "KE-HOACH-v28.md": "142d4a38a987747d",
+      "PHU-LUC-A_phan-tich-giao-dien-Sang.md": "ed4a24d9295f641c",
+      "PHU-LUC-B_nang-luc-Delta-binary.md": "d0cbbf1563d1ffd9",
+      "PHU-LUC-C_che-do-rang-man-chung.md": "f26965cc3b99614b",
+      "PHU-LUC-D_y-kien-Codex.md": "bfc8e2c99545340d"
+    }
+  },
+  "quyet_dinh": {
+    "D1":  {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Dang chay = xanh la; do chi cho loi/dung + thuong hieu (EN 60204-1)"},
+    "D2":  {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "(a) cot loi cho v28; (b) day du cho v28.1"},
+    "D3":  {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Dock lenh may o thanh duoi"},
+    "D4":  {"trang_thai": "CHO", "chan": ["AP3"], "de_xuat": "Giu man 3 mot ban roi xoa; khoa 'AUTO chua nap ho so' moi noi; Dao/Lam nguoi theo T-MODE"},
+    "D5":  {"trang_thai": "CHO", "chan": ["AP4b"], "de_xuat": "Canh bao EN 62682 de v28.1"},
+    "D6":  {"trang_thai": "CHO", "chan": ["AP5"], "de_xuat": "Do thi nang cao sau v28"},
+    "D7":  {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Chuan bi khe tieng Duc, dich khi co khach"},
+    "D8":  {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Nen #DADDE1 + the trang, chot o mockup"},
+    "D9":  {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Gop vao D13"},
+    "D10": {"trang_thai": "CHO", "chan": ["AP1", "AP4"], "de_xuat": "Nhap nhay cung mau; lay lai ~69% chieu cao do thi; giu truc 12; tra firmware nghia nhan"},
+    "D11": {"trang_thai": "CHO", "chan": ["AP5"], "de_xuat": "Co, goi rieng sau v28"},
+    "D12": {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Ngu nghia truoc (AP0b) theo Codex"},
+    "D13": {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Mockup 32/40/48, tho dung thu, chon co nho nhat dat"},
+    "D14": {"trang_thai": "CHO", "chan": ["AP1"], "de_xuat": "Header gon 40 px; so voi phuong an bo header"},
+    "D15": {"trang_thai": "CHO", "chan": ["AP0b", "AP1"], "de_xuat": "B5, B6, B7, B10 vao v28; B4/B9/Q01 cho firmware"},
+    "D16": {"trang_thai": "CHO", "chan": ["GOI_FIRMWARE"], "de_xuat": "Goi firmware khan: sua bo loc ma 413-421 (co bao chay) + co AutoEscape $M53; tach khoi v28"},
+    "D17": {"trang_thai": "CHO", "chan": ["AP0b"], "de_xuat": "v28 chi ghi chu 'Can quyen dich vu'; ap quyen that la goi rieng"}
+  },
+  "goi_viec": {
+    "AP0": "CHUA_BAT_DAU", "AP0b": "CHUA_BAT_DAU", "AP1": "CHUA_BAT_DAU", "AP2": "CHUA_BAT_DAU", "AP3": "CHUA_BAT_DAU",
+    "AP4": "CHUA_BAT_DAU", "AP4b": "CHUA_BAT_DAU", "AP5": "CHUA_BAT_DAU", "AP6": "CHUA_BAT_DAU", "AP7": "CHUA_BAT_DAU"
+  },
+  "cong": {"G0": "CHUA", "G0b": "CHUA", "G1": "CHUA", "G2": "CHUA", "G3": "CHUA", "G4": "CHUA", "G5": "CHUA", "nghiem_thu": "CHUA"},
+  "phat_hien_chuan_bi": [
+    {"ma": "F-01", "muc_bang_chung": "E2", "nguon": "include/MachineStatus.h sttIsOperatorVisible: chi nhan 401-412", "noi_dung": "Ma 413 (BAO CHAY, Preheat.h:172), 414 (Program.h:1891), 415, 416, 417 (Program.h:2158), 418-421 bi loc, khong len HMI", "muc": "nghiem trong", "xu_ly": "D16"},
+    {"ma": "F-02", "muc_bang_chung": "E2", "nguon": "include/Program.h:2328", "noi_dung": "Huy chuong trinh chi cat gas khi autoOff_R==1 (thiet ke co y R5) -> nhan nut dung phai dung nghia", "muc": "thiet ke", "xu_ly": "R-SEM-01"},
+    {"ma": "F-03", "muc_bang_chung": "E2", "nguon": "include/Config.h:610", "noi_dung": "MACHINE_HAS_AUTO_ESCAPE_SWITCH 0 -> cong tac $M53 tren HMI v27 vo tac dung", "muc": "chuc nang", "xu_ly": "D16, R-CUS-B4"},
+    {"ma": "F-04", "muc_bang_chung": "E2", "nguon": "include/IOConfig.h", "noi_dung": "Relay gas theo bit lenh START_GAS_BTN_R; gasSignal doc rieng -> lenh != phan hoi", "muc": "ngu nghia", "xu_ly": "R-SEM-02"},
+    {"ma": "F-05", "muc_bang_chung": "E2", "nguon": "OTL-30A-AI-1002-v27.dpa man 2 phan tu 95", "noi_dung": "Nut MANUAL/AUTO (W40023) khong co khoa lien dong -> doi che do giua me duoc", "muc": "an toan van hanh", "xu_ly": "R-MOD-04"}
+  ],
+  "phat_hien": [],
+  "de_nghi_thay_doi": []
+}

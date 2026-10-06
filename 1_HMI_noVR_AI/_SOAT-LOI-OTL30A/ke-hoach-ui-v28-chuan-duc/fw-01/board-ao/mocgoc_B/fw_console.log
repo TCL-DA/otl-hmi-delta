@@ -1,0 +1,106 @@
+01:22:20.270 [SIM] BOARD AO OTL — firmware that chay tren PC (V400, cau hinh Config.h hien tai)
+01:22:20.271 [SIM] slave mbs (Artisan/app) mo o 127.0.0.1:1502
+01:22:20.271 [FW] => IO OK
+01:22:20.271 [FW] => Analog OK
+01:22:20.271 [FW] => Modbus Master RTU OK
+01:22:20.271 [FW] Starting  Timer0 OK, millis() = 1
+01:22:20.271 [SIM] da noi bo mo phong HMI (pipe otl_hmi_link + TCP 502)
+01:22:20.275 [FW] => HMI OK
+01:22:21.498 [FW] HMI -> modbusID_R = 1
+01:22:21.498 [FW] HMI -> modbusBaud_R = 1
+01:22:21.557 [FW] => BT OK
+01:22:21.670 [FW] => ET OK
+01:22:21.731 [FW] => AIRFLOW INV OK
+01:22:21.742 [FW] => DRUM INV OK
+01:22:21.753 [FW] => IO RELAY OK
+01:22:21.759 [FW] => SD OK
+01:22:22.783 [FW] => Modbus Slave RTU OK, baud=1 id=1
+01:22:22.785 [FW] => PC_Link OK (R 100+, W 140+, CFG 170+)
+01:22:22.785 [FW] AirCtrl: loading FF from SD...
+01:22:22.785 [FW] PID: no SD table, use Config
+01:22:22.890 [FW] RESET HMI TURN OFF SUCCESS
+01:22:22.896 [FW] => RESET DATA
+01:22:23.928 [SIM] setup() xong — vao loop()
+01:22:23.992 [FW] Switched to Serial Bluetooth for Modbus
+01:22:23.996 [FW] COILS B1-B20: 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 
+01:22:24.041 [FW] STT=3
+01:22:24.080 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:24.080 [FW] FF: no file on SD
+01:22:26.132 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:28.236 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:30.280 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:32.324 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:34.397 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:36.436 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:37.479 [HMI] W40001: 0 -> 1
+01:22:37.579 [FW] COILS B1-B20: 0 1 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 
+01:22:37.615 [FW] STT=52
+01:22:37.707 [HMI] W40002: 0 -> 1
+01:22:37.707 [HMI] W40041: 3 -> 52
+01:22:37.750 [IO] RL1 GAS = BAT
+01:22:37.825 [HMI] W40015: 0 -> 2
+01:22:38.497 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:40.548 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:42.565 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:44.617 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:46.675 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:48.692 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:50.726 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:52.760 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:54.815 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:56.870 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:22:58.916 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:00.957 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:03.002 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:05.050 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:07.089 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:09.128 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:11.173 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:13.194 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:15.201 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:17.214 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:18.140 [HMI] W40034: 22 -> 23
+01:23:18.140 [HMI] W40035: 17 -> 18
+01:23:19.254 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:21.295 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:23.318 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:25.385 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:27.438 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:29.453 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:31.521 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:33.532 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:35.593 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:37.326 [FW] !!! WAITGAS timeout: GAS CUT, roast aborted !!!
+01:23:37.391 [FW] COILS B1-B20: 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 
+01:23:37.405 [HMI] W40001: 1 -> 0
+01:23:37.405 [HMI] W40002: 1 -> 0
+01:23:37.435 [FW] STT=410
+01:23:37.447 [IO] RL1 GAS = TAT
+01:23:37.520 [HMI] W40015: 2 -> 0
+01:23:37.520 [HMI] W40041: 52 -> 410
+01:23:37.661 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:39.711 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:41.752 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:43.802 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:45.894 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:47.997 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:50.067 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:52.078 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:54.168 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:56.174 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:23:58.261 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:00.267 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:02.334 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:04.378 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:06.475 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:08.527 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:10.636 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:12.739 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:14.803 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:16.859 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:18.538 [HMI] W40034: 23 -> 24
+01:24:18.887 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:20.923 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:22.923 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:25.023 [FW] preCool_R=0 -> 0.0C truoc DROP
+01:24:27.106 [FW] preCool_R=0 -> 0.0C truoc DROP

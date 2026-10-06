@@ -1,0 +1,82 @@
+{
+ "pha": [
+  {
+   "ten": "A. giay rang chay deu 7 s",
+   "co_mat_nhip_cac_giay": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dem_lon_nhat": 1
+  },
+  {
+   "ten": "B. ngung gui",
+   "giay_tu_luc_ngung_toi_khi_co_bat": null,
+   "mau": [
+    [
+     0.01,
+     0,
+     1
+    ],
+    [
+     1.04,
+     0,
+     2
+    ],
+    [
+     2.06,
+     0,
+     4
+    ],
+    [
+     3.09,
+     0,
+     5
+    ],
+    [
+     4.12,
+     0,
+     7
+    ],
+    [
+     5.27,
+     0,
+     8
+    ],
+    [
+     6.36,
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "ten": "C. gui lai 1 gia tri moi",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 0
+  },
+  {
+   "ten": "D. W40001 = 0, giay dung yen 4,5 s",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 6
+  },
+  {
+   "ten": "E. W40001 = 1, chua nap (W40082 = 0), giay dung yen 4,5 s",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 13
+  },
+  {
+   "ten": "F. da xa (W40083 != 0), giay dung yen 4,5 s",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 20
+  }
+ ]
+}

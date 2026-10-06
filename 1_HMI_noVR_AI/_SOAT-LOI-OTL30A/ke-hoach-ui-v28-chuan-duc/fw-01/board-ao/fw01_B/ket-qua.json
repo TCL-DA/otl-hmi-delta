@@ -1,0 +1,60 @@
+{
+ "exe": "F:\\Project\\100_OTL_06ALS - CMS - Cacao\\tools\\fw_sim\\out\\otl_fw_sim_fw01.exe",
+ "nhan": "fw01",
+ "kich_ban": "B",
+ "day_ma": [
+  [
+   5.1,
+   0
+  ],
+  [
+   5.2,
+   2
+  ],
+  [
+   5.8,
+   302
+  ],
+  [
+   6.4,
+   305
+  ],
+  [
+   6.5,
+   308
+  ],
+  [
+   6.6,
+   3
+  ],
+  [
+   22.5,
+   52
+  ],
+  [
+   82.3,
+   410
+  ],
+  [
+   83.3,
+   414
+  ]
+ ],
+ "nhat_ky": [
+  "   5.1  STT = 0",
+  "   5.2  STT = 2",
+  "   5.8  STT = 302",
+  "   6.4  STT = 305",
+  "   6.5  STT = 308",
+  "   6.6  STT = 3",
+  "  19.2  board ao: {\"t_ms\": 14097, \"bt\": 30.0, \"et\": 30.0, \"drum_wall\": 30.0, \"gas_pct\": 0.0, \"air_pct\": 40.0, \"flame\": 0, \"beans_kg\": 0.0, \"hopper_kg\": 30.0, \"drum_hz\": 4200, \"drum_hz_set\": 4200, \"vac_pa\": -49.0}",
+  "  19.3  $M23 doc lai = [2000]",
+  "  22.3  >>> B: gia lap lua KHONG LEN (flame_fault = 1), bam START rang thuong (W40001 = 1)",
+  "  22.5  STT = 52",
+  "  82.3  STT = 410",
+  "  83.3  STT = 414",
+  " 132.4  W40001 (START) cuoi = 0 ; W40002 (gas) = 0",
+  " 132.5  DAY MA: 0 2 302 305 308 3 52 410 414",
+  " 132.5  MA DA THAY: 0 2 3 52 302 305 308 410 414"
+ ]
+}

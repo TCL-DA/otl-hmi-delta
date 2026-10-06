@@ -1,0 +1,83 @@
+{
+ "build": "OTL30A-T-HB2",
+ "pha": [
+  {
+   "ten": "A. giay rang chay deu 7 s",
+   "co_mat_nhip_cac_giay": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dem_lon_nhat": 0
+  },
+  {
+   "ten": "B. ngung gui",
+   "giay_tu_luc_ngung_toi_khi_co_bat": 3.09,
+   "mau": [
+    [
+     0.01,
+     0,
+     0
+    ],
+    [
+     1.03,
+     0,
+     0
+    ],
+    [
+     2.06,
+     0,
+     0
+    ],
+    [
+     3.09,
+     1,
+     0
+    ],
+    [
+     4.12,
+     1,
+     0
+    ],
+    [
+     5.15,
+     1,
+     0
+    ],
+    [
+     6.17,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "ten": "C. gui lai 1 gia tri moi",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 0
+  },
+  {
+   "ten": "D. W40001 = 0, giay dung yen 4,5 s",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 0
+  },
+  {
+   "ten": "E. W40001 = 1, chua nap (W40082 = 0), giay dung yen 4,5 s",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 0
+  },
+  {
+   "ten": "F. da xa (W40083 != 0), giay dung yen 4,5 s",
+   "co_mat_nhip": 0,
+   "giay_luu": 20,
+   "dem": 0
+  }
+ ]
+}

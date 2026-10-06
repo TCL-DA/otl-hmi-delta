@@ -1,0 +1,527 @@
+{
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-FNT.dpa",
+ "sha256_16": "73be91c0e175faa9",
+ "man": "92",
+ "bien_the": [
+  {
+   "ma": "S00",
+   "loai": "chu",
+   "font": "Arial",
+   "dam": 0,
+   "pid": "3",
+   "hop": [
+    210,
+    12,
+    390,
+    34
+   ]
+  },
+  {
+   "ma": "S01",
+   "loai": "chu",
+   "font": "Arial",
+   "dam": 1,
+   "pid": "4",
+   "hop": [
+    400,
+    12,
+    580,
+    34
+   ]
+  },
+  {
+   "ma": "D00",
+   "loai": "den",
+   "font": "Arial",
+   "dam": 0,
+   "pid": "5",
+   "hop": [
+    600,
+    12,
+    790,
+    34
+   ]
+  },
+  {
+   "ma": "D01",
+   "loai": "den",
+   "font": "Arial",
+   "dam": 1,
+   "pid": "6",
+   "hop": [
+    800,
+    12,
+    990,
+    34
+   ]
+  },
+  {
+   "ma": "S10",
+   "loai": "chu",
+   "font": "Arial Narrow",
+   "dam": 0,
+   "pid": "8",
+   "hop": [
+    210,
+    68,
+    390,
+    90
+   ]
+  },
+  {
+   "ma": "S11",
+   "loai": "chu",
+   "font": "Arial Narrow",
+   "dam": 1,
+   "pid": "9",
+   "hop": [
+    400,
+    68,
+    580,
+    90
+   ]
+  },
+  {
+   "ma": "D10",
+   "loai": "den",
+   "font": "Arial Narrow",
+   "dam": 0,
+   "pid": "10",
+   "hop": [
+    600,
+    68,
+    790,
+    90
+   ]
+  },
+  {
+   "ma": "D11",
+   "loai": "den",
+   "font": "Arial Narrow",
+   "dam": 1,
+   "pid": "11",
+   "hop": [
+    800,
+    68,
+    990,
+    90
+   ]
+  },
+  {
+   "ma": "S20",
+   "loai": "chu",
+   "font": "Times New Roman",
+   "dam": 0,
+   "pid": "13",
+   "hop": [
+    210,
+    124,
+    390,
+    146
+   ]
+  },
+  {
+   "ma": "S21",
+   "loai": "chu",
+   "font": "Times New Roman",
+   "dam": 1,
+   "pid": "14",
+   "hop": [
+    400,
+    124,
+    580,
+    146
+   ]
+  },
+  {
+   "ma": "D20",
+   "loai": "den",
+   "font": "Times New Roman",
+   "dam": 0,
+   "pid": "15",
+   "hop": [
+    600,
+    124,
+    790,
+    146
+   ]
+  },
+  {
+   "ma": "D21",
+   "loai": "den",
+   "font": "Times New Roman",
+   "dam": 1,
+   "pid": "16",
+   "hop": [
+    800,
+    124,
+    990,
+    146
+   ]
+  },
+  {
+   "ma": "S30",
+   "loai": "chu",
+   "font": "Tahoma",
+   "dam": 0,
+   "pid": "18",
+   "hop": [
+    210,
+    180,
+    390,
+    202
+   ]
+  },
+  {
+   "ma": "S31",
+   "loai": "chu",
+   "font": "Tahoma",
+   "dam": 1,
+   "pid": "19",
+   "hop": [
+    400,
+    180,
+    580,
+    202
+   ]
+  },
+  {
+   "ma": "D30",
+   "loai": "den",
+   "font": "Tahoma",
+   "dam": 0,
+   "pid": "20",
+   "hop": [
+    600,
+    180,
+    790,
+    202
+   ]
+  },
+  {
+   "ma": "D31",
+   "loai": "den",
+   "font": "Tahoma",
+   "dam": 1,
+   "pid": "21",
+   "hop": [
+    800,
+    180,
+    990,
+    202
+   ]
+  },
+  {
+   "ma": "S40",
+   "loai": "chu",
+   "font": "Segoe UI",
+   "dam": 0,
+   "pid": "23",
+   "hop": [
+    210,
+    236,
+    390,
+    258
+   ]
+  },
+  {
+   "ma": "S41",
+   "loai": "chu",
+   "font": "Segoe UI",
+   "dam": 1,
+   "pid": "24",
+   "hop": [
+    400,
+    236,
+    580,
+    258
+   ]
+  },
+  {
+   "ma": "D40",
+   "loai": "den",
+   "font": "Segoe UI",
+   "dam": 0,
+   "pid": "25",
+   "hop": [
+    600,
+    236,
+    790,
+    258
+   ]
+  },
+  {
+   "ma": "D41",
+   "loai": "den",
+   "font": "Segoe UI",
+   "dam": 1,
+   "pid": "26",
+   "hop": [
+    800,
+    236,
+    990,
+    258
+   ]
+  },
+  {
+   "ma": "S50",
+   "loai": "chu",
+   "font": "Calibri",
+   "dam": 0,
+   "pid": "28",
+   "hop": [
+    210,
+    292,
+    390,
+    314
+   ]
+  },
+  {
+   "ma": "S51",
+   "loai": "chu",
+   "font": "Calibri",
+   "dam": 1,
+   "pid": "29",
+   "hop": [
+    400,
+    292,
+    580,
+    314
+   ]
+  },
+  {
+   "ma": "D50",
+   "loai": "den",
+   "font": "Calibri",
+   "dam": 0,
+   "pid": "30",
+   "hop": [
+    600,
+    292,
+    790,
+    314
+   ]
+  },
+  {
+   "ma": "D51",
+   "loai": "den",
+   "font": "Calibri",
+   "dam": 1,
+   "pid": "31",
+   "hop": [
+    800,
+    292,
+    990,
+    314
+   ]
+  },
+  {
+   "ma": "S60",
+   "loai": "chu",
+   "font": "Bahnschrift Condensed",
+   "dam": 0,
+   "pid": "33",
+   "hop": [
+    210,
+    348,
+    390,
+    370
+   ]
+  },
+  {
+   "ma": "S61",
+   "loai": "chu",
+   "font": "Bahnschrift Condensed",
+   "dam": 1,
+   "pid": "34",
+   "hop": [
+    400,
+    348,
+    580,
+    370
+   ]
+  },
+  {
+   "ma": "D60",
+   "loai": "den",
+   "font": "Bahnschrift Condensed",
+   "dam": 0,
+   "pid": "35",
+   "hop": [
+    600,
+    348,
+    790,
+    370
+   ]
+  },
+  {
+   "ma": "D61",
+   "loai": "den",
+   "font": "Bahnschrift Condensed",
+   "dam": 1,
+   "pid": "36",
+   "hop": [
+    800,
+    348,
+    990,
+    370
+   ]
+  },
+  {
+   "ma": "S70",
+   "loai": "chu",
+   "font": "Bahnschrift SemiCondensed",
+   "dam": 0,
+   "pid": "38",
+   "hop": [
+    210,
+    404,
+    390,
+    426
+   ]
+  },
+  {
+   "ma": "S71",
+   "loai": "chu",
+   "font": "Bahnschrift SemiCondensed",
+   "dam": 1,
+   "pid": "39",
+   "hop": [
+    400,
+    404,
+    580,
+    426
+   ]
+  },
+  {
+   "ma": "D70",
+   "loai": "den",
+   "font": "Bahnschrift SemiCondensed",
+   "dam": 0,
+   "pid": "40",
+   "hop": [
+    600,
+    404,
+    790,
+    426
+   ]
+  },
+  {
+   "ma": "D71",
+   "loai": "den",
+   "font": "Bahnschrift SemiCondensed",
+   "dam": 1,
+   "pid": "41",
+   "hop": [
+    800,
+    404,
+    990,
+    426
+   ]
+  },
+  {
+   "ma": "S80",
+   "loai": "chu",
+   "font": "Verdana",
+   "dam": 0,
+   "pid": "43",
+   "hop": [
+    210,
+    460,
+    390,
+    482
+   ]
+  },
+  {
+   "ma": "S81",
+   "loai": "chu",
+   "font": "Verdana",
+   "dam": 1,
+   "pid": "44",
+   "hop": [
+    400,
+    460,
+    580,
+    482
+   ]
+  },
+  {
+   "ma": "D80",
+   "loai": "den",
+   "font": "Verdana",
+   "dam": 0,
+   "pid": "45",
+   "hop": [
+    600,
+    460,
+    790,
+    482
+   ]
+  },
+  {
+   "ma": "D81",
+   "loai": "den",
+   "font": "Verdana",
+   "dam": 1,
+   "pid": "46",
+   "hop": [
+    800,
+    460,
+    990,
+    482
+   ]
+  },
+  {
+   "ma": "S90",
+   "loai": "chu",
+   "font": "Roboto Condensed",
+   "dam": 0,
+   "pid": "48",
+   "hop": [
+    210,
+    516,
+    390,
+    538
+   ]
+  },
+  {
+   "ma": "S91",
+   "loai": "chu",
+   "font": "Roboto Condensed",
+   "dam": 1,
+   "pid": "49",
+   "hop": [
+    400,
+    516,
+    580,
+    538
+   ]
+  },
+  {
+   "ma": "D90",
+   "loai": "den",
+   "font": "Roboto Condensed",
+   "dam": 0,
+   "pid": "50",
+   "hop": [
+    600,
+    516,
+    790,
+    538
+   ]
+  },
+  {
+   "ma": "D91",
+   "loai": "den",
+   "font": "Roboto Condensed",
+   "dam": 1,
+   "pid": "51",
+   "hop": [
+    800,
+    516,
+    990,
+    538
+   ]
+  }
+ ]
+}

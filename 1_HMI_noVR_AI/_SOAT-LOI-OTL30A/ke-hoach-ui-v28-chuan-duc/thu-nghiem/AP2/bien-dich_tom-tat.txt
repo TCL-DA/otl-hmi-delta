@@ -1,0 +1,62 @@
+khong ra ket qua: không thấy kết quả biên dịch sau 90s
+     hộp thoại khi biên dịch: 'DIAScreen' ['Find 1 error(s)! 138 warning(s); please refer to the output table for correction.'] ['OK']
+ListView 266334: 1 dong, 6 cot |  |  |  |  |  | 
+ListView 265556: 1600 dong (bang Output). Kieu dong hay gap: [('Text width exceeds the eleme', 120), ('Compiling Screen Open Macro ', 24), ('Compiling Screen Close Macro', 24), ('Compiling Screen Cycle Macro', 24)]
+  dong KHONG co chu Warning: 1600
+      Compiling all data ...
+      Save all data ...
+      Check all error ...
+      Compile ... 
+      Application
+      Compiling submacro ... 
+      Compiling Initial Macro ... OK
+      Compiling Background Macro ... OK
+      Compiling Clock Macro ... OK
+      Setting the VNC password to the default value does not comply with CyberSecurity standards
+      The set value of the scrolling bar is too large or the bar size is too small.
+      The set value of the scrolling bar is too large or the bar size is too small.
+      The set value of the scrolling bar is too large or the bar size is too small.
+      Screen : 2
+      Compiling Screen Open Macro ... OK
+      Compiling Screen Close Macro ... OK
+      Compiling Screen Cycle Macro ... OK
+      Rectangle (829, 69)
+      Rectangle (917, 15)
+      Rectangle (975, 0)
+      Numeric Display (839, 132)
+      Text (904, 132)
+      Text width exceeds the element width.
+      Text (966, 152)
+      Numeric Display (966, 132)
+      Text (904, 84)
+      Text width exceeds the element width.
+      Text (966, 105)
+      Numeric Display (966, 85)
+      Numeric Display (839, 85)
+      Numeric Display (908, 271)
+      Numeric Display (839, 271)
+      Text (887, 271)
+      Text width exceeds the element width.
+      Numeric Entry (833, 16)
+      Text (908, 179)
+      Text (853, 2)
+      Text width exceeds the element width.
+      Numeric Display (839, 179)
+      Text (908, 225)
+  12 dong cuoi:
+      Text (622, 552)
+      Text width exceeds the element width.
+      Text (724, 552)
+      Text width exceeds the element width.
+      Text (826, 552)
+      Text width exceeds the element width.
+      Text (928, 552)
+      Text width exceeds the element width.
+      Setting the eServer password to the default value does not comply with CyberSecurity standards
+      Picture Data
+      Create Font success ...
+      Compilation failed
+ListView 267192: 181 dong, 2 cot | HMI-OTL-ROASTER |  ; Initial Macro | ...
+ListView 265564: 2 dong, 1 cot | Cust-Keypad ; Keypad-Template
+ListView 265672: 10 dong, 2 cot | Screen Name | PROGRAM MANUAL ; Screen Properties | Detail...
+don dep: [' Do you want to save the changes?'] | con DIAScreen: []

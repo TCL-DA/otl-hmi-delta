@@ -1,0 +1,20 @@
+{
+ "ma": "SCRIM",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-SCRIM.dpa",
+ "sha256_16": "3d828674151b1cdd",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": "16",
+  "lop_phu": {
+   "idx": 0,
+   "opacity": 128
+  },
+  "tam_nen": {
+   "idx": 1,
+   "x": 312,
+   "y": 190,
+   "w": 400,
+   "h": 220
+  }
+ }
+}

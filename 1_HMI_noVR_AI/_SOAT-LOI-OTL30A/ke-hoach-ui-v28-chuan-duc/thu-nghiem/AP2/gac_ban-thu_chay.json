@@ -1,0 +1,70 @@
+{
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "nguon_sha256_16": "7351ef51786ad029",
+ "ban": "OTL30A-T-AP2.dpa",
+ "ban_sha256_16": "69ae7820c7bbe8e7",
+ "goi": null,
+ "man_thu": [
+  "90",
+  "91"
+ ],
+ "kieu": [
+  "90",
+  "91"
+ ],
+ "vi_pham_chuc_nang": [],
+ "vi_pham_kieu": [],
+ "doi_duoc_phep": [
+  [
+   "đổi",
+   "2:77",
+   "EnableAnchorLine",
+   "0",
+   "1",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr1",
+   "None",
+   "$961",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr4",
+   "None",
+   "$964",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr5",
+   "None",
+   "$965",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr6",
+   "None",
+   "$966",
+   "CUR-01"
+  ],
+  [
+   "cấu hình",
+   "ElementSmoothFont",
+   "1",
+   "TXT-02"
+  ]
+ ],
+ "no_ban_giao": [],
+ "so_phan_tu": [
+  1222,
+  1376
+ ]
+}

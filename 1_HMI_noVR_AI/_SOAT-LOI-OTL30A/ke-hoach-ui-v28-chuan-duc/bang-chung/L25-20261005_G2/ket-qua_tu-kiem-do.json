@@ -1,0 +1,122 @@
+[
+ {
+  "muc": "tự kiểm bộ đo — bộ xếp chế độ vẽ nhận đúng ảnh mẫu chế độ S và chế độ X (PH-59, PH-68)",
+  "dat": true,
+  "chi_tiet": "[('ph58_khong-anh-chu.png', 'S', 'S'), ('ph58b_anh-chu-va-twinkles.png', 'X', 'X')]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — một \"phiên\" lẫn ảnh S và X bị xếp là không xác định (?)",
+  "dat": true,
+  "chi_tiet": "?"
+ },
+ {
+  "muc": "tự kiểm bộ đo — ảnh thật và ảnh đối chứng màn 90 đang dùng cùng chế độ vẽ",
+  "dat": true,
+  "chi_tiet": "('S', 'S')"
+ },
+ {
+  "muc": "tự kiểm bộ đo — ảnh thật màn 90: 0 điểm khác ngoài ô chữ (≤ 20)",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "tự kiểm bộ đo — ảnh KHÔNG CHỮ màn 90: 42/42 chữ phải hiện bị báo THIẾU",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "tự kiểm bộ đo — ảnh TRẮNG màn 90: 42/42 chữ phải hiện bị báo lỗi (thiếu, bề rộng lạ hoặc lề) — cả ảnh KHÔNG ĐẠT",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "tự kiểm bộ đo — ảnh KHÔNG CHỮ màn 91: 18/18 chữ phải hiện bị báo THIẾU",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "tự kiểm bộ đo — ảnh TRẮNG màn 91: 16/18 chữ phải hiện bị báo lỗi (thiếu, bề rộng lạ hoặc lề) — cả ảnh KHÔNG ĐẠT",
+  "dat": true,
+  "chi_tiet": ""
+ },
+ {
+  "muc": "tự kiểm bộ đo — xoá chữ của 90:54 (':'): chỉ phần tử đó bị báo THIẾU",
+  "dat": true,
+  "chi_tiet": "['90:54']"
+ },
+ {
+  "muc": "tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 1 px -> đo 1 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[1, 25, 29, 29]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 4 px -> đo 4 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[4, 25, 29, 29]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 7 px -> đo 7 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[7, 25, 29, 29]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — tự sơn mặt (màn 91) 91:4: mực cách mép khung 8 px -> đo 8 px, đạt",
+  "dat": true,
+  "chi_tiet": "[8, 25, 29, 29]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 1 px -> đo 1 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[1, 17, 9, 9]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 4 px -> đo 4 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[4, 17, 9, 9]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 7 px -> đo 7 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[7, 17, 9, 9]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — chip chế độ 90:1 (ca của Codex) 90:1: mực cách mép khung 8 px -> đo 8 px, đạt",
+  "dat": true,
+  "chi_tiet": "[8, 17, 9, 9]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 2 px -> đo 2 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[2, 18, 42, 13]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 4 px -> đo 4 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[4, 18, 42, 13]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 7 px -> đo 7 px, BÁO LỖI lề",
+  "dat": true,
+  "chi_tiet": "[7, 18, 42, 13]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — nhãn trong ô lệnh (màn 90) 90:104: mực cách mép khung 8 px -> đo 8 px, đạt",
+  "dat": true,
+  "chi_tiet": "[8, 18, 42, 13]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — vạch ngang giữa hộp 90:104 suốt bề ngang ô: vẫn tính là mực, lề trái đo 2 px, báo lỗi",
+  "dat": true,
+  "chi_tiet": "[2, 2, 42, 13]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — nét ngang màu chữ cách mép TRÊN khung 1 px của 91:4: đo lề trên 1 px, báo lỗi",
+  "dat": true,
+  "chi_tiet": "[12, 12, 1, 29]"
+ },
+ {
+  "muc": "tự kiểm bộ đo — nét dọc NGẮN màu chữ cách mép khung 1 px của 91:4 (bản cũ bỏ 6 px mép nên không thấy): đo lề trái 1 px, báo lỗi",
+  "dat": true,
+  "chi_tiet": "[1, 25, 25, 24]"
+ }
+]

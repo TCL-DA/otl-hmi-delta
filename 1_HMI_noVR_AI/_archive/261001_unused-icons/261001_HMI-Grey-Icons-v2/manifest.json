@@ -1,0 +1,130 @@
+[
+  {
+    "id": "01_back",
+    "label": "Back",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  },
+  {
+    "id": "02_profile",
+    "label": "Open profile",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  },
+  {
+    "id": "03_loader",
+    "label": "Loader",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  },
+  {
+    "id": "04_destoner",
+    "label": "Destoner",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  },
+  {
+    "id": "05_afterburner",
+    "label": "Afterburner",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  },
+  {
+    "id": "06_drum-air",
+    "label": "Drum + Air",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  },
+  {
+    "id": "07_mixer",
+    "label": "Mixer",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  },
+  {
+    "id": "08_cooling",
+    "label": "Cooling",
+    "viewBox": "0 0 128 128",
+    "color": "#20252B",
+    "transparent_sizes": [
+      64,
+      96,
+      128,
+      256
+    ],
+    "opaque_sizes": [
+      96,
+      128
+    ]
+  }
+]

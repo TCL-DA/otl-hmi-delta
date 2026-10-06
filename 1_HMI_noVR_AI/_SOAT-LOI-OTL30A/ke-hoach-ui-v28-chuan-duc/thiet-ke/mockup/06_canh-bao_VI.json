@@ -1,0 +1,1385 @@
+{
+ "ten": "06_canh-bao_VI",
+ "mo_ta": "Màn cảnh báo — bảng đang có, lịch sử, nút xác nhận cảnh báo nghiêm trọng (tiếng Việt)",
+ "kich_thuoc": [
+  1024,
+  600
+ ],
+ "loi_ve": [],
+ "phan_tu": [
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    732,
+    8,
+    1016,
+    48
+   ]
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    738,
+    13,
+    902,
+    43
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    738,
+    13,
+    902,
+    43
+   ],
+   "muc": [
+    758.0,
+    22.0,
+    882.0,
+    34.0
+   ],
+   "chu": "RANG THƯỜNG",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header",
+   "nen": "header",
+   "vai": "chip",
+   "rong": 124.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    912,
+    13,
+    1010,
+    43
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    952,
+    13,
+    1010,
+    43
+   ],
+   "muc": [
+    976.0,
+    21.2,
+    986.0,
+    34.8
+   ],
+   "chu": "1",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-state",
+   "nen": "state-fault",
+   "vai": "huy-hieu",
+   "rong": 10.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    8,
+    94,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    8,
+    8,
+    94,
+    78
+   ],
+   "ten": "ve-van-hanh",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    48,
+    94,
+    74
+   ],
+   "muc": [
+    16.5,
+    55.0,
+    85.5,
+    67.0
+   ],
+   "chu": "Vận hành",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 69.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    106,
+    8,
+    370,
+    78
+   ],
+   "muc": [
+    106,
+    34.0,
+    215.0,
+    52.0
+   ],
+   "chu": "Cảnh báo",
+   "co": 24,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "page",
+   "vai": "tieu-de",
+   "rong": 109.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    382,
+    8,
+    484,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    382,
+    8,
+    484,
+    78
+   ],
+   "ten": "tab.canh-bao",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    382,
+    8,
+    484,
+    78
+   ],
+   "muc": [
+    396.0,
+    37.0,
+    470.0,
+    49.0
+   ],
+   "chu": "Cảnh báo",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header",
+   "nen": "header",
+   "vai": "tab",
+   "rong": 74.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    498,
+    8,
+    600,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    498,
+    8,
+    600,
+    78
+   ],
+   "ten": "tab.so-lieu",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    498,
+    8,
+    600,
+    78
+   ],
+   "muc": [
+    524.5,
+    27.5,
+    573.5,
+    58.5
+   ],
+   "chu": "Số liệu\nmẻ",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "tab",
+   "rong": 49.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    614,
+    8,
+    718,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    614,
+    8,
+    718,
+    78
+   ],
+   "ten": "tab.thao-tac",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    614,
+    8,
+    718,
+    78
+   ],
+   "muc": [
+    634.5,
+    37.0,
+    697.5,
+    49.0
+   ],
+   "chu": "Thao tác",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "tab",
+   "rong": 63.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    92,
+    718,
+    250
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    96,
+    718,
+    122
+   ],
+   "muc": [
+    20,
+    102.2,
+    91.5,
+    115.8
+   ],
+   "chu": "Đang có",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "tieu-de-bang",
+   "rong": 71.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    126,
+    138,
+    148
+   ],
+   "muc": [
+    52,
+    131.0,
+    80.5,
+    143.0
+   ],
+   "chu": "Giờ",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "cot",
+   "rong": 28.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    126,
+    718,
+    148
+   ],
+   "muc": [
+    140,
+    131.0,
+    210.5,
+    143.0
+   ],
+   "chu": "Nội dung",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "cot",
+   "rong": 70.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    154,
+    138,
+    180
+   ],
+   "muc": [
+    52,
+    161.0,
+    115.0,
+    173.0
+   ],
+   "chu": "08:09:40",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 63.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    154,
+    718,
+    180
+   ],
+   "muc": [
+    140,
+    161.0,
+    580.5,
+    173.0
+   ],
+   "chu": "410 - CHỜ XÁC NHẬN - Bật đầu đốt thất bại 3 lần liên tiếp",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "state-fault",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 440.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    182,
+    138,
+    208
+   ],
+   "muc": [
+    52,
+    189.0,
+    115.0,
+    201.0
+   ],
+   "chu": "08:09:43",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 63.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    182,
+    718,
+    208
+   ],
+   "muc": [
+    140,
+    189.0,
+    305.5,
+    201.0
+   ],
+   "chu": "023 - Đang bật đầu đốt",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 165.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    264,
+    718,
+    508
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    268,
+    718,
+    294
+   ],
+   "muc": [
+    20,
+    274.2,
+    85.5,
+    287.8
+   ],
+   "chu": "Lịch sử",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "tieu-de-bang",
+   "rong": 65.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    298,
+    138,
+    320
+   ],
+   "muc": [
+    52,
+    303.0,
+    80.5,
+    315.0
+   ],
+   "chu": "Giờ",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "cot",
+   "rong": 28.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    298,
+    718,
+    320
+   ],
+   "muc": [
+    140,
+    303.0,
+    210.5,
+    315.0
+   ],
+   "chu": "Nội dung",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "cot",
+   "rong": 70.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    326,
+    138,
+    352
+   ],
+   "muc": [
+    52,
+    333.0,
+    115.0,
+    345.0
+   ],
+   "chu": "08:09:43",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 63.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    326,
+    718,
+    352
+   ],
+   "muc": [
+    140,
+    333.0,
+    305.5,
+    345.0
+   ],
+   "chu": "023 - Đang bật đầu đốt",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 165.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    354,
+    138,
+    380
+   ],
+   "muc": [
+    52,
+    361.0,
+    115.0,
+    373.0
+   ],
+   "chu": "08:09:37",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 63.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    354,
+    718,
+    380
+   ],
+   "muc": [
+    140,
+    361.0,
+    635.5,
+    373.0
+   ],
+   "chu": "410 - Bật đầu đốt thất bại 3 lần liên tiếp - kiểm tra gas và đầu đốt",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "state-fault",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 495.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    382,
+    138,
+    408
+   ],
+   "muc": [
+    52,
+    389.0,
+    115.0,
+    401.0
+   ],
+   "chu": "08:08:12",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 63.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    382,
+    718,
+    408
+   ],
+   "muc": [
+    140,
+    389.0,
+    305.5,
+    401.0
+   ],
+   "chu": "023 - Đang bật đầu đốt",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 165.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    410,
+    138,
+    436
+   ],
+   "muc": [
+    52,
+    417.0,
+    115.0,
+    429.0
+   ],
+   "chu": "08:07:55",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 63.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    410,
+    718,
+    436
+   ],
+   "muc": [
+    140,
+    417.0,
+    499.0,
+    429.0
+   ],
+   "chu": "021 - Người dùng bấm nút làm nóng máy, bắt đầu",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 359.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    52,
+    438,
+    138,
+    464
+   ],
+   "muc": [
+    52,
+    445.0,
+    115.0,
+    457.0
+   ],
+   "chu": "07:52:10",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 63.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    140,
+    438,
+    718,
+    464
+   ],
+   "muc": [
+    140,
+    445.0,
+    647.5,
+    457.0
+   ],
+   "chu": "401 - BÁO CHÁY: Nhiệt độ BT vượt 250°C - đã tắt lửa ngay lập tức",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "state-fault",
+   "nen": "card",
+   "vai": "bang",
+   "rong": 507.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    732,
+    56,
+    1016,
+    250
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    732,
+    62,
+    1016,
+    88
+   ],
+   "muc": [
+    744,
+    68.2,
+    958.0,
+    81.8
+   ],
+   "chu": "1 cảnh báo nghiêm trọng",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "state-fault",
+   "nen": "card",
+   "vai": "tieu-de-the",
+   "rong": 214.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    732,
+    88,
+    1016,
+    112
+   ],
+   "muc": [
+    744,
+    93.2,
+    861.0,
+    106.8
+   ],
+   "chu": "chờ xác nhận",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "state-fault",
+   "nen": "card",
+   "vai": "tieu-de-the",
+   "rong": 117.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    732,
+    116,
+    1016,
+    162
+   ],
+   "muc": [
+    744,
+    122.5,
+    987.5,
+    155.5
+   ],
+   "chu": "Cảnh báo nghiêm trọng đứng trên\nmàn tới khi bấm Xác nhận.",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "giai-thich",
+   "rong": 243.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    744,
+    168,
+    1004,
+    238
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    744,
+    168,
+    1004,
+    238
+   ],
+   "ten": "xac-nhan-canh-bao",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    744,
+    168,
+    1004,
+    238
+   ],
+   "muc": [
+    800.5,
+    196.2,
+    947.5,
+    209.8
+   ],
+   "chu": "Xác nhận đã xem",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-state",
+   "nen": "state-act",
+   "vai": "nut",
+   "rong": 147.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    522,
+    94,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    8,
+    522,
+    94,
+    592
+   ],
+   "ten": "nav.cai-dat",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    562,
+    94,
+    588
+   ],
+   "muc": [
+    25.5,
+    569.0,
+    76.5,
+    581.0
+   ],
+   "chu": "Cài đặt",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 51.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    108,
+    522,
+    194,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    108,
+    522,
+    194,
+    592
+   ],
+   "ten": "nav.ho-so",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    108,
+    562,
+    194,
+    588
+   ],
+   "muc": [
+    129.2,
+    569.0,
+    172.8,
+    581.0
+   ],
+   "chu": "Hồ sơ",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 43.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    208,
+    522,
+    294,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    208,
+    522,
+    294,
+    592
+   ],
+   "ten": "nav.canh-bao",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    208,
+    562,
+    294,
+    588
+   ],
+   "muc": [
+    214.0,
+    569.0,
+    288.0,
+    581.0
+   ],
+   "chu": "Cảnh báo",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header",
+   "nen": "header",
+   "vai": "nut",
+   "rong": 74.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    308,
+    522,
+    396,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    308,
+    522,
+    396,
+    592
+   ],
+   "ten": "dock.lua",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    308,
+    553,
+    396,
+    589
+   ],
+   "muc": [
+    318.8,
+    565.0,
+    385.2,
+    577.0
+   ],
+   "chu": "Lệnh gas",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 66.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    410,
+    522,
+    498,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    410,
+    522,
+    498,
+    592
+   ],
+   "ten": "dock.nap-lieu",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    410,
+    553,
+    498,
+    589
+   ],
+   "muc": [
+    424.5,
+    565.0,
+    483.5,
+    577.0
+   ],
+   "chu": "Nạp liệu",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 59.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    512,
+    522,
+    600,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    512,
+    522,
+    600,
+    592
+   ],
+   "ten": "dock.mo-cua-trong",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    512,
+    553,
+    600,
+    589
+   ],
+   "muc": [
+    528.0,
+    556.5,
+    584.0,
+    585.5
+   ],
+   "chu": "Mở cửa\ntrống",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 56.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    614,
+    522,
+    702,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    614,
+    522,
+    702,
+    592
+   ],
+   "ten": "dock.xa-khay",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    614,
+    553,
+    702,
+    589
+   ],
+   "muc": [
+    630.0,
+    556.5,
+    686.0,
+    585.5
+   ],
+   "chu": "Mở cửa\nxả khay",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 56.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    716,
+    522,
+    804,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    716,
+    522,
+    804,
+    592
+   ],
+   "ten": "dock.quat-lam-nguoi",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    716,
+    553,
+    804,
+    589
+   ],
+   "muc": [
+    725.0,
+    556.5,
+    795.0,
+    585.5
+   ],
+   "chu": "Quạt\nlàm nguội",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 70.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    818,
+    522,
+    906,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    818,
+    522,
+    906,
+    592
+   ],
+   "ten": "dock.tay-dao",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    818,
+    553,
+    906,
+    589
+   ],
+   "muc": [
+    832.8,
+    565.0,
+    891.2,
+    577.0
+   ],
+   "chu": "Tay đảo",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 58.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    920,
+    522,
+    1008,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    920,
+    522,
+    1008,
+    592
+   ],
+   "ten": "dock.buong-dot-khoi",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    920,
+    553,
+    1008,
+    589
+   ],
+   "muc": [
+    935.8,
+    556.5,
+    992.2,
+    585.5
+   ],
+   "chu": "Buồng\nđốt khói",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 56.5
+  }
+ ]
+}

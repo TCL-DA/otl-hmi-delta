@@ -1,0 +1,57 @@
+[
+ {
+  "muc": "[chay] DIAScreen dịch bản thử (không lỗi, không sập, không cảnh báo kho ảnh)",
+  "dat": true,
+  "chi_tiet": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL30A-T-AP2', 'cache': True, 'sap_khi_dong': None, 'canh_bao_kho_anh': None, 'loi': None}, 0 s"
+ },
+ {
+  "muc": "[chay] DIAScreen dịch bản đối chứng không chữ",
+  "dat": true,
+  "chi_tiet": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL30A-T-AP2-0', 'cache': True, 'sap_khi_dong': None, 'canh_bao_kho_anh': None, 'loi': None}, 0 s"
+ },
+ {
+  "muc": "[anh] DIAScreen dịch bản thử (không lỗi, không sập, không cảnh báo kho ảnh)",
+  "dat": true,
+  "chi_tiet": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL30A-T-AP2A', 'cache': True, 'sap_khi_dong': None, 'canh_bao_kho_anh': None, 'loi': None}, 0 s"
+ },
+ {
+  "muc": "[anh] DIAScreen dịch bản đối chứng không chữ",
+  "dat": true,
+  "chi_tiet": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL30A-T-AP2A-0', 'cache': True, 'sap_khi_dong': None, 'canh_bao_kho_anh': None, 'loi': None}, 0 s"
+ },
+ {
+  "muc": "exact lint lang 0: màn 2 không thêm lỗi so với v26 (CURSOR-PROOF-18)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] exact lint lang 0: màn thử 90/91 0 lỗi ở các mã đo chắc",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "exact lint lang 1: màn 2 không thêm lỗi so với v26 (CURSOR-PROOF-18)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] exact lint lang 1: màn thử 90/91 0 lỗi ở các mã đo chắc",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] exact lint lang 0: màn thử 90/91 0 lỗi ở các mã đo chắc",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] exact lint lang 1: màn thử 90/91 0 lỗi ở các mã đo chắc",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] 100/100 chuỗi chữ tĩnh (EN + VI) có ảnh chữ với mực, mực trong hộp, số dòng đo = số dòng Kit ngắt (PH-42, CX-06)",
+  "dat": true,
+  "chi_tiet": "[]"
+ }
+]

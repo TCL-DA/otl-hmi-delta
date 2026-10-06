@@ -1,0 +1,734 @@
+[
+ {
+  "ma": "A0",
+  "ghi": "chỉ FgColor = #FF0000"
+ },
+ {
+  "ma": "A1",
+  "ghi": "chỉ BgColor = #00C000",
+  "L0": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "A2",
+  "ghi": "chỉ FgFillColor = #0000FF",
+  "L0": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "A3",
+  "ghi": "chỉ FgFillStopColor0 = #FF00FF",
+  "L0": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "A4",
+  "ghi": "chỉ FgFillStopColor1 = #00C0C0",
+  "L0": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "A5",
+  "ghi": "chỉ FgFillEndColor = #C0C000",
+  "L0": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "B0",
+  "ghi": "Fg* đỏ, BgColor trắng, FillStyle=0"
+ },
+ {
+  "ma": "B1",
+  "ghi": "Fg* đỏ, BgColor trắng, FgFillType=0"
+ },
+ {
+  "ma": "B2",
+  "ghi": "Fg* đỏ, BgColor trắng, Style=0"
+ },
+ {
+  "ma": "B3",
+  "ghi": "Fg* đỏ, BgColor trắng, SmoothFont=0",
+  "L0": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 59,
+   "cao": 15,
+   "le_trai": 1,
+   "le_phai": 90,
+   "le_tren": 5,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "B4",
+  "ghi": "Fg* đỏ, BgColor trắng, mặc định"
+ },
+ {
+  "ma": "C0",
+  "ghi": "xuống dòng '\\\\r\\\\n'",
+  "L0": {
+   "rong": 67,
+   "cao": 38,
+   "le_trai": 3,
+   "le_phai": 2,
+   "le_tren": 0,
+   "le_duoi": 0
+  },
+  "L1": {
+   "rong": 61,
+   "cao": 38,
+   "le_trai": 7,
+   "le_phai": 4,
+   "le_tren": 0,
+   "le_duoi": 0
+  }
+ },
+ {
+  "ma": "C1",
+  "ghi": "xuống dòng '\\\\r\\\\n'",
+  "L0": {
+   "rong": 66,
+   "cao": 38,
+   "le_trai": 4,
+   "le_phai": 2,
+   "le_tren": 0,
+   "le_duoi": 0
+  },
+  "L1": {
+   "rong": 72,
+   "cao": 38,
+   "le_trai": 1,
+   "le_phai": -1,
+   "le_tren": 0,
+   "le_duoi": 0
+  }
+ },
+ {
+  "ma": "C2",
+  "ghi": "xuống dòng '\\\\n'",
+  "L0": {
+   "rong": 52,
+   "cao": 33,
+   "le_trai": 11,
+   "le_phai": 9,
+   "le_tren": 2,
+   "le_duoi": 3
+  },
+  "L1": {
+   "rong": 61,
+   "cao": 33,
+   "le_trai": 6,
+   "le_phai": 5,
+   "le_tren": 2,
+   "le_duoi": 3
+  }
+ },
+ {
+  "ma": "C3",
+  "ghi": "xuống dòng 'tự động'",
+  "L0": {
+   "rong": 69,
+   "cao": 30,
+   "le_trai": 2,
+   "le_phai": 1,
+   "le_tren": 4,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 71,
+   "cao": 34,
+   "le_trai": 2,
+   "le_phai": -1,
+   "le_tren": 2,
+   "le_duoi": 2
+  }
+ },
+ {
+  "ma": "D0",
+  "ghi": "ratio 100 font Arial đậm 0",
+  "L0": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "D1",
+  "ghi": "ratio 90 font Arial đậm 0",
+  "L0": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "D2",
+  "ghi": "ratio 80 font Arial đậm 0",
+  "L0": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "D3",
+  "ghi": "ratio 70 font Arial đậm 0",
+  "L0": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 90,
+   "cao": 12,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "D4",
+  "ghi": "ratio 100 font Arial Narrow đậm 0",
+  "L0": {
+   "rong": 90,
+   "cao": 11,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 7,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 90,
+   "cao": 11,
+   "le_trai": 0,
+   "le_phai": 26,
+   "le_tren": 7,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "D5",
+  "ghi": "ratio 100 font Arial đậm 1",
+  "L0": {
+   "rong": 86,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 29,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 86,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 29,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "D6",
+  "ghi": "ratio 80 font Arial đậm 1",
+  "L0": {
+   "rong": 86,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 29,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 86,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 29,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "D7",
+  "ghi": "ratio 100 font Arial Narrow đậm 1",
+  "L0": {
+   "rong": 92,
+   "cao": 11,
+   "le_trai": 0,
+   "le_phai": 24,
+   "le_tren": 7,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 92,
+   "cao": 11,
+   "le_trai": 0,
+   "le_phai": 24,
+   "le_tren": 7,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "E0",
+  "ghi": "ratio 100",
+  "L0": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  },
+  "L1": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  }
+ },
+ {
+  "ma": "E1",
+  "ghi": "ratio 90",
+  "L0": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  },
+  "L1": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  }
+ },
+ {
+  "ma": "E2",
+  "ghi": "ratio 85",
+  "L0": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  },
+  "L1": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  }
+ },
+ {
+  "ma": "E3",
+  "ghi": "ratio 80",
+  "L0": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  },
+  "L1": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  }
+ },
+ {
+  "ma": "E4",
+  "ghi": "ratio 75",
+  "L0": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  },
+  "L1": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  }
+ },
+ {
+  "ma": "E5",
+  "ghi": "ratio 70",
+  "L0": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  },
+  "L1": {
+   "rong": 118,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 41,
+   "le_tren": 3,
+   "le_duoi": 3
+  }
+ },
+ {
+  "ma": "F0",
+  "ghi": "VisibleCondition=0, VisibleVar=B14",
+  "L0": {
+   "rong": 32,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 117,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 32,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 117,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "F1",
+  "ghi": "VisibleCondition=1, VisibleVar=B14",
+  "L0": {
+   "rong": 29,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 120,
+   "le_tren": 6,
+   "le_duoi": 6
+  },
+  "L1": {
+   "rong": 29,
+   "cao": 12,
+   "le_trai": 1,
+   "le_phai": 120,
+   "le_tren": 6,
+   "le_duoi": 6
+  }
+ },
+ {
+  "ma": "G0",
+  "ghi": "đèn căn r đậm 0"
+ },
+ {
+  "ma": "G1",
+  "ghi": "đèn căn c đậm 0"
+ },
+ {
+  "ma": "G2",
+  "ghi": "đèn căn l đậm 0"
+ },
+ {
+  "ma": "G3",
+  "ghi": "đèn căn r đậm 1"
+ },
+ {
+  "ma": "G4",
+  "ghi": "đèn căn c đậm 1"
+ },
+ {
+  "ma": "H0",
+  "ghi": "chữ tĩnh căn r",
+  "L0": {
+   "rong": 28,
+   "cao": 12,
+   "le_trai": 30,
+   "le_phai": 2,
+   "le_tren": 4,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 28,
+   "cao": 12,
+   "le_trai": 30,
+   "le_phai": 2,
+   "le_tren": 4,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "H1",
+  "ghi": "chữ tĩnh căn l",
+  "L0": {
+   "rong": 28,
+   "cao": 12,
+   "le_trai": 9,
+   "le_phai": 23,
+   "le_tren": 4,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 28,
+   "cao": 12,
+   "le_trai": 9,
+   "le_phai": 23,
+   "le_tren": 4,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "H2",
+  "ghi": "chữ tĩnh căn c",
+  "L0": {
+   "rong": 28,
+   "cao": 12,
+   "le_trai": 21,
+   "le_phai": 11,
+   "le_tren": 4,
+   "le_duoi": 4
+  },
+  "L1": {
+   "rong": 28,
+   "cao": 12,
+   "le_trai": 21,
+   "le_phai": 11,
+   "le_tren": 4,
+   "le_duoi": 4
+  }
+ },
+ {
+  "ma": "H3",
+  "ghi": "ô số W40085 căn r"
+ },
+ {
+  "ma": "H4",
+  "ghi": "ô số W40085 căn l"
+ },
+ {
+  "ma": "H5",
+  "ghi": "ô số W40085 căn c"
+ },
+ {
+  "ma": "I0",
+  "ghi": "vai nut",
+  "L0": {
+   "rong": 165,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 314,
+   "le_tren": 11,
+   "le_duoi": 11
+  },
+  "L1": {
+   "rong": 165,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 314,
+   "le_tren": 11,
+   "le_duoi": 11
+  }
+ },
+ {
+  "ma": "I1",
+  "ghi": "vai tieu-de",
+  "L0": {
+   "rong": 215,
+   "cao": 24,
+   "le_trai": 1,
+   "le_phai": 264,
+   "le_tren": 8,
+   "le_duoi": 8
+  },
+  "L1": {
+   "rong": 215,
+   "cao": 24,
+   "le_trai": 1,
+   "le_phai": 264,
+   "le_tren": 8,
+   "le_duoi": 8
+  }
+ },
+ {
+  "ma": "I2",
+  "ghi": "vai so-the",
+  "L0": {
+   "rong": 51,
+   "cao": 23,
+   "le_trai": 3,
+   "le_phai": 426,
+   "le_tren": 9,
+   "le_duoi": 8
+  },
+  "L1": {
+   "rong": 51,
+   "cao": 23,
+   "le_trai": 3,
+   "le_phai": 426,
+   "le_tren": 9,
+   "le_duoi": 8
+  }
+ },
+ {
+  "ma": "I3",
+  "ghi": "vai nhan-dam",
+  "L0": {
+   "rong": 190,
+   "cao": 16,
+   "le_trai": 0,
+   "le_phai": 290,
+   "le_tren": 12,
+   "le_duoi": 12
+  },
+  "L1": {
+   "rong": 190,
+   "cao": 16,
+   "le_trai": 0,
+   "le_phai": 290,
+   "le_tren": 12,
+   "le_duoi": 12
+  }
+ },
+ {
+  "ma": "I4",
+  "ghi": "vai nhan",
+  "L0": {
+   "rong": 217,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 262,
+   "le_tren": 11,
+   "le_duoi": 11
+  },
+  "L1": {
+   "rong": 217,
+   "cao": 18,
+   "le_trai": 1,
+   "le_phai": 262,
+   "le_tren": 11,
+   "le_duoi": 11
+  }
+ }
+]

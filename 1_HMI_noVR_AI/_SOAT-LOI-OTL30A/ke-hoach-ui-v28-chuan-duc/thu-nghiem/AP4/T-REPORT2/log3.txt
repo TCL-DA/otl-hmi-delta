@@ -1,0 +1,2 @@
+﻿('F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/OTL30A-T-REPORT2.dpa', '030104e97019f12a')
+build True 

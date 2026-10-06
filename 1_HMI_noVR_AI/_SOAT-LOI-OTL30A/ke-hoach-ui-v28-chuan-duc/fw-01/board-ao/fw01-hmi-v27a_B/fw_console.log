@@ -1,0 +1,34 @@
+14:45:46.325 [SIM] BOARD AO OTL — firmware that chay tren PC (V400, cau hinh Config.h hien tai)
+14:45:46.326 [SIM] slave mbs (Artisan/app) mo o 127.0.0.1:1502
+14:45:46.326 [FW] => IO OK
+14:45:46.326 [FW] => Analog OK
+14:45:46.326 [FW] => Modbus Master RTU OK
+14:45:46.326 [FW] Starting  Timer0 OK, millis() = 2
+14:45:46.327 [SIM] da noi bo mo phong HMI (pipe otl_hmi_link + TCP 502)
+14:45:46.329 [FW] => HMI OK
+14:45:47.613 [FW] => BT OK
+14:45:47.724 [FW] => ET OK
+14:45:47.786 [FW] => AIRFLOW INV OK
+14:45:47.796 [FW] => DRUM INV OK
+14:45:47.807 [FW] => IO RELAY OK
+14:45:47.812 [FW] => SD OK
+14:45:48.837 [FW] => Modbus Slave RTU OK, baud=1 id=1
+14:45:48.837 [FW] => PC_Link OK (R 100+, W 140+, CFG 170+)
+14:45:48.961 [FW] => RESET DATA
+14:45:49.943 [SIM] setup() xong — vao loop()
+14:45:50.001 [FW] Switched to Serial Bluetooth for Modbus
+14:46:03.537 [HMI] W40001: 0 -> 1
+14:46:03.779 [HMI] W40002: 0 -> 1
+14:46:03.779 [HMI] W40041: 3 -> 52
+14:46:03.826 [IO] RL1 GAS = BAT
+14:46:03.899 [HMI] W40015: 0 -> 2
+14:46:43.944 [HMI] W40034: 45 -> 46
+14:46:49.831 [HMI] W40022: 2 -> 1
+14:47:03.516 [HMI] W40001: 1 -> 0
+14:47:03.516 [HMI] W40002: 1 -> 0
+14:47:03.563 [IO] RL1 GAS = TAT
+14:47:03.644 [HMI] W40015: 2 -> 0
+14:47:03.644 [HMI] W40041: 52 -> 410
+14:47:06.684 [HMI] W40041: 410 -> 414
+14:47:44.299 [HMI] W40034: 46 -> 47
+14:47:44.299 [HMI] W40035: 43 -> 44

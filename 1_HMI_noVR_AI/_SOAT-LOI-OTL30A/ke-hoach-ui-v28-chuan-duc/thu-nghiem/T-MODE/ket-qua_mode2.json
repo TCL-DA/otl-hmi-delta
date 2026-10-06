@@ -1,0 +1,26 @@
+[
+ {
+  "W40023": 0,
+  "B5": 0,
+  "VisibleCondition": 1,
+  "hien": true
+ },
+ {
+  "W40023": 0,
+  "B5": 0,
+  "VisibleCondition": 0,
+  "hien": false
+ },
+ {
+  "W40023": 1,
+  "B5": 1,
+  "VisibleCondition": 1,
+  "hien": false
+ },
+ {
+  "W40023": 1,
+  "B5": 1,
+  "VisibleCondition": 0,
+  "hien": true
+ }
+]

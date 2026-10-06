@@ -1,0 +1,245 @@
+{
+ "ten": "D7_man-khoa-15_EN",
+ "mo_ta": "Màn 15 — màn khoá: không thanh điều hướng, chạm để đăng nhập (cấp 1) rồi về màn vận hành (en)",
+ "kich_thuoc": [
+  1024,
+  600
+ ],
+ "loi_ve": [],
+ "phan_tu": [
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    8,
+    600,
+    44
+   ],
+   "muc": [
+    8,
+    17.0,
+    108.0,
+    35.0
+   ],
+   "chu": "OTL-30A",
+   "co": 24,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "page",
+   "vai": "tieu-de",
+   "rong": 100.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    44,
+    600,
+    66
+   ],
+   "muc": [
+    8,
+    49.0,
+    111.0,
+    61.0
+   ],
+   "chu": "Coffee roaster",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "page",
+   "vai": "nhan",
+   "rong": 103.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    262,
+    110,
+    762,
+    470
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    262,
+    190,
+    762,
+    226
+   ],
+   "muc": [
+    430.5,
+    199.0,
+    593.5,
+    217.0
+   ],
+   "chu": "Screen locked",
+   "co": 24,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "tieu-de",
+   "rong": 163.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    262,
+    232,
+    762,
+    256
+   ],
+   "muc": [
+    408.0,
+    238.0,
+    616.0,
+    250.0
+   ],
+   "chu": "Log in to operate the roaster.",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "giai-thich",
+   "rong": 208.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    387,
+    290,
+    637,
+    360
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    387,
+    290,
+    637,
+    360
+   ],
+   "ten": "dang-nhap",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    439,
+    290,
+    637,
+    360
+   ],
+   "muc": [
+    447,
+    318.2,
+    576.0,
+    331.8
+   ],
+   "chu": "Touch to log in",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header",
+   "nen": "header",
+   "vai": "nut",
+   "rong": 129.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    262,
+    380,
+    762,
+    404
+   ],
+   "muc": [
+    408.5,
+    386.0,
+    615.5,
+    398.0
+   ],
+   "chu": "After login: operation screen.",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "giai-thich",
+   "rong": 207.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    522,
+    320,
+    592
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    56,
+    528,
+    320,
+    558
+   ],
+   "muc": [
+    56,
+    536.2,
+    128.0,
+    549.8
+   ],
+   "chu": "07:45:12",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "gia-tri",
+   "rong": 72.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    56,
+    560,
+    320,
+    584
+   ],
+   "muc": [
+    56,
+    566.0,
+    137.0,
+    578.0
+   ],
+   "chu": "06/10/2026",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "gia-tri",
+   "rong": 81.0
+  }
+ ]
+}

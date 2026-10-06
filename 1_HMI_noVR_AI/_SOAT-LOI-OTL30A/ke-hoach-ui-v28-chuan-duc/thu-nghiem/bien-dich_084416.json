@@ -1,0 +1,44 @@
+{
+ "CURSORB": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-CURSORB",
+  "cache": false,
+  "giay": 34.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000058",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ },
+ "CURSORV": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-CURSORV",
+  "cache": false,
+  "giay": 36.6,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000058",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ }
+}

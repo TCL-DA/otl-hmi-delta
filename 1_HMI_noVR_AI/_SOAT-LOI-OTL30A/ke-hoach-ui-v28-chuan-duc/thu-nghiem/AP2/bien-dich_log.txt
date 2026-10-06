@@ -1,0 +1,12 @@
+DAT [chay] DIAScreen dịch bản thử (không lỗi, không sập, không cảnh báo kho ảnh) — {'build': 'F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-AP2', 'cache': False, 'sap_khi_dong': False, 'canh_bao_kho_anh': False, 'loi': None}, 34 s
+DAT [anh] DIAScreen dịch bản thử (không lỗi, không sập, không cảnh báo kho ảnh) — {'build': 'F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-AP2A', 'cache': False, 'sap_khi_dong': False, 'canh_bao_kho_anh': False, 'loi': None}, 32 s
+DAT exact lint lang 0: màn 2 không thêm lỗi so với v26 (CURSOR-PROOF-18)
+DAT [chay] exact lint lang 0: màn thử 90/91 0 lỗi ở các mã đo chắc
+    [chay] lang 0: 4 mục lint theo MÔ HÌNH chữ vẽ lúc chạy (±2 px, kiểm bằng ảnh thật ở bước chay): [('X1_CHU_TRAN_KHUNG', 4)]
+DAT exact lint lang 1: màn 2 không thêm lỗi so với v26 (CURSOR-PROOF-18)
+DAT [chay] exact lint lang 1: màn thử 90/91 0 lỗi ở các mã đo chắc
+    [chay] lang 1: 4 mục lint theo MÔ HÌNH chữ vẽ lúc chạy (±2 px, kiểm bằng ảnh thật ở bước chay): [('X1_CHU_TRAN_KHUNG', 4)]
+DAT [anh] exact lint lang 0: màn thử 90/91 0 lỗi ở các mã đo chắc
+DAT [anh] exact lint lang 1: màn thử 90/91 0 lỗi ở các mã đo chắc
+DAT [anh] 100 ảnh chữ thật: mực trong hộp, số dòng đúng như Kit ngắt (PH-42)
+KET QUA bien-dich: 9/9 dat

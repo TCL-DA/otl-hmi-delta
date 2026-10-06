@@ -1,0 +1,118 @@
+{
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "ban": "OTL30A-T-AP2A-Codex-20261005-080702.dpa",
+ "goi": null,
+ "man_thu": [
+  "90",
+  "91"
+ ],
+ "kieu": [
+  "90",
+  "91"
+ ],
+ "vi_pham_chuc_nang": [],
+ "vi_pham_kieu": [
+  [
+   "LỀ CHỮ 7.4 px < 8 (R-QA-04)",
+   "90:24",
+   "Actual"
+  ],
+  [
+   "LỀ CHỮ 7.4 px < 8 (R-QA-04)",
+   "90:33",
+   "Actual"
+  ],
+  [
+   "LỀ CHỮ 5.4 px < 8 (R-QA-04)",
+   "90:42",
+   "Actual"
+  ],
+  [
+   "LỀ CHỮ 6.8 px < 8 (R-QA-04)",
+   "90:43",
+   "rpm"
+  ],
+  [
+   "LỀ CHỮ 6.8 px < 8 (R-QA-04)",
+   "90:43",
+   "rpm"
+  ],
+  [
+   "LỀ CHỮ 5.2 px < 8 (R-QA-04)",
+   "90:100",
+   "Cảnh báo"
+  ],
+  [
+   "LỀ CHỮ 5.7 px < 8 (R-QA-04)",
+   "90:102",
+   "Gas\r\ncommand"
+  ],
+  [
+   "LỀ CHỮ 6.2 px < 8 (R-QA-04)",
+   "90:105",
+   "Tray\r\ndischarge"
+  ],
+  [
+   "LỀ CHỮ 6.2 px < 8 (R-QA-04)",
+   "90:106",
+   "Quạt\r\nlàm nguội"
+  ],
+  [
+   "LỀ CHỮ 5.7 px < 8 (R-QA-04)",
+   "91:2",
+   "Vận hành"
+  ]
+ ],
+ "doi_duoc_phep": [
+  [
+   "đổi",
+   "2:77",
+   "EnableAnchorLine",
+   "0",
+   "1",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr1",
+   "None",
+   "$961",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr4",
+   "None",
+   "$964",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr5",
+   "None",
+   "$965",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr6",
+   "None",
+   "$966",
+   "CUR-01"
+  ],
+  [
+   "cấu hình",
+   "ElementSmoothFont",
+   "1",
+   "TXT-02"
+  ]
+ ],
+ "so_phan_tu": [
+  1222,
+  1361
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "ma": "ALM",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-ALM.dpa",
+ "sha256_16": "5285d86ec5ace834",
+ "validate_ok": true,
+ "ghi_chu": {
+  "bang_lich_su_11_1": {
+   "idx": 0,
+   "x": 10,
+   "y": 10,
+   "w": 1004,
+   "h": 200
+  },
+  "bang_dang_co_11_2": {
+   "idx": 1,
+   "x": 10,
+   "y": 220,
+   "w": 1004,
+   "h": 170
+  },
+  "chu_chay_11_4": {
+   "idx": 2,
+   "x": 10,
+   "y": 400,
+   "w": 1004,
+   "h": 40
+  },
+  "bang_tan_suat_11_3": {
+   "idx": 3,
+   "x": 10,
+   "y": 450,
+   "w": 1004,
+   "h": 140
+  }
+ }
+}

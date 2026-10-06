@@ -1,0 +1,1669 @@
+{
+ "ten": "A3_he-thong-9_EN",
+ "mo_ta": "Màn 9 — hệ thống: chức năng panel, xả khay, cảm biến áp, dò PID gió (en)",
+ "kich_thuoc": [
+  1024,
+  600
+ ],
+ "loi_ve": [],
+ "phan_tu": [
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    732,
+    8,
+    1016,
+    48
+   ]
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    738,
+    13,
+    902,
+    43
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    738,
+    13,
+    902,
+    43
+   ],
+   "muc": [
+    755.0,
+    22.0,
+    885.0,
+    34.0
+   ],
+   "chu": "MANUAL ROAST",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header",
+   "nen": "header",
+   "vai": "chip",
+   "rong": 130.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    912,
+    13,
+    1010,
+    43
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    952,
+    13,
+    1010,
+    43
+   ],
+   "muc": [
+    976.0,
+    21.2,
+    986.0,
+    34.8
+   ],
+   "chu": "0",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header-2",
+   "nen": "header",
+   "vai": "huy-hieu",
+   "rong": 10.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    8,
+    94,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    8,
+    8,
+    94,
+    78
+   ],
+   "ten": "ve-van-hanh",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    48,
+    94,
+    74
+   ],
+   "muc": [
+    21.8,
+    55.0,
+    80.2,
+    67.0
+   ],
+   "chu": "Operate",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 58.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    106,
+    8,
+    452,
+    78
+   ],
+   "muc": [
+    106,
+    34.0,
+    307.5,
+    52.0
+   ],
+   "chu": "Settings · System",
+   "co": 24,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "page",
+   "vai": "tieu-de",
+   "rong": 201.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    466,
+    8,
+    550,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    466,
+    8,
+    550,
+    78
+   ],
+   "ten": "thong-so",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    466,
+    48,
+    550,
+    74
+   ],
+   "muc": [
+    479.0,
+    55.0,
+    537.0,
+    67.0
+   ],
+   "chu": "Settings",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 58.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    564,
+    8,
+    634,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    564,
+    8,
+    634,
+    78
+   ],
+   "ten": "can",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    564,
+    48,
+    634,
+    74
+   ],
+   "muc": [
+    579.0,
+    55.0,
+    619.0,
+    67.0
+   ],
+   "chu": "Scale",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 40.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    648,
+    8,
+    718,
+    78
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    648,
+    8,
+    718,
+    78
+   ],
+   "ten": "khoa-man",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    648,
+    48,
+    718,
+    74
+   ],
+   "muc": [
+    666.0,
+    55.0,
+    700.0,
+    67.0
+   ],
+   "chu": "Lock",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 34.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    522,
+    94,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    8,
+    522,
+    94,
+    592
+   ],
+   "ten": "nav.cai-dat",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    562,
+    94,
+    588
+   ],
+   "muc": [
+    19.0,
+    569.0,
+    83.0,
+    581.0
+   ],
+   "chu": "Settings",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "on-header",
+   "nen": "header",
+   "vai": "nut",
+   "rong": 64.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    108,
+    522,
+    194,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    108,
+    522,
+    194,
+    592
+   ],
+   "ten": "nav.ho-so",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    108,
+    562,
+    194,
+    588
+   ],
+   "muc": [
+    124.2,
+    569.0,
+    177.8,
+    581.0
+   ],
+   "chu": "Profiles",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 53.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    208,
+    522,
+    294,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    208,
+    522,
+    294,
+    592
+   ],
+   "ten": "nav.canh-bao",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    208,
+    562,
+    294,
+    588
+   ],
+   "muc": [
+    225.8,
+    569.0,
+    276.2,
+    581.0
+   ],
+   "chu": "Alarms",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 50.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    308,
+    522,
+    396,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    308,
+    522,
+    396,
+    592
+   ],
+   "ten": "dock.lua",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    308,
+    553,
+    396,
+    589
+   ],
+   "muc": [
+    316.5,
+    556.5,
+    387.5,
+    585.5
+   ],
+   "chu": "Gas\ncommand",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 71.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    410,
+    522,
+    498,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    410,
+    522,
+    498,
+    592
+   ],
+   "ten": "dock.nap-lieu",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    410,
+    553,
+    498,
+    589
+   ],
+   "muc": [
+    427.5,
+    565.0,
+    480.5,
+    577.0
+   ],
+   "chu": "Charge",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 53.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    512,
+    522,
+    600,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    512,
+    522,
+    600,
+    592
+   ],
+   "ten": "dock.mo-cua-trong",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    512,
+    553,
+    600,
+    589
+   ],
+   "muc": [
+    536.2,
+    556.5,
+    575.8,
+    585.5
+   ],
+   "chu": "Drum\ndrop",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 39.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    614,
+    522,
+    702,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    614,
+    522,
+    702,
+    592
+   ],
+   "ten": "dock.xa-khay",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    614,
+    553,
+    702,
+    589
+   ],
+   "muc": [
+    623.0,
+    556.5,
+    693.0,
+    585.5
+   ],
+   "chu": "Tray\ndischarge",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 70.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    716,
+    522,
+    804,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    716,
+    522,
+    804,
+    592
+   ],
+   "ten": "dock.quat-lam-nguoi",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    716,
+    553,
+    804,
+    589
+   ],
+   "muc": [
+    732.8,
+    556.5,
+    787.2,
+    585.5
+   ],
+   "chu": "Cooling\nfan",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 54.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    818,
+    522,
+    906,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    818,
+    522,
+    906,
+    592
+   ],
+   "ten": "dock.tay-dao",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    818,
+    553,
+    906,
+    589
+   ],
+   "muc": [
+    842.0,
+    565.0,
+    882.0,
+    577.0
+   ],
+   "chu": "Mixer",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 40.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    920,
+    522,
+    1008,
+    592
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    920,
+    522,
+    1008,
+    592
+   ],
+   "ten": "dock.buong-dot-khoi",
+   "ngoai_le": null
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    920,
+    553,
+    1008,
+    589
+   ],
+   "muc": [
+    930.0,
+    565.0,
+    998.0,
+    577.0
+   ],
+   "chu": "Afterburner",
+   "co": 16,
+   "dam": 0,
+   "hep": 1,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dock",
+   "rong": 68.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    86,
+    334,
+    218
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    90,
+    334,
+    128
+   ],
+   "muc": [
+    20,
+    103.0,
+    94.0,
+    115.0
+   ],
+   "chu": "Accounts",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 74.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    20,
+    130,
+    322,
+    186
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    20,
+    130,
+    322,
+    186
+   ],
+   "ten": "nut.0",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    66,
+    130,
+    322,
+    186
+   ],
+   "muc": [
+    70,
+    151.2,
+    221.0,
+    164.8
+   ],
+   "chu": "Manage accounts",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 151.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    349,
+    86,
+    675,
+    218
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    349,
+    90,
+    675,
+    128
+   ],
+   "muc": [
+    361,
+    103.0,
+    502.0,
+    115.0
+   ],
+   "chu": "Screen brightness",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 141.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    361,
+    130,
+    663,
+    186
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    361,
+    130,
+    663,
+    186
+   ],
+   "ten": "nut.1",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    407,
+    130,
+    663,
+    186
+   ],
+   "muc": [
+    411,
+    151.2,
+    467.0,
+    164.8
+   ],
+   "chu": "Adjust",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 56.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    690,
+    86,
+    1016,
+    218
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    690,
+    90,
+    1016,
+    128
+   ],
+   "muc": [
+    702,
+    103.0,
+    796.0,
+    115.0
+   ],
+   "chu": "Panel report",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 94.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    702,
+    130,
+    1004,
+    186
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    702,
+    130,
+    1004,
+    186
+   ],
+   "ten": "nut.2",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    748,
+    130,
+    1004,
+    186
+   ],
+   "muc": [
+    752,
+    151.2,
+    855.0,
+    164.8
+   ],
+   "chu": "Open report",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 103.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    228,
+    334,
+    360
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    232,
+    334,
+    270
+   ],
+   "muc": [
+    20,
+    245.0,
+    126.0,
+    257.0
+   ],
+   "chu": "Date and time",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 106.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    20,
+    272,
+    322,
+    328
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    20,
+    272,
+    322,
+    328
+   ],
+   "ten": "nut.3",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    66,
+    272,
+    322,
+    328
+   ],
+   "muc": [
+    70,
+    293.2,
+    219.0,
+    306.8
+   ],
+   "chu": "Set date and time",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 149.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    349,
+    228,
+    675,
+    360
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    349,
+    232,
+    675,
+    270
+   ],
+   "muc": [
+    361,
+    245.0,
+    435.0,
+    257.0
+   ],
+   "chu": "Roast log",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 74.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    361,
+    272,
+    663,
+    328
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    361,
+    272,
+    663,
+    328
+   ],
+   "ten": "nut.4",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    407,
+    272,
+    663,
+    328
+   ],
+   "muc": [
+    411,
+    293.2,
+    567.5,
+    306.8
+   ],
+   "chu": "View past batches",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 156.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    690,
+    228,
+    1016,
+    360
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    690,
+    232,
+    1016,
+    270
+   ],
+   "muc": [
+    702,
+    245.0,
+    864.5,
+    257.0
+   ],
+   "chu": "Tray discharge mode",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 162.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    702,
+    272,
+    818,
+    328
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    736,
+    272,
+    818,
+    328
+   ],
+   "muc": [
+    740,
+    293.2,
+    765.0,
+    306.8
+   ],
+   "chu": "On",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 25.0
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    702,
+    272,
+    818,
+    328
+   ],
+   "ten": "cong-tac.5",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    830,
+    274,
+    1016,
+    322
+   ],
+   "muc": [
+    830,
+    282.5,
+    969.5,
+    313.5
+   ],
+   "chu": "Auto tray discharge\nafter cooling",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "dai",
+   "rong": 139.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    730,
+    332,
+    1016,
+    354
+   ],
+   "muc": [
+    730,
+    337.0,
+    902.0,
+    349.0
+   ],
+   "chu": "Service access required",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "muted",
+   "nen": "card",
+   "vai": "ghi-chu",
+   "rong": 172.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    8,
+    370,
+    334,
+    502
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    8,
+    374,
+    334,
+    412
+   ],
+   "muc": [
+    20,
+    387.0,
+    265.0,
+    399.0
+   ],
+   "chu": "Pressure sensor lower limit (Pa)",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 245.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    20,
+    414,
+    136,
+    470
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    20,
+    414,
+    136,
+    470
+   ],
+   "muc": [
+    45.8,
+    430.0,
+    110.2,
+    454.0
+   ],
+   "chu": "-200",
+   "co": 32,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "well",
+   "vai": "o-nhap",
+   "rong": 64.5
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    20,
+    414,
+    136,
+    470
+   ],
+   "ten": "o-nhap.6",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    148,
+    416,
+    334,
+    436
+   ],
+   "muc": [
+    148,
+    420.0,
+    250.5,
+    432.0
+   ],
+   "chu": "Allowed range",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "dai",
+   "rong": 102.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    148,
+    440,
+    334,
+    464
+   ],
+   "muc": [
+    148,
+    445.2,
+    289.0,
+    458.8
+   ],
+   "chu": "-2000 … 2000 Pa",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dai",
+   "rong": 141.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    48,
+    474,
+    334,
+    496
+   ],
+   "muc": [
+    48,
+    479.0,
+    220.0,
+    491.0
+   ],
+   "chu": "Service access required",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "muted",
+   "nen": "card",
+   "vai": "ghi-chu",
+   "rong": 172.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    349,
+    370,
+    675,
+    502
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    349,
+    374,
+    675,
+    412
+   ],
+   "muc": [
+    361,
+    387.0,
+    609.0,
+    399.0
+   ],
+   "chu": "Pressure sensor upper limit (Pa)",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 248.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    361,
+    414,
+    477,
+    470
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    361,
+    414,
+    477,
+    470
+   ],
+   "muc": [
+    392.0,
+    430.0,
+    446.0,
+    454.0
+   ],
+   "chu": "200",
+   "co": 32,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "well",
+   "vai": "o-nhap",
+   "rong": 54.0
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    361,
+    414,
+    477,
+    470
+   ],
+   "ten": "o-nhap.7",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    489,
+    416,
+    675,
+    436
+   ],
+   "muc": [
+    489,
+    420.0,
+    591.5,
+    432.0
+   ],
+   "chu": "Allowed range",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "dai",
+   "rong": 102.5
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    489,
+    440,
+    675,
+    464
+   ],
+   "muc": [
+    489,
+    445.2,
+    630.0,
+    458.8
+   ],
+   "chu": "-2000 … 2000 Pa",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "dai",
+   "rong": 141.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    389,
+    474,
+    675,
+    496
+   ],
+   "muc": [
+    389,
+    479.0,
+    561.0,
+    491.0
+   ],
+   "chu": "Service access required",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "muted",
+   "nen": "card",
+   "vai": "ghi-chu",
+   "rong": 172.0
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    690,
+    370,
+    1016,
+    502
+   ]
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    690,
+    374,
+    1016,
+    412
+   ],
+   "muc": [
+    702,
+    387.0,
+    849.5,
+    399.0
+   ],
+   "chu": "Air PID auto-tuning",
+   "co": 16,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nhan-o-nhap",
+   "rong": 147.5
+  },
+  {
+   "loai": "khung",
+   "lop": 0,
+   "hop": [
+    702,
+    414,
+    1004,
+    470
+   ]
+  },
+  {
+   "loai": "cham",
+   "lop": 0,
+   "hop": [
+    702,
+    414,
+    1004,
+    470
+   ],
+   "ten": "nut.8",
+   "ngoai_le": "ABW-04"
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    748,
+    414,
+    1004,
+    470
+   ],
+   "muc": [
+    752,
+    435.2,
+    853.0,
+    448.8
+   ],
+   "chu": "Start tuning",
+   "co": 18,
+   "dam": 1,
+   "hep": 0,
+   "mau": "ink",
+   "nen": "card",
+   "vai": "nut",
+   "rong": 101.0
+  }
+ ]
+}

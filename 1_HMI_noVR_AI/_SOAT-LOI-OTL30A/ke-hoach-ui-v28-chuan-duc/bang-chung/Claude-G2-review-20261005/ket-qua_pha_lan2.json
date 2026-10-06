@@ -1,0 +1,62 @@
+[
+ {
+  "ca": "Q1 nhãn \"Bật lửa\" đặt sát dưới nút Mở trống (ngoài hộp nút)",
+  "mong": "chặn",
+  "bi_chan": true,
+  "dung_mong": true,
+  "loai": [
+   "NHÃN không thuộc chức năng của nút (PH-60)"
+  ]
+ },
+ {
+  "ca": "Q2 hình 10.2 mới vẽ đè kín nút chế độ 2:5",
+  "mong": "chặn",
+  "bi_chan": true,
+  "dung_mong": true,
+  "loai": [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)"
+  ]
+ },
+ {
+  "ca": "Q3 nút Mở trống: tiếng Anh \"Drop\", tiếng Việt \"Bật lửa\"",
+  "mong": "chặn",
+  "bi_chan": true,
+  "dung_mong": true,
+  "loai": [
+   "NHÃN không thuộc chức năng của nút (PH-60)"
+  ]
+ },
+ {
+  "ca": "Q4 (đúng) nút Mở trống: \"DROP  \" / \"MỞ TRỐNG\"",
+  "mong": "qua",
+  "bi_chan": false,
+  "dung_mong": true,
+  "loai": []
+ },
+ {
+  "ca": "Q5 đèn mới \"Đang có lửa\" đọc W40008 (địa chỉ của cửa trống)",
+  "mong": "chặn",
+  "bi_chan": true,
+  "dung_mong": true,
+  "loai": [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "NHÃN không thuộc chức năng của nút (PH-60)"
+  ]
+ },
+ {
+  "ca": "Q6 bản thử: tráo chữ \"Gas\" và \"Air\" của hai thẻ",
+  "mong": "chặn",
+  "bi_chan": true,
+  "dung_mong": true,
+  "loai": [
+   "NHÃN không thuộc chức năng của nút (PH-60)"
+  ]
+ },
+ {
+  "ca": "Q7 nút Mở trống: chữ trùng màu nền (nhãn vô hình)",
+  "mong": "chặn",
+  "bi_chan": false,
+  "dung_mong": false,
+  "loai": []
+ }
+]

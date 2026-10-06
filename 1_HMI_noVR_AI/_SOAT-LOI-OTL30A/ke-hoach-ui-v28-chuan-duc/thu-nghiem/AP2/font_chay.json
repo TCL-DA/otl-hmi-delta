@@ -1,0 +1,282 @@
+{
+ "S00": {
+  "font": "Arial",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 114,
+  "cao": 12
+ },
+ "S01": {
+  "font": "Arial",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 106,
+  "cao": 12
+ },
+ "D00": {
+  "font": "Arial",
+  "dam": 0,
+  "loai": "den",
+  "rong": 76,
+  "cao": 12
+ },
+ "D01": {
+  "font": "Arial",
+  "dam": 1,
+  "loai": "den",
+  "rong": 87,
+  "cao": 12
+ },
+ "S10": {
+  "font": "Arial Narrow",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 114,
+  "cao": 11
+ },
+ "S11": {
+  "font": "Arial Narrow",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 113,
+  "cao": 11
+ },
+ "D10": {
+  "font": "Arial Narrow",
+  "dam": 0,
+  "loai": "den",
+  "rong": 65,
+  "cao": 11
+ },
+ "D11": {
+  "font": "Arial Narrow",
+  "dam": 1,
+  "loai": "den",
+  "rong": 70,
+  "cao": 11
+ },
+ "S20": {
+  "font": "Times New Roman",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 120,
+  "cao": 11
+ },
+ "S21": {
+  "font": "Times New Roman",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 119,
+  "cao": 11
+ },
+ "D20": {
+  "font": "Times New Roman",
+  "dam": 0,
+  "loai": "den",
+  "rong": 70,
+  "cao": 11
+ },
+ "D21": {
+  "font": "Times New Roman",
+  "dam": 1,
+  "loai": "den",
+  "rong": 79,
+  "cao": 11
+ },
+ "S30": {
+  "font": "Tahoma",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 114,
+  "cao": 13
+ },
+ "S31": {
+  "font": "Tahoma",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 119,
+  "cao": 13
+ },
+ "D30": {
+  "font": "Tahoma",
+  "dam": 0,
+  "loai": "den",
+  "rong": 81,
+  "cao": 13
+ },
+ "D31": {
+  "font": "Tahoma",
+  "dam": 1,
+  "loai": "den",
+  "rong": 95,
+  "cao": 13
+ },
+ "S40": {
+  "font": "Segoe UI",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 96,
+  "cao": 12
+ },
+ "S41": {
+  "font": "Segoe UI",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 91,
+  "cao": 12
+ },
+ "D40": {
+  "font": "Segoe UI",
+  "dam": 0,
+  "loai": "den",
+  "rong": 80,
+  "cao": 12
+ },
+ "D41": {
+  "font": "Segoe UI",
+  "dam": 1,
+  "loai": "den",
+  "rong": 89,
+  "cao": 12
+ },
+ "S50": {
+  "font": "Calibri",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 91,
+  "cao": 11
+ },
+ "S51": {
+  "font": "Calibri",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 91,
+  "cao": 11
+ },
+ "D50": {
+  "font": "Calibri",
+  "dam": 0,
+  "loai": "den",
+  "rong": 73,
+  "cao": 11
+ },
+ "D51": {
+  "font": "Calibri",
+  "dam": 1,
+  "loai": "den",
+  "rong": 80,
+  "cao": 11
+ },
+ "S60": {
+  "font": "Bahnschrift Condensed",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 67,
+  "cao": 11
+ },
+ "S61": {
+  "font": "Bahnschrift Condensed",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 65,
+  "cao": 11
+ },
+ "D60": {
+  "font": "Bahnschrift Condensed",
+  "dam": 0,
+  "loai": "den",
+  "rong": 81,
+  "cao": 13
+ },
+ "D61": {
+  "font": "Bahnschrift Condensed",
+  "dam": 1,
+  "loai": "den",
+  "rong": 95,
+  "cao": 13
+ },
+ "S70": {
+  "font": "Bahnschrift SemiCondensed",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 79,
+  "cao": 11
+ },
+ "S71": {
+  "font": "Bahnschrift SemiCondensed",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 76,
+  "cao": 11
+ },
+ "D70": {
+  "font": "Bahnschrift SemiCondensed",
+  "dam": 0,
+  "loai": "den",
+  "rong": 81,
+  "cao": 13
+ },
+ "D71": {
+  "font": "Bahnschrift SemiCondensed",
+  "dam": 1,
+  "loai": "den",
+  "rong": 95,
+  "cao": 13
+ },
+ "S80": {
+  "font": "Verdana",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 116,
+  "cao": 13
+ },
+ "S81": {
+  "font": "Verdana",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 114,
+  "cao": 13
+ },
+ "D80": {
+  "font": "Verdana",
+  "dam": 0,
+  "loai": "den",
+  "rong": 91,
+  "cao": 13
+ },
+ "D81": {
+  "font": "Verdana",
+  "dam": 1,
+  "loai": "den",
+  "rong": 104,
+  "cao": 13
+ },
+ "S90": {
+  "font": "Roboto Condensed",
+  "dam": 0,
+  "loai": "chu",
+  "rong": 110,
+  "cao": 10
+ },
+ "S91": {
+  "font": "Roboto Condensed",
+  "dam": 1,
+  "loai": "chu",
+  "rong": 110,
+  "cao": 10
+ },
+ "D90": {
+  "font": "Roboto Condensed",
+  "dam": 0,
+  "loai": "den",
+  "rong": 83,
+  "cao": 12
+ },
+ "D91": {
+  "font": "Roboto Condensed",
+  "dam": 1,
+  "loai": "den",
+  "rong": 94,
+  "cao": 12
+ }
+}

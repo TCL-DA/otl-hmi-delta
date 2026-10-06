@@ -1,0 +1,42 @@
+[
+ {
+  "muc": "[chay] dựng bản thử + dpa_validate",
+  "dat": true,
+  "chi_tiet": "OTL30A-T-AP2-Codex-20261005-080702.dpa 75426ac0257ba07f, 910 thao tác"
+ },
+ {
+  "muc": "[chay] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[chay] ui_guard2 cho qua đúng CUR-01 + TXT-02",
+  "dat": true,
+  "chi_tiet": "['CUR-01', 'TXT-02']"
+ },
+ {
+  "muc": "[chay] ui_guard2 phần kiểu màn 90/91: 0 vi phạm",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] dựng bản thử + dpa_validate",
+  "dat": true,
+  "chi_tiet": "OTL30A-T-AP2A-Codex-20261005-080702.dpa a3fdc439c0144439, 917 thao tác"
+ },
+ {
+  "muc": "[anh] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "[anh] ui_guard2 cho qua đúng CUR-01 + TXT-02",
+  "dat": true,
+  "chi_tiet": "['CUR-01', 'TXT-02']"
+ },
+ {
+  "muc": "[anh] ui_guard2 phần kiểu: không có loại vi phạm nào ngoài LỀ CHỮ",
+  "dat": true,
+  "chi_tiet": "[]"
+ }
+]

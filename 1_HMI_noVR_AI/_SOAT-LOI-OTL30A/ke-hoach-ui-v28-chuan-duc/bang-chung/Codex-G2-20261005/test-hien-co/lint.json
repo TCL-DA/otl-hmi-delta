@@ -1,0 +1,234 @@
+{
+ "chay-0": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X1_CHU_TRAN_KHUNG": 4,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": [
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 101,
+    "text": "Gas\r\ncommand",
+    "tran_px": {
+     "trai": 22,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     312,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     290,
+     564,
+     329,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 103,
+    "text": "Drum\r\ndrop",
+    "tran_px": {
+     "trai": 7,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     516,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     509,
+     562,
+     557,
+     574
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 104,
+    "text": "Tray\r\ndischarge",
+    "tran_px": {
+     "trai": 23,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     618,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     595,
+     562,
+     637,
+     577
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 105,
+    "text": "Cooling\r\nfan",
+    "tran_px": {
+     "trai": 11,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     720,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     709,
+     562,
+     775,
+     577
+    ]
+   }
+  ]
+ },
+ "chay-1": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X1_CHU_TRAN_KHUNG": 4,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": [
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 103,
+    "text": "Mở cửa\r\ntrống",
+    "tran_px": {
+     "trai": 17,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     516,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     499,
+     563,
+     564,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 104,
+    "text": "Mở cửa\r\nxả khay",
+    "tran_px": {
+     "trai": 27,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     618,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     591,
+     563,
+     656,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 105,
+    "text": "Quạt\r\nlàm nguội",
+    "tran_px": {
+     "trai": 24,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     720,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     696,
+     562,
+     740,
+     576
+    ]
+   },
+   {
+    "code": "X1_CHU_TRAN_KHUNG",
+    "screen": 90,
+    "index": 107,
+    "text": "Buồng\r\nđốt khói",
+    "tran_px": {
+     "trai": 23,
+     "tren": 0,
+     "phai": 0,
+     "duoi": 0
+    },
+    "box": [
+     924,
+     551,
+     80,
+     38
+    ],
+    "ink": [
+     901,
+     561,
+     957,
+     579
+    ]
+   }
+  ]
+ },
+ "anh-0": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": []
+ },
+ "anh-1": {
+  "tom_tat": {
+   "X3_CHU_DE_CHU": 4,
+   "X6_VUNG_BAM_NHO": 5,
+   "X10_CHU_DE_ICON": 3
+  },
+  "chac": [],
+  "theo_mo_hinh": []
+ }
+}

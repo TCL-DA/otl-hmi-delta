@@ -1,0 +1,10 @@
+{
+ "ma": "HB2a",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-HB2a.dpa",
+ "sha256_16": "d7afa9d80867b751",
+ "validate_ok": true,
+ "ghi_chu": {
+  "muc_dich": "do bo cuc GETSYSTEMTIME tai $980..",
+  "dong_them": 2
+ }
+}

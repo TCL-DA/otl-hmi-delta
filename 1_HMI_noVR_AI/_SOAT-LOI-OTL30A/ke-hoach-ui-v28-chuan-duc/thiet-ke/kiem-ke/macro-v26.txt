@@ -1,0 +1,727 @@
+=== InitialMacroLen  @6027  (Application/None/None)
+=== BackgroundMacroLen  @6063  (Application/None/None)
+    IF {Link2}1@W40017 == 1
+    #Tat luu time va luu data vao SD
+    {Link2}1@W40016 = 0
+    {Link2}1@W40017 = 0
+    # Tat thanh gat profile 1-30
+    FILL({Link2}1@W40201, 0, 30)
+    ENDIF
+    IF {Link2}1@W40022 != 2
+    IF {Link2}1@W40119 == 1
+    IF {Link2}1@W40008 == 0
+    #Lock start
+    BITOFF ({Link2}1@B3)
+    ELSE
+    BITON ({Link2}1@B3)
+    ENDIF
+    ELSE
+    IF {Link2}1@W40023 == 1
+    {Link2}1@W40001 = 0
+    {Link2}1@W40151 = 0
+    #Lock start
+    BITON({Link2}1@B3)
+    ENDIF
+    ENDIF
+    ENDIF
+    IF {Link2}1@W40022 == 2
+    IF {Link2}1@W40008 == 0
+    BITOFF ({Link2}1@B3)
+    ELSE
+    BITON ({Link2}1@B3)
+    ENDIF
+    ENDIF
+    IF {Link2}1@W40023 == 1
+    BITON ({Link2}1@B5)
+    ELSE
+    BITOFF ({Link2}1@B5)
+    ENDIF
+    IF {Link2}1@W40001 == 0
+    IF {Link2}1@W40016 == 0
+    BITON ({Link2}1@B4)
+    ELSE
+    BITOFF ({Link2}1@B4)
+    ENDIF
+    ELSE
+    BITON ({Link2}1@B4)
+    ENDIF
+    #Reset thông so statistics ve khong.
+    IF {Link2}1@W40016 == 0
+    FILL({Link2}1@W40103, 0, 16)
+    ENDIF
+    IF $M29 == 1
+    IF $M28 > 50
+    $M28 = 50
+    ENDIF
+    ENDIF
+    IF {Link2}1@W40084 < 45
+    {Link2}1@W40124 = 1
+    ELSE
+    {Link2}1@W40124 = 0
+    ENDIF
+=== ClockMacroLen  @10649  (Application/None/None)
+    # ============================================
+    # DIEU KHIEN B10, B11 THEO %M47
+    # %M47 = 1 => B10 OFF, B11 ON
+    # %M47 = 0 => B10 ON,  B11 OFF
+    # ============================================
+    #Show profile name
+    CALL 11
+    #Lock auto
+    #Lock charge temp
+    IF {Link2}1@W40023 == 1
+    BITON ({Link2}1@B8)
+    ELSE
+    BITOFF ({Link2}1@B8)
+    ENDIF
+    IF $M47 == 0
+    BITOFF {Link2}1@B10
+    BITON  {Link2}1@B11
+    ENDIF
+    IF $M47 == 1
+    BITON  {Link2}1@B10
+    BITOFF {Link2}1@B11
+    ENDIF
+    IF {Link2}1@W40016 == 1
+    IF {Link2}1@W40201 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 2
+    IF {Link2}1@W40202 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 3
+    IF {Link2}1@W40203 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 4
+    IF {Link2}1@W40204 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 5
+    IF {Link2}1@W40205 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 6
+    IF {Link2}1@W40206 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 7
+    IF {Link2}1@W40207 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 8
+    IF {Link2}1@W40208 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 9
+    IF {Link2}1@W40209 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 10
+    IF {Link2}1@W40210 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 11
+    IF {Link2}1@W40211 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 12
+    IF {Link2}1@W40212 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 13
+    IF {Link2}1@W40213 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 14
+    IF {Link2}1@W40214 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 15
+    IF {Link2}1@W40215 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 16
+    IF {Link2}1@W40216 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 17
+    IF {Link2}1@W40217 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 18
+    IF {Link2}1@W40218 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 19
+    IF {Link2}1@W40219 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 20
+    IF {Link2}1@W40220 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 21
+    IF {Link2}1@W40221 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 22
+    IF {Link2}1@W40222 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 23
+    IF {Link2}1@W40223 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 24
+    IF {Link2}1@W40224 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 25
+    IF {Link2}1@W40225 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 26
+    IF {Link2}1@W40226 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 27
+    IF {Link2}1@W40227 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 28
+    IF {Link2}1@W40228 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 29
+    IF {Link2}1@W40229 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ELSEIF {Link2}1@W40016 == 30
+    IF {Link2}1@W40230 == 0
+    {Link2}1@W40016 = 0
+    ENDIF
+    ENDIF
+=== AfterExecMacroLen  @2388199  (Element/2/20)
+    IF {Link2}1@W40151 == 1
+    IF {Link2}1@W40023 == 0
+    IF {Link2}1@W40016 > 0
+    IF {Link2}1@W40001 == 0
+    OPENSCREEN(16)
+    {Link2}1@W40151 = 0
+    ENDIF
+    ELSE
+    {Link2}1@W40001 = 1
+    ENDIF
+    ELSE
+    {Link2}1@W40001 = 1
+    ENDIF
+    ENDIF
+    IF {Link2}1@W40151 == 0
+    {Link2}1@W40001 = 0
+    ENDIF
+=== AfterExecMacroLen  @2541833  (Element/2/80)
+    IF $10 == 1
+    OPENSCREEN(1)
+    $10 = 1
+    ENDIF
+    IF $10 == 0
+    CLOSESUBSCREEN(1)
+    CLOSESUBSCREEN(5)
+    CLOSESUBSCREEN(9)
+    CLOSESUBSCREEN(10)
+    $10 = 0
+    ENDIF
+=== AfterExecMacroLen  @2561141  (Element/2/90)
+    IF $10 == 1
+    OPENSCREEN(1)
+    $10 = 1
+    ENDIF
+    IF $10 == 0
+    CLOSESUBSCREEN(1)
+    CLOSESUBSCREEN(5)
+    CLOSESUBSCREEN(9)
+    CLOSESUBSCREEN(10)
+    $10 = 0
+    ENDIF
+=== AfterExecMacroLen  @2564065  (Element/2/91)
+    IF {Link2}1@W40023 == 1
+    OPENSCREEN 17
+    ELSE
+    OPENSCREEN 18
+    ENDIF
+=== AfterExecMacroLen  @2699442  (Element/1/23)
+    IF $M32 >= {Link2}1@W40084 (SIGNED)
+    $M32 = {Link2}1@W40084 (SIGNED)
+    ENDIF
+=== AfterExecMacroLen  @2703419  (Element/1/24)
+    IF $M32 >= {Link2}1@W40084 (SIGNED)
+    $M32 = {Link2}1@W40084 (SIGNED)
+    ENDIF
+=== AfterExecMacroLen  @2724315  (Element/1/32)
+    IF {Link2}1@W40023 == 0
+    OPENSCREEN 18
+    ELSEIF {Link2}1@W40023 == 1
+    OPENSCREEN 17
+    ENDIF
+    CLOSESUBSCREEN 1
+    $10 = 0
+=== AfterExecMacroLen  @2748876  (Element/1/44)
+    $10 = 0
+    CLOSESUBSCREEN(1)
+    CLOSESUBSCREEN(5)
+    CLOSESUBSCREEN(9)
+    CLOSESUBSCREEN(10)
+=== AfterExecMacroLen  @2752277  (Element/1/46)
+    CLOSESUBSCREEN(1)
+    CLOSESUBSCREEN(5)
+    CLOSESUBSCREEN(9)
+    CLOSESUBSCREEN(10)
+    $10 = 0
+=== AfterExecMacroLen  @2755753  (Element/1/48)
+    CLOSESUBSCREEN 1
+    $10 = 0
+=== AfterExecMacroLen  @2830954  (Element/5/25)
+    BITOFF $5000.0
+=== AfterExecMacroLen  @2988224  (Element/6/6)
+    IF {Link2}1@W40203 == 1
+    {Link2}1@W40016 = 3
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40203 = 1
+    ENDIF
+=== AfterExecMacroLen  @2991148  (Element/6/7)
+    IF {Link2}1@W40204 == 1
+    {Link2}1@W40016 = 4
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40204 = 1
+    ENDIF
+=== AfterExecMacroLen  @2994072  (Element/6/8)
+    IF {Link2}1@W40205 == 1
+    {Link2}1@W40016 = 5
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40205 = 1
+    ENDIF
+=== AfterExecMacroLen  @2996996  (Element/6/9)
+    IF {Link2}1@W40206 == 1
+    {Link2}1@W40016 = 6
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40206 = 1
+    ENDIF
+=== AfterExecMacroLen  @2999939  (Element/6/10)
+    IF {Link2}1@W40207 == 1
+    {Link2}1@W40016 = 7
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40207 = 1
+    ENDIF
+=== AfterExecMacroLen  @3002882  (Element/6/11)
+    IF {Link2}1@W40208 == 1
+    {Link2}1@W40016 = 8
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40208 = 1
+    ENDIF
+=== AfterExecMacroLen  @3005825  (Element/6/12)
+    IF {Link2}1@W40209 == 1
+    {Link2}1@W40016 = 9
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40209 = 1
+    ENDIF
+=== AfterExecMacroLen  @3008768  (Element/6/13)
+    IF {Link2}1@W40210 == 1
+    {Link2}1@W40016 = 10
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40210 = 1
+    ENDIF
+=== BeforeExecMacroLen  @3011690  (Element/6/14)
+=== AfterExecMacroLen  @3011741  (Element/6/14)
+    IF {Link2}1@W40202 == 1
+    {Link2}1@W40016 = 2
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40202 = 1
+    ENDIF
+=== AfterExecMacroLen  @3214626  (Element/6/118)
+    if $M5>0
+    $M4=0
+    ENDIF
+=== AfterExecMacroLen  @3228976  (Element/6/125)
+    if $M5>0
+    $M4=0
+    ENDIF
+=== BeforeExecMacroLen  @3349760  (Element/6/191)
+=== AfterExecMacroLen  @3349811  (Element/6/191)
+    IF {Link2}1@W40201 == 1
+    {Link2}1@W40016 = 1
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40201 = 1
+    ENDIF
+=== AfterExecMacroLen  @3386727  (Element/6/212)
+    CLOSESUBSCREEN(11)
+=== AfterExecMacroLen  @3388525  (Element/6/213)
+    CLOSESUBSCREEN(8)
+=== AfterExecMacroLen  @3623618  (Element/3/106)
+    IF {Link2}1@W40151 == 1
+    IF {Link2}1@W40022 == 2
+    IF {Link2}1@W40016 > 0
+    IF {Link2}1@W40001 == 0
+    OPENSCREEN(16)
+    {Link2}1@W40151 = 0
+    ENDIF
+    ENDIF
+    ELSE
+    {Link2}1@W40001 = 1
+    ENDIF
+    ENDIF
+    IF {Link2}1@W40151 == 0
+    {Link2}1@W40001 = 0
+    ENDIF
+=== AfterExecMacroLen  @3638646  (Element/3/112)
+    IF $10 == 1
+    OPENSCREEN(1)
+    ENDIF
+    IF $10 == 0
+    CLOSESUBSCREEN(1)
+    CLOSESUBSCREEN(5)
+    CLOSESUBSCREEN(9)
+    CLOSESUBSCREEN(10)
+    ENDIF
+=== AfterExecMacroLen  @3661892  (Element/8/1)
+    CLOSESUBSCREEN(8)
+    FILL($M100, 0, 30)
+=== AfterExecMacroLen  @3664390  (Element/8/2)
+    $777 = 0
+    CLOSESUBSCREEN(8)
+=== AfterExecMacroLen  @3669649  (Element/11/1)
+    #xoa toan bo ten profile
+    FILL($M100, 0, 900)
+    CLOSESUBSCREEN(11)
+=== AfterExecMacroLen  @3672274  (Element/11/2)
+    $777 = 0
+    CLOSESUBSCREEN(11)
+=== AfterExecMacroLen  @3690066  (Element/9/9)
+    CLOSESUBSCREEN 1
+    $10 = 0
+=== AfterExecMacroLen  @3696877  (Element/9/13)
+    $10 = 0
+    CLOSESUBSCREEN(1)
+    CLOSESUBSCREEN(5)
+    CLOSESUBSCREEN(9)
+    CLOSESUBSCREEN(10)
+=== AfterExecMacroLen  @3716118  (Element/9/22)
+    IF {Link2}1@W40032 == 1
+    OPENSCREEN(20)
+    ENDIF
+=== AfterExecMacroLen  @3732727  (Element/9/31)
+    $10 = 0
+=== AfterExecMacroLen  @3770503  (Element/12/10)
+    if $M5>0
+    $M4=0
+    ENDIF
+=== AfterExecMacroLen  @3784850  (Element/12/17)
+    if $M5>0
+    $M4=0
+    ENDIF
+=== AfterExecMacroLen  @3892909  (Element/12/75)
+    IF {Link2}1@W40215 == 1
+    {Link2}1@W40016 = 15
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40215 = 1
+    ENDIF
+=== AfterExecMacroLen  @3895860  (Element/12/76)
+    IF {Link2}1@W40211 == 1
+    {Link2}1@W40016 = 11
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40211 = 1
+    ENDIF
+=== AfterExecMacroLen  @3898809  (Element/12/77)
+    IF {Link2}1@W40212 == 1
+    {Link2}1@W40016 = 12
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40212 = 1
+    ENDIF
+=== AfterExecMacroLen  @3901759  (Element/12/78)
+    IF {Link2}1@W40213 == 1
+    {Link2}1@W40016 = 13
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40213 = 1
+    ENDIF
+=== AfterExecMacroLen  @3904717  (Element/12/79)
+    IF {Link2}1@W40214 == 1
+    {Link2}1@W40016 = 14
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40214 = 1
+    ENDIF
+=== AfterExecMacroLen  @4137709  (Element/12/201)
+    IF {Link2}1@W40216 == 1
+    {Link2}1@W40016 = 16
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40216 = 1
+    ENDIF
+=== AfterExecMacroLen  @4140661  (Element/12/202)
+    IF {Link2}1@W40217 == 1
+    {Link2}1@W40016 = 17
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40217 = 1
+    ENDIF
+=== AfterExecMacroLen  @4143613  (Element/12/203)
+    IF {Link2}1@W40218 == 1
+    {Link2}1@W40016 = 18
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40218 = 1
+    ENDIF
+=== AfterExecMacroLen  @4146565  (Element/12/204)
+    IF {Link2}1@W40219 == 1
+    {Link2}1@W40016 = 19
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40219 = 1
+    ENDIF
+=== AfterExecMacroLen  @4149517  (Element/12/205)
+    IF {Link2}1@W40220 == 1
+    {Link2}1@W40016 = 20
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40220 = 1
+    ENDIF
+=== AfterExecMacroLen  @4165916  (Element/12/213)
+    CLOSESUBSCREEN(11)
+=== AfterExecMacroLen  @4167713  (Element/12/214)
+    CLOSESUBSCREEN(8)
+=== AfterExecMacroLen  @4192256  (Element/13/9)
+    if $M5>0
+    $M4=0
+    ENDIF
+=== AfterExecMacroLen  @4206599  (Element/13/16)
+    if $M5>0
+    $M4=0
+    ENDIF
+=== AfterExecMacroLen  @4312928  (Element/13/73)
+    IF {Link2}1@W40225 == 1
+    {Link2}1@W40016 = 25
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40225 = 1
+    ENDIF
+=== AfterExecMacroLen  @4315884  (Element/13/74)
+    IF {Link2}1@W40221 == 1
+    {Link2}1@W40016 = 21
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40221 = 1
+    ENDIF
+=== AfterExecMacroLen  @4318832  (Element/13/75)
+    IF {Link2}1@W40222 == 1
+    {Link2}1@W40016 = 22
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40222 = 1
+    ENDIF
+=== AfterExecMacroLen  @4321787  (Element/13/76)
+    IF {Link2}1@W40223 == 1
+    {Link2}1@W40016 = 23
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40223 = 1
+    ENDIF
+=== AfterExecMacroLen  @4324750  (Element/13/77)
+    IF {Link2}1@W40224 == 1
+    {Link2}1@W40016 = 24
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40224 = 1
+    ENDIF
+    BMOV($M1010, $M560, 20)
+=== AfterExecMacroLen  @4419478  (Element/13/124)
+    CLOSESUBSCREEN(11)
+=== AfterExecMacroLen  @4421282  (Element/13/125)
+    CLOSESUBSCREEN(8)
+=== AfterExecMacroLen  @4423014  (Element/13/126)
+    IF {Link2}1@W40226 == 1
+    {Link2}1@W40016 = 26
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40226 = 1
+    ENDIF
+=== AfterExecMacroLen  @4425972  (Element/13/127)
+    IF {Link2}1@W40227 == 1
+    {Link2}1@W40016 = 27
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40227 = 1
+    ENDIF
+=== AfterExecMacroLen  @4428930  (Element/13/128)
+    IF {Link2}1@W40228 == 1
+    {Link2}1@W40016 = 28
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40228 = 1
+    ENDIF
+=== AfterExecMacroLen  @4431888  (Element/13/129)
+    IF {Link2}1@W40229 == 1
+    {Link2}1@W40016 = 29
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40229 = 1
+    ENDIF
+=== AfterExecMacroLen  @4434840  (Element/13/130)
+    IF {Link2}1@W40230 == 1
+    {Link2}1@W40016 = 30
+    FILL({Link2}1@W40201, 0, 30)
+    {Link2}1@W40230 = 1
+    ENDIF
+=== AfterExecMacroLen  @4612134  (Element/16/2)
+    {Link2}1@W40001 = 1
+    {Link2}1@W40151 = 1
+    CLOSESUBSCREEN(16)
+    {Link2}1@W40152 = 0
+=== AfterExecMacroLen  @4614925  (Element/16/3)
+    CLOSESUBSCREEN(16)
+    {Link2}1@W40151 = 0
+    {Link2}1@W40001 = 0
+    {Link2}1@W40152 = 0
+=== AfterExecMacroLen  @4674389  (Element/17/2)
+    CLOSESUBSCREEN(17)
+    $10 = 0
+=== AfterExecMacroLen  @4681518  (Element/18/2)
+    CLOSESUBSCREEN(18)
+    $10 = 0
+=== CycleMacroLen  @4684508  (Screen/19/None)
+    # So sanh ho so muc tieu (W40103..118) voi me dang rang (W40068..81): thoi luong pha (giay)
+    $3000 = {Link2}1@W40108 * 60 + {Link2}1@W40109
+    $3001 = {Link2}1@W40111 * 60 + {Link2}1@W40112
+    $3002 = 0
+    IF $3001 > $3000
+    $3002 = $3001 - $3000
+    ENDIF
+    $3003 = {Link2}1@W40114 * 60 + {Link2}1@W40115
+    $3004 = {Link2}1@W40117 * 60 + {Link2}1@W40118
+    $3005 = {Link2}1@W40074 * 60 + {Link2}1@W40075
+    $3006 = {Link2}1@W40077 * 60 + {Link2}1@W40078
+    $3007 = 0
+    IF $3006 > $3005
+    $3007 = $3006 - $3005
+    ENDIF
+    $3008 = {Link2}1@W40080 * 60 + {Link2}1@W40081
+    $3009 = {Link2}1@W40068 * 60 + {Link2}1@W40069
+    $3010 = $3000 / 60
+    $3011 = $3000 - $3010 * 60
+    $3020 = $3005 / 60
+    $3021 = $3005 - $3020 * 60
+    $3030 = 0
+    IF $3000 > 0
+    IF $3005 < 650
+    $3030 = $3005 * 100 / $3000
+    ELSE
+    IF $3000 >= 100
+    $3030 = $3005 / ($3000 / 100)
+    ENDIF
+    ENDIF
+    ENDIF
+    $3012 = $3002 / 60
+    $3013 = $3002 - $3012 * 60
+    $3022 = $3007 / 60
+    $3023 = $3007 - $3022 * 60
+    $3031 = 0
+    IF $3002 > 0
+    IF $3007 < 650
+    $3031 = $3007 * 100 / $3002
+    ELSE
+    IF $3002 >= 100
+    $3031 = $3007 / ($3002 / 100)
+    ENDIF
+    ENDIF
+    ENDIF
+    $3014 = $3003 / 60
+    $3015 = $3003 - $3014 * 60
+    $3024 = $3008 / 60
+    $3025 = $3008 - $3024 * 60
+    $3032 = 0
+    IF $3003 > 0
+    IF $3008 < 650
+    $3032 = $3008 * 100 / $3003
+    ELSE
+    IF $3003 >= 100
+    $3032 = $3008 / ($3003 / 100)
+    ENDIF
+    ENDIF
+    ENDIF
+    $3016 = $3004 / 60
+    $3017 = $3004 - $3016 * 60
+    $3026 = $3009 / 60
+    $3027 = $3009 - $3026 * 60
+    $3033 = 0
+    IF $3004 > 0
+    IF $3009 < 650
+    $3033 = $3009 * 100 / $3004
+    ELSE
+    IF $3004 >= 100
+    $3033 = $3009 / ($3004 / 100)
+    ENDIF
+    ENDIF
+    ENDIF
+=== AfterExecMacroLen  @4768792  (Element/20/1)
+    {Link2}1@W40032 = 0
+    {Link2}1@W40150 = 0
+    CLOSESUBSCREEN 20
+=== AfterExecMacroLen  @4781967  (Element/14/2)
+    {Link2}1@W40032 = 0
+    {Link2}1@W40150 = 0
+    CLOSESUBSCREEN 20
+=== AfterExecMacroLen  @4835982  (Element/23/0)
+    CLOSESUBSCREEN(1)
+    CLOSESUBSCREEN(5)
+    CLOSESUBSCREEN(9)
+    CLOSESUBSCREEN(10)
+    $10 = 0
+=== SubMacro011Len  @4839894  (SubMacro/None/None)
+    IF {Link2}1@W40016 == 1
+    BMOV($M1000, $M100, 30)
+    ELSEIF {Link2}1@W40016 == 2
+    BMOV($M1000, $M130, 30)
+    ELSEIF {Link2}1@W40016 == 3
+    BMOV($M1000, $M160, 30)
+    ELSEIF {Link2}1@W40016 == 4
+    BMOV($M1000, $M190, 30)
+    ELSEIF {Link2}1@W40016 == 5
+    BMOV($M1000, $M220, 30)
+    ELSEIF {Link2}1@W40016 == 6
+    BMOV($M1000, $M250, 30)
+    ELSEIF {Link2}1@W40016 == 7
+    BMOV($M1000, $M280, 30)
+    ELSEIF {Link2}1@W40016 == 8
+    BMOV($M1000, $M310, 30)
+    ELSEIF {Link2}1@W40016 == 9
+    BMOV($M1000, $M340, 30)
+    ELSEIF {Link2}1@W40016 == 10
+    BMOV($M1000, $M370, 30)
+    ELSEIF {Link2}1@W40016 == 11
+    BMOV($M1000, $M400, 30)
+    ELSEIF {Link2}1@W40016 == 12
+    BMOV($M1000, $M430, 30)
+    ELSEIF {Link2}1@W40016 == 13
+    BMOV($M1000, $M460, 30)
+    ELSEIF {Link2}1@W40016 == 14
+    BMOV($M1000, $M490, 30)
+    ELSEIF {Link2}1@W40016 == 15
+    BMOV($M1000, $M520, 30)
+    ELSEIF {Link2}1@W40016 == 16
+    BMOV($M1000, $M550, 30)
+    ELSEIF {Link2}1@W40016 == 17
+    BMOV($M1000, $M580, 30)
+    ELSEIF {Link2}1@W40016 == 18
+    BMOV($M1000, $M610, 30)
+    ELSEIF {Link2}1@W40016 == 19
+    BMOV($M1000, $M640, 30)
+    ELSEIF {Link2}1@W40016 == 20
+    BMOV($M1000, $M670, 30)
+    ELSEIF {Link2}1@W40016 == 21
+    BMOV($M1000, $M700, 30)
+    ELSEIF {Link2}1@W40016 == 22
+    BMOV($M1000, $M730, 30)
+    ELSEIF {Link2}1@W40016 == 23
+    BMOV($M1000, $M760, 30)
+    ELSEIF {Link2}1@W40016 == 24
+    BMOV($M1000, $M790, 30)
+    ELSEIF {Link2}1@W40016 == 25
+    BMOV($M1000, $M820, 30)
+    ELSEIF {Link2}1@W40016 == 26
+    BMOV($M1000, $M850, 30)
+    ELSEIF {Link2}1@W40016 == 27
+    BMOV($M1000, $M880, 30)
+    ELSEIF {Link2}1@W40016 == 28
+    BMOV($M1000, $M910, 30)
+    ELSEIF {Link2}1@W40016 == 29
+    BMOV($M1000, $M940, 30)
+    ELSEIF {Link2}1@W40016 == 30
+    BMOV($M1000, $M970, 30)
+    ELSEIF {Link2}1@W40016 == 0
+    FILL($M1000, 0, 30)
+    ENDIF

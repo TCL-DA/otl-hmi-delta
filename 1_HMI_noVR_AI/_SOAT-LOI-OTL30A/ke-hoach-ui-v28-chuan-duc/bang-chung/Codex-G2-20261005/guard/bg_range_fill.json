@@ -1,0 +1,22 @@
+{
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "ban": "bg_range_fill.dpa",
+ "goi": "AP3",
+ "man_thu": [],
+ "kieu": [],
+ "vi_pham_chuc_nang": [],
+ "vi_pham_kieu": [],
+ "doi_duoc_phep": [
+  [
+   "đổi macro",
+   "Application.BackgroundMacroLen",
+   [
+    "MOD-07b"
+   ]
+  ]
+ ],
+ "so_phan_tu": [
+  1222,
+  1222
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "HB2": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-HB2",
+  "cache": false,
+  "giay": 54.4,
+  "sap_khi_dong": false,
+  "canh_bao_kho_anh": false,
+  "loi": null,
+  "hop_thoai": [
+   "  hộp thoại khi đóng: 'DIAScreen' ['Do you want to save the changes?'] ['&Yes', '&No', 'Cancel']"
+  ],
+  "out": "out0000000055",
+  "fonts": [
+   "0.ttf",
+   "1.ttf",
+   "2.ttf",
+   "3.ttf",
+   "4.ttf",
+   "CRC.bin",
+   "FontTable.bin"
+  ]
+ }
+}

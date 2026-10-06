@@ -1,0 +1,358 @@
+{
+ "chay": {
+  "man90_a": [],
+  "man90_b": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   }
+  ],
+  "man90_c": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:53",
+    "coil": "B3",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     918,
+     422,
+     956,
+     460
+    ],
+    "dung": true,
+    "chu": [
+     [
+      "90:54",
+      "Stop program",
+      -66,
+      -3
+     ],
+     [
+      "90:55",
+      "Gas will shut off",
+      -67,
+      -4
+     ]
+    ]
+   }
+  ],
+  "man90_c_vi": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:53",
+    "coil": "B3",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     918,
+     422,
+     956,
+     460
+    ],
+    "dung": true,
+    "chu": [
+     [
+      "90:54",
+      "Dừng chương trình",
+      -84,
+      -3
+     ],
+     [
+      "90:55",
+      "Gas sẽ tắt",
+      -31,
+      -7
+     ]
+    ]
+   }
+  ],
+  "man90_b_vi": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   }
+  ],
+  "man90_a_vi": []
+ },
+ "anh": {
+  "man90_a": [],
+  "man90_b": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   }
+  ],
+  "man90_c": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:53",
+    "coil": "B3",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     918,
+     422,
+     956,
+     460
+    ],
+    "dung": true,
+    "chu": [
+     [
+      "90:54",
+      "Stop program",
+      -66,
+      -3
+     ],
+     [
+      "90:55",
+      "Gas will shut off",
+      -67,
+      -4
+     ]
+    ]
+   }
+  ],
+  "man90_c_vi": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:53",
+    "coil": "B3",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     918,
+     422,
+     956,
+     460
+    ],
+    "dung": true,
+    "chu": [
+     [
+      "90:54",
+      "Dừng chương trình",
+      -84,
+      -3
+     ],
+     [
+      "90:55",
+      "Gas sẽ tắt",
+      -31,
+      -7
+     ]
+    ]
+   }
+  ],
+  "man90_b_vi": [
+   {
+    "key": "90:17",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     748,
+     170,
+     786,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   },
+   {
+    "key": "90:19",
+    "coil": "B13",
+    "khoa": true,
+    "xem": true,
+    "bien": [
+     962,
+     170,
+     1000,
+     208
+    ],
+    "dung": true,
+    "chu": []
+   }
+  ],
+  "man90_a_vi": []
+ }
+}

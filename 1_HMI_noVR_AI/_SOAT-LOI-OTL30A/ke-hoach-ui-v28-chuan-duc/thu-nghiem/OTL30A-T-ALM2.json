@@ -1,0 +1,27 @@
+{
+ "ma": "ALM2",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-ALM2.dpa",
+ "sha256_16": "8804431443f4d1bd",
+ "validate_ok": true,
+ "ghi_chu": {
+  "macro_chot": [
+   "#T-ALM2 (AP0): chot ma nghiem trong (>= 401) vao $990 cho toi khi nguoi van hanh xac nhan ($990 = 0)",
+   "IF {Link2}1@W40041 >= 401",
+   "\t$990 = {Link2}1@W40041",
+   "ENDIF"
+  ],
+  "canh_bao_them": [
+   {
+    "so": 276,
+    "ma": 401
+   },
+   {
+    "so": 277,
+    "ma": 410
+   }
+  ],
+  "bang_lich_su": 0,
+  "bang_dang_co": 1,
+  "o_chot": "$990"
+ }
+}

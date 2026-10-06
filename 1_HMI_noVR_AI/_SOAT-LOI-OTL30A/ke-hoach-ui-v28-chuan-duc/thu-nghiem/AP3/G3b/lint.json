@@ -1,0 +1,204 @@
+{
+ "0": {
+  "tom_tat": {
+   "X6_VUNG_BAM_NHO": 5,
+   "X3_CHU_DE_CHU": 7,
+   "X4_CHU_DE_LEN_NUT_O": 2,
+   "X9_SO_DE_CHU": 3
+  },
+  "man2_chac": [],
+  "man2_mo_hinh": [
+   {
+    "code": "X3_CHU_DE_CHU",
+    "screen": 2,
+    "a": 165,
+    "b": 169,
+    "text_a": "Cooling\r\nfan",
+    "text_b": "Locked by\r\ncontroller",
+    "diem_trung": 35,
+    "vung": [
+     775,
+     557,
+     787,
+     585
+    ],
+    "co_the_loai_tru": false,
+    "an_hien": [
+     null,
+     "{Link2}1@B6"
+    ]
+   },
+   {
+    "code": "X3_CHU_DE_CHU",
+    "screen": 2,
+    "a": 166,
+    "b": 169,
+    "text_a": "Mixer",
+    "text_b": "Locked by\r\ncontroller",
+    "diem_trung": 14,
+    "vung": [
+     843,
+     564,
+     847,
+     576
+    ],
+    "co_the_loai_tru": false,
+    "an_hien": [
+     null,
+     "{Link2}1@B6"
+    ]
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 51,
+    "dia_chi": "{Link2}1@W40016",
+    "chu": 75,
+    "text": "Profile invalid",
+    "diem_trung": 139,
+    "so_dai_nhat": "888",
+    "co_the_loai_tru": false,
+    "an_hien": [
+     "{Link2}1@B17",
+     "{Link2}1@B5"
+    ]
+   }
+  ],
+  "man1_moi": [],
+  "man2_ly_do_thiet_ke": [
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 22,
+    "dia_chi": "{Link2}1@W40062",
+    "chu": 170,
+    "text": "BOARD CONNECTION LOST",
+    "diem_trung": 829,
+    "so_dai_nhat": "888.8",
+    "co_the_loai_tru": false,
+    "an_hien": [
+     "hex:cfca03000000",
+     null
+    ],
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 25,
+    "dia_chi": "{Link2}1@W40061",
+    "chu": 170,
+    "text": "BOARD CONNECTION LOST",
+    "diem_trung": 943,
+    "so_dai_nhat": "888.8",
+    "co_the_loai_tru": false,
+    "an_hien": [
+     "hex:cfca03000000",
+     null
+    ],
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   }
+  ]
+ },
+ "1": {
+  "tom_tat": {
+   "X6_VUNG_BAM_NHO": 5,
+   "X3_CHU_DE_CHU": 7,
+   "X4_CHU_DE_LEN_NUT_O": 2,
+   "X9_SO_DE_CHU": 3
+  },
+  "man2_chac": [],
+  "man2_mo_hinh": [
+   {
+    "code": "X3_CHU_DE_CHU",
+    "screen": 2,
+    "a": 165,
+    "b": 169,
+    "text_a": "Quạt\r\nlàm nguội",
+    "text_b": "Bộ điều khiển\r\nđang khoá",
+    "diem_trung": 112,
+    "vung": [
+     763,
+     554,
+     794,
+     587
+    ],
+    "co_the_loai_tru": false,
+    "an_hien": [
+     null,
+     "{Link2}1@B6"
+    ]
+   },
+   {
+    "code": "X3_CHU_DE_CHU",
+    "screen": 2,
+    "a": 166,
+    "b": 169,
+    "text_a": "Tay đảo",
+    "text_b": "Bộ điều khiển\r\nđang khoá",
+    "diem_trung": 27,
+    "vung": [
+     833,
+     563,
+     859,
+     579
+    ],
+    "co_the_loai_tru": false,
+    "an_hien": [
+     null,
+     "{Link2}1@B6"
+    ]
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 51,
+    "dia_chi": "{Link2}1@W40016",
+    "chu": 75,
+    "text": "Hồ sơ lỗi",
+    "diem_trung": 100,
+    "so_dai_nhat": "888",
+    "co_the_loai_tru": false,
+    "an_hien": [
+     "{Link2}1@B17",
+     "{Link2}1@B5"
+    ]
+   }
+  ],
+  "man1_moi": [],
+  "man2_ly_do_thiet_ke": [
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 22,
+    "dia_chi": "{Link2}1@W40062",
+    "chu": 170,
+    "text": "MẤT KẾT NỐI BOARD",
+    "diem_trung": 695,
+    "so_dai_nhat": "888.8",
+    "co_the_loai_tru": false,
+    "an_hien": [
+     "hex:cfca03000000",
+     null
+    ],
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   },
+   {
+    "code": "X9_SO_DE_CHU",
+    "screen": 2,
+    "o_so": 25,
+    "dia_chi": "{Link2}1@W40061",
+    "chu": 170,
+    "text": "MẤT KẾT NỐI BOARD",
+    "diem_trung": 620,
+    "so_dai_nhat": "888.8",
+    "co_the_loai_tru": false,
+    "an_hien": [
+     "hex:cfca03000000",
+     null
+    ],
+    "ly_do_thiet_ke": "ĐNTĐ-28: lớp mất kết nối che hàng số BT / ET"
+   }
+  ]
+ }
+}

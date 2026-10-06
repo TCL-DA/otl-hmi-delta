@@ -1,0 +1,10 @@
+DAT [chay] dựng bản thử + dpa_validate — OTL30A-T-AP2.dpa 75426ac0257ba07f, 910 thao tác
+DAT [chay] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)
+DAT [chay] ui_guard2 cho qua đúng CUR-01 + TXT-02 — ['CUR-01', 'TXT-02']
+DAT [chay] ui_guard2 phần kiểu màn 90/91: 0 vi phạm
+DAT [anh] dựng bản thử + dpa_validate — OTL30A-T-AP2A.dpa a3fdc439c0144439, 917 thao tác
+DAT [anh] ui_guard2 phần chức năng: 0 vi phạm (CURSOR-PROOF-17)
+DAT [anh] ui_guard2 cho qua đúng CUR-01 + TXT-02 — ['CUR-01', 'TXT-02']
+DAT [anh] ui_guard2 phần kiểu: không có loại vi phạm nào ngoài LỀ CHỮ
+    [anh] 10 chỗ lề chữ < 8 px (ghi anh_le-chu-thieu.json): [('LỀ CHỮ 7.4 px < 8 (R-QA-04)', 'Actual'), ('LỀ CHỮ 7.4 px < 8 (R-QA-04)', 'Actual'), ('LỀ CHỮ 5.4 px < 8 (R-QA-04)', 'Actual'), ('LỀ CHỮ 6.8 px < 8 (R-QA-04)', 'rpm'), ('LỀ CHỮ 6.8 px < 8 (R-QA-04)', 'rpm'), ('LỀ CHỮ 5.2 px < 8 (R-QA-04)', 'Cảnh báo'), ('LỀ CHỮ 5.7 px < 8 (R-QA-04)', 'Gas\r\ncommand'), ('LỀ CHỮ 6.2 px < 8 (R-QA-04)', 'Tray\r\ndischarge')]
+KET QUA dung: 8/8 dat

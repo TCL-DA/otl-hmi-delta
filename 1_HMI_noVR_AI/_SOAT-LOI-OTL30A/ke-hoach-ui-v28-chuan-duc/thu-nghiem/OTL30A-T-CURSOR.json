@@ -1,0 +1,61 @@
+{
+ "ma": "CURSOR",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-CURSOR.dpa",
+ "sha256_16": "c16fa43b05d9ab40",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": "2",
+  "idx": 21,
+  "EnableAnchorLine": [
+   "0",
+   1
+  ],
+  "duong": [
+   {
+    "duong": 1,
+    "ten": "gas % (W40067)",
+    "MemPos": "7",
+    "ValueCopyAddr": [
+     "None",
+     "$961"
+    ]
+   },
+   {
+    "duong": 4,
+    "ten": "RoR BT (W40063)",
+    "MemPos": "3",
+    "ValueCopyAddr": [
+     "None",
+     "$964"
+    ]
+   },
+   {
+    "duong": 5,
+    "ten": "ET (W40062)",
+    "MemPos": "2",
+    "ValueCopyAddr": [
+     "None",
+     "$965"
+    ]
+   },
+   {
+    "duong": 6,
+    "ten": "BT (W40061)",
+    "MemPos": "1",
+    "ValueCopyAddr": [
+     "None",
+     "$966"
+    ]
+   }
+  ],
+  "hinh_hoc": {
+   "X": "1",
+   "Y": "33",
+   "Width": "825",
+   "Height": "480",
+   "ShowDTBar": "0",
+   "ScaleWidth": "45",
+   "ScaleDock": "1"
+  }
+ }
+}

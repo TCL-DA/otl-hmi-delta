@@ -1,0 +1,132 @@
+{
+ "BTN0": {
+  "ElementSmoothFont": 0,
+  "nut": [
+   {
+    "idx": 1,
+    "ten": "UseBMPText=1, Arial Black 16 dam (nhu v26)",
+    "x": 50,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 2,
+    "muc": {
+     "rong": 50,
+     "cao": 12,
+     "net": 3,
+     "diem": 317
+    }
+   },
+   {
+    "idx": 3,
+    "ten": "UseBMPText=0, Arial Black 16 dam",
+    "x": 290,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 2,
+    "muc": {
+     "rong": 57,
+     "cao": 12,
+     "net": 3,
+     "diem": 332
+    }
+   },
+   {
+    "idx": 5,
+    "ten": "UseBMPText=1, Arial 24 dam",
+    "x": 530,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 2,
+    "muc": {
+     "rong": 79,
+     "cao": 17,
+     "net": 3,
+     "diem": 556
+    }
+   },
+   {
+    "idx": 7,
+    "ten": "UseBMPText=0, Arial 24 dam",
+    "x": 770,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 2,
+    "muc": {
+     "rong": 77,
+     "cao": 17,
+     "net": 3,
+     "diem": 553
+    }
+   }
+  ]
+ },
+ "BTN": {
+  "ElementSmoothFont": 1,
+  "nut": [
+   {
+    "idx": 1,
+    "ten": "UseBMPText=1, Arial Black 16 dam (nhu v26)",
+    "x": 50,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 2,
+    "muc": {
+     "rong": 50,
+     "cao": 12,
+     "net": 3,
+     "diem": 317
+    }
+   },
+   {
+    "idx": 3,
+    "ten": "UseBMPText=0, Arial Black 16 dam",
+    "x": 290,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 23,
+    "muc": {
+     "rong": 57,
+     "cao": 12,
+     "net": 4,
+     "diem": 378
+    }
+   },
+   {
+    "idx": 5,
+    "ten": "UseBMPText=1, Arial 24 dam",
+    "x": 530,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 2,
+    "muc": {
+     "rong": 79,
+     "cao": 17,
+     "net": 3,
+     "diem": 556
+    }
+   },
+   {
+    "idx": 7,
+    "ten": "UseBMPText=0, Arial 24 dam",
+    "x": 770,
+    "y": 70,
+    "w": 180,
+    "h": 70,
+    "so_mau": 45,
+    "muc": {
+     "rong": 78,
+     "cao": 17,
+     "net": 4,
+     "diem": 577
+    }
+   }
+  ]
+ }
+}

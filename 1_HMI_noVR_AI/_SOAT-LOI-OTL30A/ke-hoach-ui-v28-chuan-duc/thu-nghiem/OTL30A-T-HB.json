@@ -1,0 +1,18 @@
+{
+ "ma": "HB",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-HB.dpa",
+ "sha256_16": "bb18f3b046e1baea",
+ "validate_ok": true,
+ "ghi_chu": {
+  "macro_dong_ho": {
+   "byte_cu": 11633,
+   "byte_moi": 13191,
+   "dong_them": 21
+  },
+  "o_nho": {
+   "$970": "co mat nhip",
+   "$971": "giay lan truoc",
+   "$972": "so nhip 100 ms dung yen"
+  }
+ }
+}

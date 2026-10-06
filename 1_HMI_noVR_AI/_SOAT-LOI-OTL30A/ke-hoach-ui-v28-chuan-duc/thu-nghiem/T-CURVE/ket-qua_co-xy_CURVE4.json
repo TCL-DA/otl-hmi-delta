@@ -1,0 +1,93 @@
+[
+ {
+  "buoc": "ve_co3",
+  "ghi_W40052": 4,
+  "giay_co_tu_ve_0": 0.55,
+  "giay_hinh_doi": 0.6,
+  "diem_khac_goc_(luoi 3 px)": 179,
+  "xam_128": [
+   1594,
+   [
+    47,
+    77,
+    786,
+    339
+   ]
+  ]
+ },
+ {
+  "buoc": "xoa_co3",
+  "ghi_W40052": 1024,
+  "giay_co_tu_ve_0": 1.15,
+  "giay_hinh_doi": 0.3,
+  "diem_khac_goc_(luoi 3 px)": 0,
+  "xam_128": [
+   0,
+   null
+  ]
+ },
+ {
+  "buoc": "ve_co3_lan2",
+  "ghi_W40052": 4,
+  "giay_co_tu_ve_0": 0.85,
+  "giay_hinh_doi": 0.6,
+  "diem_khac_goc_(luoi 3 px)": 179,
+  "xam_128": [
+   1594,
+   [
+    47,
+    77,
+    786,
+    339
+   ]
+  ]
+ },
+ {
+  "buoc": "ve_co1",
+  "ghi_W40052": 1,
+  "giay_co_tu_ve_0": null,
+  "giay_hinh_doi": 0.29,
+  "diem_khac_goc_(luoi 3 px)": 179,
+  "xam_128": [
+   1594,
+   [
+    47,
+    77,
+    786,
+    339
+   ]
+  ]
+ },
+ {
+  "buoc": "ve_co2",
+  "ghi_W40052": 2,
+  "giay_co_tu_ve_0": null,
+  "giay_hinh_doi": 0.29,
+  "diem_khac_goc_(luoi 3 px)": 179,
+  "xam_128": [
+   1594,
+   [
+    47,
+    77,
+    786,
+    339
+   ]
+  ]
+ },
+ {
+  "buoc": "ve_co4",
+  "ghi_W40052": 8,
+  "giay_co_tu_ve_0": null,
+  "giay_hinh_doi": 0.3,
+  "diem_khac_goc_(luoi 3 px)": 179,
+  "xam_128": [
+   1594,
+   [
+    47,
+    77,
+    786,
+    339
+   ]
+  ]
+ }
+]

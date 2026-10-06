@@ -1,0 +1,23 @@
+{
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "ban": "chart_active_copy10.dpa",
+ "goi": "AP2",
+ "man_thu": [],
+ "kieu": [],
+ "vi_pham_chuc_nang": [],
+ "vi_pham_kieu": [],
+ "doi_duoc_phep": [
+  [
+   "đổi",
+   "2:77",
+   "EnableAnchorLine",
+   "0",
+   "1",
+   "CUR-01"
+  ]
+ ],
+ "so_phan_tu": [
+  1222,
+  1222
+ ]
+}

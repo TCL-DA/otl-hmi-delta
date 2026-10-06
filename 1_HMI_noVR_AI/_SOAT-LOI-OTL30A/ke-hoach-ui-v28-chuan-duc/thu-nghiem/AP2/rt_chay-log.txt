@@ -1,0 +1,36 @@
+da dung OTL30A-T-RT.dpa 0e188f00bba75129 - 33 bien the
+F:\Project\113_HMI\1_HMI_noVR_AI\_SOAT-LOI-OTL30A\ke-hoach-ui-v28-chuan-duc\thu-nghiem\AP2\thi_nghiem_rt.py:99: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  'so_mau': len(set(im.crop(tuple(hop)).getdata())), 'dai_mau': la and '#%02X%02X%02X x%d' % (la[0] + (la[1],))}
+a-anh            Arial thường                   {"rong": 90, "cao": 12, "le_trai": 0, "le_phai": 110, "le_tren": 5, "le_duoi": 5, "so_mau": 2, "dai_mau": null}
+a-chay           Arial thường                   {"rong": 77, "cao": 12, "le_trai": 0, "le_phai": 123, "le_tren": 5, "le_duoi": 5, "so_mau": 30, "dai_mau": null}
+a-chay-Fg-do     Arial thường                   {"rong": 77, "cao": 12, "le_trai": 0, "le_phai": 123, "le_tren": 5, "le_duoi": 5, "so_mau": 30, "dai_mau": null}
+b-anh            Arial Narrow thường (khe EN)   {"rong": 90, "cao": 11, "le_trai": 0, "le_phai": 110, "le_tren": 5, "le_duoi": 6, "so_mau": 2, "dai_mau": null}
+b-chay           Arial Narrow thường (khe EN)   {"rong": 66, "cao": 11, "le_trai": 0, "le_phai": 134, "le_tren": 6, "le_duoi": 5, "so_mau": 50, "dai_mau": null}
+b-chay-Fg-do     Arial Narrow thường (khe EN)   {"rong": 66, "cao": 11, "le_trai": 0, "le_phai": 134, "le_tren": 6, "le_duoi": 5, "so_mau": 50, "dai_mau": null}
+c-anh            Arial đậm                      {"rong": 87, "cao": 12, "le_trai": 0, "le_phai": 113, "le_tren": 5, "le_duoi": 5, "so_mau": 16, "dai_mau": null}
+c-chay           Arial đậm                      {"rong": 87, "cao": 12, "le_trai": 0, "le_phai": 113, "le_tren": 5, "le_duoi": 5, "so_mau": 45, "dai_mau": null}
+c-chay-Fg-do     Arial đậm                      {"rong": 87, "cao": 12, "le_trai": 0, "le_phai": 113, "le_tren": 5, "le_duoi": 5, "so_mau": 45, "dai_mau": null}
+d-anh            Arial Narrow đậm (khe EN)      {"rong": 92, "cao": 11, "le_trai": 0, "le_phai": 108, "le_tren": 5, "le_duoi": 6, "so_mau": 2, "dai_mau": null}
+d-chay           Arial Narrow đậm (khe EN)      {"rong": 70, "cao": 11, "le_trai": 0, "le_phai": 130, "le_tren": 6, "le_duoi": 5, "so_mau": 39, "dai_mau": null}
+d-chay-Fg-do     Arial Narrow đậm (khe EN)      {"rong": 70, "cao": 11, "le_trai": 0, "le_phai": 130, "le_tren": 6, "le_duoi": 5, "so_mau": 39, "dai_mau": null}
+e-anh            căn trái                       {"rong": 28, "cao": 12, "le_trai": 1, "le_phai": 31, "le_tren": 4, "le_duoi": 4, "so_mau": 2, "dai_mau": null}
+e-chay           căn trái                       {"rong": 26, "cao": 12, "le_trai": 1, "le_phai": 33, "le_tren": 7, "le_duoi": 1, "so_mau": 23, "dai_mau": null}
+e-chay-Fg-do     căn trái                       {"rong": 26, "cao": 12, "le_trai": 1, "le_phai": 33, "le_tren": 7, "le_duoi": 1, "so_mau": 23, "dai_mau": null}
+f-anh            căn giữa                       {"rong": 28, "cao": 12, "le_trai": 12, "le_phai": 20, "le_tren": 4, "le_duoi": 4, "so_mau": 2, "dai_mau": null}
+f-chay           căn giữa                       {"rong": 26, "cao": 12, "le_trai": 17, "le_phai": 17, "le_tren": 7, "le_duoi": 1, "so_mau": 23, "dai_mau": null}
+f-chay-Fg-do     căn giữa                       {"rong": 26, "cao": 12, "le_trai": 17, "le_phai": 17, "le_tren": 7, "le_duoi": 1, "so_mau": 23, "dai_mau": null}
+g-anh            căn phải                       {"rong": 28, "cao": 12, "le_trai": 22, "le_phai": 10, "le_tren": 4, "le_duoi": 4, "so_mau": 2, "dai_mau": null}
+g-chay           căn phải                       {"rong": 26, "cao": 12, "le_trai": 34, "le_phai": 0, "le_tren": 7, "le_duoi": 1, "so_mau": 23, "dai_mau": null}
+g-chay-Fg-do     căn phải                       {"rong": 26, "cao": 12, "le_trai": 34, "le_phai": 0, "le_tren": 7, "le_duoi": 1, "so_mau": 23, "dai_mau": null}
+h-anh            dài hơn hộp 72: tự ngắt        {"rong": 69, "cao": 30, "le_trai": 2, "le_phai": 1, "le_tren": 4, "le_duoi": 4, "so_mau": 2, "dai_mau": null}
+h-chay           dài hơn hộp 72: tự ngắt        {"rong": 62, "cao": 31, "le_trai": 5, "le_phai": 5, "le_tren": 4, "le_duoi": 3, "so_mau": 25, "dai_mau": null}
+h-chay-Fg-do     dài hơn hộp 72: tự ngắt        {"rong": 62, "cao": 31, "le_trai": 5, "le_phai": 5, "le_tren": 4, "le_duoi": 3, "so_mau": 25, "dai_mau": null}
+i-anh            xuống dòng cứng, hộp 84        {"rong": 77, "cao": 30, "le_trai": 4, "le_phai": 3, "le_tren": 4, "le_duoi": 4, "so_mau": 2, "dai_mau": null}
+i-chay           xuống dòng cứng, hộp 84        {"rong": 67, "cao": 31, "le_trai": 8, "le_phai": 9, "le_tren": 4, "le_duoi": 3, "so_mau": 25, "dai_mau": null}
+i-chay-Fg-do     xuống dòng cứng, hộp 84        {"rong": 67, "cao": 31, "le_trai": 8, "le_phai": 9, "le_tren": 4, "le_duoi": 3, "so_mau": 25, "dai_mau": null}
+j-anh            dấu tiếng Việt ở cả hai khe    {"rong": 129, "cao": 16, "le_trai": 1, "le_phai": 70, "le_tren": 3, "le_duoi": 3, "so_mau": 2, "dai_mau": null}
+j-chay           dấu tiếng Việt ở cả hai khe    {"rong": 111, "cao": 16, "le_trai": 1, "le_phai": 88, "le_tren": 4, "le_duoi": 2, "so_mau": 39, "dai_mau": null}
+j-chay-Fg-do     dấu tiếng Việt ở cả hai khe    {"rong": 111, "cao": 16, "le_trai": 1, "le_phai": 88, "le_tren": 4, "le_duoi": 2, "so_mau": 39, "dai_mau": null}
+k-anh            dấu tiếng Việt đậm             {"rong": 90, "cao": 16, "le_trai": 0, "le_phai": 110, "le_tren": 4, "le_duoi": 4, "so_mau": 16, "dai_mau": null}
+k-chay           dấu tiếng Việt đậm             {"rong": 91, "cao": 16, "le_trai": 0, "le_phai": 109, "le_tren": 5, "le_duoi": 3, "so_mau": 47, "dai_mau": null}
+k-chay-Fg-do     dấu tiếng Việt đậm             {"rong": 91, "cao": 16, "le_trai": 0, "le_phai": 109, "le_tren": 5, "le_duoi": 3, "so_mau": 47, "dai_mau": null}

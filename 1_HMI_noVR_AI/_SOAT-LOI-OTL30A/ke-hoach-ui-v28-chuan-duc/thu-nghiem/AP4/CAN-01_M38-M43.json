@@ -1,0 +1,74 @@
+{
+ "ma": "CAN-01",
+ "ket_qua": "DAT",
+ "nguon_sha256_16": "7351ef51786ad029",
+ "firmware": "cay ma F:/Project/100_OTL_06ALS - CMS - Cacao (commit ca36125 + thay doi chua commit), bo .pio, tools, Define v3.5.h",
+ "cach_do": "tim moi cho dung ten macro doc o $M38..$M44 trong .h/.cpp, bo dong #define va chu thich; 6 o dau phai 0 cho doc, $M44 phai co",
+ "so_do": [
+  {
+   "ten": "wThresholdHigh_R",
+   "cho_chep_tu_hmi": [
+    "include/Modbus_Master.h:355",
+    "include/Modbus_Master.h:356"
+   ],
+   "cho_dung": [],
+   "dat": true
+  },
+  {
+   "ten": "wThresholdMedium_R",
+   "cho_chep_tu_hmi": [
+    "include/Modbus_Master.h:360",
+    "include/Modbus_Master.h:361"
+   ],
+   "cho_dung": [],
+   "dat": true
+  },
+  {
+   "ten": "wThresholdLow_R",
+   "cho_chep_tu_hmi": [
+    "include/Modbus_Master.h:365",
+    "include/Modbus_Master.h:366"
+   ],
+   "cho_dung": [],
+   "dat": true
+  },
+  {
+   "ten": "difHigh_R",
+   "cho_chep_tu_hmi": [
+    "include/Modbus_Master.h:370",
+    "include/Modbus_Master.h:371"
+   ],
+   "cho_dung": [],
+   "dat": true
+  },
+  {
+   "ten": "difMedium_R",
+   "cho_chep_tu_hmi": [
+    "include/Modbus_Master.h:375",
+    "include/Modbus_Master.h:376"
+   ],
+   "cho_dung": [],
+   "dat": true
+  },
+  {
+   "ten": "difLow_R",
+   "cho_chep_tu_hmi": [
+    "include/Modbus_Master.h:380",
+    "include/Modbus_Master.h:381"
+   ],
+   "cho_dung": [],
+   "dat": true
+  },
+  {
+   "ten": "vacuumTraction_R",
+   "cho_chep_tu_hmi": [
+    "include/Modbus_Master.h:385",
+    "include/Modbus_Master.h:386"
+   ],
+   "cho_dung": [
+    "include/Program.h:2483"
+   ],
+   "dat": true
+  }
+ ]
+}

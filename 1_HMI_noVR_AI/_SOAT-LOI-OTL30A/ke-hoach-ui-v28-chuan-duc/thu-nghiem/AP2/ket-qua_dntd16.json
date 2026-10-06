@@ -1,0 +1,127 @@
+{
+ "ban": "OTL30A-T-AP2.dpa",
+ "trang_thai": {
+  "dntd16_d_EN": {
+   "bo_nho_doc_lai": {
+    "B3": 1,
+    "$994": 0,
+    "B12": 0
+   },
+   "dung_nhu_dat": true,
+   "diem_khac_ngoai_o_chu": 0,
+   "bien_cam": [
+    {
+     "nut": "90:47",
+     "coil": "B3",
+     "hop_bien_cam": [
+      918,
+      422,
+      956,
+      460
+     ],
+     "chu": [
+      {
+       "chuoi": "Start batch",
+       "khe_ngang": -56,
+       "khe_doc": 0
+      }
+     ]
+    }
+   ]
+  },
+  "dntd16_e_EN": {
+   "bo_nho_doc_lai": {
+    "B3": 0,
+    "$994": 1,
+    "B12": 1
+   },
+   "dung_nhu_dat": true,
+   "diem_khac_ngoai_o_chu": 0,
+   "bien_cam": [
+    {
+     "nut": "90:44",
+     "coil": "B12",
+     "hop_bien_cam": [
+      769,
+      422,
+      807,
+      460
+     ],
+     "chu": [
+      {
+       "chuoi": "Manual",
+       "khe_ngang": -43,
+       "khe_doc": -1
+      },
+      {
+       "chuoi": "Batch running",
+       "khe_ngang": -65,
+       "khe_doc": -3
+      }
+     ]
+    }
+   ]
+  },
+  "dntd16_d_VI": {
+   "bo_nho_doc_lai": {
+    "B3": 1,
+    "$994": 0,
+    "B12": 0
+   },
+   "dung_nhu_dat": true,
+   "diem_khac_ngoai_o_chu": 0,
+   "bien_cam": [
+    {
+     "nut": "90:47",
+     "coil": "B3",
+     "hop_bien_cam": [
+      918,
+      422,
+      956,
+      460
+     ],
+     "chu": [
+      {
+       "chuoi": "Bắt đầu mẻ",
+       "khe_ngang": -58,
+       "khe_doc": 0
+      }
+     ]
+    }
+   ]
+  },
+  "dntd16_e_VI": {
+   "bo_nho_doc_lai": {
+    "B3": 0,
+    "$994": 1,
+    "B12": 1
+   },
+   "dung_nhu_dat": true,
+   "diem_khac_ngoai_o_chu": 0,
+   "bien_cam": [
+    {
+     "nut": "90:44",
+     "coil": "B12",
+     "hop_bien_cam": [
+      769,
+      422,
+      807,
+      460
+     ],
+     "chu": [
+      {
+       "chuoi": "Rang thường",
+       "khe_ngang": -64,
+       "khe_doc": -1
+      },
+      {
+       "chuoi": "Đang có mẻ",
+       "khe_ngang": -61,
+       "khe_doc": -3
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

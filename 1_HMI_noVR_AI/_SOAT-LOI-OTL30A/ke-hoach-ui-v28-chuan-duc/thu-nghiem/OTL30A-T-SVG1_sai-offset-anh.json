@@ -1,0 +1,65 @@
+{
+ "ma": "SVG",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-SVG.dpa",
+ "sha256_16": "224c832bda16900a",
+ "validate_ok": true,
+ "ghi_chu": {
+  "icon": "lucide fan.svg",
+  "nut": [
+   {
+    "idx": 0,
+    "ten": "A40: nguon 48 keo ve 40",
+    "x": 40,
+    "y": 60,
+    "canh": 40,
+    "anh_nguon_px": 48,
+    "keo_gian": true
+   },
+   {
+    "idx": 1,
+    "ten": "A80: nguon 48 keo len 80",
+    "x": 190,
+    "y": 60,
+    "canh": 80,
+    "anh_nguon_px": 48,
+    "keo_gian": true
+   },
+   {
+    "idx": 2,
+    "ten": "B40: ve san 36, khong keo",
+    "x": 340,
+    "y": 60,
+    "canh": 40,
+    "anh_nguon_px": 36,
+    "keo_gian": false
+   },
+   {
+    "idx": 3,
+    "ten": "B80: ve san 76, khong keo",
+    "x": 490,
+    "y": 60,
+    "canh": 80,
+    "anh_nguon_px": 76,
+    "keo_gian": false
+   },
+   {
+    "idx": 4,
+    "ten": "C40: nguon 192 thu ve 40",
+    "x": 640,
+    "y": 60,
+    "canh": 40,
+    "anh_nguon_px": 192,
+    "keo_gian": true
+   },
+   {
+    "idx": 5,
+    "ten": "C80: nguon 192 thu ve 80",
+    "x": 790,
+    "y": 60,
+    "canh": 80,
+    "anh_nguon_px": 192,
+    "keo_gian": true
+   }
+  ]
+ }
+}

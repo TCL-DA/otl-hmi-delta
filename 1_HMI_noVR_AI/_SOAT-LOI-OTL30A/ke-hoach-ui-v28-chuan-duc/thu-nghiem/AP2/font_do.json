@@ -1,0 +1,242 @@
+{
+ "S00": {
+  "font": "Arial",
+  "dam": 0,
+  "EN_rong_cao": [
+   114,
+   12
+  ],
+  "VI_rong_cao": [
+   143,
+   18
+  ]
+ },
+ "S01": {
+  "font": "Arial",
+  "dam": 1,
+  "EN_rong_cao": [
+   105,
+   12
+  ],
+  "VI_rong_cao": [
+   136,
+   18
+  ]
+ },
+ "S10": {
+  "font": "Arial Narrow",
+  "dam": 0,
+  "EN_rong_cao": [
+   114,
+   11
+  ],
+  "VI_rong_cao": [
+   143,
+   16
+  ]
+ },
+ "S11": {
+  "font": "Arial Narrow",
+  "dam": 1,
+  "EN_rong_cao": [
+   113,
+   11
+  ],
+  "VI_rong_cao": [
+   143,
+   16
+  ]
+ },
+ "S20": {
+  "font": "Times New Roman",
+  "dam": 0,
+  "EN_rong_cao": [
+   120,
+   11
+  ],
+  "VI_rong_cao": [
+   149,
+   17
+  ]
+ },
+ "S21": {
+  "font": "Times New Roman",
+  "dam": 1,
+  "EN_rong_cao": [
+   119,
+   11
+  ],
+  "VI_rong_cao": [
+   143,
+   17
+  ]
+ },
+ "S30": {
+  "font": "Tahoma",
+  "dam": 0,
+  "EN_rong_cao": [
+   114,
+   13
+  ],
+  "VI_rong_cao": [
+   146,
+   16
+  ]
+ },
+ "S31": {
+  "font": "Tahoma",
+  "dam": 1,
+  "EN_rong_cao": [
+   119,
+   13
+  ],
+  "VI_rong_cao": [
+   146,
+   16
+  ]
+ },
+ "S40": {
+  "font": "Segoe UI",
+  "dam": 0,
+  "EN_rong_cao": [
+   95,
+   12
+  ],
+  "VI_rong_cao": [
+   121,
+   16
+  ]
+ },
+ "S41": {
+  "font": "Segoe UI",
+  "dam": 1,
+  "EN_rong_cao": [
+   90,
+   12
+  ],
+  "VI_rong_cao": [
+   116,
+   16
+  ]
+ },
+ "S50": {
+  "font": "Calibri",
+  "dam": 0,
+  "EN_rong_cao": [
+   90,
+   11
+  ],
+  "VI_rong_cao": [
+   109,
+   14
+  ]
+ },
+ "S51": {
+  "font": "Calibri",
+  "dam": 1,
+  "EN_rong_cao": [
+   90,
+   11
+  ],
+  "VI_rong_cao": [
+   110,
+   14
+  ]
+ },
+ "S60": {
+  "font": "Bahnschrift Condensed",
+  "dam": 0,
+  "EN_rong_cao": [
+   66,
+   11
+  ],
+  "VI_rong_cao": [
+   82,
+   17
+  ]
+ },
+ "S61": {
+  "font": "Bahnschrift Condensed",
+  "dam": 1,
+  "EN_rong_cao": [
+   64,
+   11
+  ],
+  "VI_rong_cao": [
+   80,
+   18
+  ]
+ },
+ "S70": {
+  "font": "Bahnschrift SemiCondensed",
+  "dam": 0,
+  "EN_rong_cao": [
+   78,
+   11
+  ],
+  "VI_rong_cao": [
+   94,
+   17
+  ]
+ },
+ "S71": {
+  "font": "Bahnschrift SemiCondensed",
+  "dam": 1,
+  "EN_rong_cao": [
+   75,
+   11
+  ],
+  "VI_rong_cao": [
+   91,
+   18
+  ]
+ },
+ "S80": {
+  "font": "Verdana",
+  "dam": 0,
+  "EN_rong_cao": [
+   116,
+   13
+  ],
+  "VI_rong_cao": [
+   148,
+   16
+  ]
+ },
+ "S81": {
+  "font": "Verdana",
+  "dam": 1,
+  "EN_rong_cao": [
+   114,
+   13
+  ],
+  "VI_rong_cao": [
+   143,
+   16
+  ]
+ },
+ "S90": {
+  "font": "Roboto Condensed",
+  "dam": 0,
+  "EN_rong_cao": [
+   110,
+   10
+  ],
+  "VI_rong_cao": [
+   134,
+   17
+  ]
+ },
+ "S91": {
+  "font": "Roboto Condensed",
+  "dam": 1,
+  "EN_rong_cao": [
+   110,
+   10
+  ],
+  "VI_rong_cao": [
+   134,
+   15
+  ]
+ }
+}

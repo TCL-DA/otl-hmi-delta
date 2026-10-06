@@ -1,0 +1,15 @@
+{
+ "ma": "CURVE7",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-CURVE7.dpa",
+ "sha256_16": "293c4c3173a0a159",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": "2",
+  "idx": 21,
+  "chen": {
+   "VisibleLink": "1",
+   "VisibleVar": "{Link2}1@B5",
+   "VisibleCondition": "1"
+  }
+ }
+}

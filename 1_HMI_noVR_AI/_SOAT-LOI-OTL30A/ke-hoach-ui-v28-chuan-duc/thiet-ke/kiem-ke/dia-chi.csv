@@ -1,0 +1,415 @@
+﻿dia_chi,vung,so,ten_fw,chu_thich_fw,define_dong,vai,man,loai,so_nut,so_o_nhap,khoa,xac_nhan_man,co_macro,min_max,chu,fw_cho_dung,fw_so_cho
+$10,?,$10,,,,ghi,2 3,1.5,4,0,,,3,,[0] Setup | Cài đặt || [1] Setup | Cài đặt,,0
+$3010,?,$3010,,,,doc,19,5.1,0,0,,,0,,,,0
+$3011,?,$3011,,,,doc,19,5.1,0,0,,,0,,,,0
+$3012,?,$3012,,,,doc,19,5.1,0,0,,,0,,,,0
+$3013,?,$3013,,,,doc,19,5.1,0,0,,,0,,,,0
+$3014,?,$3014,,,,doc,19,5.1,0,0,,,0,,,,0
+$3015,?,$3015,,,,doc,19,5.1,0,0,,,0,,,,0
+$3016,?,$3016,,,,doc,19,5.1,0,0,,,0,,,,0
+$3017,?,$3017,,,,doc,19,5.1,0,0,,,0,,,,0
+$3020,?,$3020,,,,doc,19,5.1,0,0,,,0,,,,0
+$3021,?,$3021,,,,doc,19,5.1,0,0,,,0,,,,0
+$3022,?,$3022,,,,doc,19,5.1,0,0,,,0,,,,0
+$3023,?,$3023,,,,doc,19,5.1,0,0,,,0,,,,0
+$3024,?,$3024,,,,doc,19,5.1,0,0,,,0,,,,0
+$3025,?,$3025,,,,doc,19,5.1,0,0,,,0,,,,0
+$3026,?,$3026,,,,doc,19,5.1,0,0,,,0,,,,0
+$3027,?,$3027,,,,doc,19,5.1,0,0,,,0,,,,0
+$3030,?,$3030,,,,doc,19,5.1,0,0,,,0,,,,0
+$3031,?,$3031,,,,doc,19,5.1,0,0,,,0,,,,0
+$3032,?,$3032,,,,doc,19,5.1,0,0,,,0,,,,0
+$3033,?,$3033,,,,doc,19,5.1,0,0,,,0,,,,0
+$777,?,$777,,,,ghi,1 8 11,1.5,3,0,,,3,,[0] Cancel | Huỷ || [1] Cancel | Huỷ,,0
+B2,B,2,LOCK_BUTTON_R,Lock save,928,khoa,1 6 9 12 13 14 25,1.10 1.5 12.1 12.4 12.6 12.7 6.1,0,0,,,0,,,Modbus_Master.h:96 Program.h:1836 Program.h:1898 Program.h:2113 Program.h:2123 Program.h:2161 Program.h:2174 Program.h:2268,9
+B3,B,3,LOCK_START_R,Lock start,929,khoa,2 3,1.10 1.5,0,0,,,0,,,,0
+B4,B,4,LOCK_DEL_W,Macro on HMI,921,khoa,6 12 13,1.10,0,0,,,0,,,,0
+B6,B,6,LOCK_FEEDER_R,Macro on HMI,930,khoa,1 2,1.5,0,0,,,0,,,Modbus_Master.h:103 Modbus_Master.h:498 Modbus_Master.h:499,3
+B8,B,8,,,,khoa,2,6.1,0,0,,,0,,,,0
+B10,B,10,,,,an_hien,2 3,1.8 1.9 10.6 5.1 6.1,0,0,,,0,,,,0
+B11,B,11,,,,an_hien,2 3,1.8 1.9 10.2 10.6 6.1,0,0,,,0,,,,0
+$M1,M,1,chargeDuration_R,$M1 - charge cylinder timer,738,doc+ghi,5,6.1,0,1,,,0,10..100,[0] ### | ,Modbus_Master.h:143 Modbus_Master.h:144 Program.h:2604,3
+$M2,M,2,dropDuration_R,$M2 - drop cylinder timer,739,doc+ghi,5,6.1,0,1,,,0,15..100,[0] ### | ,Modbus_Master.h:148 Modbus_Master.h:149 Program.h:2623,3
+$M3,M,3,escapeDuration_R,$M3 - escape cylinder timer,740,doc+ghi,5,6.1,0,1,,,0,15..250,[0] ### | ,Modbus_Master.h:153 Modbus_Master.h:154 Program.h:2730 Program.h:2779 Program.h:2940 Program.h:2959,6
+$M4,M,4,TpCalib_R,$M4 - auto gas value limit before DE,741,doc+ghi,5,6.1,0,1,,,0,10..50,[0] ### | ,Modbus_Master.h:158 Modbus_Master.h:159 Program.h:927 RoR_Control.h:146,4
+$M5,M,5,DeCalib_R,$M5 - auto gas value limit before FCs,742,doc+ghi,5,6.1,0,1,,,0,10..50,[0] ### | ,Modbus_Master.h:163 Modbus_Master.h:164 Program.h:929 RoR_Control.h:147,4
+$M6,M,6,tempRegister_R,declare read address of delta controller,743,doc+ghi,25,6.1,0,1,B2=0,,0,0..65534,[0] ##### | ,Modbus_Master.h:168 Modbus_Master.h:169 Modbus_Master.h:926 Modbus_Master.h:947 Modbus_Master.h:1225 Modbus_Master.h:1232,6
+$M7,M,7,afterburnerSet_R,Afterburner run temperature setting,745,doc+ghi,24,6.1,0,1,,,0,100..500,[0] ### | ,Modbus_Master.h:173 Modbus_Master.h:174 Modbus_Master.h:175,3
+$M8,M,8,preGas_R,Set BBP gas,746,doc+ghi,24,6.1,0,1,,,0,5..100,[0] ##### | ,Modbus_Master.h:179 Modbus_Master.h:180 Program.h:1880 Program.h:1906,4
+$M9,M,9,turnGasPoint_R,Set gas-on temperature,747,doc+ghi,24,6.1,0,1,,,0,10..100,[0] ##### | ,Modbus_Master.h:184 Modbus_Master.h:185 Modbus_Master.h:186,3
+$M10,M,10,chTolerange_R,Charge tolerance,748,doc+ghi,24,6.1,0,1,,,0,1..10,[0] ## | ,Modbus_Master.h:190 Modbus_Master.h:191 Modbus_Master.h:192,3
+$M11,M,11,loop_R,Sample,749,doc+ghi,2,6.1,0,1,B8=1,,0,1..15,[0] ### | ,Modbus_Master.h:196 Modbus_Master.h:197 Program.h:2120 Program.h:2136 Program.h:2137 Program.h:2139 Program.h:2140 Program.h:2201,8
+$M12,M,12,modbusID_R,Modbus slave ID,750,doc+ghi,25,6.1,0,1,B2=0,,0,1..99,[0] ##### | ,Modbus_Master.h:201 Modbus_Master.h:202 Modbus_Master.h:204 Modbus_Slave.h:47,4
+$M13,M,13,modbusBaud_R,Modbus baudrate ID,751,doc+ghi,25,6.1,0,1,B2=0,,0,9600..57600,[0] ##### | ,Config.h:91 Modbus_Master.h:208 Modbus_Master.h:209 Modbus_Master.h:211 Modbus_Slave.h:42,5
+$M14,M,14,feederSet_R,Feeder blow timer,752,doc+ghi,1,6.1,0,1,,,1,0..300,[0] ### | ,Modbus_Master.h:215 Modbus_Master.h:216 Program.h:2560 Program.h:2584,4
+$M19,M,19,destonerSet_R,Timer destoner,753,doc+ghi,24,6.1,0,1,,,0,0..500,[0] ##### | ,Modbus_Master.h:232 Modbus_Master.h:233 Program.h:2677 Program.h:2897,4
+$M20,M,20,yellowPhase_R,Set yellow,757,doc+ghi,2 3,6.1,0,2,,,0,1..300,[0] ### | ,Modbus_Master.h:237 Modbus_Master.h:238 Modbus_Master.h:239,3
+$M21,M,21,fcsPhase_R,Set fcs,758,doc+ghi,2 3,6.1,0,2,,,0,1..300,[0] ### | ,Modbus_Master.h:243 Modbus_Master.h:244 Modbus_Master.h:245,3
+$M22,M,22,coolTimer_R,Timer cooling&mixer,760,ghi,1,6.1,0,1,,,0,0..900,[0] ### | ,Modbus_Master.h:249 Modbus_Master.h:250 Program.h:2258 Program.h:2293 Program.h:2885 Program.h:2893 Program.h:2899 Program.h:2906,9
+$M23,M,23,chargeTemp_R,Set charge temp,761,doc+ghi,2 3,5.1 6.1,0,1,B8=0,,0,0..250,[0] ###.# | ,Modbus_Master.h:254 Modbus_Master.h:255 Modbus_Master.h:256 Program.h:848 Program.h:1740,5
+$M24,M,24,btSV_R,Set BT set value,762,doc+ghi,25,6.1,0,1,,,0,180..300,[0] ##### | ,Modbus_Master.h:260 Modbus_Master.h:261 Modbus_Master.h:262 Modbus_Slave.h:294 Modbus_Slave.h:295 PC_Link.h:392,6
+$M25,M,25,btSVReg_R,Set value register,763,doc+ghi,25,6.1,0,1,B2=0,,0,0..65535,[0] ##### | ,Modbus_Master.h:268 Modbus_Master.h:269 Modbus_Master.h:931,3
+$M26,M,26,destonerPre_R,Destoner on time offset,764,doc+ghi,24,6.1,0,1,,,0,0..15,[0] ##### | ,Modbus_Master.h:273 Modbus_Master.h:274 Program.h:2899,3
+$M27,M,27,afterburnerNext_R,Delay afterburner,765,doc+ghi,24,6.1,0,1,,,0,0..180,[0] ##### | ,Modbus_Master.h:278 Modbus_Master.h:279 Program.h:2647 Program.h:2853,4
+$M28,M,28,maxGasSet_R,Max gas limit,771,doc+ghi,24,6.1,0,1,,,0,10..100,[0] ##### | ,AnalogConfig.h:269 Modbus_Master.h:283 Modbus_Master.h:284 Modbus_Master.h:288 Modbus_Master.h:289 Modbus_Master.h:290 Modbus_Master.h:292 Modbus_Master.h:293,11
+$M29,M,29,burnerPremix_R,Burner selection,772,doc+ghi,25,1.5,1,0,B2=0,,0,,,Modbus_Master.h:298 Modbus_Master.h:300 Modbus_Master.h:301 Preheat.h:323 Preheat.h:689 Preheat.h:1330 Preheat_PID.h:348 Program.h:1877,8
+$M30,M,30,preCool_R,Pre-enable cooling,773,doc+ghi,24,6.1,0,1,,,0,0..10,[0] ## | ,Modbus_Master.h:306 Modbus_Master.h:307 Modbus_Master.h:310 main.cpp:180,4
+$M31,M,31,FcsCalib_R,$M5 - auto gas value limit after FCs,774,doc+ghi,5,6.1,0,1,,,0,10..50,[0] ### | ,Modbus_Master.h:319 Modbus_Master.h:320 Program.h:931 RoR_Control.h:148,4
+$M32,M,32,netWTG_R,Amount of coffee to blow up,775,doc+ghi,1,6.1,0,1,,,1,0..7,[0] ###.# | ,Modbus_Master.h:324 Modbus_Master.h:325 PC_Link.h:252 PC_Link.h:301 PC_Link.h:325 PC_Link.h:479 PC_Link.h:480 PC_Link_Map.h:35,16
+$M33,M,33,autoLoader_R,Enable/disable auto burner,776,doc+ghi,1,1.5,1,0,,,0,,,Modbus_Master.h:329 Modbus_Master.h:330 PC_Link.h:279 PC_Link.h:302 PC_Link.h:326 PC_Link.h:484 PC_Link.h:485 PC_Link_Map.h:60,11
+$M34,M,34,drumSpeed_R / drumSpeed_R,Set Drum inverter speed / Set Drum inverter speed,"767,777",doc+ghi,2,1.8 1.9 6.1,2,1,,,0,0..100,[0] ### |  ## [0] + | + ## [0] - | -,AnalogConfig.h:348 Modbus_Master.h:333 Modbus_Master.h:334 Modbus_Slave.h:182 Modbus_Slave.h:194 Modbus_Slave.h:228 Modbus_Slave.h:232 Modbus_Slave.h:235,14
+$M35,M,35,airSpeed_R / airSpeed_R,Set Airflow inverter speed / Set Airflow inverter speed,"768,778",doc+ghi,2,1.8 1.9 6.1,2,1,,,0,0..100,[0] ### |  ## [0] + | + ## [0] - | -,AnalogConfig.h:331 Modbus_Master.h:339 Modbus_Master.h:340 Modbus_Slave.h:180 Modbus_Slave.h:192 Modbus_Slave.h:203 Modbus_Slave.h:207 Modbus_Slave.h:210,14
+$M36,M,36,burnerValue_R / burnerValue_R,Set gas / Set gas,"769,779",doc+ghi,2,1.8 1.9 6.1,2,1,,,0,0..100,[0] ### |  ## [0] + | + ## [0] - | -,AnalogConfig.h:364 Modbus_Master.h:33 Modbus_Master.h:74 Modbus_Master.h:344 Modbus_Master.h:345 Modbus_Slave.h:181 Modbus_Slave.h:193 Modbus_Slave.h:215,16
+$M37,M,37,autoOff_R,Auto cut burner,780,doc+ghi,25,1.5,1,0,B2=0,,0,,,Modbus_Master.h:350 Modbus_Master.h:351 Program.h:2274 Program.h:2326 Program.h:2328,5
+$M38,M,38,wThresholdHigh_R,Scale threshold,781,doc+ghi,30,6.1,0,1,,,0,0..999,[0] ### | ,Modbus_Master.h:355 Modbus_Master.h:356,2
+$M39,M,39,wThresholdMedium_R,Scale threshold,782,doc+ghi,30,6.1,0,1,,,0,0..999,[0] ### | ,Modbus_Master.h:360 Modbus_Master.h:361,2
+$M40,M,40,wThresholdLow_R,Scale threshold,783,doc+ghi,30,6.1,0,1,,,0,0..999,[0] ### | ,Modbus_Master.h:365 Modbus_Master.h:366,2
+$M41,M,41,difHigh_R,Scale tolerance,784,doc+ghi,30,6.1,0,1,,,0,0..150,[0] ### | ,Modbus_Master.h:370 Modbus_Master.h:371,2
+$M42,M,42,difMedium_R,Scale tolerance,785,doc+ghi,30,6.1,0,1,,,0,0..999,[0] ### | ,Modbus_Master.h:375 Modbus_Master.h:376,2
+$M43,M,43,difLow_R,Scale tolerance,786,doc+ghi,30,6.1,0,1,,,0,0..999,[0] ### | ,Modbus_Master.h:380 Modbus_Master.h:381,2
+$M44,M,44,vacuumTraction_R,Vacuum traction force,787,doc+ghi,30,6.1,0,1,,,0,0..999,[0] ### | ,Modbus_Master.h:385 Modbus_Master.h:386 Program.h:2483,3
+$M47,M,47,vacuumSetFlag_R,Enable/disable vacuum PID,790,doc+ghi,25,1.5,1,0,,,0,,,AnalogConfig.h:321 AnalogConfig.h:327 Modbus_Master.h:399 Modbus_Master.h:405 Modbus_Master.h:885 PC_Link.h:253 PC_Link.h:303 PC_Link.h:327,37
+$M48,M,48,vacuumSetpoint_R,Vacuum setpoint,791,doc+ghi,2 3,1.8 1.9 6.1,2,2,,,0,50..250 80..200,[0] ### |  ## [0] - | - ## [0] + | +,AnalogConfig.h:322 AnalogConfig.h:328 Modbus_Master.h:409 Modbus_Master.h:410 Modbus_Slave.h:149 Modbus_Slave.h:183 Modbus_Slave.h:195 Modbus_Slave.h:241,25
+$M49,M,49,minPT_R,Min limit of pressure transmitter,792,doc+ghi,9,6.1,0,1,B2=0,,0,-2000..2000,[0] #### | ,Modbus_Master.h:415 Modbus_Master.h:416 Modbus_Master.h:1111,3
+$M50,M,50,maxPT_R,Max limit of pressure transmitter,793,doc+ghi,9,6.1,0,1,B2=0,,0,-2000..2000,[0] #### | ,Modbus_Master.h:420 Modbus_Master.h:421 Modbus_Master.h:1111,3
+$M51,M,51,wuTime_R,Warm up time,794,doc+ghi,14,1.8 1.9 6.1,2,1,B2=0,,0,2..60,[0] ## |  ## [0] + | + ## [0] - | -,Modbus_Master.h:424 Modbus_Master.h:425 Preheat.h:764 Preheat.h:990 Preheat.h:991 Preheat.h:1026 Preheat.h:1028 Preheat.h:1031,13
+$M52,M,52,wuTemp_R,Warm up temperature,795,doc+ghi,14,1.8 1.9 5.1 6.1,2,1,B2=0,,0,150..230,[0] ### |  ## [0] + | + ## [0] - | -,Modbus_Master.h:428 Modbus_Master.h:429 Preheat.h:763 Preheat.h:1020 Preheat.h:1027 Preheat.h:1655 Preheat_PID.h:306 Program.h:1288,9
+$M53,M,53,autoEscape_R,Auto escape turn on,796,doc+ghi,9,1.5,1,0,,,0,,,Modbus_Master.h:432 Modbus_Master.h:433 Program.h:1668 Program.h:2884,4
+$M100,M,100,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M130,M,130,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M160,M,160,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M190,M,190,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M220,M,220,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M250,M,250,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M280,M,280,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M310,M,310,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M340,M,340,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M370,M,370,,,,doc+ghi,6,6.2,0,1,,,0,,[0] **********... | ,,0
+$M400,M,400,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M430,M,430,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M460,M,460,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M490,M,490,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M520,M,520,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M550,M,550,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M580,M,580,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M610,M,610,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M640,M,640,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M670,M,670,,,,doc+ghi,12,6.2,0,1,,,0,,[0] **********... | ,,0
+$M700,M,700,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M730,M,730,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M760,M,760,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M790,M,790,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M820,M,820,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M850,M,850,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M880,M,880,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M910,M,910,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M940,M,940,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M970,M,970,,,,doc+ghi,13,6.2,0,1,,,0,,[0] **********... | ,,0
+$M1000,M,1000,,,,doc,1 3 6 12 13,5.2,0,0,,,0,,,,0
+W40002,W,2,START_GAS_BTN_R,40002 - Enable/disable Gas,462,ghi,2 3,1.5,4,0,,,0,,[0] Ignition | Bật lửa || [1] Ignition | Bật lửa,AnalogConfig.h:256 IOConfig.h:35 Modbus_Master.h:31 Modbus_Master.h:39 Modbus_Master.h:72 Modbus_Master.h:555 Modbus_Master.h:556 Modbus_Master.h:557,40
+W40003,W,3,DRUM_FAN_BTN_R,40003 - Enable/disable drum/fan,463,ghi,1,1.5,2,0,B6=0,,0,,[0] Drum + Air | Trống / Gió || [1] Drum + Air | Trống / Gió,Modbus_Master.h:561 Modbus_Master.h:562 Modbus_Master.h:563 Modbus_Master.h:565 PC_Link.h:274 PC_Link.h:298 PC_Link.h:322 PC_Link.h:356,16
+W40004,W,4,MIXER_BTN_R,40004 - Enable/disable mixer,464,ghi,1 2,1.5,4,0,B6=0,,0,,[0] Mixer | Mixer || [1] Mixer | Mixer ## [0] Mixer | Cào trộn || [1] Mixer | Cào trộn,Modbus_Master.h:570 Modbus_Master.h:571 Modbus_Master.h:572 Modbus_Master.h:574 PC_Link.h:275 PC_Link.h:298 PC_Link.h:322 PC_Link.h:356,14
+W40005,W,5,COOLING_BTN_R,40005 - Enable/disable cooling,465,ghi,1 2,1.5,4,0,B6=0,,0,,[0] Cooling | Cooling || [1] Cooling | Cooling ## [0] Cooling | Làm nguội || [1] Cooling | Làm nguội,IOConfig.h:42 IOConfig.h:43 IOConfig.h:44 IOConfig.h:46 Modbus_Master.h:579 Modbus_Master.h:580 Modbus_Master.h:581 Modbus_Slave.h:308,20
+W40006,W,6,FEEDER_BTN_R,40006 - Enable/disable feeder,466,ghi,1,1.5,2,0,B6=0,,0,,[0] Loader | Hút liệu || [1] Loader | Hút liệu,IOConfig.h:89 Modbus_Master.h:613 Modbus_Master.h:614 PC_Link.h:277 PC_Link.h:298 PC_Link.h:322 PC_Link.h:357 PC_Link.h:446,26
+W40007,W,7,CHARGE_BTN_R,40007 - charge cylinder,467,ghi,2 3,1.5,4,0,,,0,,[0] Charge | Nạp liệu || [1] Charge | Nạp liệu,IOConfig.h:53 Modbus_Master.h:585 Modbus_Master.h:586 Modbus_Master.h:587 Modbus_Slave.h:313 Modbus_Slave.h:337 PC_Link.h:266 PC_Link.h:295,18
+W40008,W,8,DROP_BTN_R,40008 - drop cylinder,468,ghi,2 3,1.5,4,0,,,0,,[0] Drop | Mở trống || [1] Drop | Mở trống,IOConfig.h:60 Modbus_Master.h:591 Modbus_Master.h:592 Modbus_Master.h:593 Modbus_Slave.h:321 Modbus_Slave.h:338 PC_Link.h:267 PC_Link.h:295,21
+W40009,W,9,ESCAPE_BTN_R,40009 - escape cylinder,469,ghi,2 3,1.5,4,0,,,0,,[0] Escape | Mở khay || [1] Escape | Mở khay,IOConfig.h:67 Modbus_Master.h:597 Modbus_Master.h:598 Modbus_Master.h:599 Modbus_Slave.h:329 Modbus_Slave.h:339 PC_Link.h:268 PC_Link.h:295,24
+W40010,W,10,DESTONER_BTN_R,40010 - Enable/disable destoner,470,ghi,1,1.5,2,0,,,0,,[0] Destoner | Tách đá || [1] Destoner | Tách đá,IOConfig.h:82 Modbus_Master.h:608 Modbus_Master.h:609 PC_Link.h:278 PC_Link.h:298 PC_Link.h:322 PC_Link.h:357 PC_Link.h:450,13
+W40012,W,12,AB_BTN_R,40012 - Afterburner,472,ghi,1 2 3,1.5,6,0,,,0,,[0] Afterburner | Lọc khói || [1] Afterburner | Lọc khói,IOConfig.h:75 Modbus_Master.h:603 Modbus_Master.h:604 PC_Link.h:276 PC_Link.h:298 PC_Link.h:322 PC_Link.h:356 PC_Link.h:442,18
+W40014,W,14,PC_CONTROL_BTN_R,40013 - PC control,474,ghi,1,1.5,1,0,B2=0,,0,,[0] PC Control | Điều khiển PC || [1] PC Control | Điều khiển PC,Modbus_Master.h:623 Modbus_Master.h:624 Modbus_Slave.h:202 Modbus_Slave.h:214 Modbus_Slave.h:227 Modbus_Slave.h:240 Modbus_Slave.h:265 PC_Link.h:111,17
+W40015,W,15,CONTROL_NAVI_R,40013 - Control mode notification,475,ghi,2 3,1.5,2,0,,,0,,[0] Hand | Hand || [1] PC | PC || [2] Auto | Auto,Modbus_Master.h:664,1
+W40016,W,16,SELECT_FILE_R,40016 - Select auto file,477,doc,2 3 16,5.1,0,0,,,0,,,Modbus_Master.h:628 Modbus_Master.h:629 Modbus_Master.h:630 PC_Link.h:249 PC_Link.h:299 PC_Link.h:323 PC_Link.h:460 PC_Link.h:461,15
+W40018,W,18,DEL_PROFILE_R,40018 - Del profile,479,ghi,8,1.5,1,0,,,1,,[0] Delete | Đồng ý || [1] Delete | Đồng ý,Modbus_Master.h:641 Modbus_Master.h:642 Modbus_Master.h:645,3
+W40019,W,19,DEL_ALLPROFILE_R,40019 - Del all profile,480,ghi,11,1.5,1,0,,,1,,[0] Delete all | Xoá toàn bộ || [1] Delete all | Xoá toàn bộ,Modbus_Master.h:649 Modbus_Master.h:650 Modbus_Master.h:654,3
+W40023,W,23,MANUAL_AUTO_R,Select roast mode,488,ghi,1 2,1.5,2,0,B2=0,,2,,[0] MANUAL | MANUAL || [1] AUTO | AUTO ## [0] Switch to AUTO | Sang TỰ ĐỘNG || [1] Switch to AUTO | Sang TỰ ĐỘNG,Modbus_Master.h:671 Modbus_Master.h:672 Modbus_Master.h:673 Modbus_Master.h:676 PC_Link.h:472 PC_Link.h:473,6
+W40032,W,32,AUTO_PID_AIR_TU_R,40032 - Auto PID Air Tuning,486,ghi,9,1.5,1,0,B2=0,,1,,,Modbus_Master.h:110 Modbus_Master.h:690 Modbus_Master.h:691 Modbus_Master.h:692 PID_Airflow.h:389 Program.h:1719,6
+W40039,W,39,REFRESH_LOAD_PF_R,40039 - Load profile from SD,496,ghi,6 12 13,1.5,3,0,,,0,,[0] Refresh |  || [1] Refresh | ,Modbus_Master.h:696 Modbus_Master.h:697,2
+W40040,W,40,WU_R,40040 - Warm up,497,ghi,14,1.5,1,0,,,1,,[0] START | START || [1] STOP | STOP,Modbus_Master.h:106 Modbus_Master.h:702 Modbus_Master.h:703 Modbus_Master.h:776 PC_Link.h:190 Preheat.h:1013 Preheat.h:1018 Preheat.h:1228,17
+W40060,W,60,GAS_SIGNAL_HMI_R,40060 - Gas signal,503,doc,2 3,2.1,0,0,,,0,,,Modbus_Master.h:756,1
+W40061,W,61,BT_HMI_R,40061 - Show BT,504,doc,2 3 14,5.1,0,0,,,0,,,Modbus_Master.h:684 Program.h:1262,2
+W40062,W,62,ET_HMI_R,40062 - Show ET,505,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:687,1
+W40063,W,63,ROR_BT_HMI_R,40063 - Show ror BT,506,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:789,1
+W40064,W,64,ROR_ET_HMI_R,40064 - Show ror ET,507,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:793,1
+W40065,W,65,AIRFLOW_HMI_R,40065 - Show % Airflow,509,doc,3,5.1,0,0,,,0,,,Modbus_Master.h:773,1
+W40066,W,66,DRUM_HMI_R,40066 - Show % Drum,510,doc,3,5.1,0,0,,,0,,,Modbus_Master.h:766,1
+W40067,W,67,GAS_HMI_R,40067 - Show % Gas,511,doc,3,5.1,0,0,,,0,,,Modbus_Master.h:761,1
+W40068,W,68,MIN_HMI_R,40068,512,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:779 Preheat.h:1243 Preheat.h:1385 Preheat.h:1499 Preheat_PID.h:500 Preheat_PID.h:647,6
+W40069,W,69,SEC_HMI_R,40069,513,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:784 Preheat.h:1244 Preheat.h:1386 Preheat.h:1500 Preheat_PID.h:501 Preheat_PID.h:648,6
+W40070,W,70,TP_HMI_R,,514,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:804,1
+W40071,W,71,TP_MIN_HMI_R,,515,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:808,1
+W40072,W,72,TP_SEC_HMI_R,,516,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:812,1
+W40074,W,74,YELLOW_MIN_HMI_R,,518,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:821,1
+W40075,W,75,YELLOW_SEC_HMI_R,,519,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:825,1
+W40077,W,77,FCS_MIN_HMI_R,,521,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:835,1
+W40078,W,78,FCS_SEC_HMI_R,,522,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:840,1
+W40079,W,79,DEV_HMI_R,Percent,523,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:845,1
+W40080,W,80,DEV_MIN_HMI_R,,524,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:850,1
+W40081,W,81,DEV_SEC_HMI_R,,525,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:855,1
+W40082,W,82,CHARGE_DATA_HMI_R,Charge,526,doc,3,5.1,0,0,,,0,,,Modbus_Master.h:860,1
+W40083,W,83,DROP_DATA_HMI_R,Drop,527,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:865,1
+W40084,W,84,NETW_R,Weight read from loader,545,doc,1,5.1,0,0,,,0,,,Modbus_Master.h:870,1
+W40085,W,85,DRUM_SPD_R,Drum speed read from inverter (5000),546,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:876,1
+W40086,W,86,DIFF_AIR_R,Underpressure (5000),547,doc,2 3,5.1,0,0,,,0,,,Modbus_Master.h:880,1
+W40103,W,103,CHARGE_PRO_R,Charge temp,529,doc,6 12 13,5.1,0,0,,,0,,,Program.h:640 Program.h:672 Program.h:771 Program.h:793 Program.h:819 Program.h:830 Program.h:846 Program.h:848,8
+W40104,W,104,TP_PRO_R,TP temp,530,doc,6 12 13,5.1,0,0,,,0,,,Program.h:654 Program.h:771 Program.h:820 Program.h:831,4
+W40105,W,105,TP_PRO_M_R,TP time,531,doc,6 12 13,5.1,0,0,,,0,,,Program.h:664 Program.h:778 Program.h:820 Program.h:832,4
+W40106,W,106,TP_PRO_S_R,TP time,532,doc,6 12 13,5.1,0,0,,,0,,,Program.h:650 Program.h:664 Program.h:771 Program.h:778 Program.h:820 Program.h:833,6
+W40107,W,107,DE_PRO_R,DE temp,533,ghi,6 12 13,6.1,0,3,,,3,0..300,[0] ###.# | ,Program.h:655 Program.h:771 Program.h:821 Program.h:834 Program.h:926 Program.h:928 RoR_Control.h:146,7
+W40108,W,108,DE_PRO_M_R,DE time,534,doc,6 12 13,5.1,0,0,,,0,,,Program.h:665 Program.h:779 Program.h:821 Program.h:835,4
+W40109,W,109,DE_PRO_S_R,DE time,535,doc,6 12 13,5.1,0,0,,,0,,,Program.h:651 Program.h:665 Program.h:771 Program.h:779 Program.h:821 Program.h:836,6
+W40110,W,110,FCS_PRO_R,FCs temp,536,ghi,6 12 13,6.1,0,3,,,3,0..300,[0] ###.# | ,Program.h:656 Program.h:772 Program.h:822 Program.h:837 Program.h:901 Program.h:928 Program.h:930 RoR_Control.h:147,8
+W40111,W,111,FCS_PRO_M_R,FCs time,537,doc,6 12 13,5.1,0,0,,,0,,,Program.h:666 Program.h:780 Program.h:822 Program.h:838,4
+W40112,W,112,FCS_PRO_S_R,FCs time,538,doc,6 12 13,5.1,0,0,,,0,,,Program.h:652 Program.h:666 Program.h:772 Program.h:780 Program.h:822 Program.h:839,6
+W40113,W,113,DEV_PRO_R,DEV %,539,doc,6 12 13,5.1,0,0,,,0,,,Program.h:662 Program.h:772 Program.h:823 Program.h:840,4
+W40114,W,114,DEV_PRO_M_R,DEV time,540,doc,6 12 13,5.1,0,0,,,0,,,Program.h:660 Program.h:781 Program.h:823 Program.h:841,4
+W40115,W,115,DEV_PRO_S_R,DEV time,541,doc,6 12 13,5.1,0,0,,,0,,,Program.h:661 Program.h:772 Program.h:781 Program.h:823 Program.h:842,5
+W40116,W,116,DROP_PRO_R,Drop temp,542,doc,6 12 13,5.1,0,0,,,0,,,Program.h:657 Program.h:684 Program.h:773 Program.h:794 Program.h:824 Program.h:843 Program.h:950 Program.h:2094,10
+W40117,W,117,DROP_PRO_M_R,Drop time,543,doc,6 12 13,5.1,0,0,,,0,,,Program.h:667 Program.h:782 Program.h:795 Program.h:824 Program.h:844,5
+W40118,W,118,DROP_PRO_S_R,Drop time,544,doc,6 12 13,5.1,0,0,,,0,,,Program.h:653 Program.h:667 Program.h:773 Program.h:776 Program.h:777 Program.h:782 Program.h:795 Program.h:824,9
+W40119,W,119,,,,doc,6 12 13,2.1,0,0,,,0,,,,0
+W40121,W,121,,,,doc,6 12 13,3.1 5.1,0,0,,,0,,,,0
+W40124,W,124,,,,doc,1,2.1,0,0,,,0,,,,0
+W40125,W,125,TUNE_PERCENT_R,Show tune progress %,555,doc,14 20,10.6 3.1 5.1,0,0,,,0,,,Modbus_Master.h:107 Modbus_Master.h:798 Program.h:1305,3
+W40150,W,150,,,,ghi,20,1.5,1,0,,,1,,[0] Close | Close || [1] Close | Close,,0
+W40151,W,151,,,,ghi,2 3,1.5,2,0,B3=0,,2,,[0] START | BẮT ĐẦU || [1] STOP | DỪNG,,0
+W40152,W,152,,,,ghi,16 17 18,1.5,4,0,,,4,,[0] Yes | Có || [1] Yes | Có ## [0] No | Không || [1] No | Không ## [0] OK | OK || [1] OK | OK,,0
+W40201,W,201,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40202,W,202,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40203,W,203,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40204,W,204,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40205,W,205,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40206,W,206,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40207,W,207,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40208,W,208,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40209,W,209,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40210,W,210,,,,ghi,6,1.5,1,0,B2=0,,1,,,,0
+W40211,W,211,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40212,W,212,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40213,W,213,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40214,W,214,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40215,W,215,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40216,W,216,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40217,W,217,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40218,W,218,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40219,W,219,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40220,W,220,,,,ghi,12,1.5,1,0,B2=0,,1,,,,0
+W40221,W,221,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40222,W,222,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40223,W,223,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40224,W,224,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40225,W,225,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40226,W,226,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40227,W,227,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40228,W,228,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40229,W,229,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40230,W,230,,,,ghi,13,1.5,1,0,B2=0,,1,,,,0
+W40601,W,601,,,,doc,6,5.1,0,0,,,0,,,,0
+W40602,W,602,,,,doc,6,5.1,0,0,,,0,,,,0
+W40603,W,603,,,,doc,6,5.1,0,0,,,0,,,,0
+W40604,W,604,,,,doc,6,5.1,0,0,,,0,,,,0
+W40605,W,605,,,,doc,6,5.1,0,0,,,0,,,,0
+W40606,W,606,,,,doc,6,5.1,0,0,,,0,,,,0
+W40607,W,607,,,,doc,6,5.1,0,0,,,0,,,,0
+W40608,W,608,,,,doc,6,5.1,0,0,,,0,,,,0
+W40609,W,609,,,,doc,6,5.1,0,0,,,0,,,,0
+W40610,W,610,,,,doc,6,5.1,0,0,,,0,,,,0
+W40611,W,611,,,,doc,6,5.1,0,0,,,0,,,,0
+W40612,W,612,,,,doc,6,5.1,0,0,,,0,,,,0
+W40613,W,613,,,,doc,6,5.1,0,0,,,0,,,,0
+W40614,W,614,,,,doc,6,5.1,0,0,,,0,,,,0
+W40615,W,615,,,,doc,6,5.1,0,0,,,0,,,,0
+W40616,W,616,,,,doc,6,5.1,0,0,,,0,,,,0
+W40617,W,617,,,,doc,6,5.1,0,0,,,0,,,,0
+W40618,W,618,,,,doc,6,5.1,0,0,,,0,,,,0
+W40619,W,619,,,,doc,6,5.1,0,0,,,0,,,,0
+W40620,W,620,,,,doc,6,5.1,0,0,,,0,,,,0
+W40621,W,621,,,,doc,6,5.1,0,0,,,0,,,,0
+W40622,W,622,,,,doc,6,5.1,0,0,,,0,,,,0
+W40623,W,623,,,,doc,6,5.1,0,0,,,0,,,,0
+W40624,W,624,,,,doc,6,5.1,0,0,,,0,,,,0
+W40625,W,625,,,,doc,6,5.1,0,0,,,0,,,,0
+W40626,W,626,,,,doc,6,5.1,0,0,,,0,,,,0
+W40627,W,627,,,,doc,6,5.1,0,0,,,0,,,,0
+W40628,W,628,,,,doc,6,5.1,0,0,,,0,,,,0
+W40629,W,629,,,,doc,6,5.1,0,0,,,0,,,,0
+W40630,W,630,,,,doc,6,5.1,0,0,,,0,,,,0
+W40631,W,631,,,,doc,6,5.1,0,0,,,0,,,,0
+W40632,W,632,,,,doc,6,5.1,0,0,,,0,,,,0
+W40633,W,633,,,,doc,6,5.1,0,0,,,0,,,,0
+W40634,W,634,,,,doc,6,5.1,0,0,,,0,,,,0
+W40635,W,635,,,,doc,6,5.1,0,0,,,0,,,,0
+W40636,W,636,,,,doc,6,5.1,0,0,,,0,,,,0
+W40637,W,637,,,,doc,6,5.1,0,0,,,0,,,,0
+W40638,W,638,,,,doc,6,5.1,0,0,,,0,,,,0
+W40639,W,639,,,,doc,6,5.1,0,0,,,0,,,,0
+W40640,W,640,,,,doc,6,5.1,0,0,,,0,,,,0
+W40641,W,641,,,,doc,6,5.1,0,0,,,0,,,,0
+W40642,W,642,,,,doc,6,5.1,0,0,,,0,,,,0
+W40643,W,643,,,,doc,6,5.1,0,0,,,0,,,,0
+W40644,W,644,,,,doc,6,5.1,0,0,,,0,,,,0
+W40645,W,645,,,,doc,6,5.1,0,0,,,0,,,,0
+W40646,W,646,,,,doc,6,5.1,0,0,,,0,,,,0
+W40647,W,647,,,,doc,6,5.1,0,0,,,0,,,,0
+W40648,W,648,,,,doc,6,5.1,0,0,,,0,,,,0
+W40649,W,649,,,,doc,6,5.1,0,0,,,0,,,,0
+W40650,W,650,,,,doc,6,5.1,0,0,,,0,,,,0
+W40651,W,651,,,,doc,6,5.1,0,0,,,0,,,,0
+W40652,W,652,,,,doc,6,5.1,0,0,,,0,,,,0
+W40653,W,653,,,,doc,6,5.1,0,0,,,0,,,,0
+W40654,W,654,,,,doc,6,5.1,0,0,,,0,,,,0
+W40655,W,655,,,,doc,6,5.1,0,0,,,0,,,,0
+W40656,W,656,,,,doc,6,5.1,0,0,,,0,,,,0
+W40657,W,657,,,,doc,6,5.1,0,0,,,0,,,,0
+W40658,W,658,,,,doc,6,5.1,0,0,,,0,,,,0
+W40659,W,659,,,,doc,6,5.1,0,0,,,0,,,,0
+W40660,W,660,,,,doc,6,5.1,0,0,,,0,,,,0
+W40661,W,661,,,,doc,6,5.1,0,0,,,0,,,,0
+W40662,W,662,,,,doc,6,5.1,0,0,,,0,,,,0
+W40663,W,663,,,,doc,6,5.1,0,0,,,0,,,,0
+W40664,W,664,,,,doc,6,5.1,0,0,,,0,,,,0
+W40665,W,665,,,,doc,6,5.1,0,0,,,0,,,,0
+W40666,W,666,,,,doc,6,5.1,0,0,,,0,,,,0
+W40667,W,667,,,,doc,6,5.1,0,0,,,0,,,,0
+W40668,W,668,,,,doc,6,5.1,0,0,,,0,,,,0
+W40669,W,669,,,,doc,6,5.1,0,0,,,0,,,,0
+W40670,W,670,,,,doc,6,5.1,0,0,,,0,,,,0
+W40671,W,671,,,,doc,12,5.1,0,0,,,0,,,,0
+W40672,W,672,,,,doc,12,5.1,0,0,,,0,,,,0
+W40673,W,673,,,,doc,12,5.1,0,0,,,0,,,,0
+W40674,W,674,,,,doc,12,5.1,0,0,,,0,,,,0
+W40675,W,675,,,,doc,12,5.1,0,0,,,0,,,,0
+W40676,W,676,,,,doc,12,5.1,0,0,,,0,,,,0
+W40677,W,677,,,,doc,12,5.1,0,0,,,0,,,,0
+W40678,W,678,,,,doc,12,5.1,0,0,,,0,,,,0
+W40679,W,679,,,,doc,12,5.1,0,0,,,0,,,,0
+W40680,W,680,,,,doc,12,5.1,0,0,,,0,,,,0
+W40681,W,681,,,,doc,12,5.1,0,0,,,0,,,,0
+W40682,W,682,,,,doc,12,5.1,0,0,,,0,,,,0
+W40683,W,683,,,,doc,12,5.1,0,0,,,0,,,,0
+W40684,W,684,,,,doc,12,5.1,0,0,,,0,,,,0
+W40685,W,685,,,,doc,12,5.1,0,0,,,0,,,,0
+W40686,W,686,,,,doc,12,5.1,0,0,,,0,,,,0
+W40687,W,687,,,,doc,12,5.1,0,0,,,0,,,,0
+W40688,W,688,,,,doc,12,5.1,0,0,,,0,,,,0
+W40689,W,689,,,,doc,12,5.1,0,0,,,0,,,,0
+W40690,W,690,,,,doc,12,5.1,0,0,,,0,,,,0
+W40691,W,691,,,,doc,12,5.1,0,0,,,0,,,,0
+W40692,W,692,,,,doc,12,5.1,0,0,,,0,,,,0
+W40693,W,693,,,,doc,12,5.1,0,0,,,0,,,,0
+W40694,W,694,,,,doc,12,5.1,0,0,,,0,,,,0
+W40695,W,695,,,,doc,12,5.1,0,0,,,0,,,,0
+W40696,W,696,,,,doc,12,5.1,0,0,,,0,,,,0
+W40697,W,697,,,,doc,12,5.1,0,0,,,0,,,,0
+W40698,W,698,,,,doc,12,5.1,0,0,,,0,,,,0
+W40699,W,699,,,,doc,12,5.1,0,0,,,0,,,,0
+W40700,W,700,,,,doc,12,5.1,0,0,,,0,,,,0
+W40701,W,701,,,,doc,12,5.1,0,0,,,0,,,,0
+W40702,W,702,,,,doc,12,5.1,0,0,,,0,,,,0
+W40703,W,703,,,,doc,12,5.1,0,0,,,0,,,,0
+W40704,W,704,,,,doc,12,5.1,0,0,,,0,,,,0
+W40705,W,705,,,,doc,12,5.1,0,0,,,0,,,,0
+W40706,W,706,,,,doc,12,5.1,0,0,,,0,,,,0
+W40707,W,707,,,,doc,12,5.1,0,0,,,0,,,,0
+W40708,W,708,,,,doc,12,5.1,0,0,,,0,,,,0
+W40709,W,709,,,,doc,12,5.1,0,0,,,0,,,,0
+W40710,W,710,,,,doc,12,5.1,0,0,,,0,,,,0
+W40711,W,711,,,,doc,12,5.1,0,0,,,0,,,,0
+W40712,W,712,,,,doc,12,5.1,0,0,,,0,,,,0
+W40713,W,713,,,,doc,12,5.1,0,0,,,0,,,,0
+W40714,W,714,,,,doc,12,5.1,0,0,,,0,,,,0
+W40715,W,715,,,,doc,12,5.1,0,0,,,0,,,,0
+W40716,W,716,,,,doc,12,5.1,0,0,,,0,,,,0
+W40717,W,717,,,,doc,12,5.1,0,0,,,0,,,,0
+W40718,W,718,,,,doc,12,5.1,0,0,,,0,,,,0
+W40719,W,719,,,,doc,12,5.1,0,0,,,0,,,,0
+W40720,W,720,,,,doc,12,5.1,0,0,,,0,,,,0
+W40721,W,721,,,,doc,12,5.1,0,0,,,0,,,,0
+W40722,W,722,,,,doc,12,5.1,0,0,,,0,,,,0
+W40723,W,723,,,,doc,12,5.1,0,0,,,0,,,,0
+W40724,W,724,,,,doc,12,5.1,0,0,,,0,,,,0
+W40725,W,725,,,,doc,12,5.1,0,0,,,0,,,,0
+W40726,W,726,,,,doc,12,5.1,0,0,,,0,,,,0
+W40727,W,727,,,,doc,12,5.1,0,0,,,0,,,,0
+W40728,W,728,,,,doc,12,5.1,0,0,,,0,,,,0
+W40729,W,729,,,,doc,12,5.1,0,0,,,0,,,,0
+W40730,W,730,,,,doc,12,5.1,0,0,,,0,,,,0
+W40731,W,731,,,,doc,12,5.1,0,0,,,0,,,,0
+W40732,W,732,,,,doc,12,5.1,0,0,,,0,,,,0
+W40733,W,733,,,,doc,12,5.1,0,0,,,0,,,,0
+W40734,W,734,,,,doc,12,5.1,0,0,,,0,,,,0
+W40735,W,735,,,,doc,12,5.1,0,0,,,0,,,,0
+W40736,W,736,,,,doc,12,5.1,0,0,,,0,,,,0
+W40737,W,737,,,,doc,12,5.1,0,0,,,0,,,,0
+W40738,W,738,,,,doc,12,5.1,0,0,,,0,,,,0
+W40739,W,739,,,,doc,12,5.1,0,0,,,0,,,,0
+W40740,W,740,,,,doc,12,5.1,0,0,,,0,,,,0
+W40741,W,741,,,,doc,13,5.1,0,0,,,0,,,,0
+W40742,W,742,,,,doc,13,5.1,0,0,,,0,,,,0
+W40743,W,743,,,,doc,13,5.1,0,0,,,0,,,,0
+W40744,W,744,,,,doc,13,5.1,0,0,,,0,,,,0
+W40745,W,745,,,,doc,13,5.1,0,0,,,0,,,,0
+W40746,W,746,,,,doc,13,5.1,0,0,,,0,,,,0
+W40747,W,747,,,,doc,13,5.1,0,0,,,0,,,,0
+W40748,W,748,,,,doc,13,5.1,0,0,,,0,,,,0
+W40749,W,749,,,,doc,13,5.1,0,0,,,0,,,,0
+W40750,W,750,,,,doc,13,5.1,0,0,,,0,,,,0
+W40751,W,751,,,,doc,13,5.1,0,0,,,0,,,,0
+W40752,W,752,,,,doc,13,5.1,0,0,,,0,,,,0
+W40753,W,753,,,,doc,13,5.1,0,0,,,0,,,,0
+W40754,W,754,,,,doc,13,5.1,0,0,,,0,,,,0
+W40755,W,755,,,,doc,13,5.1,0,0,,,0,,,,0
+W40756,W,756,,,,doc,13,5.1,0,0,,,0,,,,0
+W40757,W,757,,,,doc,13,5.1,0,0,,,0,,,,0
+W40758,W,758,,,,doc,13,5.1,0,0,,,0,,,,0
+W40759,W,759,,,,doc,13,5.1,0,0,,,0,,,,0
+W40760,W,760,,,,doc,13,5.1,0,0,,,0,,,,0
+W40761,W,761,,,,doc,13,5.1,0,0,,,0,,,,0
+W40762,W,762,,,,doc,13,5.1,0,0,,,0,,,,0
+W40763,W,763,,,,doc,13,5.1,0,0,,,0,,,,0
+W40764,W,764,,,,doc,13,5.1,0,0,,,0,,,,0
+W40765,W,765,,,,doc,13,5.1,0,0,,,0,,,,0
+W40766,W,766,,,,doc,13,5.1,0,0,,,0,,,,0
+W40767,W,767,,,,doc,13,5.1,0,0,,,0,,,,0
+W40768,W,768,,,,doc,13,5.1,0,0,,,0,,,,0
+W40769,W,769,,,,doc,13,5.1,0,0,,,0,,,,0
+W40770,W,770,,,,doc,13,5.1,0,0,,,0,,,,0
+W40771,W,771,,,,doc,13,5.1,0,0,,,0,,,,0
+W40772,W,772,,,,doc,13,5.1,0,0,,,0,,,,0
+W40773,W,773,,,,doc,13,5.1,0,0,,,0,,,,0
+W40774,W,774,,,,doc,13,5.1,0,0,,,0,,,,0
+W40775,W,775,,,,doc,13,5.1,0,0,,,0,,,,0
+W40776,W,776,,,,doc,13,5.1,0,0,,,0,,,,0
+W40777,W,777,,,,doc,13,5.1,0,0,,,0,,,,0
+W40778,W,778,,,,doc,13,5.1,0,0,,,0,,,,0
+W40779,W,779,,,,doc,13,5.1,0,0,,,0,,,,0
+W40780,W,780,,,,doc,13,5.1,0,0,,,0,,,,0
+W40781,W,781,,,,doc,13,5.1,0,0,,,0,,,,0
+W40782,W,782,,,,doc,13,5.1,0,0,,,0,,,,0
+W40783,W,783,,,,doc,13,5.1,0,0,,,0,,,,0
+W40784,W,784,,,,doc,13,5.1,0,0,,,0,,,,0
+W40785,W,785,,,,doc,13,5.1,0,0,,,0,,,,0
+W40786,W,786,,,,doc,13,5.1,0,0,,,0,,,,0
+W40787,W,787,,,,doc,13,5.1,0,0,,,0,,,,0
+W40788,W,788,,,,doc,13,5.1,0,0,,,0,,,,0
+W40789,W,789,,,,doc,13,5.1,0,0,,,0,,,,0
+W40790,W,790,,,,doc,13,5.1,0,0,,,0,,,,0
+W40791,W,791,,,,doc,13,5.1,0,0,,,0,,,,0
+W40792,W,792,,,,doc,13,5.1,0,0,,,0,,,,0
+W40793,W,793,,,,doc,13,5.1,0,0,,,0,,,,0
+W40794,W,794,,,,doc,13,5.1,0,0,,,0,,,,0
+W40795,W,795,,,,doc,13,5.1,0,0,,,0,,,,0
+W40796,W,796,,,,doc,13,5.1,0,0,,,0,,,,0
+W40797,W,797,,,,doc,13,5.1,0,0,,,0,,,,0
+W40798,W,798,,,,doc,13,5.1,0,0,,,0,,,,0
+W40799,W,799,,,,doc,13,5.1,0,0,,,0,,,,0
+W40800,W,800,,,,doc,13,5.1,0,0,,,0,,,,0
+W40801,W,801,,,,doc,13,5.1,0,0,,,0,,,,0
+W40802,W,802,,,,doc,13,5.1,0,0,,,0,,,,0
+W40803,W,803,,,,doc,13,5.1,0,0,,,0,,,,0
+W40804,W,804,,,,doc,13,5.1,0,0,,,0,,,,0
+W40805,W,805,,,,doc,13,5.1,0,0,,,0,,,,0
+W40806,W,806,,,,doc,13,5.1,0,0,,,0,,,,0
+W40807,W,807,,,,doc,13,5.1,0,0,,,0,,,,0
+W40808,W,808,,,,doc,13,5.1,0,0,,,0,,,,0
+W40809,W,809,,,,doc,13,5.1,0,0,,,0,,,,0
+W40810,W,810,LOAD_DATE_PROFILE_R,HMI writes 1 here to trigger reload,671,doc,13,5.1,0,0,,,0,,,,0

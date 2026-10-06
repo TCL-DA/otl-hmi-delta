@@ -1,0 +1,6 @@
+DAT DIAScreen dịch bản thử (không sập, không cảnh báo kho ảnh) — {'build': 'F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL30A-T-AP2', 'cache': False, 'sap_khi_dong': False, 'canh_bao_kho_anh': False}, 30 s
+DAT exact lint lang 0: màn 2 không thêm lỗi so với v26 (CURSOR-PROOF-18)
+LOI exact lint lang 0: màn thử 90/91 0 lỗi — ['{"code": "X1_CHU_TRAN_KHUNG", "screen": 90, "index": 97, "text": "Cooling fan", "tran_px": {"trai": 0, "tren": 0, "phai": 1, "duoi": 0}, "bo', '{"code": "X10_
+DAT exact lint lang 1: màn 2 không thêm lỗi so với v26 (CURSOR-PROOF-18)
+LOI exact lint lang 1: màn thử 90/91 0 lỗi — ['{"code": "X1_CHU_TRAN_KHUNG", "screen": 90, "index": 93, "text": "Lệnh gas", "tran_px": {"trai": 0, "tren": 0, "phai": 1, "duoi": 0}, "box":', '{"code": "X1_C
+KET QUA bien-dich: 3/5 dat

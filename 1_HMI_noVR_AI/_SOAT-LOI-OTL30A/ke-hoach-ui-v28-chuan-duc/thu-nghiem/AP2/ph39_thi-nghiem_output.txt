@@ -1,0 +1,107 @@
+khong ra ket qua: không thấy kết quả biên dịch sau 75s
+     hộp thoại khi biên dịch: 'DIAScreen' ['Find 4 error(s)! 119 warning(s); please refer to the output table for correction.'] ['OK']
+ListView 10617742: 1 dong, 6 cot |  |  |  |  |  | 
+ListView 1967400: 1460 dong (bang Output). Kieu dong hay gap: [('Text width exceeds the eleme', 101), ('Compiling Screen Open Macro ', 23), ('Compiling Screen Close Macro', 23), ('Compiling Screen Cycle Macro', 23)]
+  dong KHONG co chu Warning: 1460
+      Compiling all data ...
+      Save all data ...
+      Check all error ...
+      Compile ... 
+      Application
+      Compiling submacro ... 
+      Compiling Initial Macro ... OK
+      Compiling Background Macro ... OK
+      Compiling Clock Macro ... OK
+      Setting the VNC password to the default value does not comply with CyberSecurity standards
+      The set value of the scrolling bar is too large or the bar size is too small.
+      Screen : 2
+      Compiling Screen Open Macro ... OK
+      Compiling Screen Close Macro ... OK
+      Compiling Screen Cycle Macro ... OK
+      Rectangle (829, 69)
+      Rectangle (917, 15)
+      Rectangle (975, 0)
+      Numeric Display (839, 132)
+      Text (904, 132)
+      Text width exceeds the element width.
+      Text (966, 152)
+      Numeric Display (966, 132)
+      Text (904, 84)
+      Text width exceeds the element width.
+      Text (966, 105)
+      Numeric Display (966, 85)
+      Numeric Display (839, 85)
+      Numeric Display (908, 271)
+      Numeric Display (839, 271)
+      Text (887, 271)
+      Text width exceeds the element width.
+      Numeric Entry (833, 16)
+      Text (908, 179)
+      Text (853, 2)
+      Text width exceeds the element width.
+      Numeric Display (839, 179)
+      Text (908, 225)
+      Numeric Display (839, 225)
+      Multistate (925, 22)
+  12 dong cuoi:
+      Multistate Indicator (420, 40)
+      Multistate Indicator (520, 70)
+      Multistate Indicator (620, 40)
+      Element address input error
+      Multistate Indicator (720, 70)
+      Multistate Indicator (820, 40)
+      Element address input error
+      Multistate Indicator (920, 70)
+      Setting the eServer password to the default value does not comply with CyberSecurity standards
+      Picture Data
+      Create Font success ...
+      Compilation failed
+  dong khop 'Multistate Indicator \\((20|120|220|320|420|520|620|720|820|920), (40|70)\\)|Screen : 92|Find \\d+ error' (+3 dong sau):
+     > Screen : 92
+     > Compiling Screen Open Macro ... OK
+     > Compiling Screen Close Macro ... OK
+     > Compiling Screen Cycle Macro ... OK
+     > Multistate Indicator (20, 40)
+     > Multistate Indicator (120, 70)
+     > Multistate Indicator (220, 40)
+     > Element address input error
+     > Multistate Indicator (120, 70)
+     > Multistate Indicator (220, 40)
+     > Element address input error
+     > Multistate Indicator (320, 70)
+     > Multistate Indicator (220, 40)
+     > Element address input error
+     > Multistate Indicator (320, 70)
+     > Element address input error
+     > Multistate Indicator (320, 70)
+     > Element address input error
+     > Multistate Indicator (420, 40)
+     > Multistate Indicator (520, 70)
+     > Multistate Indicator (420, 40)
+     > Multistate Indicator (520, 70)
+     > Multistate Indicator (620, 40)
+     > Element address input error
+     > Multistate Indicator (520, 70)
+     > Multistate Indicator (620, 40)
+     > Element address input error
+     > Multistate Indicator (720, 70)
+     > Multistate Indicator (620, 40)
+     > Element address input error
+     > Multistate Indicator (720, 70)
+     > Multistate Indicator (820, 40)
+     > Multistate Indicator (720, 70)
+     > Multistate Indicator (820, 40)
+     > Element address input error
+     > Multistate Indicator (920, 70)
+     > Multistate Indicator (820, 40)
+     > Element address input error
+     > Multistate Indicator (920, 70)
+     > Setting the eServer password to the default value does not comply with CyberSecurity standards
+     > Multistate Indicator (920, 70)
+     > Setting the eServer password to the default value does not comply with CyberSecurity standards
+     > Picture Data
+     > Create Font success ...
+ListView 594124: 172 dong, 2 cot | HMI-OTL-ROASTER |  ; Initial Macro | ...
+ListView 1049824: 2 dong, 1 cot | Cust-Keypad ; Keypad-Template
+ListView 724414: 10 dong, 2 cot | Screen Name | PROGRAM MANUAL ; Screen Properties | Detail...
+don dep: [' Do you want to save the changes?'] | con DIAScreen: []

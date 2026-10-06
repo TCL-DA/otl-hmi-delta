@@ -1,0 +1,196 @@
+{
+ "nguon": {
+  "file": "OTL30A-T-AP2A.dpa",
+  "sha256_16": "c18b714a498534d8"
+ },
+ "ban": {
+  "OTL30A-T-PH58": {
+   "sha256_16": "9a77ca202e4df1c6",
+   "so chu tinh dang anh bi xoa chuoi": 50
+  },
+  "OTL30A-T-PH58B": {
+   "sha256_16": "eaf2186ee13ccf86",
+   "so State duoc dat lai Twinkles=1": 1
+  }
+ },
+ "net_khung_do_thi_x300_y84_89": {
+  "T-AP2A: co anh chu, khong Twinkles": [
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "T-AP2A-0: doi chung chu trung mau nen": [
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "T-PH58: KHONG anh chu": [
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "T-PH58B: co anh chu + Twinkles": [
+   [
+    211,
+    215,
+    219
+   ],
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    43,
+    44,
+    45
+   ],
+   [
+    204,
+    204,
+    204
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "T-AP2: chu ve luc chay": [
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    218,
+    221,
+    225
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ },
+ "so_diem_khac_trong_vung_do_thi_so_voi_T-AP2A": {
+  "T-AP2A-0: doi chung chu trung mau nen": 523,
+  "T-PH58: KHONG anh chu": 523,
+  "T-PH58B: co anh chu + Twinkles": 6692,
+  "T-AP2: chu ve luc chay": 793
+ },
+ "net_sac": {
+  "T-AP2A: co anh chu, khong Twinkles": true,
+  "T-AP2A-0: doi chung chu trung mau nen": true,
+  "T-PH58: KHONG anh chu": true,
+  "T-PH58B: co anh chu + Twinkles": false,
+  "T-AP2: chu ve luc chay": true
+ },
+ "ket_luan": {
+  "gia_thuyet_1 (anh chu lam nhoe phan tu khac)": "BAC BO",
+  "gia_thuyet_2 (anh chu + Twinkles lam nhoe)": "XAC NHAN tren HMIApp",
+  "muc_bang_chung": "E3 (HMIApp tren PC); chua kiem tren panel"
+ }
+}

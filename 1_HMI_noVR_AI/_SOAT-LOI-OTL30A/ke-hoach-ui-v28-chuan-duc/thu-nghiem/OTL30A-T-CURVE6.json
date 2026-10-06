@@ -1,0 +1,51 @@
+{
+ "ma": "CURVE6",
+ "file": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/OTL30A-T-CURVE6.dpa",
+ "sha256_16": "a504781e08318a21",
+ "validate_ok": true,
+ "ghi_chu": {
+  "man": "2",
+  "idx": 137,
+  "x": 46,
+  "y": 48,
+  "w": 780,
+  "h": 437,
+  "cu": {
+   "ReadVarX": "$1261",
+   "ReadVarY": "$1251",
+   "SampleNumber": "$1298",
+   "MaxSampleNumber": "10",
+   "HorizMin1": "0",
+   "HorizMax1": "37",
+   "VertMin1": "0",
+   "VertMax1": "500",
+   "HorizLine": "1",
+   "VertLine": "1",
+   "CurveWidth1": "4",
+   "CurveColor1": "16711680",
+   "Connect": "1",
+   "RefereceCurve": "0",
+   "Translucent": "1",
+   "SampleFlag": "3",
+   "nField": "1",
+   "GetValLine": "0"
+  },
+  "moi": {
+   "ReadVarX": "$800",
+   "ReadVarY": "$830",
+   "SampleNumber": "$860",
+   "MaxSampleNumber": 30,
+   "HorizMin1": 0,
+   "HorizMax1": 600,
+   "VertMin1": 0,
+   "VertMax1": 3000,
+   "HorizLine": 0,
+   "VertLine": 0,
+   "CurveWidth1": 2,
+   "CurveColor1": 8421504,
+   "Connect": 1,
+   "RefereceCurve": 0,
+   "Translucent": 0
+  }
+ }
+}

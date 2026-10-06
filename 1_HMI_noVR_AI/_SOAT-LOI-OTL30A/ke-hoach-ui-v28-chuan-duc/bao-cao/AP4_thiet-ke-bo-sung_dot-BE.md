@@ -1,0 +1,75 @@
+# AP4 bước 0 — Thiết kế bổ sung, đợt B–E (màn 19, 10, hộp 11/16/17/18/20, màn 14, 15, 1)
+
+| | |
+|---|---|
+| Lệnh | L34 (06/10/2026, trả lời 2 câu đầu phiên): "Làm thiết kế B–E" — chỉ mockup + hồ sơ để chủ máy duyệt, **chưa dựng `.dpa`**; "Giữ cả 5" chỗ lệch mockup của AP4A |
+| Công cụ | `thiet-ke\ap4\ve_ap4_be.py` — chỉ import `v28_layout.py` (G1) và `ve_ap4.py` (đợt A), không sửa hai file đó |
+| Kiểm | `kiem_mockup.kiem` K1–K12 trên 23 mockup: **đạt** (ngoại lệ đã có: ABW-01 trục đồ thị, ABW-02, ABW-03, ABW-04). Soi bằng mắt cả 23 ảnh |
+| Mockup | `thiet-ke\ap4\mockup\` — B1, C1, D1…D7, E1, E2 (VI + EN); E1 thêm bản đang có mẻ; tờ ghép `to_BE_VI.png`, `to_BE_EN.png` |
+| Dùng lại mockup G1 | Màn 6/12/13 → mockup 04 (12, 13 chỉ khác địa chỉ hồ sơ 11–20, 21–30 và số trang). Màn 23 → mockup 06. Hộp 8 → mockup 05 |
+
+## 1. Hiện trạng v26 của đợt B–E
+
+| Màn | Kiểu v26 | Nội dung chính |
+|---|---|---|
+| 19 | màn phụ ~974 px | Bảng 4 giai đoạn × Target / Live / % MATCH; macro chu kỳ tính `$3010…$3033` từ W40068…81 và W40103…118 |
+| 10 | màn phụ | Đồ thị lịch sử 9.2 (852 × 520) + nút về màn 5 |
+| 8, 11 | hộp 324 × 170 | "Delete profile?" / "Delete all profiles?" — W40018 / W40019, Cancel `$777` |
+| 16 | hộp | "You will overwrite the following program" + số hồ sơ W40016; Yes / No (W40152). Mở khi bấm START ở rang thường đã chọn hồ sơ (`macro-v26.txt:207-216`) |
+| 17, 18 | hộp | "You have switched to automatic / manual roasting mode" + OK (W40152) |
+| 20 | hộp | "The tuning process is ongoing!" + thanh W40125 + **Close** (W40150; macro ghi W40032 = 0, `:650-653`) |
+| 14 | hộp ~440 × 320 | BT W40061, đích `$M52`, đặt nhiệt `$M52` 150…230 (khoá B2) + nút ±, đặt thời gian `$M51` 2…60 min (khoá B2) + nút ±, thanh W40125, START W40040 |
+| 15 | màn chính | Ngày giờ (MM/DD/YY), "TOUCH TO LOGIN" (cấp 1 → màn 2) |
+| 1 | màn phụ 700 × 496 | Tiêu đề, thanh cảnh báo 11.1 (→ 23), Switch to AUTO (W40023, B2), Settings (→ 5, cấp 2), Preheat (→ 14), PC Control (W40014, B2), Auto mode (→ 3), cân W40084 + đèn W40124, cân đích `$M32`, Auto loader `$M33`, thổi cấp liệu `$M14`, thẻ PROFILE `$M1000` (→ 6), Mix + cool `$M22`, 6 công tắc: Loader W40006, Destoner W40010, Afterburner W40012, Drum + Air W40003, Mixer W40004, Cooling W40005, nút đóng `$777` |
+
+## 2. Đề nghị (ĐNTĐ, chờ duyệt — A = Claude đề nghị)
+
+| ĐNTĐ | Nội dung | Phương án |
+|---|---|---|
+| 47 | Màn 19 — bố cục | **A:** màn phụ 1024 × 514 nhóm Hồ sơ (ô "Hồ sơ" thanh dưới tô sáng): bảng 4 giai đoạn, mỗi dòng có tên + "Nạp → DE"…; số 32 đậm. Cột phải: thẻ "Cách đọc cột %", thẻ "Hồ sơ đang so" (tên `$M1000` + số W40016, giờ mẻ W40068/69 — **3 ô hiển thị mới**). B: chỉ bảng, không thêm ô |
+| 48 | Màn 19 — nghĩa cột "% MATCH" (**PH-91**) | Macro tính `mẻ ÷ hồ sơ × 100`, không phải độ khớp; giai đoạn chưa tới hiện 00:00 và 0 %. **A:** đổi nhãn "Mẻ / hồ sơ" + thẻ cách đọc, giữ macro. B: sửa macro thành độ lệch (± %) |
+| 49 | Màn 10 — nhật ký rang | **A:** đồ thị lịch sử rộng hết thân màn (8…1016), màu kênh theo token (BT xanh, ET đỏ, gas tím); nút "Trước" về **màn 9** (v26 về 5 dù mở từ 9). Trục do phần tử 9.2 tự vẽ — mockup chỉ gần đúng. Kênh và bộ đệm giữ như v26 (đọc ở bước dựng) |
+| 50 | Hộp 11, 16, 17, 18 theo mẫu hộp 05 (G1) | **A:** 420 × 240 tại L['hop'], tiêu đề nền tối + icon, nút chính bên phải mặt đậm trung tính (D1). Hộp 16 thêm tên hồ sơ (`$M1000`) và câu hậu quả "Bấm Ghi đè: mẻ bắt đầu ngay"; 17/18 thêm 2 dòng giải thích, nút "Đã hiểu" |
+| 51 | Hộp 20 — nút "Close" (**PH-92**) | Close thực chất **dừng dò** (W40032 = 0). **A:** đổi chữ thành "Dừng dò", mặt viền đậm như nút Dừng chương trình. B: thêm nút "Ẩn hộp" không dừng (thêm phần tử) |
+| 52 | Màn 14 — làm nóng lồng | **A:** màn phụ cài đặt 1024 × 514 (mở từ màn 1). Trái: BT 48 đậm, đích, thanh tiến trình, trạng thái + lưu ý. Giữa: hai thẻ − / giếng / + (70 · 116 · 70, khe 14). Phải: nút "Bắt đầu / Dừng làm nóng" + nguồn điều khiển (gas, gió tự động; trống theo thợ — NGU-NGHIA mục 8). Dòng "Khoá khi đang có mẻ" chỉ hiện khi B2 = 1. **Khoá cả nút ± theo B2 (PH-90)** |
+| 53 | Màn 15 — màn khoá | **A:** không thanh điều hướng/dock (đang khoá thì không vận hành) — lệch K9/R-NAV-01 có chủ đích → **ABW-06**; ngày dạng DD/MM/YYYY (v26 MM/DD/YY); không dùng đỏ thương hiệu |
+| 54 | Màn 1 — "Cài đặt · Chức năng máy" (sửa **PH-74** che BT) | **A:** màn phụ 1024 × 514 ở (0, 0) như đợt A, lưới 3×3: Làm nóng lồng · Điều khiển từ PC (B2) · Làm nguội sau xả `$M22` / Khối lượng trên cân + đèn · Khối lượng hút mỗi mẻ `$M32` · Hút liệu tự động `$M33` / Hút liệu W40006 · Tách đá W40010 · Trống + quạt hút W40003. Nút "Thông số" (→ 5, cấp 2) ở hàng tiêu đề, rộng 104 px cho chữ EN "Parameters". Hút liệu và Trống + quạt hút giữ khoá B6 như ĐNTĐ-30 (ẩn biển cấm) |
+| 55 | Màn 1 — bỏ 8 phần tử có chức năng | **A:** thanh cảnh báo 11.1 (đã có huy hiệu + "Cảnh báo"); Switch to AUTO (nút chế độ màn 2, khoá B12 — hai nơi hai luật khoá); Auto mode (→ màn 3, kiểm màn 3 còn trong v28 ở bước dựng); thẻ PROFILE (đã có ở màn 2 + "Hồ sơ"); Cooling, Mixer, Afterburner (**trùng dock** — cùng W40005, W40004, W40012); nút đóng `$777` (đóng bằng thanh điều hướng). B: giữ tất cả, chỉ đổi mặt |
+| 56 | `$M14` sang màn 30 | **A:** "Thời gian thổi cấp liệu (s)" là thông số kỹ thuật → thẻ thứ 2 của màn 30 (đợt A đã dựng, phải dựng lại màn 30) — mockup E2. B: giữ ở màn 1 |
+| 57 | Nhãn "Trống + quạt hút" | NGU-NGHIA mục 5 ghi "Chờ xác nhận" — chủ máy chốt (mockup đang dùng) |
+| 58 | Chữ mới (bảng §3) | Duyệt bảng chữ |
+
+## 3. Bảng chữ (VI · EN) — MỚI = chưa có trong NGU-NGHIA mục 5
+
+| Chỗ | VI | EN | Nguồn |
+|---|---|---|---|
+| 19 tiêu đề, cột | Hồ sơ · So sánh mẻ với hồ sơ · Giai đoạn · Hồ sơ · Mẻ này · Mẻ / hồ sơ | Profiles · Batch vs. profile · Phase · Profile · This batch · Batch / profile | MỚI |
+| 19 dòng | Sấy khô (Nạp → DE) · Maillard (DE → FCs) · Phát triển (FCs → Xả) · Tổng thời gian rang (Nạp → Xả) | Drying · Maillard · Development · Total roast time | MỚI (nghĩa: macro `:578-593`) |
+| 10 | Cài đặt · Nhật ký rang · Trục ngang: giờ của panel | Settings · Roast log · Time axis: panel clock | MỚI (tên nút ở đợt A) |
+| 11 | Xoá toàn bộ hồ sơ? · Cả 30 hồ sơ và tên hồ sơ sẽ bị xoá. · Không khôi phục được. · Huỷ · Xoá toàn bộ | Delete all profiles? · All 30 profiles and their names are deleted. · This cannot be undone. · Cancel · Delete all | MỚI (nghĩa: NGU-NGHIA dòng 60) |
+| 16 | Ghi đè hồ sơ 05? · Mẻ rang thường sẽ ghi vào hồ sơ này. · Bấm Ghi đè: mẻ bắt đầu ngay. · Ghi đè | Overwrite profile 05? · This manual batch is saved here. · Overwrite starts the batch now. · Overwrite | MỚI |
+| 17 | Đã chuyển sang RANG TỰ ĐỘNG · Mẻ sau chạy theo hồ sơ đang chọn. · Gas do máy điều khiển. · Đã hiểu | Switched to AUTO ROAST · Next batch follows the selected profile. · Gas is controlled by the roaster. · OK | MỚI |
+| 18 | Đã chuyển sang RANG THƯỜNG · Thợ điều khiển gas, gió, trống. · Mẻ được ghi lại để làm hồ sơ. | Switched to MANUAL ROAST · You control gas, air and drum. · The batch is recorded as a profile. | MỚI |
+| 20 | Đang dò PID gió · Gió quét tự động để tìm thông số. · Tiến trình · Dừng dò | Air PID tuning running · Air is swept to find the parameters. · Progress · Stop tuning | MỚI |
+| 14 | Cài đặt · Làm nóng lồng · Đích … °C · Đang làm nóng / Đã dừng · Nhiệt độ đích (°C) · Thời gian làm nóng (phút) · Bắt đầu / Dừng làm nóng · Gas và gió do máy điều khiển; trống theo thợ. · Lưu ý: Bấm Bắt đầu mẻ thì làm nóng dừng, gas giữ nguyên. Không chạy khi đang dò PID gió. | Settings · Preheat · Target … °C · Preheating / Stopped · Target temperature (°C) · Preheat time (min) · Start / Stop preheat · … | MỚI (nghĩa: NGU-NGHIA dòng 48, 74, 306; đơn vị phút = nhãn v26, E1) |
+| 15 | Màn hình đang khoá · Đăng nhập để vận hành máy. · Chạm để đăng nhập · Đăng nhập xong: về màn vận hành. | Screen locked · Log in to operate the roaster. · Touch to log in · After login: operation screen. | MỚI |
+| 1 | Cài đặt · Chức năng máy · Thông số · Mở làm nóng lồng · Điều khiển từ PC · Làm nguội sau xả (s) "0 = không tự làm nguội" · Khối lượng trên cân (kg), Đèn cân, Cân đủ / Cân thấp · Khối lượng hút mỗi mẻ (kg) "Không vượt số trên cân" · Hút liệu tự động · Hút liệu · Tách đá · Trống + quạt hút + câu hậu quả từng thẻ | Settings · Machine functions · Parameters · … | MỚI (nghĩa: NGU-NGHIA dòng 44, 46, 47, 50, 67, 145; macro `:254-257`) |
+| 30 | Thời gian thổi cấp liệu (s) | Feeder blow time (s) | MỚI |
+
+## 4. Phát hiện (ghi, không sửa trong gói — trừ PH-89)
+
+| PH | Nội dung | Xử lý |
+|---|---|---|
+| PH-89 | `b0_kiem_moc_goc.py` không biết mốc `thu_vien_AP4A` (L33 ghi mốc nhưng không thêm tên vào danh sách chọn) → đầu phiên B0 báo DỪNG giả; 6 file "lệch" đều khớp đúng mốc AP4A | **Đã sửa** (hoàn tất bước ghi mốc của L33): thêm `thu_vien_AP4A` đầu danh sách; B0 đạt |
+| PH-90 | Màn 14 v26: ô `$M52`, `$M51` khoá B2 nhưng 4 nút ± (1.8 / 1.9) không khoá → đang có mẻ vẫn chỉnh được nhiệt / thời gian làm nóng bằng ± | ĐNTĐ-52 |
+| PH-91 | Màn 19: "% MATCH" = tỉ lệ thời lượng mẻ ÷ hồ sơ | ĐNTĐ-48 |
+| PH-92 | Hộp 20: "Close" dừng dò PID gió, không chỉ đóng hộp | ĐNTĐ-51 |
+| PH-93 | Màn 10 v26: nút quay lại về màn 5 dù mở từ màn 9 | ĐNTĐ-49 |
+| PH-94 | Màn 1 v26: 3 công tắc Cooling / Mixer / Afterburner trùng dock màn 2 (cùng địa chỉ) | ĐNTĐ-55 |
+| PH-95 | `$M32` cân đích khoảng 0…7 trên máy 30 kg (= PH-16 cũ) và W40084 hiện gấp 10 (= PH-12 — chủ máy chốt giữ như v26 ở G0b) — mockup vẽ số đúng thang để dễ đọc; bản dựng sẽ hiện như v26 | ghi nhận |
+
+Bẫy bộ vẽ (mockup, không ảnh hưởng `.dpa`): `Ve.luu` dán icon sau cùng → icon của màn nền nằm dưới hộp lòi lên trên hộp (soi ảnh D5 lượt 1). `hop_xn` bỏ icon giao với hộp. Mockup 05 (G1) đã kiểm: không có icon dưới hộp.
+
+## 5. Sau khi duyệt
+
+Dựng theo đợt (cùng cách L33): B (19 + DNTD-11b ô `$M23` màn hồ sơ, gỡ vi phạm bộ gác 2:74) → C (10) → D (11, 16, 17, 18, 20, 14, 15) → E (1, màn 30 dựng lại nếu ĐNTĐ-56 = A). Mỗi đợt: dựng → validate → bộ gác → lint chính xác → chạm HMIApp → soi ảnh → báo. Report List, đồ thị lịch sử 9.2 và đăng nhập cần panel thật để kiểm chức năng.

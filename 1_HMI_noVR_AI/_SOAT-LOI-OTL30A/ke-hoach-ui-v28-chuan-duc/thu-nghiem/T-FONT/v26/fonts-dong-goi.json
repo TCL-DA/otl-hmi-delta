@@ -1,0 +1,38 @@
+{
+ "dpa": "OTL-30A-AI-1002-v26.dpa",
+ "font": [
+  {
+   "file": "0.ttf",
+   "bytes": 1036584,
+   "ten": "Arial / Regular"
+  },
+  {
+   "file": "1.ttf",
+   "bytes": 74264,
+   "ten": "Arial / Black"
+  },
+  {
+   "file": "2.ttf",
+   "bytes": 385024,
+   "ten": "Arial / Bold"
+  },
+  {
+   "file": "3.ttf",
+   "bytes": 111024,
+   "ten": "Arial / Narrow Bold"
+  },
+  {
+   "file": "4.ttf",
+   "bytes": 100840,
+   "ten": "Verdana / Regular"
+  },
+  {
+   "file": "CRC.bin",
+   "bytes": 24
+  },
+  {
+   "file": "FontTable.bin",
+   "bytes": 1304
+  }
+ ]
+}

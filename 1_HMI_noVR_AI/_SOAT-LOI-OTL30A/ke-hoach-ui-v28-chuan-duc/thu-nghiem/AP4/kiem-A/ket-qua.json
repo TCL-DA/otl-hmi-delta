@@ -1,0 +1,162 @@
+[
+ {
+  "muc": "màn 5: \"he-thong\" -> màn 9 (W40022 = 9)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 5: \"truoc\" -> màn 25 (W40022 = 25)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 5: \"sau\" -> màn 24 (W40022 = 24)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 5: \"Vận hành\" -> màn 2 và màn phụ đóng (W40022 = 2, vùng khác màn 2 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 24: \"truoc\" -> màn 5 (W40022 = 5)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 24: \"sau\" -> màn 25 (W40022 = 25)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 24: \"he-thong\" -> màn 9 (W40022 = 9)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 24: \"Vận hành\" -> màn 2 và màn phụ đóng (W40022 = 2, vùng khác màn 2 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 25: \"truoc\" -> màn 24 (W40022 = 24)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 25: \"sau\" -> màn 5 (W40022 = 5)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 25: \"he-thong\" -> màn 9 (W40022 = 9)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 25: \"Vận hành\" -> màn 2 và màn phụ đóng (W40022 = 2, vùng khác màn 2 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 9: \"thong-so\" -> màn 5 (W40022 = 5)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 9: \"can\" -> màn 30 (W40022 = 30)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 9: \"khoa\" -> màn 15 (W40022 = 15)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 9: \"Vận hành\" -> màn 2 và màn phụ đóng (W40022 = 2, vùng khác màn 2 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 30: \"thong-so\" -> màn 5 (W40022 = 5)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 30: \"Vận hành\" -> màn 2 và màn phụ đóng (W40022 = 2, vùng khác màn 2 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn phụ 24 đang mở, chạm \"Hồ sơ\" của màn nền -> màn 6, màn phụ đóng (W40022 = 6, khác None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn phụ 24 đang mở, chạm \"Cảnh báo\" của màn nền -> màn 23, màn phụ đóng (W40022 = 23, khác None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn phụ 25 đang mở: ô dock \"Nạp liệu\" của màn nền ghi W40007 0 -> 1 -> 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 5 thẻ 0: nhập 35 -> $M1 = 35 (mong 35)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 24 thẻ 0: nhập 3 -> $M10 = 3 (mong 3)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 24 thẻ 5: nhập 0.3 -> $M30 = 3 (mong 3)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 25 thẻ 1: nhập 260 -> $M24 = 260 (mong 260)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 9 thẻ 6: nhập 150 -> $M49 = 150 (mong 150)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 30 thẻ 0: nhập 2.5 -> $M44 = 25 (mong 25)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 25 công tắc $M47: 0 -> 1 -> 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 9 công tắc $M53: 0 -> 1 -> 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B2 = 1: chạm ô $M6 (khoá) không mở bàn phím, $M6 giữ 4096",
+  "dat": true,
+  "ct": "4096"
+ },
+ {
+  "muc": "B2 = 1: công tắc $M37 (khoá) không đổi",
+  "dat": true,
+  "ct": "1"
+ },
+ {
+  "muc": "B2 = 1: công tắc $M47 (không khoá) vẫn đổi được",
+  "dat": true,
+  "ct": "1"
+ }
+]

@@ -1,0 +1,7 @@
+# Sinh ra / tam
+*.bak
+*.pyc
+__pycache__/
+# Video thuoc F:\Kho-anh (quy tac media lon), nen goi rieng
+*.mp4
+*.zip
