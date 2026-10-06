@@ -34,7 +34,8 @@
   "L31": "chon 'Thiet ke bo sung truoc' (05/10/2026) => AP4 buoc 0: mockup cho kieu man chua co bo cuc duyet o G1 (UI/UX Pro Max, token G1), bang anh xa v26 -> v28, danh sach DNTD; dung cho chu may duyet roi moi dung .dpa. Lam dot A truoc (man 5, 24, 25, 9, 30)",
   "L32": "tra loi 4 cau (06/10/2026) => duyet thiet ke dot A (DNTD-39..42, 44 phuong an A; them icon do-sang); DNTD-43 bo 6 o can $M38..$M43 (firmware khong doc); DNTD-45 'thu them roi quyet' -> E-NAV2 dat -> Claude quyet cach 1 (man phu 1024x514 + CLOSESUBSCREEN tren nut dieu huong man nen; ABW-05); PH-85 sua ngay. KHONG gom: dung dot B-E khi chua co thiet ke duyet, nap, commit",
   "L33": "'Dung dot A ngay' + DNTD-46 'Them nut He thong' (06/10/2026) => dung dot A AP4 (ui_g4.py) cong don tren chuoi AP3; KHONG gom: dot B-E, nap panel/board, commit",
-  "L34": "Tra loi 2 cau dau phien 06/10: 'Lam thiet ke B-E' + 'Giu ca 5' lech mockup AP4A => chi mockup + ho so dot B-E; KHONG dung .dpa, nap, commit"
+  "L34": "Tra loi 2 cau dau phien 06/10: 'Lam thiet ke B-E' + 'Giu ca 5' lech mockup AP4A => chi mockup + ho so dot B-E; KHONG dung .dpa, nap, commit",
+  "L35": "32 cau hoi (06/10): duyet DNTD-47..63 (xem bao-cao AP4_thiet-ke-bo-sung_dot-BE.md muc 6); dung B->C->D->E lien, bao 1 lan; panel that sau E; repo git 113_HMI. CHUA ra lenh bat dau dung"
  },
  "ghi_chu": "Chi chu may duoc doi cho_phep_thi_cong/goi_duoc_phep (bang lenh 'lam <goi>'). Script thi cong phai doc file nay va DUNG neu goi khong nam trong goi_duoc_phep. Quyet dinh da chot KHONG thay cho lenh 'lam'.",
  "lenh_chu_may_04_10": {
@@ -1275,7 +1276,7 @@
   "ph_ke_tiep": "PH-69",
   "tien_trinh_con_chay": "khong (da kiem)"
  },
- "dntd_ke_tiep": "DNTD-59",
+ "dntd_ke_tiep": "DNTD-64",
  "thu_vien_dang_sua": {
   "ghi_chu": "L29: da ghi moc_goc.thu_vien_G3b (doi so voi G3: ui_kit_v28.py, ui_parts_v28.py, ui_guard2.py, ui_macro28.py, mau_macro_c5.py, test_v28.py, ui_g3.py, test_ap3.py, cho-phep-doi-chuc-nang.json, nhan-chuc-nang.json, che_do_ve.py)",
   "ban_truoc": "luu-tru/truoc-L29/",
@@ -1480,7 +1481,7 @@
  },
  "ap4_be_thiet_ke_06_10": {
   "lenh": "L34",
-  "trang_thai": "THIET KE B-E XONG, DUNG CHO CHU MAY DUYET DNTD-47..58",
+  "trang_thai": "DA DUYET (L35) — CHO LENH BAT DAU DUNG B-E",
   "script": "thiet-ke/ap4/ve_ap4_be.py",
   "mockup": "thiet-ke/ap4/mockup/{B1,C1,D1..D7,E1,E2}_*.png + to_BE_VI/EN.png",
   "kiem": "kiem_mockup K1-K12 dat 23/23; soi anh 23/23",
@@ -1495,7 +1496,18 @@
    "PH-94",
    "PH-95"
   ],
-  "ABW_de_nghi": "ABW-06 man khoa 15 khong thanh dieu huong"
+  "ABW_de_nghi": "ABW-06 man khoa 15 khong thanh dieu huong",
+  "quyet_dinh_L35": {
+   "giu_3_cong_tac_trung_dock": true,
+   "man1_2_trang": "DNTD-59",
+   "can_W40084_2_so_le": "DNTD-60",
+   "macro_can_sua_thang_den_450": "DNTD-61",
+   "M32_0_30kg": "DNTD-62",
+   "man19_gach_ngang": "DNTD-63",
+   "khoa_pm_B2": true,
+   "ngay": "DD/MM/YYYY",
+   "repo_git": "F:/Project/113_HMI f03b77d autocrlf=false"
+  }
  },
  "ph_ke_tiep": "PH-96"
 }

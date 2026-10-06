@@ -73,3 +73,26 @@ Bẫy bộ vẽ (mockup, không ảnh hưởng `.dpa`): `Ve.luu` dán icon sau c
 ## 5. Sau khi duyệt
 
 Dựng theo đợt (cùng cách L33): B (19 + DNTD-11b ô `$M23` màn hồ sơ, gỡ vi phạm bộ gác 2:74) → C (10) → D (11, 16, 17, 18, 20, 14, 15) → E (1, màn 30 dựng lại nếu ĐNTĐ-56 = A). Mỗi đợt: dựng → validate → bộ gác → lint chính xác → chạm HMIApp → soi ảnh → báo. Report List, đồ thị lịch sử 9.2 và đăng nhập cần panel thật để kiểm chức năng.
+
+## 6. Quyết định của chủ máy — L35 (06/10/2026, 32 câu hỏi)
+
+| Mục | Quyết định |
+|---|---|
+| ĐNTĐ-54 màn 1 1024×514 | **Duyệt A** |
+| ĐNTĐ-55 bỏ phần tử màn 1 | Bỏ Switch to AUTO, thanh cảnh báo 11.1, Auto mode, thẻ PROFILE. **GIỮ** 3 công tắc trùng dock (Làm nguội, Tay đảo, Buồng đốt khói). Nút đóng `$777`: không hỏi riêng, theo đề nghị A (bỏ) — báo lại khi dựng E |
+| ĐNTĐ-59 (mới) màn 1 thành 2 trang | **Duyệt:** trang 1 = làm nóng, PC, làm nguội, cân, hút; trang 2 = 6 công tắc cơ cấu (Hút liệu, Tách đá, Trống + quạt hút, Làm nguội, Tay đảo, Buồng đốt khói); nút Trước/Sau; cần 1 số màn trống |
+| ĐNTĐ-56 `$M14` → màn 30 | **Duyệt A** (dựng lại màn 30) |
+| ĐNTĐ-57 nhãn W40003 | **"Trống + quạt hút" / "Drum + exhaust fan"** |
+| Khoá B6 màn 1 | Giữ khoá, ẩn biển cấm (như ĐNTĐ-30) |
+| ĐNTĐ-60 (mới) ô cân W40084 | Firmware gửi ×100 (`Modbus_Master.h:868-870`) → ô hiển thị **2 số lẻ**. Thay quyết định "như cũ" ở G0b (PH-12) |
+| ĐNTĐ-61 (mới) 2 macro cân | **Sửa cả hai cho đúng thang:** kẹp `$M32 × 10 ≤ W40084`; đèn cân thấp W40084 < **450** (= 4,5 kg) |
+| ĐNTĐ-62 (mới) dải `$M32` | **0.0 … 30.0 kg** (thang ×10, 1 số lẻ — `Program.h:2445-2482`: lượng hút ra mỗi lần) |
+| ĐNTĐ-52 màn 14 + PH-90 | **Duyệt A, khoá cả nút ± theo B2.** Đơn vị `$M51` = phút đã kiểm (`Preheat_PID.h:654`, E2) |
+| ĐNTĐ-47, 48 màn 19 | **Duyệt A:** nhãn "Mẻ / hồ sơ", giữ macro; thêm 3 ô hiển thị |
+| ĐNTĐ-63 (mới) giai đoạn chưa tới | Hiện **"--:--" và "--"** theo mốc đã ghi nhận (W40094…96), không sửa macro tính |
+| ĐNTĐ-49 màn 10 | **Duyệt A**, nút Trước về màn 9 |
+| ĐNTĐ-51 hộp 20 | **"Dừng dò"**, một nút |
+| ĐNTĐ-50 hộp 11/16/17/18 | **Duyệt A**; 17/18 giữ, bắt bấm "Đã hiểu"; 8/11 = hộp xác nhận + cấp 2 |
+| ĐNTĐ-53 màn 15 | **Duyệt A, ABW-06**; ngày **DD/MM/YYYY**; về màn khoá **chỉ khi bấm Khoá** |
+| ĐNTĐ-58 chữ mới | **Duyệt cả bảng** §3 |
+| Cách làm | Dựng **B → C → D → E liền**, mỗi đợt kiểm đủ, báo một lần; gặp lỗi chặn / cần quyết thì dừng hỏi. Kiểm panel thật (Report List, 9.2, đăng nhập) **sau E**. Repo git riêng **F:\Project\113_HMI** (chỉ trên máy, `core.autocrlf=false` để giữ mã băm), commit từng đợt — mốc đầu `f03b77d` |

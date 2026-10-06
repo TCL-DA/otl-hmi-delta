@@ -538,6 +538,7 @@ Chỉ ghi khi có lệnh "làm".
 | 06/10 00:34 | L32.1 | Sửa PH-85 (macro nhịp: khởi động lại bộ đếm khi chưa rang) + dựng lại AP3b + kiểm lại | `_script\ui_g3.py dung`; `test_ap3.py tinh|hmi|board` | AP3b `020bed7b` | `OTL-30A-AI-1006-v28-AP3b.dpa` `7305dcc22786f6ff` | ✅ test_ap3 tĩnh {'DAT': 14, 'CHO': 9}, HMIApp {'DAT': 46, 'LOI': 1}, board {'DAT': 21, 'CHO': 4}; còn PH-74 | `G3s\l32_*.log` |
 | 06/10 07:18 | AP4.A | Dựng đợt A: màn phụ cài đặt 5, 24, 25, 9, 30 (1024 × 514, CLOSESUBSCREEN trên nút điều hướng màn nền, hàng tiêu đề Vận hành / Hệ thống / Trước / Sau, thẻ dày 3×3, lý do khoá B2 / B8) | `_script\ui_g4.py dung` | AP3b `7305dcc2` | `OTL-30A-AI-1006-v28-AP4A.dpa` `164f5b946791e60b` | ✅ validate; bộ gác còn 1 đã biết (DNTD-11, đợt B); lint chính xác 5 màn EN/VI 0; chạm HMIApp 32/32; test_v28 don-vi 260/260, dung 18/18, bien-dich 11/11, chay 100/100 | `thu-nghiem\AP4\xem-A\`, `kiem-A\ket-qua.json` |
 | 06/10 08:12 | AP4.0-BE | Thiết kế bổ sung đợt B–E (L34): mockup 19, 10, hộp 11/16/17/18/20, màn 14, 15, 1, màn 30 + $M14 | thiet-ke/ap4/ve_ap4_be.py | kiểm kê v26, macro-v26, NGU-NGHIA | 23 mockup + to_BE_VI/EN | K1–K12 đạt 23/23; soi ảnh 23/23 | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md |
+| 06/10 08:28 | AP4.0-BE | Ghi quyết định L35 + tạo repo git 113_HMI | git init, core.autocrlf=false | 32 câu trả lời | mốc f03b77d | file lấy từ repo trùng mã băm | bao-cao §6 |
 
 ## Danh sách phát hiện — KHÔNG sửa trong lúc thi công (Q4)
 
@@ -695,6 +696,7 @@ Chỉ ghi khi có lệnh "làm".
 | ĐNTĐ-45 | 06/10 | Điều hướng màn cài đặt | E-NAV / E-NAV2 | Cách 1: màn phụ 1024×514 + CLOSESUBSCREEN (ABW-05). Cách 2: màn chính chép dock | **L32 "thử thêm rồi quyết" -> cách 1** |
 | ĐNTĐ-46 | 06/10 | Hàng tiêu đề màn cài đặt | Nút Exit cũ đi màn 9; cần nút về màn vận hành | Thêm nút "Hệ thống" (→ 9) + "Vận hành" (→ 2) | **DUYỆT (L33)** |
 | ĐNTĐ-47…58 | 06/10 | Đợt B–E: 19, 10, hộp, 14, 15, 1, $M14 → 30, nhãn, chữ mới | Thiết kế bổ sung AP4 | Xem bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §2 | CHỜ CHỦ MÁY |
+| ĐNTĐ-47…63 | 06/10 | Đợt B–E + cân (60–62), 2 trang màn 1 (59), "--:--" màn 19 (63) | 32 câu hỏi L35 | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §6 | DUYỆT (L35) — giữ 3 công tắc trùng dock; cân 2 số lẻ; $M32 0…30 kg |
 
 
 ## Codex review G2 — 05/10/2026
