@@ -7,6 +7,20 @@ Mục tiêu: chứng minh trên MÁY THẬT điều HMIApp không chứng minh �
 (1) khoá liên động theo ô gương `$9xx` (L46) khoá thật; (2) macro trên panel đọc đúng W40023 / W40022 do nút / hệ thống ghi;
 (3) phần hiển thị đợt G đúng như HMIApp.
 
+## Đã chuẩn bị sẵn (07/10 đêm)
+
+| Thứ | Ở đâu | Ghi chú |
+|---|---|---|
+| File màn hình để nạp | `thu-nghiem\AP4
+ap\AP4G_nap.dpa` | bản sao của `OTL-30A-AI-1006-v28-AP4G.dpa` (commit `f5a9190`) |
+| Firmware thử xưởng (debug bật) | `thu-nghiem\AP4
+apw\FW01_v3.13.0-rc1_enDebug1_thu-xuong.bin` | = bản board trên bàn đang chạy → **không cần nạp lại board** trừ khi board đang chạy bản khác |
+| Firmware giao khách (debug tắt) | `thu-nghiem\AP4
+apw\FW01_v3.13.0-rc1_enDebug0_giao-khach.bin` | mã nguồn commit `ca36125`; Flash 40,3 %, RAM 73,0 % (35 860 / 49 152 B) |
+| Mô phỏng trọn hệ đã chạy | `thu-nghiem\AP4\kiem_he_thong_g.py` → `he-thong-G\` | HMIApp + AP4G + **board ảo chạy FW-01**, chỉ thao tác chạm: **13/13 đạt**, log firmware 0 lỗi |
+
+Mô phỏng KHÔNG thay được máy thật ở đúng chỗ L46: HMIApp đọc coil Link2 khác panel thật. Các bước B1, B3 của mục 2 vẫn là phép đo chính.
+
 ## 0. Chuẩn bị (trước khi nạp)
 
 | # | Việc | Ai | Ghi chú |
