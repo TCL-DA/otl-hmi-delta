@@ -1,0 +1,132 @@
+[
+ {
+  "muc": "màn 6: \"Sau\" -> màn 12 (W40022 = 12)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 12: \"Trước\" -> màn 6 (W40022 = 6)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 12: \"Sau\" -> màn 13 (W40022 = 13)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 13: \"Trước\" -> màn 12 (W40022 = 12)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 6: \"Vận hành\" -> màn 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 13: \"Vận hành\" -> màn 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 2: \"Hồ sơ\" -> màn 6 (W40022 = 6)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 6: \"Làm mới\" ghi W40039 0 -> 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B2 = 0: chạm nút hồ sơ 03 -> W40203 = 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B2 = 1: chạm nút hồ sơ 07 -> W40207 giữ 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "ô DE: nhập 158.5 -> W40107 = 1585 (mong 1585)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "ô nhiệt nạp: nhập 195 -> $M23 = 1950 (mong 1950)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B8 = 1 (rang tự động): ô nhiệt nạp khoá, $M23 giữ 1950 (B8 đọc lại trước khi chạm = 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 12: ô dock \"Nạp liệu\" ghi W40007 0 -> 1 -> 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 12: \"Cài đặt\" mở màn phụ 1 (W40022 = 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B4 0 -> 1 (W40016 3 -> 0): icon khoá hiện giữa nút \"Xoá hồ sơ\" (vùng khác [863, 438, 882, 460])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B4 = 1: chạm \"Xoá hồ sơ\" không mở hộp 8 (W40022 = 6)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 6: \"So sánh\" mở màn phụ 19 (W40022 = 19)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 13: \"So sánh\" mở màn phụ 19 (W40022 = 19)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 19: \"Trước\" -> màn 6, màn phụ đóng (W40022 = 6, khác màn 6 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 19: \"Vận hành\" -> màn 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 19 đang mở, chạm \"Cảnh báo\" của màn nền -> 23, màn phụ đóng (W40022 = 23, khác None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 19 dòng Maillard: chưa có số liệu -> \"--:--\" / \"--\", có số liệu -> số (vùng khác [451, 259, 694, 283])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 19 dòng Phát triển: chưa có số liệu -> \"--:--\" / \"--\", có số liệu -> số (vùng khác [451, 351, 694, 375])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 19 dòng Sấy khô (đã có số liệu): cột \"Mẻ này\" không đổi giữa hai ảnh (khác None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "thu lai C.man",
+  "dat": true,
+  "ct": "[]"
+ }
+]

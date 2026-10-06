@@ -3,6 +3,7 @@
   L B11 (macro đặt 1 -> PHẢI khoá) · L B10 (0 -> mở) · L B13 (0 -> mở) · L B6 (board ghi) · nb B11 = $953.0 (1 -> khoá) · nb B10 = $952.0 (0 -> mở)
 Mỗi nút chạm 3 lần (qua VNC), đọc $960+n qua Modbus TCP trước / sau từng lần; 12 ảnh theo thời gian xem biển cấm có chớp không.
     python kiem_khoa_coil.py   -> coil/khoa/ket-qua.json + ảnh"""
+from panel_mk import MK  # noqa: E402  (L47: mật khẩu VNC từ biến môi trường OTL_PANEL_MK)
 import json, os, socket, struct, sys, time, warnings
 warnings.filterwarnings('ignore')
 sys.stdout.reconfigure(encoding='utf-8')
@@ -25,7 +26,7 @@ def doc(n):
 
 
 def main():
-    c = api.connect('169.254.116.153::5900', password='12345678')
+    c = api.connect('169.254.116.153::5900', password=MK)
     kq = []
     try:
         for i in range(12):

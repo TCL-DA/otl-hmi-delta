@@ -5,6 +5,7 @@
   B  Vận hành (2) -> Cảnh báo (23) -> Số liệu mẻ -> 10 -> Đồ thị -> 21                                    (nền 23, không qua 22)
   C  Vận hành (2) -> Cảnh báo (23) -> Thao tác (22) -> Số liệu mẻ -> 10 -> Đồ thị -> 21                    (nền 22, như lần lỗi)
 Mỗi bước chụp hàng tiêu đề."""
+from panel_mk import MK  # noqa: E402  (L47: mật khẩu VNC từ biến môi trường OTL_PANEL_MK)
 import os, sys, time, warnings
 warnings.filterwarnings('ignore')
 from vncdotool import api
@@ -13,7 +14,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/')
 RA = HERE + '/panel/de-nut'
 os.makedirs(RA, exist_ok=True)
-c = api.connect('169.254.116.153::5900', password='12345678')
+c = api.connect('169.254.116.153::5900', password=MK)
 ANH = []
 
 

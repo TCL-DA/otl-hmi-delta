@@ -4,6 +4,7 @@ ghép MP4 bằng ffmpeg vào kho media F:/Kho-anh/10_Video/HMI-v28-panel/<YYMMDD
   · tờ ghép 12 khung (xem bằng mắt)  · bản đồ điểm ĐỔI giữa các khung (nhấp nháy, nhảy số, vẽ lại dở, chữ đè)
   · số khung / giây thật, % điểm ảnh đổi mỗi khung, các vùng đổi -> nhat-ky.json (lưu cạnh clip + bản tóm tắt trong repo)
     python quay_clip.py <ten> [giay=5] [man=2]"""
+from panel_mk import MK  # noqa: E402  (L47: mật khẩu VNC từ biến môi trường OTL_PANEL_MK)
 import json, os, shutil, subprocess, sys, time, warnings
 warnings.filterwarnings('ignore')
 sys.stdout.reconfigure(encoding='utf-8')
@@ -21,7 +22,7 @@ TOM = HERE + '/panel/clip'
 def main():
     os.makedirs(TAM, exist_ok=True)
     os.makedirs(TOM, exist_ok=True)
-    c = api.connect('169.254.116.153::5900', password='12345678')
+    c = api.connect('169.254.116.153::5900', password=MK)
     try:
         if len(sys.argv) > 3 and sys.argv[3] == '2':
             c.mouseMove(51, 43)

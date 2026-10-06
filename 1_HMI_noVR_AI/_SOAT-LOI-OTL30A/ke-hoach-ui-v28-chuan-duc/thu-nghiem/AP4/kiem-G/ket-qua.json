@@ -1,0 +1,42 @@
+[
+ {
+  "muc": "DIAScreen dịch được",
+  "dat": true,
+  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL-30A-AI-1006-v28-AP4G', 'sap_khi_dong': False}"
+ },
+ {
+  "muc": "màn 23 $990 = 0: thẻ phủ, không còn chữ đỏ trong ô (điểm đỏ 0)",
+  "dat": true,
+  "ct": "0"
+ },
+ {
+  "muc": "màn 23 mã 412: $990 = 412, lộ tiêu đề đỏ + nút (điểm đỏ 622)",
+  "dat": true,
+  "ct": "622"
+ },
+ {
+  "muc": "chạm Xác nhận: $990 = 0, thẻ phủ lại (điểm đỏ 0)",
+  "dat": true,
+  "ct": "0"
+ },
+ {
+  "muc": "nút chế độ: icon ⇄ khi rảnh khác ổ khoá khi đang mẻ (vùng khác [777, 429, 799, 452])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "START: ▶ khi rảnh khác ổ khoá khi $923 = 1 (vùng khác [927, 429, 947, 451])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "START: ▶ khi rảnh khác ■ khi W40001 = 1 (vùng khác [927, 429, 947, 451], W40001 = 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mục Cài đặt: màn 2 sáng (230), mở màn 5 tối (63, $940 = 0), về màn 2 sáng lại (230)",
+  "dat": true,
+  "ct": "(230.20797674418543, 63.46005980066226, 230.20797674418543)"
+ }
+]

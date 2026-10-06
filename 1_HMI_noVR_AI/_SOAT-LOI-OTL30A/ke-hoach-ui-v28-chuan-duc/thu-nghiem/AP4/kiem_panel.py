@@ -3,6 +3,7 @@
 nút). Chạm bằng giao thức VNC (vncdotool -> x11vnc của panel), KHÔNG dùng chuột / phím của máy tính. Đọc ô nhớ $ / $M qua Modbus TCP
 502 của panel (4x 1..1024 -> $0.., 4x 2001.. -> $M0..). Ô của board (W4xxxx, B) không có trong bảng Modbus TCP -> đọc bằng ảnh.
     python kiem_panel.py      -> thu-nghiem/AP4/panel/*.png + ket-qua.json"""
+from panel_mk import MK  # noqa: E402  (L47: mật khẩu VNC từ biến môi trường OTL_PANEL_MK)
 import json, os, socket, struct, sys, time, warnings
 warnings.filterwarnings('ignore')
 sys.stdout.reconfigure(encoding='utf-8')
@@ -46,7 +47,7 @@ def tam(h):
 
 class Panel:
     def __init__(self):
-        self.c = api.connect('%s::5900' % IP, password='12345678')
+        self.c = api.connect('%s::5900' % IP, password=MK)
 
     def cham(self, x, y, cho=1.5):
         self.c.mouseMove(int(x), int(y))

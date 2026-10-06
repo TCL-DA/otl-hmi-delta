@@ -274,3 +274,37 @@ cờ do macro HMI tính (B3, B4, B5, B8, B10…B19) luôn đọc ra 0 → khoá 
 **Còn lại — chỉ làm được ở xưởng:** chép AP4F sang tên khác trước khi nạp (DIAScreen lưu đè); nạp USB, không chụp VNC lúc nạp; thử khoá thật
 (START, chế độ, gas, xoá, nhiệt nạp); bấm Start mẻ trên bàn để B2 = 1 xem đèn khoá board; quay clip + soi; `soak_panel.py`.
 Panel dự phòng đang chạy bản thử T-COIL3 — phải nạp bản chính. Board trên bàn đang FW-01 **enDebug = 1** (bản build riêng).
+
+## 15. L47 (06/10/2026 đêm) — đợt G: sửa theo bản chấm UI/UX AP4F
+
+Chấm điểm: `bao-cao\AP4F_cham-diem-UIUX.md` (83/100). Chủ máy chọn sửa mục 1, 4, 5, 6, 7a, 7b; ô tên hồ sơ **giữ 44 px**
+(đổi tên ít dùng, ô chọn đã 70 px — lệch VDI có chủ ý); mật khẩu đổi hết sang số chủ máy đưa (không ghi số ở đây).
+
+| Mục chấm | Đã làm (`_script\ui_g4g.py`) |
+|---|---|
+| 2.1 ô cảnh báo màn 23 | khi `$991 = 0` thẻ phủ "Không có cảnh báo nghiêm trọng chờ xác nhận" (chữ tĩnh mặt card, hiện khi `$991 = 0`); có mã thì lộ tiêu đề đỏ + mã + nút |
+| 2.11 nút xanh | nút Xác nhận đã xem mặt tối (header) chữ trắng như nút chính hộp thoại |
+| 2.6 tiêu đề cột | bảng 9.2 màn 10: `wTDateLen2 / wTTimeLen2 / wTIndexLen2` = Ngày / Giờ / STT (ngôn ngữ 2 trước đây bỏ trống → Delta tự hiện "TIME", "DATE") |
+| 2.5 dấu "#" | dòng "# = ngoài dải cho phép" dưới dải trạng thái 7 màn có ô nhập số (1, 5, 9, 24, 25, 30, 14) |
+| 2.7 chữ nút lệch | giữa nút chế độ: icon ⇄ (đèn 2:235 trạng thái 0); giữa START: ▶ / ■ theo W40001 (đèn mới, nằm DƯỚI đèn ổ khoá 2:240 — khoá thì ổ khoá che) |
+| 2.8 đơn vị trục | chữ "°C" đầu trục Y màn 2 và 21, cùng hàng chú giải (dải 40 px trên cùng vẫn trống — ĐNTĐ-09); trục thời gian không có số nên không ghi "phút" |
+| 2.4 dock Cài đặt | cờ `$940` (macro đồng hồ: W40022 ∈ {1, 5, 9, 24, 25, 30}) + hai đèn đè mục Cài đặt ở 6 màn chính có dock (mặt tối + icon trắng; chữ trắng) |
+| 2.10 chữ xám màn 19 | **không sửa**: chữ dùng màu `ink`; số 2,7:1 là đo nhầm (dấu "-", ":" quá mảnh) |
+
+**Bộ gác:** khoá chỉ-hiển-thị thêm `wT(Date|Time|Index)Len\d+` (tiêu đề cột bảng, như `TitleTextLen`); luật che PH-61 miễn đèn
+"mục điều hướng đang mở" — bit KHAI ở mục mới `den_dang_mo` (NAV-L47, gói AP4), trùng đúng hộp nút, trạng thái 0 không ảnh không chữ;
+macro DH-L47 nối cuối macro đồng hồ chỉ ghi `$940`, `$941` (`script\sua_cho_phep_l47.py`). Bẫy cấp lại số gặp lại (đèn mới nhận
+số của phần tử v26 đã xoá) — dùng `ui_g4e.SoMoi`.
+
+**Kết quả:** bản `OTL-30A-AI-1006-v28-AP4G.dpa` bộ gác **0/0/0**; `test_v28 don-vi` **326/326** (6 ca L47); HMIApp `kiem_g.py`
+**8/8** (thẻ phủ / lộ / phủ lại sau Xác nhận; icon ⇄, ▶, ■ và ổ khoá; mục Cài đặt tối khi mở màn 5, sáng khi về màn 2) + soi ảnh
+EN / VI (`thu-nghiem\AP4\kiem-G\soi_G*.png`); chạy lại bài cũ trên AP4G: B 26/26 · C 22/22 · D 24/24 · E 23/23 · L45 10/10 · F 16/16 (`kiem_*.py G`). Mốc `thu_vien_AP4G` (`script\ghi_moc_l47.py`), B0 đạt. Phiếu thử xưởng: `bao-cao\AP4G_phieu-thu-xuong.md`, kịch bản `thu-nghiem\AP4\kiem_panel_g.py`; mật khẩu VNC của mọi script panel đọc từ biến môi trường `OTL_PANEL_MK` (`panel_mk.py`).
+
+**Chưa làm — cần chủ máy ở DIAScreen:**
+- **Mật khẩu** PLC / VNC / điều khiển từ xa / web / Lua: VNC và eServer còn bản **mã hoá** trong bảng `NETAPP` (sổ lỗi 02/10) —
+  sửa riêng khoá INI có thể làm panel nhận sai mật khẩu, khoá mất VNC. Đổi trong DIAScreen (Options › Ethernet / VNC / eRemote).
+  Lưu ý: VNC chuẩn chỉ dùng 8 ký tự đầu. Sau khi đổi phải sửa tệp `nap\panel_OTL30A.vnc` và các script chụp VNC (`kiem_panel.py`, `quay_clip.py`).
+- **Nút trang cho bảng** (thay thanh cuộn ~10 px, màn 10 / 22 / 23): bảng Delta có sẵn khung nút chức năng (`FunctionKeyW/H`,
+  `FunctionKeyPartID0…`) nhưng chưa có file mẫu nào có gắn (quét 124 tệp .dpa). Cần chủ máy tick nút chức năng cho MỘT bảng trong
+  DIAScreen, lưu sang tên khác — em học cấu trúc rồi dựng cho cả ba bảng.
+- **Phải thử trên panel thật:** cờ `$940` đọc W40022 trong macro (W40022 do hệ thống panel ghi — HMIApp đúng, panel thật chưa đo, bài học L46).

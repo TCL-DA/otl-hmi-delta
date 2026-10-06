@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """L44: lặp lại lỗi Sig 11 trên panel thật (màn phụ 19 mở trên màn hồ sơ). Chạm qua VNC.
     python lap_sig11.py <nhan> <nen: 6|12|2> [giay_cho]"""
+from panel_mk import MK  # noqa: E402  (L47: mật khẩu VNC từ biến môi trường OTL_PANEL_MK)
 import sys, time, warnings, os
 warnings.filterwarnings('ignore')
 from vncdotool import api
@@ -8,7 +9,7 @@ from vncdotool import api
 HERE = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/')
 nhan, nen = sys.argv[1], sys.argv[2]
 cho = float(sys.argv[3]) if len(sys.argv) > 3 else 12
-c = api.connect('169.254.116.153::5900', password='12345678')
+c = api.connect('169.254.116.153::5900', password=MK)
 
 
 def cham(x, y, t=2.5):

@@ -65,3 +65,7 @@ skill gợi ý "AI-Native UI, Inter, dark mode" cho truy vấn "industrial HMI" 
 - Ảnh từ **HMIApp**, không phải panel thật (L46: panel thật đọc coil khác HMIApp). Màu / độ nét trên màn DOP-110 thật cần soi lại ở xưởng.
 - Đồ thị và bảng trống vì không có mẻ thật — chưa chấm được độ dày dữ liệu, mật độ trục khi đang rang.
 - Không đo được thời gian phản hồi chạm và phản hồi nhấn (pressed state) — cần quay clip trên panel thật.
+
+## 5. Sau đợt G (L47, 07/10/2026)
+
+Đã sửa mục 2.1, 2.4, 2.5, 2.6, 2.7, 2.8, 2.11 trong bản AP4G (báo cáo `AP4_thiet-ke-bo-sung_dot-BE.md` §15). Mục 2.10 là đo nhầm (chữ màu `ink`). Mục 2.3 giữ 44 px (chủ máy). Còn: 2.2 mật khẩu và 2.9 nút trang cho bảng — cần thao tác trong DIAScreen ở xưởng (`AP4G_phieu-thu-xuong.md` mục 0.3, 0.5).

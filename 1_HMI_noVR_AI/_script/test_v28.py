@@ -1077,6 +1077,33 @@ def don_vi_l46():
         kiem('L46 PH-61: %s đè nút 2:11 %s' % (ten_, 'bị bắt' if mong else 'không tính che'), bool(che) == mong, che[:2])
 
 
+def don_vi_l47():
+    """L47 (đợt G): tiêu đề ngày / giờ / STT bảng 9.x là khoá chỉ-hiển-thị; đèn "mục đang mở" ($940.0 khai ở den_dang_mo, gói AP4)
+    trùng hộp nút không tính che (PH-61) — bit khác, lệch hộp, gói AP3 vẫn bị bắt; macro đồng hồ chỉ nối thêm $940 / $941."""
+    import ui_g3 as G3
+    import ui_g4g as G4G
+    _thu_gac('L47: tiêu đề cột ngày / giờ / STT tiếng Việt bảng 10:1', G4G.bang_10, goi='AP4', khong='', tho=True)
+    hop75 = G.chup(K.SRC)[0]['el'][('2', '75')]['hop']
+
+    def den(bit='$940.0', lech=0):
+        def f(k):
+            m = k.them_den('2', bit)
+            k.hop('2', m, (hop75[0] + lech, hop75[1], hop75[2] + lech, hop75[3]))
+            k.dat_anh('2', m, k.mat_anh('g-test-mat_%dx%d' % (hop75[2] - hop75[0], hop75[3] - hop75[1]), hop75[2] - hop75[0],
+                                        hop75[3] - hop75[1], lambda d, S_: d.rectangle([0, 0, 999, 999], fill=K.mau('header'))), states=[1])
+        return f
+    for ten_, f, goi, mong in (('đèn $940.0 trùng hộp mục Cài đặt (AP4)', den(), 'AP4', False),
+                               ('đèn $940.0 kiểm gói AP3', den(), 'AP3', True),
+                               ('đèn $941.0 (bit không khai)', den('$941.0'), 'AP4', True),
+                               ('đèn $940.0 lệch hộp 2 px', den(lech=2), 'AP4', True)):
+        r = _thu_gac('L47: %s' % ten_, f, goi=goi)
+        che = [v for v in r['vi_pham_chuc_nang'] if 'PH-61' in str(v[0]) and v[1] == '2:75']
+        kiem('L47 PH-61: %s %s' % (ten_, 'bị bắt' if mong else 'không tính che'), bool(che) == mong, che[:2])
+    _thu_gac('L47: đồng hồ nối cuối cờ $940', lambda k: G3.noi_cuoi_macro(k, 'ClockMacro', G4G.MACRO_DH), goi='AP4', khong='', tho=True)
+    _thu_gac('L47: đồng hồ nối cuối ghi $942', lambda k: G3.noi_cuoi_macro(k, 'ClockMacro', G4G.MACRO_DH + '$942 = 1\n'), goi='AP4',
+             mong='MACRO chung sai luật', trong='$942', tho=True)
+
+
 def don_vi():
     don_vi_kit()
     don_vi_gac()
@@ -1089,6 +1116,7 @@ def don_vi():
     don_vi_l42()
     don_vi_l45()
     don_vi_l46()
+    don_vi_l47()
     don_vi_kieu()
     return luu_kq('don-vi')
 

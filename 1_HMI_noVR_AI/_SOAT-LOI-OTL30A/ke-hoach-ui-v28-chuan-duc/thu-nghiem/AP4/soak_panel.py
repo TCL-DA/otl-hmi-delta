@@ -3,6 +3,7 @@
 đầu: màn phụ 19 mở trên màn 12, luồng PollingInvisibleVar). Board trên bàn, không tải (chủ máy cho chạm mọi nút).
 Phát hiện sập: chữ đỏ nhật ký lỗi ở dải trên cùng + hộp "Error Sig" -> lưu ảnh, ghi vòng / bước / giờ, bấm YES, chờ 20 s, chạy tiếp.
     python soak_panel.py <phút>   -> thu-nghiem/AP4/panel/soak/nhat-ky.txt + ảnh lỗi"""
+from panel_mk import MK  # noqa: E402  (L47: mật khẩu VNC từ biến môi trường OTL_PANEL_MK)
 import os, sys, time, warnings, json
 warnings.filterwarnings('ignore')
 sys.stdout.reconfigure(encoding='utf-8')
@@ -40,7 +41,7 @@ def sap(p):
 def main():
     ghi('BAT DAU soak %.0f phut' % PHUT)
     t0, vong, n_sap = time.time(), 0, 0
-    c = api.connect('169.254.116.153::5900', password='12345678')
+    c = api.connect('169.254.116.153::5900', password=MK)
     try:
         while time.time() - t0 < PHUT * 60:
             vong += 1

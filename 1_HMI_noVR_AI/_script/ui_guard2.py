@@ -73,8 +73,9 @@ HT_EL = re.compile(r'''^(?:
     SmoothFont|UseBMPText|AutoResizeByText|AutoResizeMargin|EnableShadowEffect|Shadow(?:BlurRadius|OffsetX|OffsetY)|
     \w*Color\d*|\w*Font(?:Name|Size)[\w-]*|Unit(?:Bold|Italic|Underline)|\w*Grad[A-Za-z]*\d*|
     \w*Fill(?:AngleArg|XArg|YArg|StopPos\d+|Style|Type)|w\w*TextLen[\w-]*|TitleTextLen[\w-]*|UnitTextLen\d+|
-    GoToScreenName|ConfirmScreenName
-)$''', re.X)
+    GoToScreenName|ConfirmScreenName|
+    wT(?:Date|Time|Index)Len\d+
+)$''', re.X)                                             # L47: tiêu đề cột ngày / giờ / STT của bảng 9.x theo ngôn ngữ (như TitleTextLen)
 HT_ST = re.compile(r'''^(?:
     \w*Color\d*|\w*Fill\w*|Font\w*|wTextLen\d+|PIB\ Name|Picture\ Name|Picture\w+|UsePictureCoord|StretchMode|
     TransEffect|BorderStyle
@@ -723,7 +724,17 @@ def _den_chi_chu(v):
     return _g(v, 'Type') == '2' and v.get('style') == '3' and bool(v.get('anh_st')) and not any(v['anh_st']) and bool(v.get('chu'))
 
 
-def _luat_che(S):
+def _den_dang_mo(vn, vh, bit_mo=()):
+    """L47 (mục 2.4): đèn "mục điều hướng đang mở" — đọc bit nội bộ KHAI ở mục den_dang_mo, trùng ĐÚNG hộp nút, Style 3, hai
+    trạng thái, trạng thái 0 không ảnh, đèn không mang chữ: tắt thì không vẽ gì, bật thì vẽ mặt "đang mở" của chính nút đó
+    (đèn không nhận chạm — nút dưới vẫn bấm được). Thiếu một điều kiện -> vẫn tính che."""
+    rv = _g(vh, 'ReadVar') or ''
+    return (rv in bit_mo and _g(vh, 'Type') == '2' and vh.get('style') == '3' and re.fullmatch(r'\$\d+\.\d+', rv) is not None
+            and len(vh.get('anh_st') or []) == 2 and vh['anh_st'][0] == '' and not vh.get('chu')
+            and tuple(vh['hop']) == tuple(vn['hop']))
+
+
+def _luat_che(S, bit_mo=()):
     """PH-61 (review lần 2): hình hoặc đèn (loại 10 không phải chữ, loại 2) vẽ SAU một phần tử có tác động và che ≥ 50 % hộp của nó
     là làm mất nút bằng hình — chữ (10.6) và đèn nhỏ đặt trên nút là cách v28 dựng nhãn nên không tính."""
     out = {}
@@ -737,7 +748,7 @@ def _luat_che(S):
         for pn, vn in nut:
             dt = max(1, (vn['hop'][2] - vn['hop'][0]) * (vn['hop'][3] - vn['hop'][1]))
             for ph, vh in hinh:
-                if vh['index'] <= vn['index'] or _chi_hien_khi_khoa(vn, vh):
+                if vh['index'] <= vn['index'] or _chi_hien_khi_khoa(vn, vh) or _den_dang_mo(vn, vh, bit_mo):
                     continue
                 w = min(vn['hop'][2], vh['hop'][2]) - max(vn['hop'][0], vh['hop'][0])
                 h = min(vn['hop'][3], vh['hop'][3]) - max(vn['hop'][1], vh['hop'][1])
@@ -902,7 +913,8 @@ def so_giao_dien(A, B, ds, nhan=None, man_thu=(), phat_hanh=False, goi=None):
     for s, m in _man_moi(ds, goi).items():
         if s not in A['scr']:
             chep.setdefault(str(m['nhu_man']), []).append(s)
-    for luat in (_luat_hinh, _luat_che, _luat_dau):
+    bit_mo = {m['bit'] for m in ds.get('den_dang_mo', []) if _dung_goi(m, goi)}        # L47
+    for luat in (_luat_hinh, lambda S_: _luat_che(S_, bit_mo), _luat_dau):
         cu = set(luat(A))
         cu |= {(k[0], s) + k[2:] for k in cu if len(k) > 1 and k[1] in chep for s in chep[k[1]]}
         vp += [v for k, v in sorted(luat(B).items(), key=lambda x: str(x[0])) if k not in cu]

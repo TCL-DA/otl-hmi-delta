@@ -139,8 +139,9 @@ def phan_den(S, ra):
 
 
 def main():
-    dung = json.load(open(HERE + '/dung_AP4F.json', encoding='utf-8'))
-    ra = HERE + '/kiem-F'
+    ban = sys.argv[1] if len(sys.argv) > 1 else 'F'             # L47: chạy lại trên bản dựng sau (vd 'G')
+    dung = json.load(open(HERE + '/dung_AP4%s.json' % ban, encoding='utf-8'))
+    ra = HERE + '/kiem-F' + ('' if ban == 'F' else '-tren-%s' % ban)
     os.makedirs(ra, exist_ok=True)
     S, _ = G.chup(dung['ban'])
     b = t_exact.dpa_build(dung['ban'])

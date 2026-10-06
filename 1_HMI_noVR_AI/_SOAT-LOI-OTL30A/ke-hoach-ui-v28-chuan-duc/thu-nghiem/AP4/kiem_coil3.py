@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """L46 đo T-COIL3 trên panel thật: mỗi hàng (B21 macro đồng hồ · B22 macro nền · B4 · B11) — chữ ẩn/hiện qua 20 khung, đèn, khoá
 (chạm 3 lần, đọc $960+n qua Modbus TCP). In bảng + lưu coil/coil3/ket-qua.json."""
+from panel_mk import MK  # noqa: E402  (L47: mật khẩu VNC từ biến môi trường OTL_PANEL_MK)
 import json, os, socket, struct, sys, time, warnings
 warnings.filterwarnings('ignore')
 sys.stdout.reconfigure(encoding='utf-8')
@@ -27,7 +28,7 @@ def toi(im, hop):
 
 
 def main():
-    c = api.connect('169.254.116.153::5900', password='12345678')
+    c = api.connect('169.254.116.153::5900', password=MK)
     kq = []
     try:
         ks = []

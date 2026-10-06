@@ -847,7 +847,7 @@
  {
   "muc": "bộ gác cho qua: CX-01 macro đồng hồ: chốt $990 ở gói AP4",
   "dat": true,
-  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46']\"]"
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46', 'DH-L47']\"]"
  },
  {
   "muc": "bộ gác bắt: CX-01 macro đồng hồ: DỊCH LẠI cả macro rồi nối (đổi cờ dòng gốc — PH-24)",
@@ -1512,7 +1512,7 @@
  {
   "muc": "bộ gác cho qua: L46: đồng hồ nối cuối ô gương B8 / B10 / B11",
   "dat": true,
-  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46']\"]"
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46', 'DH-L47']\"]"
  },
  {
   "muc": "bộ gác bắt: L46: đồng hồ nối cuối ghi $929",
@@ -1538,6 +1538,41 @@
   "muc": "L46 PH-61: đèn có ảnh ở trạng thái 1 đè nút 2:11 bị bắt",
   "dat": true,
   "chi_tiet": "[('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:11', '2:8', 1.0)]"
+ },
+ {
+  "muc": "bộ gác cho qua: L47: tiêu đề cột ngày / giờ / STT tiếng Việt bảng 10:1",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "L47 PH-61: đèn $940.0 trùng hộp mục Cài đặt (AP4) không tính che",
+  "dat": true,
+  "chi_tiet": "[]"
+ },
+ {
+  "muc": "L47 PH-61: đèn $940.0 kiểm gói AP3 bị bắt",
+  "dat": true,
+  "chi_tiet": "[('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:75', '2:8', 1.0)]"
+ },
+ {
+  "muc": "L47 PH-61: đèn $941.0 (bit không khai) bị bắt",
+  "dat": true,
+  "chi_tiet": "[('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:75', '2:8', 1.0)]"
+ },
+ {
+  "muc": "L47 PH-61: đèn $940.0 lệch hộp 2 px bị bắt",
+  "dat": true,
+  "chi_tiet": "[('HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)', '2:75', '2:8', 0.97)]"
+ },
+ {
+  "muc": "bộ gác cho qua: L47: đồng hồ nối cuối cờ $940",
+  "dat": true,
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46', 'DH-L47']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: L47: đồng hồ nối cuối ghi $942",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối ghi $942 (1 ô, lệnh GAN) ngoài dải được khai'])"
  },
  {
   "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",

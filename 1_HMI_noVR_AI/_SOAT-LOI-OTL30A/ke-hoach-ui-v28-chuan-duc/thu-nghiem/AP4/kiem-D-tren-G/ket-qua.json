@@ -1,0 +1,122 @@
+[
+ {
+  "muc": "DIAScreen dịch được",
+  "dat": true,
+  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL-30A-AI-1006-v28-AP4G'}"
+ },
+ {
+  "muc": "hộp 8 mở trên màn 6 (W40022 = 8)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 8: Huỷ -> đóng hộp (W40022 = 6), $777 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 8: Xoá -> W40018 0 -> 1, đóng hộp (W40022 = 6)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 11 mở trên màn 6 (W40022 = 11)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 11: Huỷ -> đóng hộp (W40022 = 6), $777 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 11: Xoá -> W40019 0 -> 1, đóng hộp (W40022 = 6)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 16 mở (W40022 = 16)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 16: Huỷ -> W40001 = 0, W40151 = 0, đóng (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 16: Ghi đè -> W40001 = 1, W40151 = 1, đóng (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 17 mở (W40022 = 17)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 17: Đã hiểu -> đóng (W40022 = 2), $10 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 18 mở (W40022 = 18)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 18: Đã hiểu -> đóng (W40022 = 2), $10 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 20 mở trên màn 9 (W40022 = 20)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "hộp 20: Dừng dò -> W40032 = 0, W40150 = 0, đóng (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 14 mở (W40022 = 14)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B2 = 0: + nhiệt độ đích -> $M52 = 201 (mong 201)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B2 = 1: + nhiệt độ đích bị khoá -> $M52 = 201 (PH-90)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "nút làm nóng: W40040 0 -> 1",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 14: Trước -> màn 1 (W40022 = 1)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 14: Vận hành -> màn 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 15 mở (W40022 = 15)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "thu lai C.man",
+  "dat": true,
+  "ct": "[(2, 8)]"
+ }
+]
