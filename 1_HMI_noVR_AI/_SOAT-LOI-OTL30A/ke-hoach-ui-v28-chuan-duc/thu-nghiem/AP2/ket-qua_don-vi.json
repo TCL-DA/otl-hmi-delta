@@ -357,7 +357,7 @@
  {
   "muc": "bộ gác bắt: CX-02 màn khởi động (mục Application)",
   "dat": true,
-  "chi_tiet": "('ĐỔI mục Application ngoài macro chung và khoá project đã khai', 'f891c5d29af4', 'f202d4e239cd')"
+  "chi_tiet": "('ĐỔI mục Application ngoài macro chung và khoá project đã khai', 'aff8a0eed919', '7099eeae563a')"
  },
  {
   "muc": "bộ gác cho qua: MOD-04a-du",
@@ -847,7 +847,7 @@
  {
   "muc": "bộ gác cho qua: CX-01 macro đồng hồ: chốt $990 ở gói AP4",
   "dat": true,
-  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01']\"]"
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h']\"]"
  },
  {
   "muc": "bộ gác bắt: CX-01 macro đồng hồ: DỊCH LẠI cả macro rồi nối (đổi cờ dòng gốc — PH-24)",
@@ -1373,6 +1373,46 @@
   "muc": "bộ gác bắt: canh_bao_chot: sửa chữ dòng cũ 275 kèm dòng chốt đúng",
   "dat": true,
   "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"phần cũ của khối [Alarm] bị đổi từ byte 123070: b'}1@W40041\\\\r\\\\nwMessageLen275-000=28\\\\r\\\\n4\\\\x001\\\\"
+ },
+ {
+  "muc": "bộ gác cho qua: SCR-01: bảo vệ màn hình 30 phút",
+  "dat": true,
+  "chi_tiet": "['SCR-01']"
+ },
+ {
+  "muc": "bộ gác bắt: SCR-01: bảo vệ màn hình 5 phút (khác mục)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá project', 'SaveScrDelayTime', '1', '5')"
+ },
+ {
+  "muc": "bộ gác bắt: SCR-01: khai ở gói AP4, kiểm gói AP3",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá project', 'SaveScrDelayTime', '1', '30')"
+ },
+ {
+  "muc": "bộ gác cho qua: CAN-03: macro nền ngưỡng đèn cân 2400 (gói AP4)",
+  "dat": true,
+  "chi_tiet": "[\"['CAN-03']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: CAN-03: ngưỡng 46 (gói AP4) vẫn bị chặn",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 0, đặc tả C5-nen-L42 đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Lin"
+ },
+ {
+  "muc": "bộ gác bắt: CAN-03: ngưỡng 2399 (gói AP4) bị chặn",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 0, đặc tả C5-nen-L42 đòi 1 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Lin"
+ },
+ {
+  "muc": "bộ gác bắt: CAN-03: ngưỡng 2400 kiểm ở gói AP3 bị chặn",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['{Link2}1@W40124 ra 1, bản gốc ra 0 khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015"
+ },
+ {
+  "muc": "bộ gác bắt: CAN-03: ngưỡng 2400 nhưng ghi thêm W40001 (gói AP4)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.BackgroundMacroLen', ['có lệnh GAN ghi {Link2}1@W40001 (1 ô) chạm ô cấm {Link2}1@W40001'])"
  },
  {
   "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",
