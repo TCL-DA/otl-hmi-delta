@@ -1,0 +1,22 @@
+DAT DIAScreen dịch được — {'build': 'F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\OTL-30A-AI-1006-v28-AP4C', 'sap_khi_dong': False}
+DAT màn 10: "Đồ thị" -> màn 21 (W40022 = 21)
+DAT màn 21: "Bảng số" -> màn 10 (W40022 = 10)
+DAT màn 10: "Trước" -> màn 9 (W40022 = 9)
+DAT màn 21: "Trước" -> màn 9 (W40022 = 9)
+DAT màn 10: "Vận hành" -> màn 2, màn phụ đóng (W40022 = 2, khác màn 2 chuẩn None)
+DAT màn 21: "Vận hành" -> màn 2, màn phụ đóng (W40022 = 2, khác màn 2 chuẩn None)
+DAT màn 21 đang mở, chạm "Cảnh báo" của màn nền -> 23, màn phụ đóng (W40022 = 23, khác None)
+DAT màn 23: "Thao tác" -> màn 22 (W40022 = 22)
+DAT màn 22: "Cảnh báo" -> màn 23 (W40022 = 23)
+DAT màn 23: "Số liệu mẻ" -> màn 10 (W40022 = 10)
+DAT màn 10 mở từ 23: "Vận hành" -> màn 2 (W40022 = 2)
+DAT màn 22: "Số liệu mẻ" -> màn 10 (W40022 = 10)
+DAT màn 22: "Vận hành" -> màn 2 (W40022 = 2)
+DAT màn 23: "Vận hành" -> màn 2 (W40022 = 2)
+DAT mã 410 -> $990 = 410
+DAT mã về 0 -> $990 vẫn = 410
+DAT chạm "Xác nhận đã xem" -> $990 = 0
+DAT bảng "Đang có": dòng chờ xác nhận mất sau khi xác nhận (vùng khác [15, 152, 690, 176])
+DAT mã 401 còn, chạm xác nhận -> macro chốt lại $990 = 401
+DAT mã hết rồi xác nhận -> $990 = 0
+KET QUA dot C cham: 22/22 dat

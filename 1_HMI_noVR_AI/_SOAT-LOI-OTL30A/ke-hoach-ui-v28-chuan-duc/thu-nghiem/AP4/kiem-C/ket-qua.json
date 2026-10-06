@@ -1,0 +1,112 @@
+[
+ {
+  "muc": "DIAScreen dịch được",
+  "dat": true,
+  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL-30A-AI-1006-v28-AP4C', 'sap_khi_dong': False}"
+ },
+ {
+  "muc": "màn 10: \"Đồ thị\" -> màn 21 (W40022 = 21)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 21: \"Bảng số\" -> màn 10 (W40022 = 10)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 10: \"Trước\" -> màn 9 (W40022 = 9)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 21: \"Trước\" -> màn 9 (W40022 = 9)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 10: \"Vận hành\" -> màn 2, màn phụ đóng (W40022 = 2, khác màn 2 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 21: \"Vận hành\" -> màn 2, màn phụ đóng (W40022 = 2, khác màn 2 chuẩn None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 21 đang mở, chạm \"Cảnh báo\" của màn nền -> 23, màn phụ đóng (W40022 = 23, khác None)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 23: \"Thao tác\" -> màn 22 (W40022 = 22)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 22: \"Cảnh báo\" -> màn 23 (W40022 = 23)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 23: \"Số liệu mẻ\" -> màn 10 (W40022 = 10)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 10 mở từ 23: \"Vận hành\" -> màn 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 22: \"Số liệu mẻ\" -> màn 10 (W40022 = 10)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 22: \"Vận hành\" -> màn 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 23: \"Vận hành\" -> màn 2 (W40022 = 2)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã 410 -> $990 = 410",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã về 0 -> $990 vẫn = 410",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "chạm \"Xác nhận đã xem\" -> $990 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "bảng \"Đang có\": dòng chờ xác nhận mất sau khi xác nhận (vùng khác [15, 152, 690, 176])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã 401 còn, chạm xác nhận -> macro chốt lại $990 = 401",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã hết rồi xác nhận -> $990 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "thu lai C.man",
+  "dat": true,
+  "ct": "[]"
+ }
+]

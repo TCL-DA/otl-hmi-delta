@@ -130,3 +130,26 @@ Dựng theo đợt (cùng cách L33): B (19 + DNTD-11b ô `$M23` màn hồ sơ, 
 
 **Việc kế tiếp (3):** dựng đợt C trong `ui_g4c.py` — xem `trang-thai.json → ap4_be_thi_cong_06_10.dot_c_viec_ke`.
 
+
+## 9. Thi công — L41 (06/10/2026, "làm tiếp"): ĐỢT C DỰNG XONG + KIỂM ĐẠT
+
+**Bản:** `OTL-30A-AI-1006-v28-AP4C.dpa` `cdcd0e68eaca8fe7` — `_script\ui_g4c.py dung` (cộng dồn A → B → C; `ui_g4b.py` không sửa, AP4B dựng lại giữ mã băm). Mục cho phép: `script\sua_cho_phep_l41.py` (bản trước ở `luu-tru\truoc-L41\`).
+
+| Màn | Vai | Nội dung |
+|---|---|---|
+| 10 | màn phụ 1024 × 514, tab **Bảng số** | bảng 9.2 v26 (bộ đệm 1) trên thẻ; "Trước" = 10:2 đổi đích 5 → **9** (ĐNTĐ-49, C-NK-01) |
+| 21 (mới, chép 10 — C-MAN-01) | tab **Đồ thị** | bản sao 9.1 màn 2 (2:77, cùng bộ đệm 1) bỏ con trỏ CUR-01 (C-DT-01); chú giải căn phải dưới dải 40 px |
+| 23 | màn chính, tab **Cảnh báo** (mockup 06) | 11.2 "Đang có" nhập từ ví dụ Delta như T-ALM2 (C-CB-02) · 11.1 "Lịch sử" = bản sao 1:32 (C-CB-01) · thẻ xác nhận: mã chờ `$990` + nút 1.7 "Xác nhận đã xem" (ALM-05b) |
+| 22 (mới, chép 23 — C-MAN-02) | tab **Thao tác** | nhật ký thao tác 9.5 v26; 9.5 bỏ khỏi 23 (C-TT-01, bằng chứng máy `thu-nghiem\AP4\C-TT-01_9.5.json`: 22:1 cùng vân tay 23:1 v26) |
+
+Tab = bản sao nút Exit 5:24 chỉ khác đích (C-TAB-01); tab đang mở = khối + chữ tĩnh. Mọi nút điều hướng màn nền đóng thêm màn phụ 21. Cảnh báo chốt: 12 dòng 276…287 ("410 - CHỜ XÁC NHẬN - …" / "AWAITING ACK"), kích theo `$990` (ALM-05d); macro đồng hồ nối cuối `IF W40041 >= 401` và `<= 430` → `$990` (ALM-05m). Hai bảng 11.x đổi nền xám #DCDCDC của v26 sang nền thẻ trắng (chỉ khoá màu).
+
+**Kiểm:** bộ gác 0 / 0 / 0 (854 đổi được phép) · validate đạt (23 màn) · DIAScreen dịch được · chạm HMIApp `thu-nghiem\AP4\kiem_c.py` **22/22** (tab 10↔21, 23↔22, 23/22 → 10 mở màn phụ từ màn nền, Trước → 9, Vận hành → 2 và màn phụ đóng, nút Cảnh báo màn nền đóng 21; mã 410 → `$990` = 410, mã về 0 vẫn giữ, xác nhận → 0 và dòng chờ mất khỏi bảng Đang có, mã 401 còn thì chốt lại) · `test_v28 don-vi` 286/286 · soi ảnh EN + VI 4 màn (`thu-nghiem\AP4\kiem-C\e_*.png`) · mốc `thu_vien_AP4C` ghi lại (`script\ghi_moc_l41.py`), B0 đạt.
+
+**Phát hiện (không sửa trong lúc làm):**
+- PH-105: 11.2 nhập từ ví dụ Delta chỉ một ngôn ngữ → tiêu đề cột ở tiếng Việt vẫn "No / Trigger / Message"; 11.1 v26 cũng để tiêu đề cột tiếng Anh ở cả hai ngôn ngữ. Cột Message cắt chữ dòng tiếng Việt dài (độ rộng cột là khoá chức năng — muốn nới phải có mục).
+- PH-106: bài thử — gọi lại `C.man(23)` khi đang ở 23 thì lần chạm tab kế không ăn (lượt 1: 21/22); đo riêng `kiem_c_tab23.py` 6/6 đạt → lỗi của bài thử, đã sửa `kiem_c.chuyen`.
+- Dải trạng thái màn 23 chưa có huy hiệu "⚠ n" như mockup 06 (giống các màn B) — chờ quyết khi làm đợt E.
+- HMIApp không có dữ liệu bộ đệm lịch sử → bảng 9.2 / đồ thị 9.1 màn 10/21 hiện trống; nội dung phải kiểm trên **panel thật** (cùng Report List, đăng nhập — sau E).
+
+**Việc kế tiếp:** đợt D (11, 16, 17, 18, 20, 14, 15). Mã kế ĐNTĐ-66, PH-107.

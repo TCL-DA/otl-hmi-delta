@@ -199,7 +199,7 @@
    "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39"
   },
   "thu_vien_AP4C": {
-   "_ghi_chu": "Sau L40 (mo bo gac dot C: them_man + canh_bao_chot + nhu_mau (phan tu goc o file vi du Delta, dung ma bam); muc C-MAN-01/02, ALM-05d, ALM-05b (nut 1.7) + nhan $990 qua script/sua_cho_phep_l40.py; gom ca muc cho phep dot B L38 chua ghi moc): test_v28 don-vi 286/286 (26 ca L40; CX-02, CX-03 doi ky vong sang luat moi); bo gac tren ban AP4B van 0/0/0; nut 1.7 tren HMIApp 12/12 (thi_nghiem_nut_17.py). Phan dung / bien-dich / chay cua test_v28 KHONG chay lai o L40 (khong doi Kit). Doi tiep phai co lenh va ghi moc moi",
+   "_ghi_chu": "Sau L41 (dung dot C: man 10/21 nhat ky Bang so/Do thi, man 23/22 Canh bao/Thao tac, 12 dong cho xac nhan 276..287, macro chot ALM-05m, nut 1.7; muc cho phep script/sua_cho_phep_l41.py): ban OTL-30A-AI-1006-v28-AP4C.dpa bo gac 0/0/0, validate dat, DIAScreen dich duoc, cham HMIApp kiem_c.py 22/22, test_v28 don-vi 286/286. Doi tiep phai co lenh va ghi moc moi",
    "../../_script/ui_kit_v28.py": "af43f012e057a40f",
    "../../_script/ui_parts_v28.py": "1c4033c9c9356d3d",
    "../../_script/ui_guard2.py": "69169ce2d054b556",
@@ -208,15 +208,16 @@
    "../../_script/test_v28.py": "5fc45463d5d84e08",
    "../../_script/ui_g3.py": "23f5e9fba8fe9091",
    "../../_script/test_ap3.py": "51ac050bc6973124",
-   "thiet-ke/cho-phep-doi-chuc-nang.json": "4e06146a04178cdf",
-   "thiet-ke/nhan-chuc-nang.json": "cda444bbe75980f9",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "1e0571209b2f893d",
+   "thiet-ke/nhan-chuc-nang.json": "1dd4db61e4dadd68",
    "thu-nghiem/AP2/che_do_ve.py": "e38a882cc5ab3e3a",
    "../../_script/ui_g4.py": "19512d741660f699",
    "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39",
    "../../_script/ui_g4b.py": "83d217ea12a0c8cd",
    "thu-nghiem/AP4/kiem_be.py": "7e523a7dbcb9a7c8",
-   "../../_script/ui_g4c.py": "27e793b1b67ae062",
-   "thu-nghiem/AP4/thi_nghiem_nut_17.py": "31acaa4ff52d5c5d"
+   "../../_script/ui_g4c.py": "10892c1b34bd4a6a",
+   "thu-nghiem/AP4/thi_nghiem_nut_17.py": "31acaa4ff52d5c5d",
+   "thu-nghiem/AP4/kiem_c.py": "276fbd3f45acb4e6"
   }
  },
  "quyet_dinh_nguon": "Chu may uy quyen cho Claude quyet (L11) va duyet (L13) ngay 04/10/2026. Ly do: SOAT-KE-HOACH-Rev2.md §3. Doi truoc cong lien quan: chu may noi la doi; sau cong: qua DNTD.",
@@ -1547,12 +1548,6 @@
    "xem": "thu-nghiem/AP4/xem_be.py B",
    "commit": "9a35b4d"
   },
-  "dot_c_viec_ke": [
-   "dung dot C trong _script/ui_g4c.py (them chuoi(dot) giong ui_g4b, MAN_DOT C = 10, 21, 23, 22): man 10 tab Bang so (9.2 v26) + man 21 tab Do thi (chep 10, thay 9.2 bang do thi doc cung bo dem lich su - can muc them_phan_tu cho 9.x); man 23 theo mockup 06: tab Canh bao + man 22 tab Thao tac (9.5) - chon man nao giu 9.5 phai doc mockup 06 truoc",
-   "canh bao chot: noi 12 dong 276..287 cho ma 401..412 (ban sao dong 264..275, AlarmVar=$990, chu \"CHO XAC NHAN <ma> ...\" EN/VI) + macro ALM-05m (IF W40041 >= 401 va <= 430 -> $990 = W40041, noi cuoi ClockMacro) - cach noi khoi [Alarm] xem test_v28._dong_alarm/_noi_alarm",
-   "nut Xac nhan: G4C.nhap_nut17(..., \"$990\", 0, \"Acknowledge\", \"Xac nhan da xem\", ini_v26) tren man 23/22, roi Kit dat kieu v28",
-   "sau dung: gac (kieu gom 10, 21, 22, 23), bien dich, cham HMIApp, soi anh; roi D, E"
-  ],
   "phat_hien": [
    "PH-99",
    "PH-100",
@@ -1574,19 +1569,19 @@
   },
   "ma_ke": "DNTD-66, PH-105",
   "dot_c_l41": {
-   "trang_thai": "DANG DUNG DOT C - CHUA CO BAN AP4C DUNG XONG (dung giua chung theo lenh chu may)",
-   "da_lam": [
-    "script/sua_cho_phep_l41.py DA CHAY: C-TAB-01 (tab = ban sao 5:24 goto 21/10/22/23), C-NK-01 (10:2 -> man 9) + C-NK-01b (21), C-DT-01 (do thi man 21 = ban sao 2:77 bo con tro CUR-01), C-CB-01 (11.1 lich su = ban sao 1:32), C-CB-02 (11.2 dang co nhap tu Alarm function - EN.dpa man 8 #22 nhu T-ALM2 AP0), C-TT-01 (xoa 23:1 9.5, dieu kien = bang chung thu-nghiem/AP4/C-TT-01_9.5.json do ui_g4c.bang_chung_tt ghi), TT-AP4C (man 10, 23), MP-01 + man 10, C-MAN-01 khac = kich thuoc man phu, NAV-01/02/03 them CLOSESUBSCREEN 21, NAV-03/DOCK-04 them man 22, VH-01 them 10/21; nhan GoTo:21/10/22/9/23. Ban truoc o luu-tru/truoc-L41/",
-    "_script/ui_g4c.py: them phan dung dot C (dot_c, chuoi_c, dung_c, gac_c, bang_chung_tt, dong_chot, MACRO_CHOT); man 23 = tab Canh bao (mockup 06), man 22 = tab Thao tac (9.5 chep theo man), man 10 = Bang so, man 21 = Do thi"
+   "trang_thai": "DOT C DUNG XONG + KIEM DAT (L41)",
+   "ban": "OTL-30A-AI-1006-v28-AP4C.dpa cdcd0e68eaca8fe7",
+   "kiem": "bo gac 0/0/0; validate dat; DIAScreen dich; HMIApp kiem_c.py 22/22; test_v28 don-vi 286/286; soi anh EN/VI 4 man; moc thu_vien_AP4C ghi lai (ghi_moc_l41.py), B0 DAT",
+   "bao_cao": "bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §9",
+   "phat_hien": [
+    "PH-105 tieu de cot bang canh bao VI van tieng Anh",
+    "PH-106 loi bai thu C.man lap"
    ],
-   "cho_dung": "lan chay \"python ui_g4c.py dung\" thu 2 loi o o_tab: nhan \"So lieu\\r\\nme\" rong 96 > 86 px -> DA DOI thanh \"So lieu me\" (mot dong), CHUA chay lai. Log: thu-nghiem/AP4/dung_C.log",
    "viec_ke": [
-    "chay lai: cd _script; python ui_g4c.py dung (dung + bang chung C-TT-01 + bo gac). Loi tiep theo thi sua trong ui_g4c",
-    "bo gac phai 0/0/0; neu lech khoa (vd 2:77 con khoa AP3 khac CUR-01, kich thuoc man 21) thi khai dung muc trong sua_cho_phep_l41.py roi chay lai",
-    "bien dich DIAScreen + cham HMIApp: tab 10<->21, 23<->22, 23->10 (tu man nen mo man phu - CHUA kiem), Truoc -> 9, Van hanh -> 2, nut dieu huong man nen dong 21; ma 410 -> dong CHO XAC NHAN + so $990, cham Xac nhan -> 0; tieng Viet (11.2 mot ngon ngu: tieu de cot VI co the trong)",
-    "soi anh 4 man EN/VI; ghi moc thu vien moi (ui_g4c doi ma bam -> B0 lech den khi ghi moc), bao cao §9, commit; roi dot D, E"
+    "dot D: man 11, 16, 17, 18, 20, 14, 15 (ui_g4d hoac them vao ui_g4c theo cung khuon: muc cho phep -> dung -> gac -> cham -> soi anh -> moc)",
+    "sau E: panel that (9.1/9.2 lich su, 11.x, Report List, dang nhap)"
    ],
-   "luu_y": "ui_g4c.py va 2 json cho phep da doi -> B0 dau phien se bao LECH ui_g4c.py + cho-phep + nhan-chuc-nang: la do L41, chua ghi moc"
+   "ma_ke": "DNTD-66, PH-107"
   }
  }
 }

@@ -7,6 +7,7 @@ khối ngôn ngữ 1 (FontSize1, FontRatio1, FontName1, wTextLen1) và khối t�
 (chép cấu trúc State của một nút v26), không nối cuối khối (bài học A1: khoá nối sau PictureAlign làm DIAScreen sập).
 """
 import json
+import math
 import os
 import re
 import sys
@@ -178,8 +179,10 @@ def man_21(a):
              props={'EnableAnchorLine': 0, 'ValueCopyAddr1': 'None', 'ValueCopyAddr4': 'None', 'ValueCopyAddr5': 'None',
                     'ValueCopyAddr6': 'None'})['to']['index']
     a.nen[s] += P.do_thi(k, s, i, hop=HOP_NK)                       # thẻ nền do do_thi dựng (chú giải gọi SAU: nằm trên đồ thị)
-    P.chu_giai(k, s, HOP_NK[0] + 16, HOP_NK[1] + 10, [('BT', 'BT', 'ch-bt', 3), ('ET', 'ET', 'ch-et', 3), ('RoR', 'RoR', 'ch-ror', 2),
-                                                      ('Gas %', 'Gas %', 'ch-gas', 1.5)])
+    # chú giải căn PHẢI như màn 2 (ui_g3.do_thi): đặt sát trái thì vạch chú giải đè lên vạch chia trục Y (soi ảnh L41)
+    muc = [('BT', 'BT', 'ch-bt', 3), ('ET', 'ET', 'ch-et', 3), ('RoR', 'RoR', 'ch-ror', 1), ('Gas %', 'Gas %', 'ch-gas', 1.5)]
+    rong = sum(26 + int(math.ceil(max(k.rong(m_[0], 16, 0, True), k.rong(m_[1], 16, 0, True)))) + 2 for m_ in muc) + 16 * (len(muc) - 1)
+    P.chu_giai(k, s, HOP_NK[2] - 40 - rong, HOP_NK[1] + 46, muc)
 
 
 # ------------------------------------------------------------------ màn 23 / 22 — cảnh báo, thao tác
@@ -196,6 +199,17 @@ def dau_canh_bao(a, sid, mo):
     G4B.thanh_duoi_ban_sao(a, sid, 2)
 
 
+def mau_bang(k, sid, idx):
+    """Bảng cảnh báo 11.x nền thẻ trắng như mockup 06 (11.1 của v26 tô xám #DCDCDC nền + mọi hàng). Chỉ khoá màu (chỉ-hiển-thị);
+    giữ màu hàng đang có / đã xác nhận của Delta."""
+    c, l = K.mau('card'), K.mau('line-card')
+    k.op('set_prop', sid=sid, index=idx, props={'RowColor': c, 'RowAlternateColor': c, 'RowSelectColor': c, 'GridColor': l, 'BorderColor': l})
+    st = {'BgColor': c, 'FgColor': l}
+    if W.getk(bytes(W.elements_of(k.ini, sid)[idx][1][0]), 'BgFillType') is not None:
+        st.update({'BgFillColor': c, 'RowInterlaceFillColor': c, 'RowFillColor': c, 'RowSelecteFillColor': c})
+    k.op('set_state', sid=sid, index=idx, props=st)
+
+
 def the_bang(a, sid, hop, en, vi):
     k = a.k
     a.nen[sid].append(P.the(k, sid, hop))
@@ -206,16 +220,18 @@ def the_bang(a, sid, hop, en, vi):
 def man_23(a, ini_nguon):
     import t_anh as TA
     k, s = a.k, '23'
-    k.op('delete_element', sid=s, index=a.ix(s, '1'))             # 9.5 sang màn 22 (C-TT-01)
     dau_canh_bao(a, s, 0)
     h = the_bang(a, s, L['cb.dang-co'], 'Active', 'Đang có')
     k.flush()
     k.ini, r = TA.op_el_import(k.ini, s, AF, '8', 22, x=h[0], y=h[1], w=h[2] - h[0], h=h[3] - h[1])     # 11.2 (C-CB-02, như T-ALM2)
     k.ghi_vai(s, r['new_index'], 'bang-canh-bao')
+    mau_bang(k, s, r['new_index'])
     h = the_bang(a, s, L['cb.lich-su'], 'History', 'Lịch sử')
     i = k.op('copy_element', sid='1', index=a.ix('1', '32'), to_screen=s, x=h[0], y=h[1])['to']['index']   # 11.1 (C-CB-01)
     k.hop(s, i, h)
     k.ghi_vai(s, i, 'bang-canh-bao')
+    k.flush()
+    mau_bang(k, s, i)
     # ---- thẻ xác nhận cảnh báo nghiêm trọng (R-ALM-05)
     c, x = L['cb.xac-nhan-the'], L['cb.xac-nhan']
     a.nen[s].append(P.the(k, s, c))
@@ -227,6 +243,8 @@ def man_23(a, ini_nguon):
     k.flush()
     k.ini, i = nhap_nut17(k.ini, s, (x[0], x[1], x[2] - x[0], x[3] - x[1]), O_CHOT, 0, 'Acknowledge', 'Xác nhận đã xem', ini_nguon)
     P.nut_xac_nhan_canh_bao(k, s, i, x)
+    # 9.5 sang màn 22 (C-TT-01) — xoá SAU CÙNG: xoá trước thì phần tử thêm sau được cấp lại nPartsID 1 (bộ gác thấy 23:1 "bị đổi")
+    k.op('delete_element', sid=s, index=a.ix(s, '1'))
 
 
 def man_22(a):
@@ -269,8 +287,8 @@ def dot_c(d, a):
     k = a.k
     ini_nguon = W.decode(K.SRC)[1]
     # màn mới chép TRƯỚC khi sửa màn mẫu (them_man so với màn mẫu ở nguồn)
-    k.op('clone_screen', sid='10', new_id=21, name_en='ROAST LOG CHART', name_vi='NHAT KY DO THI')
-    k.op('clone_screen', sid='23', new_id=22, name_en='OPERATION LOG', name_vi='NHAT KY THAO TAC')
+    k.op('clone_screen', sid='10', new_id=21, name_en='History chart', name_vi='History chart')
+    k.op('clone_screen', sid='23', new_id=22, name_en='Operation log', name_vi='Operation log')
     man_10(a)
     man_21(a)
     man_23(a, ini_nguon)
