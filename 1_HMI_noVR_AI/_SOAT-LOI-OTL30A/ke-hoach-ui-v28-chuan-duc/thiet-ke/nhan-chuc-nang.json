@@ -99,7 +99,9 @@
    "Auto mode",
    "Chế độ tự động",
    "Operate",
-   "Vận hành"
+   "Vận hành",
+   "Touch to log in",
+   "Chạm để đăng nhập"
   ],
   "$M48": [
    "Vacuum",
@@ -223,6 +225,40 @@
   "GoTo:22": [
    "Operations",
    "Thao tác"
+  ],
+  "{Link2}1@W40152": [
+   "Cancel",
+   "Huỷ",
+   "Overwrite",
+   "Ghi đè",
+   "OK",
+   "Đã hiểu"
+  ],
+  "{Link2}1@W40018": [
+   "Delete",
+   "Xoá"
+  ],
+  "{Link2}1@W40019": [
+   "Delete all",
+   "Xoá toàn bộ"
+  ],
+  "{Link2}1@W40150": [
+   "Stop tuning",
+   "Dừng dò"
+  ],
+  "{Link2}1@W40040": [
+   "Start preheat",
+   "Stop preheat",
+   "Bắt đầu làm nóng",
+   "Dừng làm nóng"
+  ],
+  "$777": [
+   "Cancel",
+   "Huỷ"
+  ],
+  "GoTo:1": [
+   "Back",
+   "Trước"
   ]
  },
  "ghi_chu_GoTo:2": "MOD-01b: nút 'Auto mode' (1:24) ở màn 1 nay đưa tới màn vận hành chung 2 (Phụ lục C — AUTO và MANUAL chung một màn); nhãn giữ nghĩa 'vào chế độ tự động'. AP3 có thể đổi nhãn, phải khai lại ở đây.",
@@ -232,5 +268,6 @@
  "ghi_chu_L33": "AP4 dot A (L33, 06/10/2026): nhan nut theo bang chu DNTD-44 (bao-cao/AP4_thiet-ke-bo-sung_dot-A.md muc 3) va hang tieu de DNTD-46 (Van hanh -> 2, He thong -> 9, Truoc / Sau, Thong so -> 5, Can -> 30, Khoa -> 15); cong tac Bat / Tat (DNTD-41)",
  "ghi_chu_L38": "AP4 dot B (L38, 06/10/2026): man ho so 6/12/13 + so sanh 19 theo mockup 04 / B1 — lat trang Truoc / Sau (6, 12, 13), Xoa + \"ho so\" / \"toan bo\" (8, 11), Lam moi (W40039), So sanh (19)",
  "ghi_chu_L40": "AP4 dot C (L40, 06/10/2026): nut xac nhan canh bao nghiem trong ghi $990 = 0 (R-ALM-05, ALM-05b)",
- "ghi_chu_L41": "AP4 dot C (L41): tab man 10/21 (Bang so / Do thi), man 23/22 (Canh bao / So lieu me / Thao tac), Truoc ve man 9"
+ "ghi_chu_L41": "AP4 dot C (L41): tab man 10/21 (Bang so / Do thi), man 23/22 (Canh bao / So lieu me / Thao tac), Truoc ve man 9",
+ "ghi_chu_L42": "AP4 dot D (L42): hop 8/11/16/17/18/20, man 14 (lam nong), man 15 (man khoa)"
 }

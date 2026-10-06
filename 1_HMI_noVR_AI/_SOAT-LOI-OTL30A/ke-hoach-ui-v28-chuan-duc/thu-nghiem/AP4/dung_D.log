@@ -1,0 +1,12 @@
+  NAV-02 (L41): Before Execute của 2:75, 2:87, bản sao Cảnh báo đóng 10 màn phụ (thêm 21)
+  CMP-01: nối cuối macro đồng hồ 17 dòng (cờ $3041…$3044)
+  ALM-05d: 12 dòng chốt 276…287 (mã 401…412, $990); ALM-05m: nối cuối macro đồng hồ 6 dòng
+  đợt D: hộp 8, 11, 16, 17, 18, 20 (HOP-01), màn 14 (MP-01, KHOA-14), màn 15
+  xoá 356 phần tử trang trí thuần của màn 6, 12, 13, 19, 10, 21, 23, 22, 8, 11, 16, 17, 18, 20, 14, 15
+  xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2
+  macro nền: giữ nguyên 72 bản ghi của v26, dịch mới 77 dòng
+  macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)
+  ra OTL-30A-AI-1006-v28-AP4D.dpa d8dc3b760e9726c2 (9403 thao tác)
+  ra OTL-30A-AI-1006-v28-AP4D.dpa d8dc3b760e9726c2
+  bằng chứng C-TT-01: DAT {'khac_nhau': [], 'nut_tab_23_toi_22': ['23:8']}
+BỘ GÁC (gói AP4, đợt D): 0 vi phạm chức năng · 0 vi phạm kiểu · 938 đổi được phép · 0 nợ bàn giao

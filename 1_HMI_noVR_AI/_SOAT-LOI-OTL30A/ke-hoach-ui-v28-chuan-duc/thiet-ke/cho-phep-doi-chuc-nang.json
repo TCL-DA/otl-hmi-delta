@@ -432,6 +432,26 @@
     "GoToScreenID": "9"
    },
    "ly_do": "nut quay lai cua man 10 ve man 9 (noi mo man 10), v26 ve man 5 (PH-93)"
+  },
+  {
+   "ma": "KHOA-14",
+   "yeu_cau": "DNTD-52 (L35), PH-90",
+   "goi": "AP4",
+   "pt": [
+    "14:14",
+    "14:15",
+    "14:27",
+    "14:28",
+    "14:17",
+    "14:23"
+   ],
+   "khoa": {
+    "InterLockLink": "1",
+    "InterLockVar": "{Link2}1@B2",
+    "InterLockLevel": "0",
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "PH-90: o $M52 / $M51 khoa B2 nhung 4 nut +/- khong khoa -> dang co me van chinh duoc; khoa ca nut +/- theo B2, an bien cam (o nhap cung an), ly do = dong \"Khoa khi dang co me\" hien khi B2 = 1"
   }
  ],
  "xoa_phan_tu": [
@@ -751,7 +771,8 @@
     "30",
     "19",
     "10",
-    "21"
+    "21",
+    "14"
    ],
    "nhu_pt": "5:24",
    "khac": {
@@ -1182,6 +1203,21 @@
     ]
    },
    "ly_do": "bang \"Dang co\" = bang 11.2 nhap tu vi du Delta (v26 khong co 11.2) — cach da dat o T-ALM2 (AP0, HMIApp) · DNTD-66 (L42): bo cot STT, gio HH:MM, cot thoi diem 150 px (11.2 luon hien ngay tren HMIApp) de cot Noi dung rong cho dong tieng Viet"
+  },
+  {
+   "ma": "VH-03",
+   "yeu_cau": "DNTD-52 (L35); mockup D6",
+   "goi": "AP4",
+   "man": [
+    "14"
+   ],
+   "nhu_pt": "5:24",
+   "khac": {
+    "GoToScreenID": [
+     "1"
+    ]
+   },
+   "ly_do": "nut \"Truoc\" man phu 14 = ban sao nut Exit 5:24 chi khac dich: man 1 (noi mo man 14). v26 man 14 chi co nut X he thong"
   }
  ],
  "macro": [
@@ -1330,6 +1366,22 @@
     "23"
    ],
    "ly_do": "man nhat ky va man canh bao dung lai theo mockup: khung, chu cua v26 khong con cho"
+  },
+  {
+   "ma": "TT-AP4D",
+   "yeu_cau": "mockup 05 (G1), D1…D7; luat DNTD-21",
+   "goi": "AP4",
+   "man": [
+    "8",
+    "11",
+    "16",
+    "17",
+    "18",
+    "20",
+    "14",
+    "15"
+   ],
+   "ly_do": "hop va man 14, 15 dung lai theo mockup: khung, chu, vach, anh logo cua v26 khong con cho"
   }
  ],
  "dia_chi_moi": {
@@ -1358,7 +1410,8 @@
     "9",
     "30",
     "19",
-    "10"
+    "10",
+    "14"
    ],
    "khoa": {
     "Width": "1024",
@@ -1384,6 +1437,27 @@
     "IsUseTitleBar": "0"
    },
    "ly_do": "tat thanh tieu de he thong cua Delta (nut — / X): runtime ve thanh xam o mep tren va day ca man phu xuong ~40 px, che thanh duoi. Man nao cung co nut dong rieng cua v28 (Van hanh / Truoc / Huy / Dung do)"
+  },
+  {
+   "ma": "HOP-01",
+   "yeu_cau": "DNTD-50, DNTD-51 (L35); mockup 05 (G1), D1…D5",
+   "goi": "AP4",
+   "man": [
+    "8",
+    "11",
+    "16",
+    "17",
+    "18",
+    "20"
+   ],
+   "khoa": {
+    "Width": "420",
+    "Height": "240",
+    "CenterSubScreen": "0",
+    "SubScreenX": "150",
+    "SubScreenY": "180"
+   },
+   "ly_do": "hop xac nhan / thong bao 420 x 240 dat o L[hop] (khong che BT/ET, R-NAV-07), khong nen mo"
   }
  ],
  "them_man": [
