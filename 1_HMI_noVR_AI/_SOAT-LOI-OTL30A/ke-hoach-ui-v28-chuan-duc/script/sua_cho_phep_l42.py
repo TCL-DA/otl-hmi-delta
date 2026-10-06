@@ -22,6 +22,11 @@ def main():
         d['ban'] += GHI_CHU
     m = [x for x in d['them_phan_tu'] if x['ma'] == 'C-CB-02'][0]
     m['khac'] = {'EnableCol1': ['0'], 'TimeFmt': ['1'], 'ColWidth2': ['150']}
+    m1 = [x for x in d['them_phan_tu'] if x['ma'] == 'C-CB-01'][0]          # L43 (PH-107): bảng Lịch sử ngày DD/MM/YYYY
+    m1['khac'] = {'DateFmt': ['1']}
+    m1['yeu_cau'] = 'L39 (PH-103); mockup 06; L43 (PH-107)'
+    m1['ly_do'] = ('bang "Lich su" man canh bao = ban sao bang 11.1 man 1 (dai 11.1 man 1 bo o dot E), phong to · L43 (PH-107): DateFmt 0 '
+                   '(MM/DD/YYYY, "10/06/2026" = 06/10) -> 1 (DD/MM/YYYY, do o thi_nghiem_ngay_53)')
     m['yeu_cau'] = 'L39 (PH-103); mockup 06; T-ALM2 (AP0); DNTD-66 (L42)'
     m['ly_do'] = ('bang "Dang co" = bang 11.2 nhap tu vi du Delta (v26 khong co 11.2) — cach da dat o T-ALM2 (AP0, HMIApp) · DNTD-66 (L42): '
                   'bo cot STT, gio HH:MM, cot thoi diem 150 px (11.2 luon hien ngay tren HMIApp) de cot Noi dung rong cho dong tieng Viet')

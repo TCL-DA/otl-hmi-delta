@@ -19,5 +19,5 @@ DAT màn 30 mở (W40022 = 30)
 DAT màn 30: $M14 nhập 60 -> 60
 DAT mã 410 -> $990 = 410, cờ $991 = 1
 DAT xác nhận -> $990 = 0, $991 = 0
-DAT ô ⚠ màn 2 đổi giữa có mã / hết mã (vùng khác [912, 13, 1009, 42])
+DAT ô ⚠ màn 2 đổi giữa có mã / hết mã (vùng khác [912, 13, 1009, 43])
 KET QUA dot E cham: 23/23 dat

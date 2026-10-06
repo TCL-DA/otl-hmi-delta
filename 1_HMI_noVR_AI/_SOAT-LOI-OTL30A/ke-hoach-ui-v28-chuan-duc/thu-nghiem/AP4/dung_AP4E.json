@@ -1,8 +1,8 @@
 {
  "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1006-v28-AP4E.dpa",
- "sha256_16": "62723bc10c10b161",
+ "sha256_16": "609a573db071518f",
  "nguon_sha256_16": "7351ef51786ad029",
- "thao_tac": 10040,
+ "thao_tac": 10041,
  "viec": [
   "NAV-02 (L41): Before Execute của 2:75, 2:87, bản sao Cảnh báo đóng 10 màn phụ (thêm 21)",
   "CMP-01: nối cuối macro đồng hồ 17 dòng (cờ $3041…$3044)",
@@ -13,7 +13,7 @@
   "xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2",
   "macro nền: giữ nguyên 71 bản ghi của v26, dịch mới 78 dòng",
   "macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)",
-  "ra OTL-30A-AI-1006-v28-AP4E.dpa 62723bc10c10b161 (10040 thao tác)"
+  "ra OTL-30A-AI-1006-v28-AP4E.dpa 609a573db071518f (10041 thao tác)"
  ],
  "xoa_co_muc": [
   [

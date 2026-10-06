@@ -1276,14 +1276,18 @@
   },
   {
    "ma": "C-CB-01",
-   "yeu_cau": "L39 (PH-103); mockup 06",
+   "yeu_cau": "L39 (PH-103); mockup 06; L43 (PH-107)",
    "goi": "AP4",
    "man": [
     "23"
    ],
    "nhu_pt": "1:32",
-   "khac": {},
-   "ly_do": "bang \"Lich su\" man canh bao = ban sao bang 11.1 man 1 (dai 11.1 man 1 bo o dot E), phong to"
+   "khac": {
+    "DateFmt": [
+     "1"
+    ]
+   },
+   "ly_do": "bang \"Lich su\" man canh bao = ban sao bang 11.1 man 1 (dai 11.1 man 1 bo o dot E), phong to · L43 (PH-107): DateFmt 0 (MM/DD/YYYY, \"10/06/2026\" = 06/10) -> 1 (DD/MM/YYYY, do o thi_nghiem_ngay_53)"
   },
   {
    "ma": "C-CB-02",

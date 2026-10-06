@@ -257,7 +257,7 @@ def man_23(a, ini_nguon):
     k.ghi_vai(s, i, 'bang-canh-bao')
     k.flush()
     mau_bang(k, s, i)
-    cot_bang(k, s, i)
+    cot_bang(k, s, i, {'DateFmt': 1})                              # L43 (PH-107): ngày DD/MM/YYYY (v26 DateFmt 0 = MM/DD/YYYY)
     # ---- thẻ xác nhận cảnh báo nghiêm trọng (R-ALM-05)
     c, x = L['cb.xac-nhan-the'], L['cb.xac-nhan']
     a.nen[s].append(P.the(k, s, c))

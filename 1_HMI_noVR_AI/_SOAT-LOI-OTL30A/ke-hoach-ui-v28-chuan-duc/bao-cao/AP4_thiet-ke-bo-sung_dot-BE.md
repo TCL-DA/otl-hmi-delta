@@ -208,3 +208,12 @@ Kiểm: bộ gác 0/0/0 · chạm HMIApp `thu-nghiem\AP4\kiem_e.py` **23/23** (c
 
 **Còn lại sau E (theo §6 L35: "kiểm panel thật sau E"):** panel thật — Report List 12.7, đăng nhập, đồ thị / bảng nhật ký 9.1/9.2 (HMIApp không có dữ liệu lịch sử), bảng cảnh báo 11.x, font tiếng Việt, tốc độ. Chưa nạp panel, chưa nạp board, chưa đụng firmware.
 Mã kế ĐNTĐ-68, PH-109.
+
+## 12. L43 (06/10/2026) — chủ máy quyết 2 việc sau đợt E
+
+| Việc | Quyết định | Đã làm |
+|---|---|---|
+| ĐNTĐ-67 ô ⚠ chạm mở Cảnh báo | **A — chỉ hiển thị** | giữ như bản E; mở cảnh báo bằng nút "Cảnh báo" ở thanh dưới (70 px) |
+| PH-107 ngày bảng Lịch sử | **Đổi sang DD/MM/YYYY** | 11.1 màn 23 `DateFmt` 0 → 1 (mục C-CB-01 `khac`; giá trị đo ở `thi_nghiem_ngay_53.py`) — `ui_g4c.py`, bản AP4E dựng lại, gác 0/0/0 |
+
+Mã kế ĐNTĐ-68, PH-109. Việc kế tiếp: kiểm **panel thật** (cần lệnh nạp panel).

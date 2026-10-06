@@ -230,14 +230,14 @@
    "../../_script/test_v28.py": "de4079dc9d41a06d",
    "../../_script/ui_g3.py": "23f5e9fba8fe9091",
    "../../_script/test_ap3.py": "51ac050bc6973124",
-   "thiet-ke/cho-phep-doi-chuc-nang.json": "d6baa34e079d5bcc",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "2abdf20192f1f1d4",
    "thiet-ke/nhan-chuc-nang.json": "a0e221b8fdba4181",
    "thu-nghiem/AP2/che_do_ve.py": "e38a882cc5ab3e3a",
    "../../_script/ui_g4.py": "19512d741660f699",
    "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39",
    "../../_script/ui_g4b.py": "83d217ea12a0c8cd",
    "thu-nghiem/AP4/kiem_be.py": "7e523a7dbcb9a7c8",
-   "../../_script/ui_g4c.py": "c69b5ffc49dd9566",
+   "../../_script/ui_g4c.py": "f54bd94d66041f80",
    "thu-nghiem/AP4/thi_nghiem_nut_17.py": "31acaa4ff52d5c5d",
    "thu-nghiem/AP4/kiem_c.py": "276fbd3f45acb4e6",
    "thu-nghiem/AP4/thi_nghiem_cot_112.py": "778117a1f9cec642",
@@ -1639,12 +1639,8 @@
     "script/sua_cho_phep_l42.py",
     "script/ghi_moc_l42.py"
    ],
-   "cho_chu_may": [
-    "DNTD-67: o canh bao cham mo man Canh bao (40 px < 70 px) - A chi hien thi (de nghi) / B ca dai la nut / C noi dai 70 px",
-    "PH-107: ngay bang Lich su 11.1 MM/DD/YYYY (DateFmt 0) - doi sang DD/MM (DateFmt 1, do o thi_nghiem_ngay_53) can quyet"
-   ],
+   "cho_chu_may": [],
    "viec_ke": [
-    "chu may quyet DNTD-67, PH-107",
     "kiem panel that (Report List 12.7, dang nhap, 9.1/9.2 nhat ky, 11.x, font VI, toc do) - can lenh nap panel",
     "sau panel: G4 / ban giao"
    ],
@@ -1652,7 +1648,11 @@
     "bo ghi cap nPartsID so trong nho nhat -> them sau khi da xoa thi trung so v26 (xoa sau cung hoac ui_g4e.SoMoi)",
     "ui_g3.dung sinh lai macro nen sau moc them() -> sua macro nen phai va buoc sinh (ui_g4e.DenCanThap)"
    ],
-   "ma_ke": "DNTD-68, PH-109"
+   "ma_ke": "DNTD-68, PH-109",
+   "l43": {
+    "DNTD-67": "A chi hien thi (giu ban E)",
+    "PH-107": "doi DD/MM/YYYY: 11.1 man 23 DateFmt 1 (C-CB-01 khac)"
+   }
   }
  }
 }
