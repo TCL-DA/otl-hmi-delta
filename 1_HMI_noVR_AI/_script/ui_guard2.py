@@ -82,7 +82,7 @@ HT_ST = re.compile(r'''^(?:
 HT_SCR = re.compile(r'^(?:BgColor|TitleTextFont\w*|w\w*TextLen\d*)$')
 DANH_TINH = ('nPartsID', 'ID')                           # khoá định danh: là chìa của vân tay, không so giá trị
 MUC_RIENG = ('Screen', 'Element', 'State', 'Application', 'Picture')   # Picture = kho ảnh (chỉ hiển thị); còn lại so riêng
-PROJECT_KEYS = ('ElementSmoothFont',)
+PROJECT_KEYS = ('ElementSmoothFont', 'SaveScrDelayTime')       # L42: bảo vệ màn hình (ĐNTĐ-64) — đổi phải có mục cau_hinh đúng giá trị
 LOAI_HIEN_THI = ('2', '3', '5', '10')                    # đèn · thanh đo · ô hiển thị số/chữ/ngày/giờ · hình và chữ tĩnh
 RX_HANH_DONG = re.compile(r'^(?:WriteVar|TriggerVar|OffsetWriteVar|ValueCopyAddr\d+|GoToScreenID)$')
 RX_TRO_MAN = re.compile(r'ScreenID\d*$|^DefaultScreen$|^GotoSaveScrID$')
@@ -1016,6 +1016,8 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
             continue
         noi = 'Application.' + mk
         ms = [m for m in ds['macro'] if m['noi'] == noi and _dung_goi(m, goi)]
+        thay = {m.get('thay_muc') for m in ms} - {None}             # L42: mục gói sau khai 'thay_muc' = mục gói trước nó thay hẳn
+        ms = [m for m in ms if m['ma'] not in thay]
         if not ms:
             vp.append(('ĐỔI macro chung ngoài danh sách', noi))
             continue

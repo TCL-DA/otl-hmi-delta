@@ -1,0 +1,131 @@
+{
+ "ma": "E-XOA-01",
+ "ket_qua": "DAT",
+ "nguon_sha256_16": "7351ef51786ad029",
+ "ban": "OTL-30A-AI-1006-v28-AP4E.dpa 62723bc10c10b161",
+ "cach_do": "ui_guard2.chup ban dung: moi phan tu bo khoi man 1 tim phan tu cung chuc nang (_hd: dia chi ghi / dich chuyen man) tren man 2 hoac ban sao con lai tren man 1; 11.1 -> man 23; $M1000 -> man 2/6; $777 -> nut dieu huong man nen co CLOSESUBSCREEN 1",
+ "so_do": {
+  "1:3": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40023",
+   "thay_the": [
+    "2:5"
+   ]
+  },
+  "1:4": {
+   "loai": "1.10",
+   "chuc_nang": "GoTo:23",
+   "thay_the": [
+    "2:243"
+   ]
+  },
+  "1:24": {
+   "loai": "1.10",
+   "chuc_nang": "GoTo:3",
+   "thay_the": [
+    "2:5"
+   ]
+  },
+  "1:32": {
+   "loai": "11.1",
+   "chuc_nang": null,
+   "thay_the": [
+    "23:42"
+   ]
+  },
+  "1:42": {
+   "loai": "1.10",
+   "chuc_nang": "GoTo:6",
+   "thay_the": [
+    "2:87"
+   ]
+  },
+  "1:43": {
+   "loai": "1.10",
+   "chuc_nang": "GoTo:6",
+   "thay_the": [
+    "2:87"
+   ]
+  },
+  "1:44": {
+   "loai": "5.2",
+   "chuc_nang": null,
+   "thay_the": [
+    "2:71",
+    "6:156"
+   ]
+  },
+  "1:18": {
+   "loai": "1.5",
+   "chuc_nang": "$777",
+   "thay_the": [
+    "2:243",
+    "2:75",
+    "2:87"
+   ]
+  },
+  "1:28": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40005",
+   "thay_the": [
+    "2:149"
+   ]
+  },
+  "1:30": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40005",
+   "thay_the": [
+    "2:149"
+   ]
+  },
+  "1:33": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40012",
+   "thay_the": [
+    "2:2"
+   ]
+  },
+  "1:34": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40012",
+   "thay_the": [
+    "2:2"
+   ]
+  },
+  "1:39": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40004",
+   "thay_the": [
+    "2:11"
+   ]
+  },
+  "1:40": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40004",
+   "thay_the": [
+    "2:11"
+   ]
+  },
+  "1:13": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40006",
+   "thay_the": [
+    "1:2"
+   ]
+  },
+  "1:14": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40010",
+   "thay_the": [
+    "1:8"
+   ]
+  },
+  "1:37": {
+   "loai": "1.5",
+   "chuc_nang": "{Link2}1@W40003",
+   "thay_the": [
+    "1:36"
+   ]
+  }
+ }
+}

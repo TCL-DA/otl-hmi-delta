@@ -166,3 +166,45 @@ Tab = bản sao nút Exit 5:24 chỉ khác đích (C-TAB-01); tab đang mở = k
 Kiểm lại sau L42: bộ gác 0/0/0, chạm HMIApp `kiem_c.py` 22/22, `test_v28 don-vi` 286/286, mốc `thu_vien_AP4C` ghi lại, B0 đạt. Bản `OTL-30A-AI-1006-v28-AP4C.dpa` `63eac22faa4ee3dc`.
 PH-107: bảng Lịch sử (11.1 v26, `DateFmt=0`) hiện ngày kiểu **MM/DD/YYYY** ("10/06/2026" = 06/10) — dễ đọc nhầm; 11.2 dùng YYYY/MM/DD. Chưa sửa (khoá chức năng, cần quyết).
 Mã kế ĐNTĐ-67, PH-108.
+
+## 11. Thi công — L42 (06/10/2026, "dựng D rồi E liền, báo một lần"): ĐỢT D VÀ E DỰNG XONG + KIỂM ĐẠT
+
+Chuỗi dựng cộng dồn A → B → C → D → E, mỗi đợt một tệp, không sửa tệp đợt trước: `_script\ui_g4d.py`, `_script\ui_g4e.py`. Mục cho phép: `script\sua_cho_phep_l42.py` (bản trước ở `luu-tru\truoc-L42\`).
+
+**Đợt D** — bản `OTL-30A-AI-1006-v28-AP4D.dpa`, commit `f792113`
+
+| Màn | Đã làm |
+|---|---|
+| Hộp 8, 11, 16, 17, 18, 20 | màn phụ 420 × 240 ở L['hop'] (HOP-01), không thanh tiêu đề hệ thống (TB-01), thanh tiêu đề tối bo hai góc trên (ảnh tĩnh), icon trắng, nút chính phải mặt đậm (D1). Nút v26 giữ nguyên chức năng / macro. Hộp 16: số hồ sơ chuyển từ tiêu đề xuống dòng tên ("05 · HOUSE-BLEND") — tiêu đề EN/VI không phụ thuộc độ rộng số. Hộp 20: "Close" → **"Dừng dò"** mặt viền đậm (ĐNTĐ-51) |
+| 14 | màn phụ 1024 × 514 (MP-01): BT 48, đích, thanh tiến trình W40125 (xanh trên giếng — v26 cam/xanh chuyển sắc trên nền đen), trạng thái theo W40040, thẻ ± nhiệt độ đích $M52 / thời gian $M51, nút Bắt đầu / Dừng làm nóng. **4 nút ± khoá B2 như ô nhập (PH-90, KHOA-14)**, ẩn biển cấm, dòng "Khoá khi đang có mẻ" khi B2 = 1. "Trước" → màn 1 (VH-03) |
+| 15 | màn khoá theo D7: không thanh điều hướng (ABW-06), logo ảnh v26 bỏ, nút "Chạm để đăng nhập" giữ cấp 1 → màn 2. Ngày: `DataFmt=1` của v26 **đã là DD/MM/YYYY** trên HMIApp (`thi_nghiem_ngay_53.py`: 0 = MM/DD, 1 = DD/MM, 4 = YYYY/MM/DD…) → không đổi khoá |
+
+Kiểm: bộ gác 0/0/0 · DIAScreen dịch được · chạm HMIApp `thu-nghiem\AP4\kiem_d.py` **24/24** (Huỷ/Xoá hộp 8/11; hộp 16 Huỷ → W40001 = 0, Ghi đè → W40001 = 1 + W40151 = 1; 17/18 Đã hiểu đóng hộp; 20 Dừng dò → W40032 = 0; màn 14: + đổi $M52 khi B2 = 0, **không đổi khi B2 = 1**, nút làm nóng đổi W40040, Trước → 1, Vận hành → 2; màn 15 mở) · soi ảnh EN + VI.
+
+**Đợt E** — bản `OTL-30A-AI-1006-v28-AP4E.dpa`
+
+| Việc | Đã làm |
+|---|---|
+| Màn 1 (ĐNTĐ-54, 55) | màn phụ 1024 × 514, lưới 3×3 đúng E1: Làm nóng lồng (→ 14) · Điều khiển từ PC (B2) · Làm nguội sau xả $M22 / Khối lượng trên cân + đèn · Khối lượng hút mỗi mẻ $M32 · Hút liệu tự động $M33 / Hút liệu W40006 (B6) · Tách đá W40010 · Trống + quạt hút W40003 (B6). Lý do khoá hiện đúng lúc khoá ("Khoá khi đang có mẻ" / "Bộ điều khiển đang khoá"). Bỏ 17 phần tử (E-XOA-01, bằng chứng máy `thu-nghiem\AP4\E-XOA-01_man1.json`: mỗi phần tử còn chức năng tương đương ở màn 2 / thanh điều hướng / bản sao trên màn 1) |
+| Cân (ĐNTĐ-60, 62) | ô W40084 **2 số lẻ** (28.60); $M32 dải **0.0 … 30.0** (v26 cho tối đa 7.0 — giới hạn ô 1 số lẻ tính theo số hiển thị) |
+| 2 macro cân (ĐNTĐ-61) | kẹp $M32 × 10 ≤ W40084 (ô tạm $992) ở ô $M32 và bản sao $M14; đèn cân thấp W40124 khi **W40084 < 2400** (24 kg = LOADER_MIN_NETW). `ui_g3.dung` sinh lại cả macro nền từ v26 SAU móc của các đợt → vá ở đúng bước sinh (`ui_g4e.DenCanThap`) |
+| $M14 (ĐNTĐ-56) | sang màn 30 thẻ thứ 2 (E-M14) |
+| Bảo vệ màn hình (ĐNTĐ-64) | `SaveScrDelayTime` 1 → **30** phút (SCR-01) |
+| Ô ⚠ (L42) | trên dải trạng thái 6 màn chính (2, 6, 12, 13, 23, 22): viền xám khi không có; **nền đỏ + mã** khi có cảnh báo nghiêm trọng chờ xác nhận (cờ $991 do macro đồng hồ tính từ $990 — ALM-05h). **Chỉ hiển thị** — xem ĐNTĐ-67 |
+
+Kiểm: bộ gác 0/0/0 · chạm HMIApp `thu-nghiem\AP4\kiem_e.py` **23/23** (công tắc PC/hút liệu/tách đá/trống + quạt hút/hút tự động; B2 = 1 / B6 = 1 chạm không đổi; $M32 nhập 25 nhận, 35 bị từ chối; cân 15.00 kg nhập 20 → kẹp 15.0; đèn cân 23.00 kg → 1, 25.00 kg → 0; $M14 trên màn 30; mã 410 → ô ⚠ đỏ, xác nhận → hết) · soi ảnh EN + VI.
+
+**Bộ gác / thư viện đổi trong L42 (đều có ca phá + ca đúng, `test_v28 don-vi` 294/294):**
+- `ui_guard2`: khoá project `SaveScrDelayTime` (đổi phải có mục `cau_hinh` đúng giá trị) · trường `thay_muc` (mục gói sau thay hẳn mục gói trước cho cùng macro).
+- `ui_macro28`: đặc tả `C5-nen-L42` = C5-nen + W40124 = 1 khi và chỉ khi W40084 < 2400.
+- Lượt 1 L42 đã **nới quá tay** (thêm W40124 vào `duoc_doi` của MOD-07b → ca phá CX-01 "ngưỡng 46" lọt) — đã hoàn lại; thay bằng mục **CAN-03** (gói AP4, `thay_muc` MOD-07b, đặc tả C5-nen-L42): 46, 2399 và mọi ngưỡng khác 2400 đều bị chặn; 2400 ở gói AP3 bị chặn.
+- Hệ quả: bản AP4A…AP4D (ngưỡng 45) kiểm lại ở gói AP4 sẽ báo macro nền sai đặc tả — đúng ý (ngưỡng 45 là lỗi đã quyết sửa); bản phát hành là AP4E.
+
+**Bẫy gặp (đừng lặp):** (1) bộ ghi cấp `nPartsID` = **số trống nhỏ nhất** → phần tử thêm SAU khi đợt trước đã xoá phần tử v26 nhận lại số cũ, bộ gác thấy "phần tử v26 bị đổi" (23:1 ở C, 30:1/30:2/30:4 ở E) — xoá sau cùng, hoặc cấp số lớn hơn mọi số v26 (`ui_g4e.SoMoi`); `copy_element` bỏ qua `props` nPartsID. (2) `ui_g3.dung` sinh lại macro nền sau móc → sửa macro nền phải vá bước sinh. (3) bảng 11.2 trên HMIApp luôn hiện ngày (ShowDate không tác dụng). (4) thanh 3.1: phần chạy = `FgFill*`, nền = `BgFill*`; chữ tĩnh 10.6 có nền tô ở `FgFill*` (FillStyle = 0 chưa đủ).
+
+**ĐNTĐ-67 (mới, cần chủ máy quyết):** ô ⚠ "chạm mở màn Cảnh báo" (L42) — dải trạng thái chỉ cao 40 px, ô chạm chuẩn v28 ≥ 70 px (VDI 3850, 15 mm). A (đề nghị): giữ chỉ hiển thị, mở cảnh báo bằng nút "Cảnh báo" ở thanh dưới (70 px, luôn có). B: cả dải trạng thái 284 × 40 thành nút (lệch chuẩn ô chạm, ghi ABW). C: nới dải trạng thái lên 70 px (đẩy tiêu đề / nút hàng trên — phải vẽ lại mockup).
+
+**PH mới:** PH-108 — macro sau-khi-nhập của ô $M14 (1:17 v26) là bản chép của ô $M32 (kẹp $M32 theo cân, sai thang) — đã sửa thang cùng ĐNTĐ-61, vẫn giữ (không tự bỏ chức năng).
+
+**Còn lại sau E (theo §6 L35: "kiểm panel thật sau E"):** panel thật — Report List 12.7, đăng nhập, đồ thị / bảng nhật ký 9.1/9.2 (HMIApp không có dữ liệu lịch sử), bảng cảnh báo 11.x, font tiếng Việt, tốc độ. Chưa nạp panel, chưa nạp board, chưa đụng firmware.
+Mã kế ĐNTĐ-68, PH-109.

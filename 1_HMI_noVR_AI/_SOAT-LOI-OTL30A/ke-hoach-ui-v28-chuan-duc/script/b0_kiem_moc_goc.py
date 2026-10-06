@@ -36,7 +36,7 @@ for f, h in mg['ho_so_sha256_16'].items():
 for f, h in mg.get('thiet_ke_G1', {}).items():    # Rev 5: thiet ke dong bang o cong G1 (doi phai qua DNTD)
     if not f.startswith('_'):
         so(f, os.path.join(HS, f), h)
-tv = next(x for x in ('thu_vien_AP4C', 'thu_vien_AP4A', 'thu_vien_G3c', 'thu_vien_G3b', 'thu_vien_G3', 'thu_vien_G2') if x in mg)   # moc moi nhat: G2 (PH-65) -> G3 (L27) -> G3b (L29) -> G3c (L30/L32) -> AP4A (L33; PH-89 L33 ghi moc ma quen them vao day) -> AP4C (L40)
+tv = next(x for x in ('thu_vien_AP4E', 'thu_vien_AP4C', 'thu_vien_AP4A', 'thu_vien_G3c', 'thu_vien_G3b', 'thu_vien_G3', 'thu_vien_G2') if x in mg)   # moc moi nhat: G2 (PH-65) -> G3 (L27) -> G3b (L29) -> G3c (L30/L32) -> AP4A (L33; PH-89 L33 ghi moc ma quen them vao day) -> AP4C (L40) -> AP4E (L42: dot D, E)
 print('moc thu vien: %s' % tv)
 for f, h in mg.get(tv, {}).items():               # thu vien AP2 (+ AP3) + hai danh sach dong bang (doi phai co lenh, ghi moc moi)
     if not f.startswith('_'):

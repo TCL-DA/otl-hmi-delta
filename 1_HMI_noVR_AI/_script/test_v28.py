@@ -935,6 +935,30 @@ def don_vi_l40():
              chot([264], sua_cu=lambda blk: W.setstr(blk, 'wMessageLen275-000', '412 - doi chu')), goi='AP4', mong='CẢNH BÁO', trong='phần cũ', tho=True)
 
 
+def don_vi_l42():
+    """L42 (ĐNTĐ-64): khoá project SaveScrDelayTime (bảo vệ màn hình) chỉ đổi được đúng giá trị khai ở mục cau_hinh SCR-01."""
+    def man_hinh(phut):
+        def f(k):
+            k.flush()
+            a, b = W._sec(k.ini, 'Application')
+            k.ini = k.ini[:a] + W.setk(k.ini[a:b], 'SaveScrDelayTime', phut) + k.ini[b:]
+        return f
+    _thu_gac('SCR-01: bảo vệ màn hình 30 phút', man_hinh(30), goi='AP4', khong='', tho=True)
+    _thu_gac('SCR-01: bảo vệ màn hình 5 phút (khác mục)', man_hinh(5), goi='AP4', mong='khoá project', tho=True)
+    _thu_gac('SCR-01: khai ở gói AP4, kiểm gói AP3', man_hinh(30), goi='AP3', mong='khoá project', tho=True)
+    # ĐNTĐ-61: đèn cân thấp W40124 theo 24 kg — CAN-03 (gói AP4, thay_muc MOD-07b, đặc tả C5-nen-L42) chỉ nhận đúng ngưỡng 2400
+    goc_nen = MC.chu(G.chup(K.SRC)[0]['mac_chu']['Application.BackgroundMacroLen'])
+    nen_c5 = MM.nen(goc_nen)
+    nguong = lambda n: (lambda k: _ghi_macro(k, [x.replace('{Link2}1@W40084 < 45', '{Link2}1@W40084 < %d' % n) for x in nen_c5], 'BackgroundMacro'))
+    _thu_gac('CAN-03: macro nền ngưỡng đèn cân 2400 (gói AP4)', nguong(2400), goi='AP4', khong='')
+    _thu_gac('CAN-03: ngưỡng 46 (gói AP4) vẫn bị chặn', nguong(46), goi='AP4', mong='MACRO chung sai luật', trong='W40124')
+    _thu_gac('CAN-03: ngưỡng 2399 (gói AP4) bị chặn', nguong(2399), goi='AP4', mong='MACRO chung sai luật', trong='W40124')
+    _thu_gac('CAN-03: ngưỡng 2400 kiểm ở gói AP3 bị chặn', nguong(2400), goi='AP3', mong='MACRO chung sai luật', trong='W40124')
+    _thu_gac('CAN-03: ngưỡng 2400 nhưng ghi thêm W40001 (gói AP4)', lambda k: _ghi_macro(
+        k, [x.replace('{Link2}1@W40084 < 45', '{Link2}1@W40084 < 2400') for x in nen_c5] + ['{Link2}1@W40001 = 0'], 'BackgroundMacro'),
+        goi='AP4', mong='MACRO chung sai luật', trong='chạm ô cấm')
+
+
 def don_vi():
     don_vi_kit()
     don_vi_gac()
@@ -944,6 +968,7 @@ def don_vi():
     don_vi_l29()
     don_vi_l30()
     don_vi_l40()
+    don_vi_l42()
     don_vi_kieu()
     return luu_kq('don-vi')
 

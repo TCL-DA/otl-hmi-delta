@@ -219,6 +219,33 @@
    "thu-nghiem/AP4/thi_nghiem_nut_17.py": "31acaa4ff52d5c5d",
    "thu-nghiem/AP4/kiem_c.py": "276fbd3f45acb4e6",
    "thu-nghiem/AP4/thi_nghiem_cot_112.py": "778117a1f9cec642"
+  },
+  "thu_vien_AP4E": {
+   "_ghi_chu": "Sau L42 (dot D: hop 8/11/16/17/18/20, man 14, 15; dot E: man 1, 30, 2 macro can, bao ve man hinh 30 phut, o canh bao tren dai trang thai): ban AP4D bo gac 0/0/0 + HMIApp 24/24; ban AP4E bo gac 0/0/0 + HMIApp 23/23; test_v28 don-vi 294/294 (8 ca L42: SCR-01, CAN-03). Doi tiep phai co lenh va ghi moc moi",
+   "../../_script/ui_kit_v28.py": "af43f012e057a40f",
+   "../../_script/ui_parts_v28.py": "1c4033c9c9356d3d",
+   "../../_script/ui_guard2.py": "28436dd41b98c1b0",
+   "../../_script/ui_macro28.py": "2b741de58054c0ea",
+   "../../_script/mau_macro_c5.py": "0c2a6c721e2469ef",
+   "../../_script/test_v28.py": "de4079dc9d41a06d",
+   "../../_script/ui_g3.py": "23f5e9fba8fe9091",
+   "../../_script/test_ap3.py": "51ac050bc6973124",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "d6baa34e079d5bcc",
+   "thiet-ke/nhan-chuc-nang.json": "a0e221b8fdba4181",
+   "thu-nghiem/AP2/che_do_ve.py": "e38a882cc5ab3e3a",
+   "../../_script/ui_g4.py": "19512d741660f699",
+   "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39",
+   "../../_script/ui_g4b.py": "83d217ea12a0c8cd",
+   "thu-nghiem/AP4/kiem_be.py": "7e523a7dbcb9a7c8",
+   "../../_script/ui_g4c.py": "c69b5ffc49dd9566",
+   "thu-nghiem/AP4/thi_nghiem_nut_17.py": "31acaa4ff52d5c5d",
+   "thu-nghiem/AP4/kiem_c.py": "276fbd3f45acb4e6",
+   "thu-nghiem/AP4/thi_nghiem_cot_112.py": "778117a1f9cec642",
+   "../../_script/ui_g4d.py": "028a9c78263dc524",
+   "../../_script/ui_g4e.py": "b651507fc37a9009",
+   "thu-nghiem/AP4/kiem_d.py": "a81d66d459020fb5",
+   "thu-nghiem/AP4/kiem_e.py": "65a7e662ed4518c9",
+   "thu-nghiem/AP4/thi_nghiem_ngay_53.py": "16a60a7067467cb6"
   }
  },
  "quyet_dinh_nguon": "Chu may uy quyen cho Claude quyet (L11) va duyet (L13) ngay 04/10/2026. Ly do: SOAT-KE-HOACH-Rev2.md §3. Doi truoc cong lien quan: chu may noi la doi; sau cong: qua DNTD.",
@@ -1598,6 +1625,34 @@
     "PH-107 ngay bang lich su MM/DD/YYYY"
    ],
    "ma_ke": "DNTD-67, PH-108"
+  },
+  "dot_de_l42": {
+   "trang_thai": "DOT D VA E DUNG XONG + KIEM DAT (L42) - AP4 du 5 dot, cho panel that",
+   "ban": {
+    "D": "OTL-30A-AI-1006-v28-AP4D.dpa (commit f792113)",
+    "E": "OTL-30A-AI-1006-v28-AP4E.dpa"
+   },
+   "kiem": "D: gac 0/0/0, HMIApp kiem_d 24/24; E: gac 0/0/0, HMIApp kiem_e 23/23; test_v28 don-vi 294/294; moc thu_vien_AP4E; B0 DAT",
+   "script": [
+    "_script/ui_g4d.py",
+    "_script/ui_g4e.py",
+    "script/sua_cho_phep_l42.py",
+    "script/ghi_moc_l42.py"
+   ],
+   "cho_chu_may": [
+    "DNTD-67: o canh bao cham mo man Canh bao (40 px < 70 px) - A chi hien thi (de nghi) / B ca dai la nut / C noi dai 70 px",
+    "PH-107: ngay bang Lich su 11.1 MM/DD/YYYY (DateFmt 0) - doi sang DD/MM (DateFmt 1, do o thi_nghiem_ngay_53) can quyet"
+   ],
+   "viec_ke": [
+    "chu may quyet DNTD-67, PH-107",
+    "kiem panel that (Report List 12.7, dang nhap, 9.1/9.2 nhat ky, 11.x, font VI, toc do) - can lenh nap panel",
+    "sau panel: G4 / ban giao"
+   ],
+   "bay": [
+    "bo ghi cap nPartsID so trong nho nhat -> them sau khi da xoa thi trung so v26 (xoa sau cung hoac ui_g4e.SoMoi)",
+    "ui_g3.dung sinh lai macro nen sau moc them() -> sua macro nen phai va buoc sinh (ui_g4e.DenCanThap)"
+   ],
+   "ma_ke": "DNTD-68, PH-109"
   }
  }
 }

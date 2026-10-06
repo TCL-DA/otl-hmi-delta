@@ -1,0 +1,236 @@
+{
+ "ghi_chu": "PH-60 (review G2 lần 2, lệnh L24, 05/10/2026). Nhãn ĐƯỢC PHÉP của từng chức năng (địa chỉ ghi, hoặc GoTo:<màn>) NGOÀI nhãn chức năng đó đã mang ở v26 (bộ gác tự lấy từ nguồn). ui_guard2 so mọi nhãn của nút / ô nhập — chữ của chính nút + chữ của phần tử hiển thị có tâm trong hộp nút — với tập này; so không phân biệt hoa thường, gộp khoảng trắng và xuống dòng. Thêm nhãn mới ở AP3+ phải khai ở đây, đối chiếu nghĩa với thiet-ke/NGU-NGHIA.md. Đối chiếu lần đầu 05/10/2026: nhãn v26 cùng địa chỉ in ở bang-chung/Claude-G2-review-20261005/ (Ignition→Gas command, Drop→Drum drop, Escape→Tray discharge, Cooling→Cooling fan, Mixer, Afterburner, Setup→Settings, Profile→Profiles).",
+ "chung": [
+  "%",
+  "rpm",
+  "Actual",
+  "Thực",
+  "°C",
+  "Pa"
+ ],
+ "nhan": {
+  "{Link2}1@W40023": [
+   "Manual",
+   "Rang thường",
+   "Auto",
+   "Tự động",
+   "Batch running",
+   "Đang có mẻ",
+   "Manual roast",
+   "Auto roast",
+   "Rang tự động"
+  ],
+  "{Link2}1@W40151": [
+   "Start batch",
+   "Bắt đầu mẻ",
+   "Stop program",
+   "Dừng chương trình",
+   "Gas will shut off",
+   "Gas sẽ tắt",
+   "Gas stays ON",
+   "Gas KHÔNG tắt",
+   "No profile loaded",
+   "Chưa nạp hồ sơ",
+   "Drop door open",
+   "Cửa xả đang mở"
+  ],
+  "$M36": [
+   "Gas",
+   "Hand",
+   "Thợ",
+   "PC",
+   "Auto",
+   "Tự động"
+  ],
+  "$M35": [
+   "Air",
+   "Gió",
+   "Profile",
+   "Hồ sơ"
+  ],
+  "$M34": [
+   "Drum",
+   "Trống",
+   "Profile",
+   "Hồ sơ"
+  ],
+  "{Link2}1@W40002": [
+   "Gas command",
+   "Lệnh gas"
+  ],
+  "{Link2}1@W40008": [
+   "Drum drop",
+   "Mở cửa trống"
+  ],
+  "{Link2}1@W40009": [
+   "Tray discharge",
+   "Mở cửa xả khay"
+  ],
+  "{Link2}1@W40005": [
+   "Cooling fan",
+   "Quạt làm nguội"
+  ],
+  "{Link2}1@W40004": [
+   "Mixer",
+   "Tay đảo"
+  ],
+  "{Link2}1@W40012": [
+   "Afterburner",
+   "After- burner",
+   "Buồng đốt khói"
+  ],
+  "$10": [
+   "Settings",
+   "Cài đặt"
+  ],
+  "GoTo:6": [
+   "Profiles",
+   "Hồ sơ",
+   "Back",
+   "Next",
+   "Trước",
+   "Sau"
+  ],
+  "GoTo:23": [
+   "Alarms",
+   "Cảnh báo"
+  ],
+  "GoTo:2": [
+   "Auto mode",
+   "Chế độ tự động",
+   "Operate",
+   "Vận hành"
+  ],
+  "$M48": [
+   "Vacuum",
+   "Áp hút",
+   "Profile",
+   "Hồ sơ"
+  ],
+  "GoTo:5": [
+   "Back",
+   "Next",
+   "Trước",
+   "Sau",
+   "Settings",
+   "Thông số"
+  ],
+  "GoTo:24": [
+   "Back",
+   "Next",
+   "Trước",
+   "Sau"
+  ],
+  "GoTo:25": [
+   "Back",
+   "Next",
+   "Trước",
+   "Sau"
+  ],
+  "GoTo:9": [
+   "System",
+   "Hệ thống",
+   "Back",
+   "Trước"
+  ],
+  "GoTo:30": [
+   "Scale",
+   "Cân"
+  ],
+  "GoTo:15": [
+   "Lock",
+   "Khoá"
+  ],
+  "GoTo:10": [
+   "View past batches",
+   "Xem đồ thị mẻ cũ",
+   "Table",
+   "Bảng số",
+   "Batch data",
+   "Số liệu mẻ"
+  ],
+  "$M37": [
+   "On",
+   "Off",
+   "Bật",
+   "Tắt"
+  ],
+  "$M29": [
+   "On",
+   "Off",
+   "Bật",
+   "Tắt"
+  ],
+  "$M47": [
+   "On",
+   "Off",
+   "Bật",
+   "Tắt"
+  ],
+  "$M53": [
+   "On",
+   "Off",
+   "Bật",
+   "Tắt"
+  ],
+  "{Link2}1@W40032": [
+   "Start tuning",
+   "Stop tuning",
+   "Bắt đầu dò",
+   "Dừng dò"
+  ],
+  "GoTo:12": [
+   "Back",
+   "Next",
+   "Trước",
+   "Sau"
+  ],
+  "GoTo:13": [
+   "Back",
+   "Next",
+   "Trước",
+   "Sau"
+  ],
+  "GoTo:8": [
+   "Delete",
+   "Xoá",
+   "profile",
+   "hồ sơ"
+  ],
+  "GoTo:11": [
+   "Delete",
+   "Xoá",
+   "all",
+   "toàn bộ"
+  ],
+  "{Link2}1@W40039": [
+   "Refresh",
+   "Làm mới"
+  ],
+  "GoTo:19": [
+   "Compare",
+   "So sánh"
+  ],
+  "$990": [
+   "Acknowledge",
+   "Xác nhận đã xem",
+   "Xác nhận"
+  ],
+  "GoTo:21": [
+   "Chart",
+   "Đồ thị"
+  ],
+  "GoTo:22": [
+   "Operations",
+   "Thao tác"
+  ]
+ },
+ "ghi_chu_GoTo:2": "MOD-01b: nút 'Auto mode' (1:24) ở màn 1 nay đưa tới màn vận hành chung 2 (Phụ lục C — AUTO và MANUAL chung một màn); nhãn giữ nghĩa 'vào chế độ tự động'. AP3 có thể đổi nhãn, phải khai lại ở đây.",
+ "ghi_chu_L27": "DNTD-24 (L27, 05/10/2026): khoi ap hut ($M48) nhan \"Áp hút\" / \"Vacuum\", don vi Pa (NGU-NGHIA: \"Áp hút đặt, Pa\"); chu nguon \"Hồ sơ\" / \"Profile\" cho gio $M35, trong $M34, ap hut $M48 (NGU-NGHIA muc 8, DNTD-12).",
+ "ghi_chu_L28": "DNTD-27 (L28, 05/10/2026): dong hau qua cua nut dung khi $M37 = 0 — \"Gas KHÔNG tắt\" / \"Gas stays ON\" (NGU-NGHIA 1.5 ket luan 1; bang chu G1 v28_layout.CHU gas-giu).",
+ "ghi_chu_L29": "DNTD-29 (L29, 05/10/2026): ly do khoa START o dong duoi nut (cho dong hau qua, trong khi ranh) — \"Chưa nạp hồ sơ\" / \"No profile loaded\" (B15), \"Cửa xả đang mở\" / \"Drop door open\" (B16); chu theo NGU-NGHIA muc B3 (ly do khoa).",
+ "ghi_chu_L33": "AP4 dot A (L33, 06/10/2026): nhan nut theo bang chu DNTD-44 (bao-cao/AP4_thiet-ke-bo-sung_dot-A.md muc 3) va hang tieu de DNTD-46 (Van hanh -> 2, He thong -> 9, Truoc / Sau, Thong so -> 5, Can -> 30, Khoa -> 15); cong tac Bat / Tat (DNTD-41)",
+ "ghi_chu_L38": "AP4 dot B (L38, 06/10/2026): man ho so 6/12/13 + so sanh 19 theo mockup 04 / B1 — lat trang Truoc / Sau (6, 12, 13), Xoa + \"ho so\" / \"toan bo\" (8, 11), Lam moi (W40039), So sanh (19)",
+ "ghi_chu_L40": "AP4 dot C (L40, 06/10/2026): nut xac nhan canh bao nghiem trong ghi $990 = 0 (R-ALM-05, ALM-05b)",
+ "ghi_chu_L41": "AP4 dot C (L41): tab man 10/21 (Bang so / Do thi), man 23/22 (Canh bao / So lieu me / Thao tac), Truoc ve man 9"
+}

@@ -33,6 +33,15 @@
     "ElementSmoothFont": "1"
    },
    "ly_do": "lam muot so, o nhap, nut, truc (Phu luc B, T2/T3; T-BTN)"
+  },
+  {
+   "ma": "SCR-01",
+   "yeu_cau": "DNTD-64 (L37)",
+   "goi": "AP4",
+   "khoa_project": {
+    "SaveScrDelayTime": "30"
+   },
+   "ly_do": "tat man sau 30 phut khong cham (v26: 1 phut) — chu may chap nhan rui ro me dai"
   }
  ],
  "doi_phan_tu": [
@@ -452,6 +461,56 @@
     "InterLockViewMode": "0"
    },
    "ly_do": "PH-90: o $M52 / $M51 khoa B2 nhung 4 nut +/- khong khoa -> dang co me van chinh duoc; khoa ca nut +/- theo B2, an bien cam (o nhap cung an), ly do = dong \"Khoa khi dang co me\" hien khi B2 = 1"
+  },
+  {
+   "ma": "KHOA-1",
+   "yeu_cau": "DNTD-54 (L35), DNTD-30",
+   "goi": "AP4",
+   "pt": [
+    "1:12",
+    "1:2",
+    "1:36"
+   ],
+   "khoa": {
+    "InterLockViewMode": "0"
+   },
+   "ly_do": "giu khoa B2 (PC control) / B6 (hut lieu, trong + quat hut) cua v26, an bien cam 38 px; ly do hien khi khoa (den doc coil)"
+  },
+  {
+   "ma": "CAN-02",
+   "yeu_cau": "DNTD-60 (L36)",
+   "goi": "AP4",
+   "pt": [
+    "1:111"
+   ],
+   "khoa": {
+    "DotNum": "2"
+   },
+   "ly_do": "firmware gui W40084 x100 (Modbus_Master.h:868-870) -> o hien thi 2 so le, dung kg"
+  },
+  {
+   "ma": "CAN-04",
+   "yeu_cau": "DNTD-61, DNTD-62 (L36, L37)",
+   "goi": "AP4",
+   "pt": [
+    "1:9"
+   ],
+   "khoa": {
+    "MinValue": "0",
+    "MaxValue": "30"
+   },
+   "macro": [
+    "AfterExecMacroLen"
+   ],
+   "luat_macro": {
+    "AfterExecMacroLen": {
+     "duoc_doi": [
+      "$M32",
+      "$992"
+     ]
+    }
+   },
+   "ly_do": "o $M32 (x10 kg): dai 0.0 ... 30.0 kg (v26 0 ... 7); macro kep $M32 x 10 <= W40084 (v26 so thang x10 voi x100), o tam $992"
   }
  ],
  "xoa_phan_tu": [
@@ -638,6 +697,53 @@
      ]
     }
    }
+  },
+  {
+   "ma": "E-XOA-01",
+   "yeu_cau": "DNTD-55 (L36), DNTD-18 A (nut nhan doi)",
+   "goi": "AP4",
+   "pt": [
+    "1:3",
+    "1:4",
+    "1:24",
+    "1:32",
+    "1:42",
+    "1:43",
+    "1:44",
+    "1:18",
+    "1:28",
+    "1:30",
+    "1:33",
+    "1:34",
+    "1:39",
+    "1:40",
+    "1:13",
+    "1:14",
+    "1:37"
+   ],
+   "ly_do": "man 1 mot trang 9 the (mockup E1): bo Switch to AUTO (nut che do man 2), dai 11.1 + nut tren dai (man 23), Auto mode, the PROFILE (man 2 + Ho so), 3 cong tac trung dock (W40005, W40004, W40012), 3 nut nhan doi (W40006, W40010, W40003 — con nut icon cung chuc nang), nut dong $777 (thanh dieu huong dong man phu 1)",
+   "dieu_kien_may": {
+    "bang_chung": {
+     "tep": "thu-nghiem/AP4/E-XOA-01_man1.json",
+     "truong": [
+      "ban",
+      "cach_do",
+      "so_do"
+     ]
+    }
+   }
+  },
+  {
+   "ma": "E-XOA-02",
+   "yeu_cau": "DNTD-56 (L35)",
+   "goi": "AP4",
+   "pt": [
+    "1:17"
+   ],
+   "ly_do": "$M14 chuyen sang man 30 (E-M14)",
+   "dieu_kien_may": {
+    "can_co": "E-M14"
+   }
   }
  ],
  "them_phan_tu": [
@@ -772,7 +878,8 @@
     "19",
     "10",
     "21",
-    "14"
+    "14",
+    "1"
    ],
    "nhu_pt": "5:24",
    "khac": {
@@ -1218,6 +1325,25 @@
     ]
    },
    "ly_do": "nut \"Truoc\" man phu 14 = ban sao nut Exit 5:24 chi khac dich: man 1 (noi mo man 14). v26 man 14 chi co nut X he thong"
+  },
+  {
+   "ma": "E-M14",
+   "yeu_cau": "DNTD-56 (L35); mockup E2",
+   "goi": "AP4",
+   "man": [
+    "30"
+   ],
+   "nhu_pt": "1:17",
+   "khac": {},
+   "luat_macro": {
+    "AfterExecMacroLen": {
+     "duoc_doi": [
+      "$M32",
+      "$992"
+     ]
+    }
+   },
+   "ly_do": "thoi gian thoi cap lieu $M14 sang man 30 (the thu 2) = ban sao chuc nang 1:17; macro kep $M32 cua v26 (chep nham tu o $M32) sua thang nhu CAN-04"
   }
  ],
  "macro": [
@@ -1300,6 +1426,60 @@
     ]
    },
    "ly_do": "macro dong ho tinh co bit 0 cua $3041..$3044 = giai doan say kho / Maillard / phat trien / tong da co so lieu me (W40074+75, 77+78, 80+81, 68+69 > 0); man 19 che o so bang \"--:--\" khi bit = 0"
+  },
+  {
+   "ma": "ALM-05h",
+   "yeu_cau": "L42 (o canh bao tren dai trang thai)",
+   "goi": "AP4",
+   "noi": "Application.ClockMacroLen",
+   "luat": {
+    "chi_noi_cuoi": true,
+    "duoc_ghi": [
+     "$991"
+    ]
+   },
+   "ly_do": "co $991 = 1 khi co ma nghiem trong cho xac nhan ($990 khac 0) cho o canh bao do tren dai trang thai"
+  },
+  {
+   "ma": "CAN-03",
+   "yeu_cau": "DNTD-61 (L36, L37) + R-MOD-07 (nhu MOD-07b)",
+   "goi": "AP4",
+   "noi": "Application.BackgroundMacroLen",
+   "thay_muc": "MOD-07b",
+   "luat": {
+    "cam_ghi": [
+     "{Link2}1@W40001",
+     "{Link2}1@W40151"
+    ],
+    "phai_ghi": [
+     "{Link2}1@B3",
+     "{Link2}1@B5",
+     "{Link2}1@B12",
+     "{Link2}1@B13",
+     "{Link2}1@B14",
+     "{Link2}1@B15",
+     "{Link2}1@B16",
+     "{Link2}1@B17",
+     "{Link2}1@B18",
+     "{Link2}1@B19"
+    ],
+    "duoc_doi": [
+     "{Link2}1@B3",
+     "{Link2}1@B12",
+     "{Link2}1@B13",
+     "{Link2}1@W40001",
+     "{Link2}1@W40151",
+     "{Link2}1@B14",
+     "{Link2}1@B15",
+     "{Link2}1@B16",
+     "{Link2}1@B17",
+     "{Link2}1@B18",
+     "{Link2}1@B19",
+     "{Link2}1@W40124"
+    ],
+    "dac_ta": "C5-nen-L42"
+   },
+   "ly_do": "nhu MOD-07b + den can thap W40124 = 1 khi va chi khi W40084 < 2400 (24 kg x100, LOADER_MIN_NETW Config.h:274-275); dac ta C5-nen-L42 chan moi nguong khac (v26: < 45 sai thang)"
   }
  ],
  "giu_nguyen": {
@@ -1382,6 +1562,15 @@
     "15"
    ],
    "ly_do": "hop va man 14, 15 dung lai theo mockup: khung, chu, vach, anh logo cua v26 khong con cho"
+  },
+  {
+   "ma": "TT-AP4E",
+   "yeu_cau": "mockup E1; luat DNTD-21",
+   "goi": "AP4",
+   "man": [
+    "1"
+   ],
+   "ly_do": "man 1 dung lai theo mockup E1: khung, chu, vach cua v26 khong con cho"
   }
  ],
  "dia_chi_moi": {
@@ -1411,7 +1600,8 @@
     "30",
     "19",
     "10",
-    "14"
+    "14",
+    "1"
    ],
    "khoa": {
     "Width": "1024",
