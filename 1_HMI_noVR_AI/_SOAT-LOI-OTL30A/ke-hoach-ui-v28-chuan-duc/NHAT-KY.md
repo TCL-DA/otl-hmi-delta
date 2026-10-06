@@ -539,6 +539,7 @@ Chỉ ghi khi có lệnh "làm".
 | 06/10 07:18 | AP4.A | Dựng đợt A: màn phụ cài đặt 5, 24, 25, 9, 30 (1024 × 514, CLOSESUBSCREEN trên nút điều hướng màn nền, hàng tiêu đề Vận hành / Hệ thống / Trước / Sau, thẻ dày 3×3, lý do khoá B2 / B8) | `_script\ui_g4.py dung` | AP3b `7305dcc2` | `OTL-30A-AI-1006-v28-AP4A.dpa` `164f5b946791e60b` | ✅ validate; bộ gác còn 1 đã biết (DNTD-11, đợt B); lint chính xác 5 màn EN/VI 0; chạm HMIApp 32/32; test_v28 don-vi 260/260, dung 18/18, bien-dich 11/11, chay 100/100 | `thu-nghiem\AP4\xem-A\`, `kiem-A\ket-qua.json` |
 | 06/10 08:12 | AP4.0-BE | Thiết kế bổ sung đợt B–E (L34): mockup 19, 10, hộp 11/16/17/18/20, màn 14, 15, 1, màn 30 + $M14 | thiet-ke/ap4/ve_ap4_be.py | kiểm kê v26, macro-v26, NGU-NGHIA | 23 mockup + to_BE_VI/EN | K1–K12 đạt 23/23; soi ảnh 23/23 | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md |
 | 06/10 08:28 | AP4.0-BE | Ghi quyết định L35 + tạo repo git 113_HMI | git init, core.autocrlf=false | 32 câu trả lời | mốc f03b77d | file lấy từ repo trùng mã băm | bao-cao §6 |
+| 06/10 10:07 | AP4.1-B | Dựng đợt B (L38): màn hồ sơ 6/12/13 + so sánh 19 | _script/ui_g4b.py dung B; script/sua_cho_phep_l38.py | AP4A + thiết kế duyệt L35–L37 | OTL-30A-AI-1006-v28-AP4B.dpa | bộ gác 0/0/0; biên dịch đạt; chạm 26/26; soi ảnh | thu-nghiem/AP4/kiem-B, xem-B; commit 9a35b4d |
 
 ## Danh sách phát hiện — KHÔNG sửa trong lúc thi công (Q4)
 
@@ -643,6 +644,12 @@ Chỉ ghi khi có lệnh "làm".
 | PH-96 | AP4.0-BE | Bảo vệ màn hình v26/AP4A tắt đèn nền sau 1 phút không chạm — giữa mẻ màn tối | vừa | cấu hình panel | dpa_project_settings SaveScr=1, DelayTime=1 | ĐNTĐ-64 (30 phút) |
 | PH-97 | AP4.0-BE | Nút "Auto mode" màn 1 (AP4A) trỏ màn 3 đã không còn | thấp | điều hướng chết | dpa_screens AP4A | ĐNTĐ-55 (bỏ) |
 | PH-98 | AP4.0-BE | Chữ thẻ "Hút liệu tự động" mockup E1 lượt 1 sai nghĩa (thiếu điều kiện rang tự động ≥ 2 mẻ, ngưỡng 24 kg) | thấp | chữ thiết kế | Program.h:2197-2213 | ĐÃ SỬA mockup |
+| PH-99 | AP4.1-B | Macro chu kỳ màn 19 v26 gán $3030 = 0 rồi mới tính -> cột % nháy 0 % | thấp | macro v26 | xem-B/_cat_pct.png | ghi nhận (macro cấp màn khoá) |
+| PH-100 | AP4.1-B | HMIApp phát lại lần chạm nút chuyển màn cũ (mở lại 13, chạm Vận hành ra 12) — v26 gốc bị y hệt | vừa | mô phỏng / runtime | thi_nghiem_man13b.py, T-man13d.log | kiểm panel thật; bài thử chạm nút trung tính trước |
+| PH-101 | AP4.1-B | Đèn đọc coil (icon khoá) hiện trễ ~1–2 s sau khi mở màn; chữ ẩn/hiện cùng coil hiện ngay | thấp | mô phỏng | T-KHOA-XOA/cat_vi.png | kiểm panel thật |
+| PH-102 | AP4.2-C | Màn 10 v26 là bảng số 9.2, không phải đồ thị — hồ sơ B–E mô tả nhầm | vừa | hồ sơ thiết kế | dpa: 10:1 Type 9.2 | L39: 2 tab Đồ thị + Bảng số |
+| PH-103 | AP4.2-C | v26 không có màn cảnh báo; 23 = nhật ký thao tác 9.5; dải 11.1 màn 1 là bảng cảnh báo duy nhất | cao | thiếu chức năng | dpa: 23:1 9.5, 1:32 11.1 | L39: màn 23 theo mockup 06 |
+| PH-104 | AP4.2-C | 9.1/9.2/9.5/11.1 không có khoá ẩn/hiện -> tab phải là màn riêng | vừa | ràng buộc Delta | khoá phần tử v26 | cần mục them_man ở bộ gác |
 
 ## Đề nghị thay đổi kế hoạch
 
@@ -702,6 +709,7 @@ Chỉ ghi khi có lệnh "làm".
 | ĐNTĐ-47…63 | 06/10 | Đợt B–E + cân (60–62), 2 trang màn 1 (59), "--:--" màn 19 (63) | 32 câu hỏi L35 | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §6 | DUYỆT (L35) — giữ 3 công tắc trùng dock; cân 2 số lẻ; $M32 0…30 kg |
 | ĐNTĐ-55/59/60 | 06/10 | Hỏi lại chỗ lệch (L36) | L35 giữ 3 công tắc trùng dock trái với việc bỏ các phần tử trùng khác; câu 9 chưa chốt; $777 chưa hỏi | Bỏ 3 công tắc / 2 số lẻ / bỏ $777 | DUYỆT (L36): màn 1 một trang, huỷ ĐNTĐ-59 |
 | ĐNTĐ-61/64 | 06/10 | Đèn cân 24 kg (khớp LOADER_MIN_NETW); bảo vệ màn hình 1 → 30 phút | Hỏi lại chỗ xung đột với firmware / cấu hình panel | 24 kg / 30 phút | DUYỆT (L37) |
+| ĐNTĐ-65 | 06/10 | Đợt C: màn 10 hai tab, màn 23 theo mockup 06, R-ALM-05 trong đợt C | PH-102…104 | Tab = màn riêng; bộ gác thêm them_man + canh_bao_chot | DUYỆT (L39) — chưa dựng |
 
 
 ## Codex review G2 — 05/10/2026

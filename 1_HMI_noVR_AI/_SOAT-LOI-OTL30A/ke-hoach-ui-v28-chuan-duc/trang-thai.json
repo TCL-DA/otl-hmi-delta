@@ -37,7 +37,9 @@
   "L34": "Tra loi 2 cau dau phien 06/10: 'Lam thiet ke B-E' + 'Giu ca 5' lech mockup AP4A => chi mockup + ho so dot B-E; KHONG dung .dpa, nap, commit",
   "L35": "32 cau hoi (06/10): duyet DNTD-47..63 (xem bao-cao AP4_thiet-ke-bo-sung_dot-BE.md muc 6); dung B->C->D->E lien, bao 1 lan; panel that sau E; repo git 113_HMI. CHUA ra lenh bat dau dung",
   "L36": "Hoi lai 3 cho lech (06/10): BO 3 cong tac trung dock (man 1 mot trang, huy DNTD-59); o can 2 so le dung kg (chot DNTD-60); bo nut $777",
-  "L37": "Hoi lai xung dot (06/10): den can 24 kg (LOADER_MIN_NETW); bao ve man hinh 30 phut; sua chu the hut lieu tu dong"
+  "L37": "Hoi lai xung dot (06/10): den can 24 kg (LOADER_MIN_NETW); bao ve man hinh 30 phut; sua chu the hut lieu tu dong",
+  "L38": "'lam di, cai ma ban nghi la nen lam' (06/10): dung B->C->D->E lien. DOT B XONG (AP4B, commit 9a35b4d)",
+  "L39": "Dot C (06/10): man 10 hai tab Do thi + Bang so; man 23 theo mockup 06 (canh bao + thao tac + so lieu me); R-ALM-05 lam trong dot C"
  },
  "ghi_chu": "Chi chu may duoc doi cho_phep_thi_cong/goi_duoc_phep (bang lenh 'lam <goi>'). Script thi cong phai doc file nay va DUNG neu goi khong nam trong goi_duoc_phep. Quyet dinh da chot KHONG thay cho lenh 'lam'.",
  "lenh_chu_may_04_10": {
@@ -1278,7 +1280,7 @@
   "ph_ke_tiep": "PH-69",
   "tien_trinh_con_chay": "khong (da kiem)"
  },
- "dntd_ke_tiep": "DNTD-65",
+ "dntd_ke_tiep": "DNTD-66",
  "thu_vien_dang_sua": {
   "ghi_chu": "L29: da ghi moc_goc.thu_vien_G3b (doi so voi G3: ui_kit_v28.py, ui_parts_v28.py, ui_guard2.py, ui_macro28.py, mau_macro_c5.py, test_v28.py, ui_g3.py, test_ap3.py, cho-phep-doi-chuc-nang.json, nhan-chuc-nang.json, che_do_ve.py)",
   "ban_truoc": "luu-tru/truoc-L29/",
@@ -1514,5 +1516,31 @@
    "bao_ve_man_hinh": "30 phut — DNTD-64 L37"
   }
  },
- "ph_ke_tiep": "PH-99"
+ "ph_ke_tiep": "PH-105",
+ "ap4_be_thi_cong_06_10": {
+  "trang_thai": "DOT B XONG; DOT C CHUA DUNG (dung giua chung - chu may tao session moi)",
+  "dot_b": {
+   "ban": "OTL-30A-AI-1006-v28-AP4B.dpa",
+   "dung": "_script/ui_g4b.py dung B",
+   "gac": "0/0/0",
+   "cham": "26/26 (thu-nghiem/AP4/kiem_be.py B)",
+   "xem": "thu-nghiem/AP4/xem_be.py B",
+   "commit": "9a35b4d"
+  },
+  "dot_c_viec_ke": [
+   "mo bo gac ui_guard2: them_man + canh_bao_chot (ca pha + ca dung, ghi moc moi)",
+   "chon phan tu goc nut Xac nhan da xem (v26 khong co nut dat hang: el_import tu vi du Delta hoac 1.5 + macro) - thu HMIApp truoc",
+   "man moi cho tab: Do thi nhat ky + Thao tac (so man trong 4, 7, 21, 22, 26..29; tranh 3)",
+   "dong CHO XAC NHAN cho ma 401..412 (v26 chi co dong cac ma nay)"
+  ],
+  "phat_hien": [
+   "PH-99",
+   "PH-100",
+   "PH-101",
+   "PH-102",
+   "PH-103",
+   "PH-104"
+  ],
+  "bao_cao": "bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md muc 7"
+ }
 }
