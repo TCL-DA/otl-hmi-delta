@@ -197,6 +197,24 @@
    "thu-nghiem/AP2/che_do_ve.py": "e38a882cc5ab3e3a",
    "../../_script/ui_g4.py": "19512d741660f699",
    "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39"
+  },
+  "thu_vien_AP4C": {
+   "_ghi_chu": "Sau L40 (mo bo gac dot C: them_man + canh_bao_chot, muc C-MAN-01/02 + ALM-05d qua script/sua_cho_phep_l40.py; gom ca muc cho phep dot B L38 chua ghi moc): test_v28 don-vi 279/279 (19 ca L40 + CX-02 doi ky vong sang luat moi); bo gac tren ban AP4B van 0/0/0. Phan dung / bien-dich / chay cua test_v28 KHONG chay lai o L40 (khong doi Kit). Doi tiep phai co lenh va ghi moc moi",
+   "../../_script/ui_kit_v28.py": "af43f012e057a40f",
+   "../../_script/ui_parts_v28.py": "1c4033c9c9356d3d",
+   "../../_script/ui_guard2.py": "4232280ac7680f21",
+   "../../_script/ui_macro28.py": "c45b798a84054e4b",
+   "../../_script/mau_macro_c5.py": "0c2a6c721e2469ef",
+   "../../_script/test_v28.py": "5ce9cf1c05047c5e",
+   "../../_script/ui_g3.py": "23f5e9fba8fe9091",
+   "../../_script/test_ap3.py": "51ac050bc6973124",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "3c969d2e46721f26",
+   "thiet-ke/nhan-chuc-nang.json": "1657e9ee16aa7867",
+   "thu-nghiem/AP2/che_do_ve.py": "e38a882cc5ab3e3a",
+   "../../_script/ui_g4.py": "19512d741660f699",
+   "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39",
+   "../../_script/ui_g4b.py": "83d217ea12a0c8cd",
+   "thu-nghiem/AP4/kiem_be.py": "7e523a7dbcb9a7c8"
   }
  },
  "quyet_dinh_nguon": "Chu may uy quyen cho Claude quyet (L11) va duyet (L13) ngay 04/10/2026. Ly do: SOAT-KE-HOACH-Rev2.md §3. Doi truoc cong lien quan: chu may noi la doi; sau cong: qua DNTD.",

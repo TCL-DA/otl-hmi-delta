@@ -540,6 +540,7 @@ Chỉ ghi khi có lệnh "làm".
 | 06/10 08:12 | AP4.0-BE | Thiết kế bổ sung đợt B–E (L34): mockup 19, 10, hộp 11/16/17/18/20, màn 14, 15, 1, màn 30 + $M14 | thiet-ke/ap4/ve_ap4_be.py | kiểm kê v26, macro-v26, NGU-NGHIA | 23 mockup + to_BE_VI/EN | K1–K12 đạt 23/23; soi ảnh 23/23 | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md |
 | 06/10 08:28 | AP4.0-BE | Ghi quyết định L35 + tạo repo git 113_HMI | git init, core.autocrlf=false | 32 câu trả lời | mốc f03b77d | file lấy từ repo trùng mã băm | bao-cao §6 |
 | 06/10 10:07 | AP4.1-B | Dựng đợt B (L38): màn hồ sơ 6/12/13 + so sánh 19 | _script/ui_g4b.py dung B; script/sua_cho_phep_l38.py | AP4A + thiết kế duyệt L35–L37 | OTL-30A-AI-1006-v28-AP4B.dpa | bộ gác 0/0/0; biên dịch đạt; chạm 26/26; soi ảnh | thu-nghiem/AP4/kiem-B, xem-B; commit 9a35b4d |
+| 06/10 10:33 | AP4.2-C | Mở bộ gác cho đợt C (L40 "làm tiếp đi" sau L39 / ĐNTĐ-65): luật them_man (màn mới cho tab — PH-104) + canh_bao_chot (dòng CHỜ XÁC NHẬN R-ALM-05) | _script/ui_guard2.py; script/sua_cho_phep_l40.py (C-MAN-01 màn 21 ← 10, C-MAN-02 màn 22 ← 23, ALM-05d); script/ghi_moc_l40.py | thu_vien_AP4A + mục cho phép L38 (B0 lệch 2 json vì L38 chưa ghi mốc — đã đối chiếu: đúng bản commit 9a35b4d) | mốc thu_vien_AP4C; b0 chọn AP4C | test_v28 don-vi 279/279 (19 ca L40: 4 ca đúng, 15 ca phá; CX-02 đổi kỳ vọng sang luật mới); bộ gác trên AP4B vẫn 0/0/0; B0 ĐẠT | thu-nghiem/AP2/ket-qua_don-vi.json |
 
 ## Danh sách phát hiện — KHÔNG sửa trong lúc thi công (Q4)
 

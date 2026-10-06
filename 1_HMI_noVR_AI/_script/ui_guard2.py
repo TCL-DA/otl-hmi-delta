@@ -17,6 +17,13 @@ A — CHỨC NĂNG (mọi màn). Vân tay MẶC ĐỊNH CHẶN: so MỌI khoá c
                     thế · có tệp bằng chứng gắn mã nguồn. Tham chiếu tới màn không còn (GoToScreenID, OPENSCREEN…) là lỗi.
       macro         macro chung: ui_macro28.kiem() — đọc mã lệnh + toán hạng (không đọc chú thích), đích ghi và DẢI ghi,
                     chạy hết bảng chân trị so với bản gốc và với đặc tả Phụ lục C.5.
+      them_man      (L39, ĐNTĐ-65) màn MỚI phải khai số màn ở mục này; khoá cấp màn + macro màn giống hệt màn mẫu 'nhu_man'
+                    (trừ khoá khai ở 'khac'); phần tử giống hệt phần tử cùng nPartsID của màn mẫu được nhận là bản chép màn,
+                    phần tử khác phải qua them_phan_tu; mục gắn màn (AuxKeyElement) phải trùng mục của màn mẫu. Lỗi hình học
+                    sẵn có của màn mẫu ở nguồn không tính là lỗi mới của màn chép.
+      canh_bao_chot (L39, R-ALM-05) khối [Alarm]: phần cũ giữ nguyên từng byte; phần nối chỉ gồm dòng đánh số liên tiếp, mỗi
+                    dòng là bản sao dòng nguồn (cùng 'nguon_var', mã ma_tu…ma_den) chỉ khác AlarmVar = 'o_chot', chữ (phải
+                    chứa đúng mã) và màu; mỗi mã một dòng.
     Gói: mục của gói TRƯỚC vẫn có hiệu lực khi kiểm gói sau (bản AP4 chứa cả thay đổi của AP3); --goi bỏ trống = bản phát
     hành, mọi mục có hiệu lực và mọi 'nợ bàn giao' thành vi phạm. Màn thử (--man-thu) miễn luật thêm phần tử.
 B — KIỂU (các màn ở --kieu, đọc sổ vai <bản sửa>.v28.json do Kit28 ghi): cỡ chữ có thật · ≥ 16 (trừ trục) · cỡ 18 chỉ
@@ -243,6 +250,11 @@ def chup(path):
     except Exception:
         pass
     s['co'] = MC.co_da_gap(tat_ca_macro)
+    try:
+        a, b = W._sec(ini, 'Alarm')
+        s['alarm'] = bytes(ini[a:b])                        # L39: luật canh_bao_chot so nguyên khối, không chỉ mã băm
+    except Exception:
+        s['alarm'] = b''
     return s, ini
 
 
@@ -440,6 +452,113 @@ def _gop_luat(ms):
         return {'chi_noi_cuoi': True, 'duoc_ghi': [x for m in ms for x in m['luat'].get('duoc_ghi', [])],
                 'su_kien': [x for m in ms for x in m['luat'].get('su_kien', [])]}
     return {}
+
+
+# ------------------------------------------------------------------ L39 (ĐNTĐ-65): màn mới · dòng cảnh báo chốt (R-ALM-05)
+def _man_moi(ds, goi):
+    """{số màn mới: mục them_man} của các mục có hiệu lực ở gói đang kiểm."""
+    return {str(s): m for m in ds.get('them_man', []) if _dung_goi(m, goi) for s in m['man']}
+
+
+def _kiem_man_moi(A, vb, m):
+    """Màn mới vb so với màn mẫu m['nhu_man'] ở nguồn: khoá cấp màn (trừ 'khac') và macro màn phải giống hệt."""
+    va = A['scr'].get(str(m.get('nhu_man')))
+    if va is None:
+        return ['mục %s: màn mẫu nhu_man=%s không có trong nguồn' % (m['ma'], m.get('nhu_man'))]
+    cho, loi = m.get('khac', {}), []
+    for f in sorted(set(va['kv']) | set(vb['kv'])):
+        x, y = va['kv'].get(f), vb['kv'].get(f)
+        if x == y:
+            continue
+        if f in cho and (cho[f] is None or str(y) in [str(c) for c in (cho[f] if isinstance(cho[f], list) else [cho[f]])]):
+            continue
+        loi.append('khoá cấp màn %s: %s ≠ mẫu %s' % (f, y, x))
+    if va['macros'] != vb['macros']:
+        loi.append('macro màn khác màn mẫu: %s' % sorted(k for k in set(va['macros']) | set(vb['macros']) if va['macros'].get(k) != vb['macros'].get(k)))
+    return loi
+
+
+RX_DONG_ALM = re.compile(r'^(AlarmEnable|AlarmVar|AlarmColor|AlarmMemLen|AlarmTrigger[A-Za-z]+|wMessageLen)(\d{3})(-\d{3})?$')
+HT_ALM = re.compile(r'^(?:wMessageLen-\d{3}|AlarmColor)$')     # chỉ-hiển-thị của một dòng cảnh báo: chữ hai ngôn ngữ, màu chữ
+
+
+def _dong_canh_bao(blk, tu=0):
+    """Đọc khối [Alarm] từ byte 'tu': ({số dòng: [(khoá bỏ số, giá trị)]}, [khoá đầu khối], số byte KHÔNG thuộc khoá / chuỗi nào)."""
+    prot = W._protected(blk)
+    dong, dau, phu = {}, [], []
+    for m in RX_KV.finditer(blk, max(0, tu - 2)):
+        if any(a <= m.start(1) < b for a, b in prot):
+            continue
+        phu.append((m.start(0), m.end(0)))
+        k, v = m.group(1).decode('latin1'), m.group(2).decode('latin1')
+        mm = RX_DONG_ALM.match(k)
+        if mm:
+            dong.setdefault(mm.group(2), []).append((mm.group(1) + (mm.group(3) or ''), v))
+        else:
+            dau.append(k)
+    phu += [(a, b) for a, b in prot if b > tu]
+    con = bytearray(blk[tu:])
+    for a, b in phu:
+        for i in range(max(a, tu), min(b, len(blk))):
+            con[i - tu] = 0
+    la = sum(1 for c in con if c not in (0, 0x0d, 0x0a))
+    return dong, dau, la
+
+
+def _bv_alm(d):
+    """Phần được bảo vệ của một dòng cảnh báo, trừ AlarmVar (so riêng với ô chốt)."""
+    return {k: v for k, v in d.items() if k != 'AlarmVar' and not HT_ALM.match(k)}
+
+
+def _kiem_canh_bao_chot(a, b, m):
+    """Luật canh_bao_chot. Trả (lỗi, các mã đã chốt)."""
+    if b[:len(a)] != a:
+        n = next((i for i in range(min(len(a), len(b))) if a[i] != b[i]), min(len(a), len(b)))
+        return ['phần cũ của khối [Alarm] bị đổi từ byte %d: %r' % (n, b[max(0, n - 30):n + 30])], []
+    if len(b) == len(a):
+        return [], []
+    nguon, _d, _l = _dong_canh_bao(a)
+    moi, dau, la = _dong_canh_bao(b, len(a))
+    loi = []
+    if dau:
+        loi.append('khoá đầu khối / khoá lạ trong phần nối: %s' % dau[:4])
+    if la:
+        loi.append('%d byte không thuộc khoá hay chuỗi nào trong phần nối' % la)
+    o_chot, nv = m['o_chot'], m['nguon_var']
+    ma_tu, ma_den = int(m['ma_tu']), int(m['ma_den'])
+    theo_ma = {}
+    for so_, kv in nguon.items():
+        d = dict(kv)
+        mx = d.get('AlarmTriggerMax-001', '')
+        if d.get('AlarmVar') == nv and mx.isdigit() and ma_tu <= int(mx) <= ma_den:
+            theo_ma.setdefault(mx, (so_, d))
+    cuoi = max(int(x) for x in nguon) if nguon else 0
+    da = []
+    for i, (so_, kv) in enumerate(sorted(moi.items(), key=lambda x: int(x[0]))):
+        noi = 'dòng %s' % so_
+        if int(so_) != cuoi + 1 + i:
+            loi.append('%s: số dòng không liên tiếp (phải là %d)' % (noi, cuoi + 1 + i))
+        if len({k for k, _v in kv}) != len(kv):
+            loi.append('%s: khoá lặp' % noi)
+        d = dict(kv)
+        if d.get('AlarmVar') != o_chot:
+            loi.append('%s: AlarmVar=%s, phải là ô chốt %s' % (noi, d.get('AlarmVar'), o_chot))
+        ma = d.get('AlarmTriggerMax-001', '')
+        goc = theo_ma.get(ma)
+        if goc is None:
+            loi.append('%s: mã %s không phải mã %d…%d đang có dòng (kích theo %s) ở nguồn' % (noi, ma, ma_tu, ma_den, nv))
+            continue
+        if ma in da:
+            loi.append('%s: mã %s đã có dòng chốt' % (noi, ma))
+        da.append(ma)
+        kh = sorted(set(_bv_alm(d).items()) ^ set(_bv_alm(goc[1]).items()))
+        if kh:
+            loi.append('%s: khác dòng nguồn %s (mã %s) ở %s' % (noi, goc[0], ma, sorted({k for k, _v in kh})[:4]))
+        for lg in ('000', '001'):
+            chu = W.getstr(b[len(a):], 'wMessageLen%s-%s' % (so_, lg)) or ''
+            if ma not in chu:
+                loi.append('%s: chữ ngôn ngữ %s không mang mã %s: %r' % (noi, lg, ma, chu[:40]))
+    return loi, da
 
 
 # ------------------------------------------------------------------ luật giao diện mang nghĩa (review G2 lần 2: PH-60 … PH-64)
@@ -678,11 +797,17 @@ def _luat_bat_buoc(A, B, ds):
     return vp
 
 
-def so_giao_dien(A, B, ds, nhan=None, man_thu=(), phat_hanh=False):
-    """Các luật PH-60 … PH-64. Luật hình học và dấu chỉ báo lỗi MỚI so với nguồn (v26 vốn có bao nhiêu thì giữ)."""
+def so_giao_dien(A, B, ds, nhan=None, man_thu=(), phat_hanh=False, goi=None):
+    """Các luật PH-60 … PH-64. Luật hình học và dấu chỉ báo lỗi MỚI so với nguồn (v26 vốn có bao nhiêu thì giữ; màn mới khai ở
+    them_man mang theo lỗi sẵn có của màn mẫu — L39)."""
     vp = [('TRÙNG nPartsID trong một màn — vân tay không thấy phần tử thứ hai (PH-62)', x) for x in B['trung'] if x not in A['trung']]
+    chep = {}
+    for s, m in _man_moi(ds, goi).items():
+        if s not in A['scr']:
+            chep.setdefault(str(m['nhu_man']), []).append(s)
     for luat in (_luat_hinh, _luat_che, _luat_dau):
-        cu = luat(A)
+        cu = set(luat(A))
+        cu |= {(k[0], s) + k[2:] for k in cu if len(k) > 1 and k[1] in chep for s in chep[k[1]]}
         vp += [v for k, v in sorted(luat(B).items(), key=lambda x: str(x[0])) if k not in cu]
     vp += list(_luat_nhan(A, B, nhan, man_thu).values())
     vp += list(_luat_doc_moi(A, B, ds, man_thu).values())
@@ -696,6 +821,7 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
     vp, ok, no = [], [], []
     doi, xoa, xoa_man = _cho_phep(ds)
     xoa_tt = {s: m for m in ds.get('xoa_trang_tri', []) if _dung_goi(m, goi) for s in m['man']}   # ĐNTĐ-21: màn đang dựng lại
+    tm = _man_moi(ds, goi)                                   # L39: màn mới đã khai
     # ---- phần tử THÊM (xét trước: điều kiện xoá 'can_co' cần biết mục nào đã có phần tử thay thế)
     da_them = {}
     for (sid, pid), vb in B['el'].items():
@@ -705,6 +831,11 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
         td = _tac_dong(vb)
         if _g(vb, 'Type') in LOAI_HIEN_THI and not td:
             continue                                        # đèn / ô hiển thị / hình, chữ tĩnh: chỉ đọc
+        if sid in tm and sid not in A['scr']:
+            va = A['el'].get((str(tm[sid]['nhu_man']), pid))
+            if va is not None and not _khac_nhau(va, vb):
+                ok.append(('thêm theo màn chép', key, tm[sid]['ma']))   # phần tử chép nguyên từ màn mẫu, chức năng giữ hệt
+                continue
         hop, ly_do = None, []
         for m in ds['them_phan_tu']:
             if not _dung_goi(m, goi) or sid not in m['man']:
@@ -806,7 +937,11 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
             vp.append(('ĐỔI macro cấp màn', sid, sorted(k for k in set(va['macros']) | set(vb['macros']) if va['macros'].get(k) != vb['macros'].get(k))))
     for sid in B['scr']:
         if sid not in A['scr'] and sid not in man_thu:
-            vp.append(('THÊM màn ngoài danh sách', sid))
+            if sid not in tm:
+                vp.append(('THÊM màn ngoài danh sách', sid))
+                continue
+            loi = _kiem_man_moi(A, B['scr'][sid], tm[sid])
+            (vp.append(('THÊM màn khác màn mẫu', sid, tm[sid]['ma'], loi[:4])) if loi else ok.append(('thêm màn', sid, tm[sid]['ma'])))
     for s in ds['giu_nguyen']['so_man']:
         if s not in B['man']:
             vp.append(('MẤT màn phải giữ số (R-MOD-08)', s))
@@ -823,6 +958,18 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
         cua_man = sec.split('#')[0].partition('@')[2]
         if cua_man and (cua_man in man_thu or (cua_man in xoa_man and cua_man not in B['scr'])):
             continue
+        if cua_man in tm and cua_man not in A['scr'] and sec not in A['sec']:
+            mau = sec.replace('@%s#' % cua_man, '@%s#' % tm[cua_man]['nhu_man'])
+            if A['sec'].get(mau) == B['sec'][sec]:
+                ok.append(('thêm mục theo màn chép', sec, tm[cua_man]['ma']))
+                continue
+        if sec == 'Alarm#1' and sec in A['sec'] and sec in B['sec']:
+            cb = [m for m in ds.get('canh_bao_chot', []) if _dung_goi(m, goi)]
+            if cb:
+                loi, da = _kiem_canh_bao_chot(A['alarm'], B['alarm'], cb[0])
+                (vp.append(('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', cb[0]['ma'], loi[:4])) if loi
+                 else ok.append(('thêm dòng cảnh báo chốt', da, cb[0]['ma'])))
+                continue
         vp.append((('ĐỔI' if sec in A['sec'] and sec in B['sec'] else ('MẤT' if sec in A['sec'] else 'THÊM')) + ' mục cấu hình', sec))
     if A['app_khac'] != B['app_khac']:
         vp.append(('ĐỔI mục Application ngoài macro chung và khoá project đã khai', A['app_khac'], B['app_khac']))
@@ -1058,7 +1205,7 @@ def chay(nguon, ban, goi=None, man_thu=(), kieu=(), ra=None, bang_chung=None, ph
     ds = json.load(open(DS_CHO_PHEP, encoding='utf-8'))
     nhan = json.load(open(DS_NHAN, encoding='utf-8')) if os.path.exists(DS_NHAN) else {}
     vp, ok, no = so_chuc_nang(A, B, ds, goi, man_thu, bang_chung)
-    vp += so_giao_dien(A, B, ds, nhan, man_thu, phat_hanh)
+    vp += so_giao_dien(A, B, ds, nhan, man_thu, phat_hanh, goi)
     if phat_hanh:                                           # PH-67: bản phát hành — MỌI màn có thay đổi (kể cả chỉ đổi màu) phải qua kiểm kiểu
         kieu = tuple(dict.fromkeys(tuple(kieu) + tuple(sid for sid in B['man'] if A['scr_raw'].get(sid) != B['scr_raw'].get(sid))))
     so_vai = {}

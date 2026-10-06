@@ -315,7 +315,8 @@ def don_vi_gac():
         scr = k.ini[bnd[i][0]:bnd[i][1]]
         k.ini = k.ini[:bnd[i][0]] + W.setk(scr, 'ScreenProtect', 1) + k.ini[bnd[i][1]:]
     _thu_gac('CX-02 khoá cấp màn (ScreenProtect)', doi_man, mong='ĐỔI khoá cấp màn', tho=True)
-    _thu_gac('CX-02 bảng cảnh báo (mục Alarm)', lambda k: k.op('set_alarm', no=1, en='X', vi='X'), mong='mục cấu hình', trong='Alarm', tho=True)
+    # L40: bản phát hành có mục canh_bao_chot (ALM-05d) -> khối [Alarm] đổi do luật đó gác; sửa chữ dòng cũ = "phần cũ bị đổi"
+    _thu_gac('CX-02 bảng cảnh báo (mục Alarm)', lambda k: k.op('set_alarm', no=1, en='X', vi='X'), mong='CẢNH BÁO', trong='phần cũ', tho=True)
 
     def doi_app(k):
         k.flush()
@@ -824,6 +825,94 @@ def don_vi_l30():
              trong_hop == mong_, t and t['ink'])
 
 
+def _dong_alarm(ini, so_nguon, so_moi, o_chot='$990', chu=None):
+    """Bytes một dòng cảnh báo mới = bản sao dòng so_nguon của khối [Alarm] (đổi số dòng, AlarmVar, chữ hai ngôn ngữ)."""
+    a, b = W._sec(ini, 'Alarm')
+    blk = bytes(ini[a:b])
+    i = blk.index(b'\r\nAlarmEnable%03d=' % so_nguon)
+    j = blk.find(b'\r\nAlarmEnable%03d=' % (so_nguon + 1), i + 2)
+    dong = blk[i:j if j > 0 else len(blk)].rstrip(b'\r\n')     # dòng cuối khối mang theo CRLF kết thúc khối
+    dong = re.sub(rb'(\r\n(?:Alarm[A-Za-z]+|wMessageLen))%03d' % so_nguon, rb'\g<1>%03d' % so_moi, dong)
+    dong = W.setk(dong, 'AlarmVar%03d' % so_moi, o_chot)
+    for lg in ('000', '001'):
+        cu = W.getstr(dong, 'wMessageLen%03d-%s' % (so_moi, lg))
+        dong = W.setstr(dong, 'wMessageLen%03d-%s' % (so_moi, lg), chu if chu is not None else 'CHỜ XÁC NHẬN ' + cu)
+    return dong
+
+
+def _noi_alarm(k, cac_dong, sua_cu=None):
+    """Nối các dòng vào cuối khối [Alarm] (giữ nguyên từng byte phần cũ); sua_cu(blk) -> blk để cài lỗi vào phần cũ."""
+    k.flush()
+    a, b = W._sec(k.ini, 'Alarm')
+    blk = bytes(k.ini[a:b])
+    if sua_cu:
+        blk = sua_cu(blk)
+    duoi = blk[len(blk.rstrip(b'\r\n')):]
+    them = b''.join(cac_dong)
+    k.ini = k.ini[:a] + blk.rstrip(b'\r\n') + them + duoi + k.ini[b:]
+
+
+def don_vi_l40():
+    """Lệnh L40 (ĐNTĐ-65, L39): luật them_man (màn mới cho tab — PH-104) và canh_bao_chot (R-ALM-05). Mỗi luật: ca đúng phải qua,
+    mỗi cách phá phải bị bắt."""
+    def chep_man(sid='22', mau='23'):
+        return lambda k: k.op('clone_screen', sid=mau, new_id=sid, name_en='Tab', name_vi='Tab')
+    _thu_gac('them_man: màn 22 chép nguyên màn 23 (C-MAN-02)', chep_man(), goi='AP4', khong='')
+    _thu_gac('them_man: màn 21 chép nguyên màn 10 (C-MAN-01)', chep_man('21', '10'), goi='AP4', khong='')
+    _thu_gac('them_man: màn 27 chưa khai', chep_man('27'), goi='AP4', mong='THÊM màn ngoài danh sách')
+    _thu_gac('them_man: màn 22 khai ở gói AP4, kiểm gói AP3', chep_man(), goi='AP3', mong='THÊM màn ngoài danh sách')
+    _thu_gac('them_man: màn 22 chép từ màn 6 thay vì màn mẫu 23', chep_man('22', '6'), goi='AP4', mong='THÊM màn khác màn mẫu')
+
+    def man_doi_khoa(k):
+        chep_man()(k)
+        k.flush()
+        a, e, bnd, i, j = W.screen_range(k.ini, '22')
+        k.ini = k.ini[:bnd[i][0]] + W.setk(k.ini[bnd[i][0]:bnd[i][1]], 'Height', '500') + k.ini[bnd[i][1]:]
+    _thu_gac('them_man: màn 22 đổi khoá cấp màn Height', man_doi_khoa, goi='AP4', mong='THÊM màn khác màn mẫu', tho=True)
+    nut = next((p for (s, p), v in G.chup(K.SRC)[0]['el'].items() if s == '23' and G._g(v, 'GoToScreenID') not in G.TRONG + ('0',)), None)
+
+    def man_doi_nut(k):
+        chep_man()(k)
+        _dat_tho(k, '22', nut, 'GoToScreenID', '6' if G._g(G.chup(K.SRC)[0]['el'][('23', nut)], 'GoToScreenID') != '6' else '12')
+    _thu_gac('them_man: nút chuyển màn 22:%s chép rồi đổi đích' % nut, man_doi_nut, goi='AP4', mong='THÊM phần tử có chức năng ngoài danh sách', tho=True)
+
+    def man_nut_nho(k):                                       # lỗi hình học MỚI trên màn chép: lỗi sẵn có của màn mẫu không được che nó
+        chep_man()(k)
+        _dat_tho(k, '22', nut, 'Width', '10')
+    _thu_gac('them_man: nút 22:%s chép rồi thu còn 10 px' % nut, man_nut_nho, goi='AP4', mong='nhỏ hơn', tho=True)
+    # ---- canh_bao_chot: v26 có dòng 264…275 = mã 401…412 kích theo W40041; dòng mới bắt đầu từ 276
+    ini0 = W.decode(K.SRC)[1]
+
+    def chot(cap, sua_cu=None, **kw):
+        return lambda k: _noi_alarm(k, [_dong_alarm(ini0, nguon, 276 + i, **kw) for i, nguon in enumerate(cap)], sua_cu)
+    _thu_gac('canh_bao_chot: 12 dòng chốt mã 401…412 (ALM-05d)', chot(range(264, 276)), goi='AP4', khong='', tho=True)
+    _thu_gac('canh_bao_chot: không khai ở gói AP3', chot([264]), goi='AP3', mong='mục cấu hình', tho=True)
+    _thu_gac('canh_bao_chot: dòng chốt đọc $991 thay vì ô chốt', chot([264], o_chot='$991'), goi='AP4', mong='CẢNH BÁO', trong='ô chốt', tho=True)
+    _thu_gac('canh_bao_chot: dòng chốt chép dòng 21 (mã thường 28)', chot([21]), goi='AP4', mong='CẢNH BÁO', trong='không phải mã', tho=True)
+    _thu_gac('canh_bao_chot: hai dòng cùng mã 401', chot([264, 264]), goi='AP4', mong='CẢNH BÁO', trong='đã có dòng chốt', tho=True)
+    _thu_gac('canh_bao_chot: chữ không mang mã', chot([264], chu='CHỜ XÁC NHẬN - FIRE ALARM'), goi='AP4', mong='CẢNH BÁO', trong='không mang mã', tho=True)
+
+    def doi_toan_tu(k):
+        chot([264])(k)
+        a, b = W._sec(k.ini, 'Alarm')
+        k.ini = k.ini[:a] + W.setk(bytes(k.ini[a:b]), 'AlarmTriggerOperator276-001', '4') + k.ini[b:]
+    _thu_gac('canh_bao_chot: dòng chốt đổi toán tử kích', doi_toan_tu, goi='AP4', mong='CẢNH BÁO', trong='khác dòng nguồn', tho=True)
+
+    def nhay_so(k):
+        _noi_alarm(k, [_dong_alarm(ini0, 264, 277)])
+    _thu_gac('canh_bao_chot: số dòng nhảy (277 thay vì 276)', nhay_so, goi='AP4', mong='CẢNH BÁO', trong='liên tiếp', tho=True)
+
+    def khoa_la(k):
+        _noi_alarm(k, [_dong_alarm(ini0, 264, 276), b'\r\nAckAllAlarmVar={Link2}1@W40001'])
+    _thu_gac('canh_bao_chot: phần nối chèn khoá đầu khối AckAllAlarmVar', khoa_la, goi='AP4', mong='CẢNH BÁO', trong='khoá lạ', tho=True)
+
+    def rac(k):
+        _noi_alarm(k, [_dong_alarm(ini0, 264, 276), b'\r\n\x01\x02rac'])
+    _thu_gac('canh_bao_chot: phần nối có byte rác', rac, goi='AP4', mong='CẢNH BÁO', trong='byte không thuộc', tho=True)
+    _thu_gac('canh_bao_chot: sửa chữ dòng cũ 275 kèm dòng chốt đúng',
+             chot([264], sua_cu=lambda blk: W.setstr(blk, 'wMessageLen275-000', '412 - doi chu')), goi='AP4', mong='CẢNH BÁO', trong='phần cũ', tho=True)
+
+
 def don_vi():
     don_vi_kit()
     don_vi_gac()
@@ -832,6 +921,7 @@ def don_vi():
     don_vi_l28()
     don_vi_l29()
     don_vi_l30()
+    don_vi_l40()
     don_vi_kieu()
     return luu_kq('don-vi')
 

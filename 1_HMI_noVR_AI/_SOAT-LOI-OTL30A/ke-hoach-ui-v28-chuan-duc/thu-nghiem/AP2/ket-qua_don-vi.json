@@ -352,7 +352,7 @@
  {
   "muc": "bộ gác bắt: CX-02 bảng cảnh báo (mục Alarm)",
   "dat": true,
-  "chi_tiet": "('ĐỔI mục cấu hình', 'Alarm#1')"
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"phần cũ của khối [Alarm] bị đổi từ byte 798: b'}1@W40041\\\\r\\\\nwMessageLen001-000=4\\\\r\\\\nX\\\\x00\\\\x00\\\\"
  },
  {
   "muc": "bộ gác bắt: CX-02 màn khởi động (mục Application)",
@@ -487,22 +487,22 @@
  {
   "muc": "bộ gác bắt: CX-03 ô $M23 mới SAI CHIỀU khoá (mức 1)",
   "dat": true,
-  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockLevel: 1 ≠ 0 (gốc 2:74)'])"
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockLevel: 1 ≠ 0 (gốc 2:74)', 'NAV-03a: Active: 0 ≠ không có (gốc 2:7"
  },
  {
   "muc": "bộ gác bắt: CX-03 ô $M23 mới ẩn biển cấm",
   "dat": true,
-  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockViewMode: 0 ≠ 1 (gốc 2:74)'])"
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockViewMode: 0 ≠ 1 (gốc 2:74)', 'NAV-03a: Active: 0 ≠ không có (gốc "
  },
  {
   "muc": "bộ gác bắt: CX-03 ô $M23 mới đổi giới hạn (MaxValue 300)",
   "dat": true,
-  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: MaxValue: 300 ≠ 250 (gốc 2:74)'])"
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: MaxValue: 300 ≠ 250 (gốc 2:74)', 'NAV-03a: Active: 0 ≠ không có (gốc 2:75)"
  },
  {
   "muc": "bộ gác bắt: CX-03 ô $M23 mới đổi địa chỉ khoá (B2)",
   "dat": true,
-  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockVar: {Link2}1@B2 ≠ {Link2}1@B8 (gốc 2:74)'])"
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockVar: {Link2}1@B2 ≠ {Link2}1@B8 (gốc 2:74)', 'NAV-03a: Active: 0 ≠"
  },
  {
   "muc": "bộ gác cho qua: CX-03 ô $M11 mới ở màn 5, bản sao 2:67 ẩn biển cấm",
@@ -682,7 +682,7 @@
  {
   "muc": "bộ gác bắt: CX-04 xoá ô $M23 + ô thay thế THIẾU khoá",
   "dat": true,
-  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockVar: None ≠ {Link2}1@B8 (gốc 2:74)'])"
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '6:174', '6.1', {'WriteVar': '$M23'}, ['DNTD-11b: InterLockVar: None ≠ {Link2}1@B8 (gốc 2:74)', 'NAV-03a: Active: 0 ≠ không "
  },
  {
   "muc": "bộ gác bắt: CX-04 xoá 2:152 (SRC-01) khi CHƯA có tệp bằng chứng",
@@ -847,7 +847,7 @@
  {
   "muc": "bộ gác cho qua: CX-01 macro đồng hồ: chốt $990 ở gói AP4",
   "dat": true,
-  "chi_tiet": "[\"['DNTD-07', 'ALM-05m']\"]"
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01']\"]"
  },
  {
   "muc": "bộ gác bắt: CX-01 macro đồng hồ: DỊCH LẠI cả macro rồi nối (đổi cờ dòng gốc — PH-24)",
@@ -1243,6 +1243,101 @@
   "muc": "PH-75 lint: 'Gascommandxx\\r\\nGas' căn giữa hộp 80 px — dòng dài hơn hộp VẪN bị coi là tràn",
   "dat": true,
   "chi_tiet": "(82, 104, 197, 134)"
+ },
+ {
+  "muc": "bộ gác cho qua: them_man: màn 22 chép nguyên màn 23 (C-MAN-02)",
+  "dat": true,
+  "chi_tiet": "['C-MAN-02']"
+ },
+ {
+  "muc": "bộ gác cho qua: them_man: màn 21 chép nguyên màn 10 (C-MAN-01)",
+  "dat": true,
+  "chi_tiet": "['C-MAN-01']"
+ },
+ {
+  "muc": "bộ gác bắt: them_man: màn 27 chưa khai",
+  "dat": true,
+  "chi_tiet": "('THÊM màn ngoài danh sách', '27')"
+ },
+ {
+  "muc": "bộ gác bắt: them_man: màn 22 khai ở gói AP4, kiểm gói AP3",
+  "dat": true,
+  "chi_tiet": "('THÊM màn ngoài danh sách', '22')"
+ },
+ {
+  "muc": "bộ gác bắt: them_man: màn 22 chép từ màn 6 thay vì màn mẫu 23",
+  "dat": true,
+  "chi_tiet": "('THÊM màn khác màn mẫu', '22', 'C-MAN-02', ['khoá cấp màn IsUseFrame: 0 ≠ mẫu 1', 'khoá cấp màn IsUseTitleBar: 0 ≠ mẫu 1', 'khoá cấp màn ScreenAction: 64 ≠ mẫu 5439520']"
+ },
+ {
+  "muc": "bộ gác bắt: them_man: màn 22 đổi khoá cấp màn Height",
+  "dat": true,
+  "chi_tiet": "('THÊM màn khác màn mẫu', '22', 'C-MAN-02', ['khoá cấp màn Height: 500 ≠ mẫu None'])"
+ },
+ {
+  "muc": "bộ gác bắt: them_man: nút chuyển màn 22:2 chép rồi đổi đích",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '22:2', '1.10', {'GoToScreenID': '6', 'macro': ['AfterExecMacroLen']}, [])"
+ },
+ {
+  "muc": "bộ gác bắt: them_man: nút 22:2 chép rồi thu còn 10 px",
+  "dat": true,
+  "chi_tiet": "('PHẦN TỬ có tác động nhỏ hơn 20 px (PH-61)', '22:2', (956, 34, 966, 94), 'GoTo:2|1.10')"
+ },
+ {
+  "muc": "bộ gác cho qua: canh_bao_chot: 12 dòng chốt mã 401…412 (ALM-05d)",
+  "dat": true,
+  "chi_tiet": "['ALM-05d']"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: không khai ở gói AP3",
+  "dat": true,
+  "chi_tiet": "('ĐỔI mục cấu hình', 'Alarm#1')"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: dòng chốt đọc $991 thay vì ô chốt",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 276: AlarmVar=$991, phải là ô chốt $990'])"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: dòng chốt chép dòng 21 (mã thường 28)",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 276: mã 28 không phải mã 401…430 đang có dòng (kích theo {Link2}1@W40041) ở nguồn'])"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: hai dòng cùng mã 401",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 277: mã 401 đã có dòng chốt'])"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: chữ không mang mã",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"dòng 276: chữ ngôn ngữ 000 không mang mã 401: 'CHỜ XÁC NHẬN - FIRE ALARM'\", \"dòng 276: chữ ngôn ngữ 0"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: dòng chốt đổi toán tử kích",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"dòng 276: khác dòng nguồn 264 (mã 401) ở ['AlarmTriggerOperator-001']\"])"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: số dòng nhảy (277 thay vì 276)",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['dòng 277: số dòng không liên tiếp (phải là 276)'])"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: phần nối chèn khoá đầu khối AckAllAlarmVar",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"khoá đầu khối / khoá lạ trong phần nối: ['AckAllAlarmVar']\"])"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: phần nối có byte rác",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['5 byte không thuộc khoá hay chuỗi nào trong phần nối'])"
+ },
+ {
+  "muc": "bộ gác bắt: canh_bao_chot: sửa chữ dòng cũ 275 kèm dòng chốt đúng",
+  "dat": true,
+  "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', [\"phần cũ của khối [Alarm] bị đổi từ byte 123070: b'}1@W40041\\\\r\\\\nwMessageLen275-000=28\\\\r\\\\n4\\\\x001\\\\"
  },
  {
   "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",
