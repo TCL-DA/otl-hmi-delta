@@ -530,9 +530,9 @@
   "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '2:8', '1.10', {'GoToScreenID': '5'}, [\"NAV-01: GoToScreenID=5 ngoài ['23', '10']\"])"
  },
  {
-  "muc": "bộ gác bắt: CX-03 nút ghi $990 khi mục ALM-05b chưa khai phần tử gốc",
+  "muc": "bộ gác bắt: CX-03 nút chép 2:75 ghi $990 (không phải nút 1.7 mẫu của ALM-05b)",
   "dat": true,
-  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '23:3', '1.5', {'WriteVar': '$990', 'macro': ['AfterExecMacroLen']}, ['ALM-05b: mục ALM-05b chưa khai nhu_pt (phần tử gốc để"
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '23:3', '1.5', {'WriteVar': '$990', 'macro': ['AfterExecMacroLen']}, [\"ALM-05b: SetValue=None ngoài ['0']; EventID: không có"
  },
  {
   "muc": "bộ gác bắt: CX-03 đèn mới mang khoá ghi",
@@ -1277,7 +1277,7 @@
  {
   "muc": "bộ gác bắt: them_man: nút chuyển màn 22:2 chép rồi đổi đích",
   "dat": true,
-  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '22:2', '1.10', {'GoToScreenID': '6', 'macro': ['AfterExecMacroLen']}, [])"
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '22:2', '1.10', {'GoToScreenID': '6', 'macro': ['AfterExecMacroLen']}, [\"ALM-05b: WriteVar=None ngoài ['$990']; SetValue=Non"
  },
  {
   "muc": "bộ gác bắt: them_man: nút 22:2 chép rồi thu còn 10 px",
@@ -1333,6 +1333,41 @@
   "muc": "bộ gác bắt: canh_bao_chot: phần nối có byte rác",
   "dat": true,
   "chi_tiet": "('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', 'ALM-05d', ['5 byte không thuộc khoá hay chuỗi nào trong phần nối'])"
+ },
+ {
+  "muc": "bộ gác cho qua: ALM-05b: nút 1.7 ghi $990 = 0 trên màn 23",
+  "dat": true,
+  "chi_tiet": "['ALM-05b']"
+ },
+ {
+  "muc": "bộ gác bắt: ALM-05b: nút 1.7 ghi $990 = 5",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '23:3', '1.7', {'WriteVar': '$990'}, [\"ALM-05b: SetValue=5 ngoài ['0']\", 'NAV-03a: EventID: 0 ≠ không có (gốc 2:75); EventNa"
+ },
+ {
+  "muc": "bộ gác bắt: ALM-05b: nút 1.7 ghi $991",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '23:3', '1.7', {'WriteVar': '$991'}, [\"ALM-05b: WriteVar=$991 ngoài ['$990']\", 'NAV-03a: EventID: 0 ≠ không có (gốc 2:75); E"
+ },
+ {
+  "muc": "bộ gác bắt: ALM-05b: nút 1.7 trên màn 2 (ngoài danh sách màn)",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '2:8', '1.7', {'WriteVar': '$990'}, [\"NAV-01: GoToScreenID=None ngoài ['23', '10']; CancelActBit: không có ≠ None (gốc 2:87)"
+ },
+ {
+  "muc": "bộ gác bắt: ALM-05b: nút 1.7 mang nhãn \"Start batch\"",
+  "dat": true,
+  "chi_tiet": "('NHÃN không thuộc chức năng của nút (PH-60)', '23:3', '$990', ['bắt đầu mẻ', 'start batch'])"
+ },
+ {
+  "muc": "bộ gác bắt: ALM-05b: nút 1.7 gắn macro ghi W40001",
+  "dat": true,
+  "chi_tiet": "('THÊM phần tử có chức năng ngoài danh sách', '23:3', '1.7', {'WriteVar': '$990', 'macro': ['AfterExecMacroLen']}, ['ALM-05b: macro khác (gốc mẫu Alarm function - EN.dpa:"
+ },
+ {
+  "muc": "ALM-05b: file mẫu sai mã băm bị từ chối",
+  "dat": true,
+  "chi_tiet": "['file mẫu Alarm function - EN.dpa mã băm ae60464b551a5f77, mục khai 0000000000000000']"
  },
  {
   "muc": "bộ gác bắt: canh_bao_chot: sửa chữ dòng cũ 275 kèm dòng chốt đúng",

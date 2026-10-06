@@ -386,8 +386,9 @@ def don_vi_gac():
     _thu_gac('PH-60 mục điều hướng Cảnh báo còn mang chữ "loop." của nút gốc 2:87', lambda k: chep(k, '87', '2', GoToScreenID=23), goi='AP3',
              mong='NHÃN không thuộc chức năng', trong='loop.', tho=True)
     _thu_gac('CX-03 mục điều hướng trỏ màn ngoài danh sách (5)', lambda k: chep(k, '87', '2', GoToScreenID=5), goi='AP3', mong='THÊM phần tử', trong='GoToScreenID', tho=True)
-    _thu_gac('CX-03 nút ghi $990 khi mục ALM-05b chưa khai phần tử gốc', lambda k: chep(k, '75', '23', WriteVar='$990'), goi='AP4', mong='THÊM phần tử',
-             trong='chưa khai nhu_pt', tho=True)
+    # L40: ALM-05b đã khai phần tử gốc = nút 1.7 mẫu ngoài (nhu_mau) -> nút KHÁC loại (chép 2:75) ghi $990 vẫn bị chặn vì lệch mẫu
+    _thu_gac('CX-03 nút chép 2:75 ghi $990 (không phải nút 1.7 mẫu của ALM-05b)', lambda k: chep(k, '75', '23', WriteVar='$990'), goi='AP4',
+             mong='THÊM phần tử', trong='ALM-05b', tho=True)
 
     def den_co_ghi(k):
         i = k.them_den('2', '{Link2}1@W40023')
@@ -909,6 +910,27 @@ def don_vi_l40():
     def rac(k):
         _noi_alarm(k, [_dong_alarm(ini0, 264, 276), b'\r\n\x01\x02rac'])
     _thu_gac('canh_bao_chot: phần nối có byte rác', rac, goi='AP4', mong='CẢNH BÁO', trong='byte không thuộc', tho=True)
+    # ---- ALM-05b: nút đặt giá trị 1.7 nhập từ ví dụ Delta (nhu_mau, đúng mã băm file mẫu)
+    import ui_g4c as G4C
+
+    def nut17(sid='23', ghi='$990', gt=0, en='Acknowledge', vi='Xác nhận đã xem'):
+        def f(k):
+            k.flush()
+            k.ini, _i = G4C.nhap_nut17(k.ini, sid, (700, 500, 260, 70), ghi, gt, en, vi, ini0)
+        return f
+    _thu_gac('ALM-05b: nút 1.7 ghi $990 = 0 trên màn 23', nut17(), goi='AP4', khong='', tho=True)
+    _thu_gac('ALM-05b: nút 1.7 ghi $990 = 5', nut17(gt=5), goi='AP4', mong='THÊM phần tử có chức năng', trong='SetValue', tho=True)
+    _thu_gac('ALM-05b: nút 1.7 ghi $991', nut17(ghi='$991'), goi='AP4', mong='THÊM phần tử có chức năng', tho=True)
+    _thu_gac('ALM-05b: nút 1.7 trên màn 2 (ngoài danh sách màn)', nut17(sid='2'), goi='AP4', mong='THÊM phần tử có chức năng', tho=True)
+    _thu_gac('ALM-05b: nút 1.7 mang nhãn "Start batch"', nut17(en='Start batch', vi='Bắt đầu mẻ'), goi='AP4', mong='NHÃN', tho=True)
+
+    def nut17_macro(k):
+        k.flush()
+        k.ini, i = G4C.nhap_nut17(k.ini, '23', (700, 500, 260, 70), '$990', 0, 'Acknowledge', 'Xác nhận đã xem', ini0)
+        k.op('macro_write', code='{Link2}1@W40001 = 0\n', kind='AfterExecMacro', sid='23', index=i)
+    _thu_gac('ALM-05b: nút 1.7 gắn macro ghi W40001', nut17_macro, goi='AP4', mong='THÊM phần tử có chức năng', trong='macro', tho=True)
+    _v, loi = G._pt_mau_ngoai({'tep': G4C.AF, 'sha256_16': '0000000000000000', 'man': '8', 'chi_so': 26})
+    kiem('ALM-05b: file mẫu sai mã băm bị từ chối', _v is None and loi and 'mã băm' in loi[0], loi)
     _thu_gac('canh_bao_chot: sửa chữ dòng cũ 275 kèm dòng chốt đúng',
              chot([264], sua_cu=lambda blk: W.setstr(blk, 'wMessageLen275-000', '412 - doi chu')), goi='AP4', mong='CẢNH BÁO', trong='phần cũ', tho=True)
 

@@ -204,6 +204,11 @@
   "GoTo:19": [
    "Compare",
    "So sánh"
+  ],
+  "$990": [
+   "Acknowledge",
+   "Xác nhận đã xem",
+   "Xác nhận"
   ]
  },
  "ghi_chu_GoTo:2": "MOD-01b: nút 'Auto mode' (1:24) ở màn 1 nay đưa tới màn vận hành chung 2 (Phụ lục C — AUTO và MANUAL chung một màn); nhãn giữ nghĩa 'vào chế độ tự động'. AP3 có thể đổi nhãn, phải khai lại ở đây.",
@@ -211,5 +216,6 @@
  "ghi_chu_L28": "DNTD-27 (L28, 05/10/2026): dong hau qua cua nut dung khi $M37 = 0 — \"Gas KHÔNG tắt\" / \"Gas stays ON\" (NGU-NGHIA 1.5 ket luan 1; bang chu G1 v28_layout.CHU gas-giu).",
  "ghi_chu_L29": "DNTD-29 (L29, 05/10/2026): ly do khoa START o dong duoi nut (cho dong hau qua, trong khi ranh) — \"Chưa nạp hồ sơ\" / \"No profile loaded\" (B15), \"Cửa xả đang mở\" / \"Drop door open\" (B16); chu theo NGU-NGHIA muc B3 (ly do khoa).",
  "ghi_chu_L33": "AP4 dot A (L33, 06/10/2026): nhan nut theo bang chu DNTD-44 (bao-cao/AP4_thiet-ke-bo-sung_dot-A.md muc 3) va hang tieu de DNTD-46 (Van hanh -> 2, He thong -> 9, Truoc / Sau, Thong so -> 5, Can -> 30, Khoa -> 15); cong tac Bat / Tat (DNTD-41)",
- "ghi_chu_L38": "AP4 dot B (L38, 06/10/2026): man ho so 6/12/13 + so sanh 19 theo mockup 04 / B1 — lat trang Truoc / Sau (6, 12, 13), Xoa + \"ho so\" / \"toan bo\" (8, 11), Lam moi (W40039), So sanh (19)"
+ "ghi_chu_L38": "AP4 dot B (L38, 06/10/2026): man ho so 6/12/13 + so sanh 19 theo mockup 04 / B1 — lat trang Truoc / Sau (6, 12, 13), Xoa + \"ho so\" / \"toan bo\" (8, 11), Lam moi (W40039), So sanh (19)",
+ "ghi_chu_L40": "AP4 dot C (L40, 06/10/2026): nut xac nhan canh bao nghiem trong ghi $990 = 0 (R-ALM-05, ALM-05b)"
 }

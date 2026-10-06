@@ -116,3 +116,17 @@ Dựng theo đợt (cùng cách L33): B (19 + DNTD-11b ô `$M23` màn hồ sơ, 
 - **L39: làm R-ALM-05 trong đợt C** — macro chốt nối cuối macro đồng hồ (`IF W40041 >= 401` và `<= 430` -> `$990`), dòng "CHỜ XÁC NHẬN" kích theo `$990` cho các mã nghiêm trọng ĐANG CÓ dòng ở v26: **401…412** (413…430 chưa có dòng — việc FW-01/HMI 15 dòng), nút "Xác nhận đã xem" ghi `$990 = 0`.
 - PH-104: **9.1, 9.2, 9.5, 11.1 không có khoá ẩn/hiện** -> tab trong một màn KHÔNG làm được bằng ẩn/hiện; mỗi tab là MỘT MÀN, chuyển tab bằng nút chuyển màn (bản sao 5:24 / 2:87). Cần ~2 màn mới (Đồ thị nhật ký, Thao tác) — số màn trống: 3 (đã xoá ở AP3 — tránh), 4, 7, 21, 22, 26…29.
 - **Việc kế tiếp (chưa làm):** (1) mở bộ gác `ui_guard2.py` (có lệnh L39, ghi mốc mới, ca phá + ca đúng): mục `them_man` (màn mới được khai) và `canh_bao_chot` (khối [Alarm] = khối cũ giữ từng byte + dòng nối thêm là bản sao dòng mã 401…430, chỉ khác `AlarmVar=$990` + chữ); (2) chọn phần tử gốc cho nút "Xác nhận đã xem": v26 chỉ có nút 1.5 (đa trạng thái), 1.8/1.9 (±), 1.10 (chuyển màn) — **không có nút đặt hằng**; phương án: nhập nút đặt giá trị từ ví dụ Delta (`el_import`) hoặc 1.5 ghi `$990` + macro sau ghi `$990 = 0`; cần thử trên HMIApp trước; (3) dựng đợt C, rồi D, E.
+
+## 8. Thi công — L40 (06/10/2026, "làm tiếp đi"): việc (1) và (2) của đợt C XONG, CHƯA dựng màn nào
+
+**(1) Bộ gác `_script\ui_guard2.py` mở thêm 3 luật** (ca phá + ca đúng trong `test_v28.py don_vi_l40`, 26 ca):
+- `them_man` — màn mới phải khai; khoá cấp màn + macro màn giống hệt màn mẫu `nhu_man`; phần tử chép nguyên từ màn mẫu được nhận, phần tử khác phải qua `them_phan_tu`; mục gắn màn phải trùng mục của màn mẫu; lỗi hình học sẵn có của màn mẫu không tính là lỗi mới (lỗi MỚI trên màn chép vẫn bị bắt). Mục: **C-MAN-01** màn 21 ← 10 (tab Đồ thị), **C-MAN-02** màn 22 ← 23 (tab thứ hai của màn cảnh báo).
+- `canh_bao_chot` — khối `[Alarm]` giữ nguyên từng byte phần cũ; phần nối chỉ gồm dòng đánh số liên tiếp từ 276, mỗi dòng là bản sao dòng mã 401…430 đang có (kích theo W40041), chỉ khác `AlarmVar=$990`, chữ (phải mang đúng mã) và màu; mỗi mã một dòng. Mục **ALM-05d**.
+- `nhu_mau` — phần tử gốc lấy từ file ví dụ Delta (đúng mã băm khai trong mục) khi v26 không có loại cần dùng. Mục **ALM-05b** = nút đặt giá trị 1.7, chỉ khác `WriteVar=$990`, `SetValue=0`, màn 23 / 22; nhãn được phép "Acknowledge / Xác nhận đã xem / Xác nhận".
+
+**(2) Nút "Xác nhận đã xem"** = nút đặt giá trị **1.7** nhập từ `Alarm function - EN.dpa` màn 8 phần tử 26 (v26 không có 1.7). File ví dụ một ngôn ngữ: State thiếu khối ngôn ngữ 1 và khối tô nền — `_script\ui_g4c.py nhap_nut17()` chèn đúng chỗ Delta lưu (chép bố cục State nút v26 2:92), xoá macro chỉ có chú thích của nút mẫu. Thử HMIApp `thu-nghiem\AP4\thi_nghiem_nut_17.py` **12/12**: mã 410 → `$990 = 410`; mã về 0 → vẫn 410; chạm → 0 (W40041 không đổi); mã 401 còn thì macro chốt lại ngay (đúng ý R-ALM-05); tiếng Việt hiện "Xác nhận đã xem", chạm vẫn xoá. Ảnh `thu-nghiem\AP4\nut17\to_nut_en_vi.png` đã soi.
+
+**Kiểm:** `test_v28.py don-vi` 286/286; bộ gác trên bản AP4B vẫn 0/0/0; mốc thư viện mới `thu_vien_AP4C`; B0 đạt. Hai ca cũ đổi kỳ vọng (vẫn bị chặn, chỉ đổi tên lý do): CX-02 (sửa chữ dòng cảnh báo cũ → "phần cũ bị đổi"), CX-03 (nút khác loại ghi `$990` → lệch nút mẫu ALM-05b). Lưu ý: B0 đầu phiên L40 lệch 2 json vì mục cho phép đợt B (L38) chưa ghi mốc — đã đối chiếu đúng bản commit `9a35b4d`, nay nằm trong mốc AP4C.
+
+**Việc kế tiếp (3):** dựng đợt C trong `ui_g4c.py` — xem `trang-thai.json → ap4_be_thi_cong_06_10.dot_c_viec_ke`.
+

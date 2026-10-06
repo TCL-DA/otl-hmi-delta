@@ -17,6 +17,8 @@ A — CHỨC NĂNG (mọi màn). Vân tay MẶC ĐỊNH CHẶN: so MỌI khoá c
                     thế · có tệp bằng chứng gắn mã nguồn. Tham chiếu tới màn không còn (GoToScreenID, OPENSCREEN…) là lỗi.
       macro         macro chung: ui_macro28.kiem() — đọc mã lệnh + toán hạng (không đọc chú thích), đích ghi và DẢI ghi,
                     chạy hết bảng chân trị so với bản gốc và với đặc tả Phụ lục C.5.
+                    L40: thay 'nhu_pt' bằng 'nhu_mau' {tep, sha256_16, man, chi_so} khi v26 không có loại phần tử cần dùng
+                    (nút đặt giá trị 1.7 của ví dụ Delta): file mẫu phải đúng mã băm khai, so như bản sao chức năng.
       them_man      (L39, ĐNTĐ-65) màn MỚI phải khai số màn ở mục này; khoá cấp màn + macro màn giống hệt màn mẫu 'nhu_man'
                     (trừ khoá khai ở 'khac'); phần tử giống hệt phần tử cùng nPartsID của màn mẫu được nhận là bản chép màn,
                     phần tử khác phải qua them_phan_tu; mục gắn màn (AuxKeyElement) phải trùng mục của màn mẫu. Lỗi hình học
@@ -168,6 +170,43 @@ def _chu_cua_pt(sts):
     return {_chuan_chu(W.getstr(st, 'wTextLen%d' % lg) or '') for st in sts for lg in (0, 1)} - {''}
 
 
+def _van_tay_pt(el, sts, n=0):
+    """Vân tay chức năng của MỘT phần tử (bytes khối phần tử + các khối State)."""
+    ms = _macros(el)
+    return {'index': n, 'kv': _loc(_kv(el), HT_EL), 'macros': {k: v[0] for k, v in ms.items()}, 'mac': {k: v[1] for k, v in ms.items()},
+            'states': [_loc(_kv(x), HT_ST) for x in sts],
+            # phần CHỈ-HIỂN-THỊ nhưng mang nghĩa (PH-60, PH-61): hộp, chữ, ảnh mặt — so bằng luật riêng
+            'hop': _hop(el), 'chu': _chu_cua_pt(sts),
+            'anh': {W.getk(x, 'Picture Name') for x in sts} - {'', None},
+            # L29 (ĐNTĐ-34): mặt từng State + Style — luật che (PH-61) nhận ra lớp chỉ hiện khi nút đã bị khoá
+            'anh_st': [W.getk(x, 'Picture Name') or '' for x in sts], 'style': W.getk(el, 'Style')}
+
+
+_MAU_NGOAI = {}
+
+
+def _pt_mau_ngoai(mau):
+    """L40: phần tử gốc lấy từ file ví dụ Delta (loại v26 không có, vd nút đặt giá trị 1.7). mau = {tep, sha256_16, man, chi_so}.
+    Trả (vân tay, lỗi). File mẫu phải đúng mã băm khai trong mục — đổi file ví dụ là phải khai lại."""
+    k = (mau['tep'], str(mau['man']), int(mau['chi_so']))
+    if mau['tep'] not in _MAU_NGOAI:                          # mã băm file: tính một lần mỗi lượt, nhưng SO với mục ở MỌI lần gọi
+        try:
+            _MAU_NGOAI[mau['tep']] = hashlib.sha256(open(mau['tep'], 'rb').read()).hexdigest()[:16]
+        except OSError as e:
+            return None, ['không đọc được file mẫu %s: %s' % (mau['tep'], e)]
+    h = _MAU_NGOAI[mau['tep']]
+    if h != mau.get('sha256_16'):
+        return None, ['file mẫu %s mã băm %s, mục khai %s' % (os.path.basename(mau['tep']), h, mau.get('sha256_16'))]
+    if k not in _MAU_NGOAI:
+        ini = W.decode(mau['tep'])[1]
+        ds_ = W.elements_of(ini, k[1])
+        if not 0 <= k[2] < len(ds_):
+            return None, ['file mẫu không có màn %s phần tử %d' % k[1:]]
+        el, sts = ds_[k[2]]
+        _MAU_NGOAI[k] = _van_tay_pt(bytes(el), [bytes(x) for x in sts], k[2])
+    return _MAU_NGOAI[k], []
+
+
 def chup(path):
     """Vân tay chức năng của một file .dpa."""
     h, ini = W.decode(path)
@@ -191,18 +230,10 @@ def chup(path):
             if (sid, pid) in s['el']:
                 s['trung'].append('%s:%s' % (sid, pid))   # PH-62: giữ phần tử ĐẦU, báo trùng (không lặng lẽ ghi đè)
                 continue
-            ms = _macros(el)
-            mac = {k: v[1] for k, v in ms.items()}
-            tat_ca_macro += [d for d in mac.values() if d]
-            kv = _kv(el)
-            s['el'][(sid, pid)] = {'index': n, 'kv': _loc(kv, HT_EL), 'macros': {k: v[0] for k, v in ms.items()}, 'mac': mac,
-                                   'states': [_loc(_kv(x), HT_ST) for x in sts],
-                                   # phần CHỈ-HIỂN-THỊ nhưng mang nghĩa (PH-60, PH-61): hộp, chữ, ảnh mặt — so bằng luật riêng
-                                   'hop': _hop(el), 'chu': _chu_cua_pt(sts),
-                                   'anh': {W.getk(x, 'Picture Name') for x in sts} - {'', None},
-                                   # L29 (ĐNTĐ-34): mặt từng State + Style — luật che (PH-61) nhận ra lớp chỉ hiện khi nút đã bị khoá
-                                   'anh_st': [W.getk(x, 'Picture Name') or '' for x in sts], 'style': W.getk(el, 'Style')}
-            _tro_man('%s:%s' % (sid, pid), kv, mac, s['tro_man'])
+            v = _van_tay_pt(el, sts, n)
+            tat_ca_macro += [d for d in v['mac'].values() if d]
+            s['el'][(sid, pid)] = v
+            _tro_man('%s:%s' % (sid, pid), _kv(el), v['mac'], s['tro_man'])
     # mọi mục khác của file: băm nguyên khối (mặc định chặn). Mục nằm trong một màn (AuxKeyElement) gắn với số màn.
     dem, cur = {}, None
     for a, b, n in W.sections(ini):
@@ -343,9 +374,15 @@ def _tac_dong(v):
 
 def _khop_mau(A, vb, m):
     """Phần tử mới vb có là bản sao chức năng của phần tử gốc m['nhu_pt'] không. Trả danh sách chỗ lệch (rỗng = khớp)."""
-    if 'nhu_pt' not in m:
+    if 'nhu_mau' in m:                                       # L40: phần tử gốc ở file ví dụ Delta (đúng mã băm)
+        va, loi = _pt_mau_ngoai(m['nhu_mau'])
+        if loi:
+            return loi
+        m = dict(m, nhu_pt='mẫu %s:%s:%s' % (os.path.basename(m['nhu_mau']['tep']), m['nhu_mau']['man'], m['nhu_mau']['chi_so']))
+    elif 'nhu_pt' not in m:
         return ['mục %s chưa khai nhu_pt (phần tử gốc để so) — chưa dùng được' % m['ma']]
-    va = A['el'].get(tuple(m['nhu_pt'].split(':')))
+    else:
+        va = A['el'].get(tuple(m['nhu_pt'].split(':')))
     if va is None:
         return ['nhu_pt %s không có trong nguồn' % m['nhu_pt']]
     cho = m.get('khac', {})

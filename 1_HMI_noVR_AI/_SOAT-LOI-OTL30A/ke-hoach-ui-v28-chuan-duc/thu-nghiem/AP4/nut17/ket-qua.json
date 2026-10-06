@@ -1,0 +1,62 @@
+[
+ {
+  "muc": "nhập 1.7 + đặt $990 / 0: validate ok=True",
+  "dat": true,
+  "ct": "{'file': 'F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/OTL30A-T-ACK.dpa', 'ok': True, 'errors': [], 'screens': 23, 'payload_bytes': 9379435, 'repack_identical': True}"
+ },
+ {
+  "muc": "khoá nút sau khi đặt: {'Type': '1', 'SubType': '7', 'WriteVar': '$990', 'WriteLink': '1', 'SetValue': '0', 'MemLen': '1', 'MemFmt': '2', 'GroupID': '', 'InterLockVar': ''}",
+  "dat": true,
+  "ct": "{'Type': '1', 'SubType': '7', 'WriteVar': '$990', 'WriteLink': '1', 'SetValue': '0', 'MemLen': '1', 'MemFmt': '2', 'GroupID': '', 'InterLockVar': ''}"
+ },
+ {
+  "muc": "chữ hai ngôn ngữ (en+vi): [('Acknowledge', 'Xác nhận đã xem')]",
+  "dat": true,
+  "ct": "[('Acknowledge', 'Xác nhận đã xem')]"
+ },
+ {
+  "muc": "DIAScreen dịch được",
+  "dat": true,
+  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL30A-T-ACK', 'sap_khi_dong': False}"
+ },
+ {
+  "muc": "mã 410 -> $990 = 410",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã về 0 -> $990 vẫn = 410",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "chạm \"Xác nhận\" -> $990 = 0, W40041 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "2 s sau xác nhận (macro đồng hồ chạy tiếp) $990 vẫn = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã 401 VẪN đang có, chạm xác nhận -> $990 = 401 (macro chốt lại ngay: đúng ý R-ALM-05)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "mã hết rồi xác nhận -> $990 = 0",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "tiếng Việt: vùng nút đổi chữ",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "tiếng Việt: chạm xác nhận -> $990 = 0",
+  "dat": true,
+  "ct": ""
+ }
+]
