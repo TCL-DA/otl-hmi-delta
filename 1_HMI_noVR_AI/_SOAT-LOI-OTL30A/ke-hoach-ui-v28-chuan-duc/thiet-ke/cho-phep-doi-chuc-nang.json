@@ -1,5 +1,5 @@
 {
- "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01)",
+ "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co)",
  "nguon": {
   "file": "OTL-30A-AI-1002-v26.dpa",
   "sha256_16": "7351ef51786ad029"
@@ -1159,7 +1159,7 @@
   },
   {
    "ma": "C-CB-02",
-   "yeu_cau": "L39 (PH-103); mockup 06; T-ALM2 (AP0)",
+   "yeu_cau": "L39 (PH-103); mockup 06; T-ALM2 (AP0); DNTD-66 (L42)",
    "goi": "AP4",
    "man": [
     "23"
@@ -1170,8 +1170,18 @@
     "man": "8",
     "chi_so": 22
    },
-   "khac": {},
-   "ly_do": "bang \"Dang co\" = bang 11.2 nhap tu vi du Delta (v26 khong co 11.2) — cach da dat o T-ALM2 (AP0, HMIApp)"
+   "khac": {
+    "EnableCol1": [
+     "0"
+    ],
+    "TimeFmt": [
+     "1"
+    ],
+    "ColWidth2": [
+     "150"
+    ]
+   },
+   "ly_do": "bang \"Dang co\" = bang 11.2 nhap tu vi du Delta (v26 khong co 11.2) — cach da dat o T-ALM2 (AP0, HMIApp) · DNTD-66 (L42): bo cot STT, gio HH:MM, cot thoi diem 150 px (11.2 luon hien ngay tren HMIApp) de cot Noi dung rong cho dong tieng Viet"
   }
  ],
  "macro": [

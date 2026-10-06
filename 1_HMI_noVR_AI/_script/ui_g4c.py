@@ -210,6 +210,29 @@ def mau_bang(k, sid, idx):
     k.op('set_state', sid=sid, index=idx, props=st)
 
 
+COT_VI = {2: 'Thời điểm', 3: 'Nội dung'}                       # L42: tiêu đề cột tiếng Việt (v26 / ví dụ Delta để tiếng Anh — PH-105)
+
+
+def cot_bang(k, sid, idx, props=None):
+    """L42: tiêu đề cột ngôn ngữ 1 (tiếng Việt) cho bảng cảnh báo 11.x + khoá cột (ĐNTĐ-66). Bảng nhập từ ví dụ Delta chỉ có
+    TitleTextLen<n>-000 -> chèn khoá -001 NGAY SAU khoá -000 cùng cột (thứ tự khoá như 11.1 v26), rồi đặt chữ."""
+    k.flush()
+    items = []
+    for n, (el, sts) in enumerate(W.elements_of(k.ini, sid)):
+        el = bytes(el)
+        if n == idx:
+            for c in sorted(COT_VI):
+                if b'\r\nTitleTextLen%d-001=' % c not in el:
+                    i = el.index(b'\r\nTitleTextLen%d-000=' % c)
+                    j = min(x for x in (el.find(b'\r\nEnableCol%d=' % (c + 1), i), el.find(b'\r\nMaxItemCount=', i)) if x > 0)
+                    el = el[:j] + el[i:j].replace(b'-000=', b'-001=', 1) + el[j:]
+                el = W.setstr(el, 'TitleTextLen%d-001' % c, COT_VI[c])
+        items.append((el, [bytes(s) for s in sts]))
+    k.ini = W._rebuild_screen(k.ini, sid, items)
+    if props:
+        k.op('set_prop', sid=sid, index=idx, props=props)
+
+
 def the_bang(a, sid, hop, en, vi):
     k = a.k
     a.nen[sid].append(P.the(k, sid, hop))
@@ -226,12 +249,15 @@ def man_23(a, ini_nguon):
     k.ini, r = TA.op_el_import(k.ini, s, AF, '8', 22, x=h[0], y=h[1], w=h[2] - h[0], h=h[3] - h[1])     # 11.2 (C-CB-02, như T-ALM2)
     k.ghi_vai(s, r['new_index'], 'bang-canh-bao')
     mau_bang(k, s, r['new_index'])
+    # ĐNTĐ-66 (L42): bỏ cột STT, giờ HH:MM (11.2 trên HMIApp luôn hiện cả ngày — ShowDate không tác dụng, cot112/to.png) -> cột Nội dung rộng thêm
+    cot_bang(k, s, r['new_index'], {'EnableCol1': 0, 'TimeFmt': 1, 'ColWidth2': 150})
     h = the_bang(a, s, L['cb.lich-su'], 'History', 'Lịch sử')
     i = k.op('copy_element', sid='1', index=a.ix('1', '32'), to_screen=s, x=h[0], y=h[1])['to']['index']   # 11.1 (C-CB-01)
     k.hop(s, i, h)
     k.ghi_vai(s, i, 'bang-canh-bao')
     k.flush()
     mau_bang(k, s, i)
+    cot_bang(k, s, i)
     # ---- thẻ xác nhận cảnh báo nghiêm trọng (R-ALM-05)
     c, x = L['cb.xac-nhan-the'], L['cb.xac-nhan']
     a.nen[s].append(P.the(k, s, c))

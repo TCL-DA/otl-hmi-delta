@@ -208,16 +208,17 @@
    "../../_script/test_v28.py": "5fc45463d5d84e08",
    "../../_script/ui_g3.py": "23f5e9fba8fe9091",
    "../../_script/test_ap3.py": "51ac050bc6973124",
-   "thiet-ke/cho-phep-doi-chuc-nang.json": "1e0571209b2f893d",
+   "thiet-ke/cho-phep-doi-chuc-nang.json": "8a49b0c42a51fa5b",
    "thiet-ke/nhan-chuc-nang.json": "1dd4db61e4dadd68",
    "thu-nghiem/AP2/che_do_ve.py": "e38a882cc5ab3e3a",
    "../../_script/ui_g4.py": "19512d741660f699",
    "thu-nghiem/AP4/kiem_dot_a.py": "62b94e1311e14a39",
    "../../_script/ui_g4b.py": "83d217ea12a0c8cd",
    "thu-nghiem/AP4/kiem_be.py": "7e523a7dbcb9a7c8",
-   "../../_script/ui_g4c.py": "10892c1b34bd4a6a",
+   "../../_script/ui_g4c.py": "c69b5ffc49dd9566",
    "thu-nghiem/AP4/thi_nghiem_nut_17.py": "31acaa4ff52d5c5d",
-   "thu-nghiem/AP4/kiem_c.py": "276fbd3f45acb4e6"
+   "thu-nghiem/AP4/kiem_c.py": "276fbd3f45acb4e6",
+   "thu-nghiem/AP4/thi_nghiem_cot_112.py": "778117a1f9cec642"
   }
  },
  "quyet_dinh_nguon": "Chu may uy quyen cho Claude quyet (L11) va duyet (L13) ngay 04/10/2026. Ly do: SOAT-KE-HOACH-Rev2.md §3. Doi truoc cong lien quan: chu may noi la doi; sau cong: qua DNTD.",
@@ -1578,10 +1579,25 @@
     "PH-106 loi bai thu C.man lap"
    ],
    "viec_ke": [
-    "dot D: man 11, 16, 17, 18, 20, 14, 15 (ui_g4d hoac them vao ui_g4c theo cung khuon: muc cho phep -> dung -> gac -> cham -> soi anh -> moc)",
-    "sau E: panel that (9.1/9.2 lich su, 11.x, Report List, dang nhap)"
+    "dot D: hop 11, 16, 17, 18, 20, man 14, 15",
+    "dot E: man 1, 30 + o canh bao do tren dai trang thai moi man chinh (L42)",
+    "sau E: panel that"
    ],
    "ma_ke": "DNTD-66, PH-107"
+  },
+  "l42": {
+   "quyet": {
+    "tieu_de_cot_vi": "dich (Thoi diem / Noi dung)",
+    "cot_noi_dung": "DNTD-66 bo STT, TimeFmt=1, cot thoi diem 150 px",
+    "o_canh_bao": "do khi $990 != 0, cham mo man 23 - lam o dot E moi man chinh",
+    "cach_lam": "D roi E lien, bao 1 lan"
+   },
+   "ban": "OTL-30A-AI-1006-v28-AP4C.dpa 63eac22faa4ee3dc",
+   "kiem": "gac 0/0/0, kiem_c 22/22, don-vi 286/286, B0 DAT",
+   "ph": [
+    "PH-107 ngay bang lich su MM/DD/YYYY"
+   ],
+   "ma_ke": "DNTD-67, PH-108"
   }
  }
 }

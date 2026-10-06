@@ -1,0 +1,3 @@
+A {'ShowTime': 1, 'ShowDate': 0, 'TimeFmt': 1, 'ColWidth2': 160} chup xong
+B {'ShowDate': 0, 'DateFmt': 0, 'TimeFmt': 0, 'ColWidth2': 160} chup xong
+C {'ShowTime': 0, 'ShowDate': 1, 'ColWidth2': 160} chup xong

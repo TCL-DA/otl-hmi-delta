@@ -153,3 +153,16 @@ Tab = bản sao nút Exit 5:24 chỉ khác đích (C-TAB-01); tab đang mở = k
 - HMIApp không có dữ liệu bộ đệm lịch sử → bảng 9.2 / đồ thị 9.1 màn 10/21 hiện trống; nội dung phải kiểm trên **panel thật** (cùng Report List, đăng nhập — sau E).
 
 **Việc kế tiếp:** đợt D (11, 16, 17, 18, 20, 14, 15). Mã kế ĐNTĐ-66, PH-107.
+
+## 10. L42 (06/10/2026) — chủ máy trả lời 4 câu sau đợt C
+
+| Câu | Quyết định | Đã làm |
+|---|---|---|
+| Tiêu đề cột bảng cảnh báo ở tiếng Việt (PH-105) | **Dịch sang Việt** | "Thời điểm / Nội dung" cho 11.2 và 11.1 (`ui_g4c.cot_bang`: 11.2 nhập từ ví dụ Delta thiếu khoá ngôn ngữ 1 → chèn `TitleTextLen<n>-001` ngay sau khoá -000). Khoá chỉ-hiển-thị |
+| Cột Nội dung cắt dòng tiếng Việt | **ĐNTĐ-66: nới cột, bỏ cột STT** | 11.2 "Đang có": `EnableCol1=0`, `TimeFmt=1` (HH:MM), cột thời điểm 150 px (mục C-CB-02 `khac`, `script\sua_cho_phep_l42.py`). Đo `thu-nghiem\AP4\thi_nghiem_cot_112.py`: trên HMIApp 11.2 **luôn hiện cả ngày** — `ShowDate=0` / `ShowTime=0` không tác dụng → không rút được cột về chỉ giờ. Cột Nội dung 468 → 548 px; dòng tiếng Việt dài nhất vẫn hụt ~2 chữ cuối (bảng Lịch sử cũng vậy) |
+| Ô "⚠ n" trên dải trạng thái (mockup 06) | **⚠ đỏ khi có mã chờ, chạm mở màn Cảnh báo** | làm ở **đợt E** cho mọi màn chính ($990 ≠ 0) |
+| Cách làm D, E | **Dựng D rồi E liền, báo một lần** | — |
+
+Kiểm lại sau L42: bộ gác 0/0/0, chạm HMIApp `kiem_c.py` 22/22, `test_v28 don-vi` 286/286, mốc `thu_vien_AP4C` ghi lại, B0 đạt. Bản `OTL-30A-AI-1006-v28-AP4C.dpa` `63eac22faa4ee3dc`.
+PH-107: bảng Lịch sử (11.1 v26, `DateFmt=0`) hiện ngày kiểu **MM/DD/YYYY** ("10/06/2026" = 06/10) — dễ đọc nhầm; 11.2 dùng YYYY/MM/DD. Chưa sửa (khoá chức năng, cần quyết).
+Mã kế ĐNTĐ-67, PH-108.

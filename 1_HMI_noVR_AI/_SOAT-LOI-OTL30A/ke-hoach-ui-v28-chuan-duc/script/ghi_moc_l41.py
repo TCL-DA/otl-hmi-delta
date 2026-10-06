@@ -8,7 +8,7 @@ import os
 
 HS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = os.path.join(HS, 'trang-thai.json')
-THEM = ('../../_script/ui_g4b.py', 'thu-nghiem/AP4/kiem_be.py', '../../_script/ui_g4c.py', 'thu-nghiem/AP4/thi_nghiem_nut_17.py', 'thu-nghiem/AP4/kiem_c.py')
+THEM = ('../../_script/ui_g4b.py', 'thu-nghiem/AP4/kiem_be.py', '../../_script/ui_g4c.py', 'thu-nghiem/AP4/thi_nghiem_nut_17.py', 'thu-nghiem/AP4/kiem_c.py', 'thu-nghiem/AP4/thi_nghiem_cot_112.py')
 GHI_CHU = ('Sau L41 (dung dot C: man 10/21 nhat ky Bang so/Do thi, man 23/22 Canh bao/Thao tac, 12 dong cho xac nhan 276..287, macro '
            'chot ALM-05m, nut 1.7; muc cho phep script/sua_cho_phep_l41.py): ban OTL-30A-AI-1006-v28-AP4C.dpa bo gac 0/0/0, validate dat, '
            'DIAScreen dich duoc, cham HMIApp kiem_c.py 22/22, test_v28 don-vi 286/286. Doi tiep phai co lenh va ghi moc moi')

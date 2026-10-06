@@ -5,7 +5,7 @@
   xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2
   macro nền: giữ nguyên 72 bản ghi của v26, dịch mới 77 dòng
   macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)
-  ra OTL-30A-AI-1006-v28-AP4C.dpa cdcd0e68eaca8fe7 (8710 thao tác)
-  ra OTL-30A-AI-1006-v28-AP4C.dpa cdcd0e68eaca8fe7
+  ra OTL-30A-AI-1006-v28-AP4C.dpa 63eac22faa4ee3dc (8711 thao tác)
+  ra OTL-30A-AI-1006-v28-AP4C.dpa 63eac22faa4ee3dc
   bằng chứng C-TT-01: DAT {'khac_nhau': [], 'nut_tab_23_toi_22': ['23:8']}
 BỘ GÁC (gói AP4, đợt C): 0 vi phạm chức năng · 0 vi phạm kiểu · 854 đổi được phép · 0 nợ bàn giao

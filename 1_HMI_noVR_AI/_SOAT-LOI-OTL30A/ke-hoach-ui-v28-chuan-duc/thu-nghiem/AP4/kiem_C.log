@@ -16,7 +16,7 @@ DAT màn 23: "Vận hành" -> màn 2 (W40022 = 2)
 DAT mã 410 -> $990 = 410
 DAT mã về 0 -> $990 vẫn = 410
 DAT chạm "Xác nhận đã xem" -> $990 = 0
-DAT bảng "Đang có": dòng chờ xác nhận mất sau khi xác nhận (vùng khác [15, 152, 690, 176])
+DAT bảng "Đang có": dòng chờ xác nhận mất sau khi xác nhận (vùng khác [15, 152, 690, 177])
 DAT mã 401 còn, chạm xác nhận -> macro chốt lại $990 = 401
 DAT mã hết rồi xác nhận -> $990 = 0
 KET QUA dot C cham: 22/22 dat
