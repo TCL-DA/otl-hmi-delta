@@ -1051,19 +1051,19 @@
     328
    ],
    "muc": [
-    46.5,
+    37.5,
     288.0,
-    109.5,
+    118.5,
     312.0
    ],
-   "chu": "28.6",
+   "chu": "28.60",
    "co": 32,
    "dam": 1,
    "hep": 0,
    "mau": "ink",
    "nen": "card",
    "vai": "gia-tri",
-   "rong": 63.0
+   "rong": 81.0
   },
   {
    "loai": "chu",
@@ -1077,17 +1077,17 @@
    "muc": [
     148,
     278.0,
-    208.5,
+    233.0,
     290.0
    ],
-   "chu": "Đèn cân",
+   "chu": "Hút tự động",
    "co": 16,
    "dam": 0,
    "hep": 0,
    "mau": "ink-2",
    "nen": "card",
    "vai": "nhan",
-   "rong": 60.5
+   "rong": 85.0
   },
   {
    "loai": "chu",
@@ -1101,17 +1101,17 @@
    "muc": [
     172,
     303.2,
-    233.0,
+    274.5,
     316.8
    ],
-   "chu": "Cân đủ",
+   "chu": "Đủ (≥ 24 kg)",
    "co": 18,
    "dam": 1,
    "hep": 0,
    "mau": "ink",
    "nen": "card",
    "vai": "den",
-   "rong": 61.0
+   "rong": 102.5
   },
   {
    "loai": "khung",
@@ -1167,19 +1167,19 @@
     328
    ],
    "muc": [
-    396.5,
+    387.5,
     288.0,
-    441.5,
+    450.5,
     312.0
    ],
-   "chu": "6.0",
+   "chu": "20.0",
    "co": 32,
    "dam": 1,
    "hep": 0,
    "mau": "ink",
    "nen": "well",
    "vai": "o-nhap",
-   "rong": 45.0
+   "rong": 63.0
   },
   {
    "loai": "cham",
@@ -1229,17 +1229,17 @@
    "muc": [
     489,
     303.2,
-    593.0,
+    603.0,
     316.8
    ],
-   "chu": "0.0 … 7.0 kg",
+   "chu": "0.0 … 30.0 kg",
    "co": 18,
    "dam": 1,
    "hep": 0,
    "mau": "ink",
    "nen": "card",
    "vai": "dai",
-   "rong": 104.0
+   "rong": 114.0
   },
   {
    "loai": "chu",
@@ -1357,17 +1357,41 @@
    "muc": [
     830,
     282.5,
-    959.5,
+    993.0,
     313.5
    ],
-   "chu": "Tự hút sau DE khi\ncân còn đủ liệu",
+   "chu": "Rang tự động từ 2 mẻ:\nhút sau DE",
    "co": 16,
    "dam": 0,
    "hep": 0,
    "mau": "ink-2",
    "nen": "card",
    "vai": "hau-qua",
-   "rong": 129.5
+   "rong": 163.0
+  },
+  {
+   "loai": "chu",
+   "lop": 0,
+   "hop": [
+    690,
+    332,
+    1016,
+    354
+   ],
+   "muc": [
+    702,
+    337.0,
+    924.0,
+    349.0
+   ],
+   "chu": "Cân < 24 kg thì dừng chuỗi mẻ",
+   "co": 16,
+   "dam": 0,
+   "hep": 0,
+   "mau": "ink-2",
+   "nen": "card",
+   "vai": "ghi-chu",
+   "rong": 222.0
   },
   {
    "loai": "khung",

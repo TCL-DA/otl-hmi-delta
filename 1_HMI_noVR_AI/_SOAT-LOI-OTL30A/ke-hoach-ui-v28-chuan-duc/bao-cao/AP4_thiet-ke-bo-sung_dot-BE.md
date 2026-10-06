@@ -96,3 +96,11 @@ Dựng theo đợt (cùng cách L33): B (19 + DNTD-11b ô `$M23` màn hồ sơ, 
 | ĐNTĐ-53 màn 15 | **Duyệt A, ABW-06**; ngày **DD/MM/YYYY**; về màn khoá **chỉ khi bấm Khoá** |
 | ĐNTĐ-58 chữ mới | **Duyệt cả bảng** §3 |
 | Cách làm | Dựng **B → C → D → E liền**, mỗi đợt kiểm đủ, báo một lần; gặp lỗi chặn / cần quyết thì dừng hỏi. Kiểm panel thật (Report List, 9.2, đăng nhập) **sau E**. Repo git riêng **F:\Project\113_HMI** (chỉ trên máy, `core.autocrlf=false` để giữ mã băm), commit từng đợt — mốc đầu `f03b77d` |
+### Hỏi lại chỗ xung đột — L37 (06/10/2026)
+
+| Mục | Quyết định |
+|---|---|
+| ĐNTĐ-61 ngưỡng đèn cân (thay câu 14 "4,5 kg") | **24 kg, khớp firmware**: `LOADER_MIN_NETW` = 30 × 80 % (`Config.h:274-275`); dưới mức này hút tự động báo lỗi và tắt START, chuỗi mẻ dừng (`Program.h:2110-2115, 2210-2213`). Macro: W40084 < 2400. Hằng trong HMI theo máy 30 kg — firmware đổi thì sửa HMI. Chữ đèn: "Hút tự động · Đủ (≥ 24 kg)" |
+| ĐNTĐ-64 (mới) bảo vệ màn hình | v26/AP4A tắt đèn nền sau **1 phút** không chạm → đổi **30 phút** (`SaveScrDelayTime`). Còn rủi ro: mẻ dài, thợ không chạm 30 phút thì màn tối — chủ máy chấp nhận |
+| Chữ thẻ "Hút liệu tự động" (sửa lỗi của Claude) | "Rang tự động từ 2 mẻ: hút sau DE" + "Cân < 24 kg thì dừng chuỗi mẻ" (`Program.h:2197-2213`: chỉ khi `STT_PROGRAM_AUTO` và `loop_R > 1`) |
+| Phát hiện | Màn khởi động v26/AP4A = **màn 2** (không phải 15) → "về màn khoá chỉ khi bấm Khoá" khớp. AP4A **không còn màn 3** → nút "Auto mode" màn 1 đang trỏ vào màn không có (đã duyệt bỏ) |

@@ -640,6 +640,9 @@ Chỉ ghi khi có lệnh "làm".
 | PH-93 | AP4.0-BE | Màn 10: nút quay lại về màn 5 dù mở từ màn 9 | thấp | điều hướng | kiem-ke man 10 | ĐNTĐ-49 |
 | PH-94 | AP4.0-BE | Màn 1: Cooling/Mixer/Afterburner trùng dock màn 2 (W40005/04/12) | thấp | trùng chức năng | NGU-NGHIA 42-45 | ĐNTĐ-55 |
 | PH-95 | AP4.0-BE | $M32 khoảng 0…7 (PH-16) + W40084 gấp 10 (PH-12, giữ theo G0b) trên màn 1 | ghi nhận | số liệu | NGU-NGHIA 131-132 | ghi nhận |
+| PH-96 | AP4.0-BE | Bảo vệ màn hình v26/AP4A tắt đèn nền sau 1 phút không chạm — giữa mẻ màn tối | vừa | cấu hình panel | dpa_project_settings SaveScr=1, DelayTime=1 | ĐNTĐ-64 (30 phút) |
+| PH-97 | AP4.0-BE | Nút "Auto mode" màn 1 (AP4A) trỏ màn 3 đã không còn | thấp | điều hướng chết | dpa_screens AP4A | ĐNTĐ-55 (bỏ) |
+| PH-98 | AP4.0-BE | Chữ thẻ "Hút liệu tự động" mockup E1 lượt 1 sai nghĩa (thiếu điều kiện rang tự động ≥ 2 mẻ, ngưỡng 24 kg) | thấp | chữ thiết kế | Program.h:2197-2213 | ĐÃ SỬA mockup |
 
 ## Đề nghị thay đổi kế hoạch
 
@@ -698,6 +701,7 @@ Chỉ ghi khi có lệnh "làm".
 | ĐNTĐ-47…58 | 06/10 | Đợt B–E: 19, 10, hộp, 14, 15, 1, $M14 → 30, nhãn, chữ mới | Thiết kế bổ sung AP4 | Xem bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §2 | CHỜ CHỦ MÁY |
 | ĐNTĐ-47…63 | 06/10 | Đợt B–E + cân (60–62), 2 trang màn 1 (59), "--:--" màn 19 (63) | 32 câu hỏi L35 | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §6 | DUYỆT (L35) — giữ 3 công tắc trùng dock; cân 2 số lẻ; $M32 0…30 kg |
 | ĐNTĐ-55/59/60 | 06/10 | Hỏi lại chỗ lệch (L36) | L35 giữ 3 công tắc trùng dock trái với việc bỏ các phần tử trùng khác; câu 9 chưa chốt; $777 chưa hỏi | Bỏ 3 công tắc / 2 số lẻ / bỏ $777 | DUYỆT (L36): màn 1 một trang, huỷ ĐNTĐ-59 |
+| ĐNTĐ-61/64 | 06/10 | Đèn cân 24 kg (khớp LOADER_MIN_NETW); bảo vệ màn hình 1 → 30 phút | Hỏi lại chỗ xung đột với firmware / cấu hình panel | 24 kg / 30 phút | DUYỆT (L37) |
 
 
 ## Codex review G2 — 05/10/2026

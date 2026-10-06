@@ -347,12 +347,14 @@ def man_1(ng, dang_me=False):
           phai='PC/app cầm gas, gió,\ntrống khi không tự động' if vi else 'PC/app drives gas, air,\ndrum when not on auto')
     the_b(v, 2, 'Làm nguội sau xả (s)' if vi else 'Cooling after drop (s)', ng, 'so', '240', '0 … 900 s',
           cuoi=(None, '0 = không tự làm nguội' if vi else '0 = no automatic cooling', 'ink-2'))
-    the_b(v, 3, 'Khối lượng trên cân (kg)' if vi else 'Weight on scale (kg)', ng, 'hien', '28.6',
-          ('Đèn cân' if vi else 'Scale lamp', False, 'Cân đủ' if vi else 'Enough'))
-    the_b(v, 4, 'Khối lượng hút mỗi mẻ (kg)' if vi else 'Load per batch (kg)', ng, 'so', '6.0', '0.0 … 7.0 kg',
+    # L35/L36/L37: cân W40084 ×100 -> 2 số lẻ; đèn cân so LOADER_MIN_NETW = 24 kg (Config.h:274-275); $M32 0.0 … 30.0 kg
+    the_b(v, 3, 'Khối lượng trên cân (kg)' if vi else 'Weight on scale (kg)', ng, 'hien', '28.60',
+          ('Hút tự động' if vi else 'Auto loading', False, 'Đủ (≥ 24 kg)' if vi else 'OK (≥ 24 kg)'))
+    the_b(v, 4, 'Khối lượng hút mỗi mẻ (kg)' if vi else 'Load per batch (kg)', ng, 'so', '20.0', '0.0 … 30.0 kg',
           cuoi=(None, 'Không vượt số trên cân' if vi else 'Capped at the scale reading', 'ink-2'))
     the_b(v, 5, 'Hút liệu tự động' if vi else 'Auto loader', ng, 'cong-tac', bat=True,
-          phai='Tự hút sau DE khi\ncân còn đủ liệu' if vi else 'Loads after DE when\nthe scale has enough')
+          phai='Rang tự động từ 2 mẻ:\nhút sau DE' if vi else 'Auto roast, 2+ batches:\nloads after DE',
+          cuoi=(None, 'Cân < 24 kg thì dừng chuỗi mẻ' if vi else 'Under 24 kg the series stops', 'ink-2'))
     the_b(v, 6, 'Hút liệu' if vi else 'Loader', ng, 'cong-tac', bat=False,
           phai='Tự tắt khi đủ khối\nlượng hoặc hết giờ' if vi else 'Stops at target\nweight or time')
     the_b(v, 7, 'Tách đá' if vi else 'Destoner', ng, 'cong-tac', bat=False,
