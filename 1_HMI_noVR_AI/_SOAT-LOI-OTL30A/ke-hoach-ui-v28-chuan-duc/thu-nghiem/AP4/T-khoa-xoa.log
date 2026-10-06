@@ -1,0 +1,4 @@
+﻿6 B2 = 1
+12 B2 = 1
+13 B2 = 1
+['6 mở khi B2=1, 1s', '6 mở khi B2=1, 3s', '6 mở khi B2=1, 6s', '12 mở khi B2=1, 1s', '12 mở khi B2=1, 3s', '12 mở khi B2=1, 6s', '13 mở khi B2=1, 1s', '13 mở khi B2=1, 3s', '13 mở khi B2=1, 6s', '12 B2 0->1 tại màn', '13 B2 0->1 tại màn']

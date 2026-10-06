@@ -1,0 +1,24 @@
+﻿DAT màn 6: "Sau" -> màn 12 (W40022 = 12)
+DAT màn 12: "Trước" -> màn 6 (W40022 = 6)
+DAT màn 12: "Sau" -> màn 13 (W40022 = 13)
+DAT màn 13: "Trước" -> màn 12 (W40022 = 12)
+DAT màn 6: "Vận hành" -> màn 2 (W40022 = 2)
+LOI màn 13: "Vận hành" -> màn 2 (W40022 = 12)
+DAT màn 2: "Hồ sơ" -> màn 6 (W40022 = 6)
+DAT màn 6: "Làm mới" ghi W40039 0 -> 1
+DAT B2 = 0: chạm nút hồ sơ 03 -> W40203 = 1
+DAT B2 = 1: chạm nút hồ sơ 07 -> W40207 giữ 0
+DAT ô DE: nhập 158.5 -> W40107 = 1585 (mong 1585)
+DAT ô nhiệt nạp: nhập 195 -> $M23 = 1950 (mong 1950)
+DAT B8 = 1 (rang tự động): ô nhiệt nạp khoá, $M23 giữ 1950 (B8 đọc lại trước khi chạm = 1)
+DAT màn 12: ô dock "Nạp liệu" ghi W40007 0 -> 1 -> 0
+DAT màn 12: "Cài đặt" mở màn phụ 1 (W40022 = 1)
+DAT màn 6: "So sánh" mở màn phụ 19 (W40022 = 19)
+LOI màn 13: "So sánh" mở màn phụ 19 (W40022 = 12)
+DAT màn 19: "Trước" -> màn 6, màn phụ đóng (W40022 = 6, khác màn 6 chuẩn None)
+DAT màn 19: "Vận hành" -> màn 2 (W40022 = 2)
+DAT màn 19 đang mở, chạm "Cảnh báo" của màn nền -> 23, màn phụ đóng (W40022 = 23, khác None)
+DAT màn 19 dòng Maillard: chưa có số liệu -> "--:--" / "--", có số liệu -> số (vùng khác [451, 259, 694, 282])
+DAT màn 19 dòng Phát triển: chưa có số liệu -> "--:--" / "--", có số liệu -> số (vùng khác [451, 351, 694, 374])
+LOI màn 19 dòng Sấy khô (đã có số liệu) không đổi giữa hai ảnh (khác [498, 167, 666, 189])
+KET QUA dot B cham: 21/24 dat

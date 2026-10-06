@@ -1,0 +1,9 @@
+﻿  NAV-02: Before Execute của 2:75, 2:87, bản sao Cảnh báo đóng 9 màn phụ
+  CMP-01: nối cuối macro đồng hồ 17 dòng (cờ $3041…$3044)
+  xoá 323 phần tử trang trí thuần của màn 6, 12, 13, 19
+  xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2
+  macro nền: giữ nguyên 72 bản ghi của v26, dịch mới 77 dòng
+  macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)
+  ra OTL-30A-AI-1006-v28-AP4B.dpa 961e9f8e92c13d69 (7969 thao tác)
+  ra OTL-30A-AI-1006-v28-AP4B.dpa 961e9f8e92c13d69
+BỘ GÁC (gói AP4, đợt B): 0 vi phạm chức năng · 0 vi phạm kiểu · 811 đổi được phép · 0 nợ bàn giao
