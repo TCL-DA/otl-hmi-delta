@@ -79,12 +79,12 @@ Dựng theo đợt (cùng cách L33): B (19 + DNTD-11b ô `$M23` màn hồ sơ, 
 | Mục | Quyết định |
 |---|---|
 | ĐNTĐ-54 màn 1 1024×514 | **Duyệt A** |
-| ĐNTĐ-55 bỏ phần tử màn 1 | Bỏ Switch to AUTO, thanh cảnh báo 11.1, Auto mode, thẻ PROFILE. **GIỮ** 3 công tắc trùng dock (Làm nguội, Tay đảo, Buồng đốt khói). Nút đóng `$777`: không hỏi riêng, theo đề nghị A (bỏ) — báo lại khi dựng E |
-| ĐNTĐ-59 (mới) màn 1 thành 2 trang | **Duyệt:** trang 1 = làm nóng, PC, làm nguội, cân, hút; trang 2 = 6 công tắc cơ cấu (Hút liệu, Tách đá, Trống + quạt hút, Làm nguội, Tay đảo, Buồng đốt khói); nút Trước/Sau; cần 1 số màn trống |
+| ĐNTĐ-55 bỏ phần tử màn 1 | **Duyệt A đủ 8 phần tử** (L36, hỏi lại chỗ lệch): bỏ Switch to AUTO, thanh cảnh báo 11.1, Auto mode, thẻ PROFILE, 3 công tắc trùng dock (Làm nguội, Tay đảo, Buồng đốt khói), nút đóng `$777`. L35 từng chọn giữ 3 công tắc — L36 đổi lại |
+| ĐNTĐ-59 màn 1 thành 2 trang | **HUỶ (L36)** — màn 1 một trang 9 thẻ đúng mockup E1 |
 | ĐNTĐ-56 `$M14` → màn 30 | **Duyệt A** (dựng lại màn 30) |
 | ĐNTĐ-57 nhãn W40003 | **"Trống + quạt hút" / "Drum + exhaust fan"** |
 | Khoá B6 màn 1 | Giữ khoá, ẩn biển cấm (như ĐNTĐ-30) |
-| ĐNTĐ-60 (mới) ô cân W40084 | Firmware gửi ×100 (`Modbus_Master.h:868-870`) → ô hiển thị **2 số lẻ**. Thay quyết định "như cũ" ở G0b (PH-12) |
+| ĐNTĐ-60 (mới) ô cân W40084 | Firmware gửi ×100 (`Modbus_Master.h:868-870`) → ô hiển thị **2 số lẻ**, hiện đúng kg. Thay quyết định "như cũ" ở G0b (PH-12) — **chủ máy chốt L36** |
 | ĐNTĐ-61 (mới) 2 macro cân | **Sửa cả hai cho đúng thang:** kẹp `$M32 × 10 ≤ W40084`; đèn cân thấp W40084 < **450** (= 4,5 kg) |
 | ĐNTĐ-62 (mới) dải `$M32` | **0.0 … 30.0 kg** (thang ×10, 1 số lẻ — `Program.h:2445-2482`: lượng hút ra mỗi lần) |
 | ĐNTĐ-52 màn 14 + PH-90 | **Duyệt A, khoá cả nút ± theo B2.** Đơn vị `$M51` = phút đã kiểm (`Preheat_PID.h:654`, E2) |

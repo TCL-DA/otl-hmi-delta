@@ -697,6 +697,7 @@ Chỉ ghi khi có lệnh "làm".
 | ĐNTĐ-46 | 06/10 | Hàng tiêu đề màn cài đặt | Nút Exit cũ đi màn 9; cần nút về màn vận hành | Thêm nút "Hệ thống" (→ 9) + "Vận hành" (→ 2) | **DUYỆT (L33)** |
 | ĐNTĐ-47…58 | 06/10 | Đợt B–E: 19, 10, hộp, 14, 15, 1, $M14 → 30, nhãn, chữ mới | Thiết kế bổ sung AP4 | Xem bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §2 | CHỜ CHỦ MÁY |
 | ĐNTĐ-47…63 | 06/10 | Đợt B–E + cân (60–62), 2 trang màn 1 (59), "--:--" màn 19 (63) | 32 câu hỏi L35 | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §6 | DUYỆT (L35) — giữ 3 công tắc trùng dock; cân 2 số lẻ; $M32 0…30 kg |
+| ĐNTĐ-55/59/60 | 06/10 | Hỏi lại chỗ lệch (L36) | L35 giữ 3 công tắc trùng dock trái với việc bỏ các phần tử trùng khác; câu 9 chưa chốt; $777 chưa hỏi | Bỏ 3 công tắc / 2 số lẻ / bỏ $777 | DUYỆT (L36): màn 1 một trang, huỷ ĐNTĐ-59 |
 
 
 ## Codex review G2 — 05/10/2026

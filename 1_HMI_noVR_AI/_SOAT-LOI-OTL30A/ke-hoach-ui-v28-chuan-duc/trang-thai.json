@@ -35,7 +35,8 @@
   "L32": "tra loi 4 cau (06/10/2026) => duyet thiet ke dot A (DNTD-39..42, 44 phuong an A; them icon do-sang); DNTD-43 bo 6 o can $M38..$M43 (firmware khong doc); DNTD-45 'thu them roi quyet' -> E-NAV2 dat -> Claude quyet cach 1 (man phu 1024x514 + CLOSESUBSCREEN tren nut dieu huong man nen; ABW-05); PH-85 sua ngay. KHONG gom: dung dot B-E khi chua co thiet ke duyet, nap, commit",
   "L33": "'Dung dot A ngay' + DNTD-46 'Them nut He thong' (06/10/2026) => dung dot A AP4 (ui_g4.py) cong don tren chuoi AP3; KHONG gom: dot B-E, nap panel/board, commit",
   "L34": "Tra loi 2 cau dau phien 06/10: 'Lam thiet ke B-E' + 'Giu ca 5' lech mockup AP4A => chi mockup + ho so dot B-E; KHONG dung .dpa, nap, commit",
-  "L35": "32 cau hoi (06/10): duyet DNTD-47..63 (xem bao-cao AP4_thiet-ke-bo-sung_dot-BE.md muc 6); dung B->C->D->E lien, bao 1 lan; panel that sau E; repo git 113_HMI. CHUA ra lenh bat dau dung"
+  "L35": "32 cau hoi (06/10): duyet DNTD-47..63 (xem bao-cao AP4_thiet-ke-bo-sung_dot-BE.md muc 6); dung B->C->D->E lien, bao 1 lan; panel that sau E; repo git 113_HMI. CHUA ra lenh bat dau dung",
+  "L36": "Hoi lai 3 cho lech (06/10): BO 3 cong tac trung dock (man 1 mot trang, huy DNTD-59); o can 2 so le dung kg (chot DNTD-60); bo nut $777"
  },
  "ghi_chu": "Chi chu may duoc doi cho_phep_thi_cong/goi_duoc_phep (bang lenh 'lam <goi>'). Script thi cong phai doc file nay va DUNG neu goi khong nam trong goi_duoc_phep. Quyet dinh da chot KHONG thay cho lenh 'lam'.",
  "lenh_chu_may_04_10": {
@@ -1498,15 +1499,16 @@
   ],
   "ABW_de_nghi": "ABW-06 man khoa 15 khong thanh dieu huong",
   "quyet_dinh_L35": {
-   "giu_3_cong_tac_trung_dock": true,
-   "man1_2_trang": "DNTD-59",
-   "can_W40084_2_so_le": "DNTD-60",
+   "giu_3_cong_tac_trung_dock": false,
+   "man1_2_trang": "HUY (L36)",
+   "can_W40084_2_so_le": "DNTD-60 chot L36",
    "macro_can_sua_thang_den_450": "DNTD-61",
    "M32_0_30kg": "DNTD-62",
    "man19_gach_ngang": "DNTD-63",
    "khoa_pm_B2": true,
    "ngay": "DD/MM/YYYY",
-   "repo_git": "F:/Project/113_HMI f03b77d autocrlf=false"
+   "repo_git": "F:/Project/113_HMI f03b77d autocrlf=false",
+   "nut_777": "bo"
   }
  },
  "ph_ke_tiep": "PH-96"
