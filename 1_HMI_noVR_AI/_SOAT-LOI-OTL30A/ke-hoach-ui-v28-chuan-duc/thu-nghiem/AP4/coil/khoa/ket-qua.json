@@ -1,0 +1,80 @@
+[
+ {
+  "nut": "L B11",
+  "mong": "khoá",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "so_lan_doi": 3,
+  "thuc_te": "mở",
+  "so_mat_khac_nhau_12_anh": 1
+ },
+ {
+  "nut": "L B10",
+  "mong": "mở",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "so_lan_doi": 3,
+  "thuc_te": "mở",
+  "so_mat_khac_nhau_12_anh": 1
+ },
+ {
+  "nut": "L B13",
+  "mong": "mở",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "so_lan_doi": 3,
+  "thuc_te": "mở",
+  "so_mat_khac_nhau_12_anh": 1
+ },
+ {
+  "nut": "L B6",
+  "mong": "?",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "so_lan_doi": 3,
+  "thuc_te": "mở",
+  "so_mat_khac_nhau_12_anh": 1
+ },
+ {
+  "nut": "nb B11",
+  "mong": "khoá",
+  "gia_tri": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "so_lan_doi": 0,
+  "thuc_te": "khoá",
+  "so_mat_khac_nhau_12_anh": 1
+ },
+ {
+  "nut": "nb B10",
+  "mong": "mở",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "so_lan_doi": 3,
+  "thuc_te": "mở",
+  "so_mat_khac_nhau_12_anh": 1
+ }
+]

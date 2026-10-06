@@ -1,0 +1,6209 @@
+{
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "nguon_sha256_16": "7351ef51786ad029",
+ "ban": "OTL-30A-AI-1006-v28-AP4F.dpa",
+ "ban_sha256_16": "3fb79d52b95b712e",
+ "goi": "AP4",
+ "man_thu": [],
+ "kieu": [
+  "2",
+  "5",
+  "24",
+  "25",
+  "9",
+  "30",
+  "6",
+  "12",
+  "13",
+  "19",
+  "10",
+  "21",
+  "23",
+  "22",
+  "8",
+  "11",
+  "16",
+  "17",
+  "18",
+  "20",
+  "14",
+  "15",
+  "1"
+ ],
+ "vi_pham_chuc_nang": [
+  [
+   "THÊM phần tử có chức năng ngoài danh sách",
+   "25:93",
+   "6.1",
+   {
+    "WriteVar": "$M11"
+   },
+   [
+    "C4-M11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:67)",
+    "VH-01: GoToScreenID=None ngoài ['2']; Active: 0 ≠ không có (gốc 5:24); BackupUnitDisplay: 0 ≠ không có (gốc 5:24)"
+   ]
+  ],
+  [
+   "THÊM phần tử có chức năng ngoài danh sách",
+   "6:326",
+   "6.1",
+   {
+    "WriteVar": "$M23"
+   },
+   [
+    "DNTD-11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:74)",
+    "NAV-03a: Active: 0 ≠ không có (gốc 2:75); BackupUnitDisplay: 0 ≠ không có (gốc 2:75); BackupUnitSrc: 0 ≠ không có (gốc 2:75)",
+    "NAV-03b: Active: 0 ≠ không có (gốc 2:87); BackupUnitDisplay: 0 ≠ không có (gốc 2:87); BackupUnitSrc: 0 ≠ không có (gốc 2:87)"
+   ]
+  ],
+  [
+   "THÊM phần tử có chức năng ngoài danh sách",
+   "12:151",
+   "6.1",
+   {
+    "WriteVar": "$M23"
+   },
+   [
+    "DNTD-11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:74)",
+    "NAV-03a: Active: 0 ≠ không có (gốc 2:75); BackupUnitDisplay: 0 ≠ không có (gốc 2:75); BackupUnitSrc: 0 ≠ không có (gốc 2:75)",
+    "NAV-03b: Active: 0 ≠ không có (gốc 2:87); BackupUnitDisplay: 0 ≠ không có (gốc 2:87); BackupUnitSrc: 0 ≠ không có (gốc 2:87)"
+   ]
+  ],
+  [
+   "THÊM phần tử có chức năng ngoài danh sách",
+   "13:326",
+   "6.1",
+   {
+    "WriteVar": "$M23"
+   },
+   [
+    "DNTD-11b: InterLockVar: $928.0 ≠ {Link2}1@B8 (gốc 2:74)",
+    "NAV-03a: Active: 0 ≠ không có (gốc 2:75); BackupUnitDisplay: 0 ≠ không có (gốc 2:75); BackupUnitSrc: 0 ≠ không có (gốc 2:75)",
+    "NAV-03b: Active: 0 ≠ không có (gốc 2:87); BackupUnitDisplay: 0 ≠ không có (gốc 2:87); BackupUnitSrc: 0 ≠ không có (gốc 2:87)"
+   ]
+  ],
+  [
+   "XOÁ phần tử chưa đủ điều kiện",
+   "2:74",
+   "DNTD-11",
+   [
+    "thiếu phần tử thay thế theo mục DNTD-11b trong chính bản này"
+   ]
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:110",
+   "VisibleVar",
+   "None",
+   "$931.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:10",
+   "InterLockVar",
+   "{Link2}1@B3",
+   "$923.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:32",
+   "VisibleVar",
+   "None",
+   "$925.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:5",
+   "InterLockVar",
+   null,
+   "$932.0"
+  ],
+  [
+   "ĐỔI theo mục MOD-04a nhưng khoá chưa đúng giá trị bắt buộc",
+   "2:5",
+   "InterLockVar",
+   "$932.0",
+   "{Link2}1@B12"
+  ],
+  [
+   "XOÁ phần tử chưa đủ điều kiện",
+   "2:67",
+   "C4-M11",
+   [
+    "thiếu phần tử thay thế theo mục C4-M11b trong chính bản này"
+   ]
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:108",
+   "InterLockVar",
+   "None",
+   "$933.0"
+  ],
+  [
+   "ĐỔI theo mục MOD-06c nhưng khoá chưa đúng giá trị bắt buộc",
+   "2:108",
+   "InterLockVar",
+   "$933.0",
+   "{Link2}1@B13"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:126",
+   "InterLockVar",
+   null,
+   "$933.0"
+  ],
+  [
+   "ĐỔI theo mục MOD-06a nhưng khoá chưa đúng giá trị bắt buộc",
+   "2:126",
+   "InterLockVar",
+   "$933.0",
+   "{Link2}1@B13"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:127",
+   "InterLockVar",
+   null,
+   "$933.0"
+  ],
+  [
+   "ĐỔI theo mục MOD-06a nhưng khoá chưa đúng giá trị bắt buộc",
+   "2:127",
+   "InterLockVar",
+   "$933.0",
+   "{Link2}1@B13"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:137",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:138",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:141",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:142",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:143",
+   "VisibleVar",
+   "{Link2}1@B10",
+   "$930.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:118",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:145",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:146",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:144",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "2:147",
+   "VisibleVar",
+   "{Link2}1@B11",
+   "$931.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "6:140",
+   "InterLockVar",
+   "{Link2}1@B4",
+   "$924.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "12:32",
+   "InterLockVar",
+   "{Link2}1@B4",
+   "$924.0"
+  ],
+  [
+   "ĐỔI khoá bảo vệ ngoài danh sách",
+   "13:147",
+   "InterLockVar",
+   "{Link2}1@B4",
+   "$924.0"
+  ],
+  [
+   "MACRO chung sai luật",
+   "Application.BackgroundMacroLen",
+   [
+    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=44, {Link2}1@W40119=0 (lệnh ngoài phần được đổi đã khác)",
+    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=44, {Link2}1@W40119=1 (lệnh ngoài phần được đổi đã khác)",
+    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=44, {Link2}1@W40119=2 (lệnh ngoài phần được đổi đã khác)",
+    "$923 ra 0, bản gốc ra không ghi khi $M28=49, $M29=0, {Link2}1@W40001=0, {Link2}1@W40008=0, {Link2}1@W40015=1, {Link2}1@W40016=0, {Link2}1@W40017=0, {Link2}1@W40022=1, {Link2}1@W40023=0, {Link2}1@W40070=0, {Link2}1@W40082=0, {Link2}1@W40083=0, {Link2}1@W40084=45, {Link2}1@W40119=0 (lệnh ngoài phần được đổi đã khác)"
+   ]
+  ],
+  [
+   "MACRO chung sai luật",
+   "Application.ClockMacroLen",
+   [
+    "phần nối cuối ghi $928 (1 ô, lệnh GAN) ngoài dải được khai",
+    "phần nối cuối ghi $928 (1 ô, lệnh GAN) ngoài dải được khai",
+    "phần nối cuối ghi $930 (1 ô, lệnh GAN) ngoài dải được khai",
+    "phần nối cuối ghi $930 (1 ô, lệnh GAN) ngoài dải được khai"
+   ]
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "12:222",
+   "12:242",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "12:224",
+   "12:242",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "13:345",
+   "13:361",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "13:346",
+   "13:361",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "2:11",
+   "2:256",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "2:149",
+   "2:256",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "22:18",
+   "22:34",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "22:19",
+   "22:34",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "23:18",
+   "23:34",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "23:19",
+   "23:34",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "6:345",
+   "6:361",
+   0.52
+  ],
+  [
+   "HÌNH / ĐÈN vẽ đè che ≥ 50 % phần tử có tác động (PH-61)",
+   "6:346",
+   "6:361",
+   0.52
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:61",
+   "VisibleVar=$925.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:71",
+   "VisibleVar=$925.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:113",
+   "VisibleVar=$937.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:122",
+   "ReadVar=$938.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:169",
+   "ReadVar=$939.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:218",
+   "VisibleVar=$933.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:221",
+   "VisibleVar=$934.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:222",
+   "VisibleVar=$930.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:224",
+   "VisibleVar=$930.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:225",
+   "VisibleVar=$931.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:232",
+   "VisibleVar=$934.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:234",
+   "ReadVar=$932.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:235",
+   "ReadVar=$932.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:238",
+   "VisibleVar=$932.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:239",
+   "ReadVar=$932.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:240",
+   "ReadVar=$923.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:241",
+   "VisibleVar=$935.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "2:242",
+   "VisibleVar=$936.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "25:99",
+   "VisibleVar=$928.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "25:93",
+   "InterLockVar=$928.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "25:103",
+   "VisibleVar=$928.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "25:104",
+   "VisibleVar=$928.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "6:326",
+   "InterLockVar=$928.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "6:331",
+   "ReadVar=$924.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "12:151",
+   "InterLockVar=$928.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "12:159",
+   "ReadVar=$924.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "13:326",
+   "InterLockVar=$928.0"
+  ],
+  [
+   "PHẦN TỬ mới đọc địa chỉ chưa khai (PH-63)",
+   "13:331",
+   "ReadVar=$924.0"
+  ]
+ ],
+ "vi_pham_kieu": [],
+ "doi_duoc_phep": [
+  [
+   "thêm",
+   "2:243",
+   {
+    "GoToScreenID": "23",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-01"
+  ],
+  [
+   "thêm",
+   "1:397",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "5:29",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "25:32",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "24:34",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "6:338",
+   {
+    "WriteVar": "$10",
+    "macro": [
+     "AfterExecMacroLen",
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03a"
+  ],
+  [
+   "thêm",
+   "6:339",
+   {
+    "GoToScreenID": "6",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03b"
+  ],
+  [
+   "thêm",
+   "6:340",
+   {
+    "GoToScreenID": "23",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03c"
+  ],
+  [
+   "thêm",
+   "6:341",
+   {
+    "WriteVar": "{Link2}1@W40002"
+   },
+   "DOCK-04a"
+  ],
+  [
+   "thêm",
+   "6:342",
+   {
+    "WriteVar": "{Link2}1@W40007"
+   },
+   "DOCK-04b"
+  ],
+  [
+   "thêm",
+   "6:343",
+   {
+    "WriteVar": "{Link2}1@W40008"
+   },
+   "DOCK-04c"
+  ],
+  [
+   "thêm",
+   "6:344",
+   {
+    "WriteVar": "{Link2}1@W40009"
+   },
+   "DOCK-04d"
+  ],
+  [
+   "thêm",
+   "6:345",
+   {
+    "WriteVar": "{Link2}1@W40005"
+   },
+   "DOCK-04e"
+  ],
+  [
+   "thêm",
+   "6:346",
+   {
+    "WriteVar": "{Link2}1@W40004"
+   },
+   "DOCK-04f"
+  ],
+  [
+   "thêm",
+   "6:347",
+   {
+    "WriteVar": "{Link2}1@W40012"
+   },
+   "DOCK-04g"
+  ],
+  [
+   "thêm",
+   "9:32",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "10:5",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "10:11",
+   {
+    "GoToScreenID": "21"
+   },
+   "C-TAB-01"
+  ],
+  [
+   "thêm",
+   "21:2",
+   {
+    "GoToScreenID": "9"
+   },
+   "C-NK-01b"
+  ],
+  [
+   "thêm",
+   "21:1",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "21:6",
+   {
+    "GoToScreenID": "10"
+   },
+   "C-TAB-01"
+  ],
+  [
+   "thêm",
+   "21:11",
+   {},
+   "C-DT-01"
+  ],
+  [
+   "thêm",
+   "12:188",
+   {
+    "WriteVar": "$10",
+    "macro": [
+     "AfterExecMacroLen",
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03a"
+  ],
+  [
+   "thêm",
+   "12:189",
+   {
+    "GoToScreenID": "6",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03b"
+  ],
+  [
+   "thêm",
+   "12:216",
+   {
+    "GoToScreenID": "23",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03c"
+  ],
+  [
+   "thêm",
+   "12:217",
+   {
+    "WriteVar": "{Link2}1@W40002"
+   },
+   "DOCK-04a"
+  ],
+  [
+   "thêm",
+   "12:218",
+   {
+    "WriteVar": "{Link2}1@W40007"
+   },
+   "DOCK-04b"
+  ],
+  [
+   "thêm",
+   "12:219",
+   {
+    "WriteVar": "{Link2}1@W40008"
+   },
+   "DOCK-04c"
+  ],
+  [
+   "thêm",
+   "12:220",
+   {
+    "WriteVar": "{Link2}1@W40009"
+   },
+   "DOCK-04d"
+  ],
+  [
+   "thêm",
+   "12:222",
+   {
+    "WriteVar": "{Link2}1@W40005"
+   },
+   "DOCK-04e"
+  ],
+  [
+   "thêm",
+   "12:224",
+   {
+    "WriteVar": "{Link2}1@W40004"
+   },
+   "DOCK-04f"
+  ],
+  [
+   "thêm",
+   "12:225",
+   {
+    "WriteVar": "{Link2}1@W40012"
+   },
+   "DOCK-04g"
+  ],
+  [
+   "thêm",
+   "13:338",
+   {
+    "WriteVar": "$10",
+    "macro": [
+     "AfterExecMacroLen",
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03a"
+  ],
+  [
+   "thêm",
+   "13:339",
+   {
+    "GoToScreenID": "6",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03b"
+  ],
+  [
+   "thêm",
+   "13:340",
+   {
+    "GoToScreenID": "23",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03c"
+  ],
+  [
+   "thêm",
+   "13:341",
+   {
+    "WriteVar": "{Link2}1@W40002"
+   },
+   "DOCK-04a"
+  ],
+  [
+   "thêm",
+   "13:342",
+   {
+    "WriteVar": "{Link2}1@W40007"
+   },
+   "DOCK-04b"
+  ],
+  [
+   "thêm",
+   "13:343",
+   {
+    "WriteVar": "{Link2}1@W40008"
+   },
+   "DOCK-04c"
+  ],
+  [
+   "thêm",
+   "13:344",
+   {
+    "WriteVar": "{Link2}1@W40009"
+   },
+   "DOCK-04d"
+  ],
+  [
+   "thêm",
+   "13:345",
+   {
+    "WriteVar": "{Link2}1@W40005"
+   },
+   "DOCK-04e"
+  ],
+  [
+   "thêm",
+   "13:346",
+   {
+    "WriteVar": "{Link2}1@W40004"
+   },
+   "DOCK-04f"
+  ],
+  [
+   "thêm",
+   "13:347",
+   {
+    "WriteVar": "{Link2}1@W40012"
+   },
+   "DOCK-04g"
+  ],
+  [
+   "thêm",
+   "30:22",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "30:397",
+   {
+    "WriteVar": "$M14",
+    "macro": [
+     "AfterExecMacroLen"
+    ]
+   },
+   "E-M14"
+  ],
+  [
+   "thêm",
+   "19:15",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "19:17",
+   {
+    "GoToScreenID": "6"
+   },
+   "VH-02"
+  ],
+  [
+   "thêm",
+   "14:31",
+   {
+    "GoToScreenID": "2"
+   },
+   "VH-01"
+  ],
+  [
+   "thêm",
+   "14:33",
+   {
+    "GoToScreenID": "1"
+   },
+   "VH-03"
+  ],
+  [
+   "thêm",
+   "23:7",
+   {
+    "GoToScreenID": "10"
+   },
+   "C-TAB-01"
+  ],
+  [
+   "thêm",
+   "23:8",
+   {
+    "GoToScreenID": "22"
+   },
+   "C-TAB-01"
+  ],
+  [
+   "thêm",
+   "23:11",
+   {
+    "WriteVar": "$10",
+    "macro": [
+     "AfterExecMacroLen",
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03a"
+  ],
+  [
+   "thêm",
+   "23:12",
+   {
+    "GoToScreenID": "6",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03b"
+  ],
+  [
+   "thêm",
+   "23:13",
+   {
+    "GoToScreenID": "23",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03c"
+  ],
+  [
+   "thêm",
+   "23:14",
+   {
+    "WriteVar": "{Link2}1@W40002"
+   },
+   "DOCK-04a"
+  ],
+  [
+   "thêm",
+   "23:15",
+   {
+    "WriteVar": "{Link2}1@W40007"
+   },
+   "DOCK-04b"
+  ],
+  [
+   "thêm",
+   "23:16",
+   {
+    "WriteVar": "{Link2}1@W40008"
+   },
+   "DOCK-04c"
+  ],
+  [
+   "thêm",
+   "23:17",
+   {
+    "WriteVar": "{Link2}1@W40009"
+   },
+   "DOCK-04d"
+  ],
+  [
+   "thêm",
+   "23:18",
+   {
+    "WriteVar": "{Link2}1@W40005"
+   },
+   "DOCK-04e"
+  ],
+  [
+   "thêm",
+   "23:19",
+   {
+    "WriteVar": "{Link2}1@W40004"
+   },
+   "DOCK-04f"
+  ],
+  [
+   "thêm",
+   "23:20",
+   {
+    "WriteVar": "{Link2}1@W40012"
+   },
+   "DOCK-04g"
+  ],
+  [
+   "thêm",
+   "23:38",
+   {},
+   "C-CB-02"
+  ],
+  [
+   "thêm",
+   "23:42",
+   {},
+   "C-CB-01"
+  ],
+  [
+   "thêm",
+   "23:49",
+   {
+    "WriteVar": "$990"
+   },
+   "ALM-05b"
+  ],
+  [
+   "thêm theo màn chép",
+   "22:2",
+   "C-MAN-02"
+  ],
+  [
+   "thêm theo màn chép",
+   "22:1",
+   "C-MAN-02"
+  ],
+  [
+   "thêm",
+   "22:5",
+   {
+    "GoToScreenID": "23"
+   },
+   "NAV-03c"
+  ],
+  [
+   "thêm",
+   "22:6",
+   {
+    "GoToScreenID": "10"
+   },
+   "C-TAB-01"
+  ],
+  [
+   "thêm",
+   "22:11",
+   {
+    "WriteVar": "$10",
+    "macro": [
+     "AfterExecMacroLen",
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03a"
+  ],
+  [
+   "thêm",
+   "22:12",
+   {
+    "GoToScreenID": "6",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03b"
+  ],
+  [
+   "thêm",
+   "22:13",
+   {
+    "GoToScreenID": "23",
+    "macro": [
+     "BeforeExecMacroLen"
+    ]
+   },
+   "NAV-03c"
+  ],
+  [
+   "thêm",
+   "22:14",
+   {
+    "WriteVar": "{Link2}1@W40002"
+   },
+   "DOCK-04a"
+  ],
+  [
+   "thêm",
+   "22:15",
+   {
+    "WriteVar": "{Link2}1@W40007"
+   },
+   "DOCK-04b"
+  ],
+  [
+   "thêm",
+   "22:16",
+   {
+    "WriteVar": "{Link2}1@W40008"
+   },
+   "DOCK-04c"
+  ],
+  [
+   "thêm",
+   "22:17",
+   {
+    "WriteVar": "{Link2}1@W40009"
+   },
+   "DOCK-04d"
+  ],
+  [
+   "thêm",
+   "22:18",
+   {
+    "WriteVar": "{Link2}1@W40005"
+   },
+   "DOCK-04e"
+  ],
+  [
+   "thêm",
+   "22:19",
+   {
+    "WriteVar": "{Link2}1@W40004"
+   },
+   "DOCK-04f"
+  ],
+  [
+   "thêm",
+   "22:20",
+   {
+    "WriteVar": "{Link2}1@W40012"
+   },
+   "DOCK-04g"
+  ],
+  [
+   "xoá trang trí",
+   "2:20",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:1",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:52",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:27",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:21",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:23",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:25",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:65",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:112",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:78",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:19",
+   "DotNum",
+   "1",
+   "0",
+   "TRONG-01"
+  ],
+  [
+   "đổi",
+   "2:19",
+   "GainValue",
+   "0.098",
+   "0.0098",
+   "TRONG-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:109",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:10",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "MOD-07c"
+  ],
+  [
+   "đổi macro",
+   "2:10",
+   "AfterExecMacroLen",
+   "MOD-07a"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "EnableAnchorLine",
+   "0",
+   "1",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr1",
+   "None",
+   "$961",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr4",
+   "None",
+   "$964",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr5",
+   "None",
+   "$965",
+   "CUR-01"
+  ],
+  [
+   "đổi",
+   "2:77",
+   "ValueCopyAddr6",
+   "None",
+   "$966",
+   "CUR-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:62",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:3",
+   "TT-AP3"
+  ],
+  [
+   "xoá",
+   "2:40",
+   "DOCK-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:47",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:41",
+   "TT-AP3"
+  ],
+  [
+   "xoá",
+   "2:46",
+   "DOCK-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:6",
+   "TT-AP3"
+  ],
+  [
+   "xoá",
+   "2:38",
+   "DOCK-01d"
+  ],
+  [
+   "xoá trang trí",
+   "2:30",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:29",
+   "TT-AP3"
+  ],
+  [
+   "đổi trạng thái",
+   "2:36",
+   [
+    "State 0 Twinkles: 1 -> 0",
+    "State 1 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá trang trí",
+   "2:84",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:80",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:81",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:57",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:44",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:31",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:55",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:98",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:102",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:103",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:104",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:94",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:92",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:93",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:99",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:66",
+   "KeyPadBottom",
+   "0",
+   "463",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:66",
+   "KeyPadLeft",
+   "0",
+   "110",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:66",
+   "KeyPadRight",
+   "0",
+   "620",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:66",
+   "KeyPadTop",
+   "0",
+   "100",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:66",
+   "TitleHeight",
+   "0",
+   "34",
+   "KPD-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:86",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:82",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:83",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:100",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:64",
+   "KeyPadBottom",
+   "0",
+   "463",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:64",
+   "KeyPadLeft",
+   "0",
+   "110",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:64",
+   "KeyPadRight",
+   "0",
+   "620",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:64",
+   "KeyPadTop",
+   "0",
+   "100",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:64",
+   "TitleHeight",
+   "0",
+   "34",
+   "KPD-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:111",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:12",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:13",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:14",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:15",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:72",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:56",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:58",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:69",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:53",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:70",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:35",
+   "TT-AP3"
+  ],
+  [
+   "đổi macro",
+   "2:75",
+   "BeforeExecMacroLen",
+   "NAV-02"
+  ],
+  [
+   "xoá trang trí",
+   "2:28",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:48",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:50",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:59",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:60",
+   "TT-AP3"
+  ],
+  [
+   "đổi trạng thái",
+   "2:42",
+   [
+    "State 1 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá",
+   "2:43",
+   "DOCK-01c"
+  ],
+  [
+   "xoá trang trí",
+   "2:4",
+   "TT-AP3"
+  ],
+  [
+   "xoá",
+   "2:79",
+   "DOCK-02"
+  ],
+  [
+   "đổi",
+   "2:5",
+   "InterLockLevel",
+   "1",
+   "0",
+   "MOD-04a"
+  ],
+  [
+   "đổi",
+   "2:5",
+   "InterLockLink",
+   null,
+   "1",
+   "MOD-04a"
+  ],
+  [
+   "đổi macro",
+   "2:87",
+   "BeforeExecMacroLen",
+   "NAV-02"
+  ],
+  [
+   "xoá trang trí",
+   "2:34",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:49",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:105",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:106",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:107",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:73",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:18",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:89",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "InterLockLevel",
+   "1",
+   "0",
+   "MOD-06c"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "MOD-06c"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "KeyPadBottom",
+   "0",
+   "463",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "KeyPadLeft",
+   "0",
+   "110",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "KeyPadRight",
+   "0",
+   "620",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "KeyPadTop",
+   "0",
+   "100",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:108",
+   "TitleHeight",
+   "0",
+   "34",
+   "KPD-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:123",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:124",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:125",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:126",
+   "InterLockLink",
+   null,
+   "1",
+   "MOD-06a"
+  ],
+  [
+   "đổi",
+   "2:126",
+   "InterLockViewMode",
+   "0",
+   "1",
+   "MOD-06a"
+  ],
+  [
+   "đổi",
+   "2:127",
+   "InterLockLevel",
+   "1",
+   "0",
+   "MOD-06a"
+  ],
+  [
+   "đổi",
+   "2:127",
+   "InterLockLink",
+   null,
+   "1",
+   "MOD-06a"
+  ],
+  [
+   "đổi",
+   "2:127",
+   "InterLockViewMode",
+   "0",
+   "1",
+   "MOD-06a"
+  ],
+  [
+   "xoá trang trí",
+   "2:128",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:24",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:129",
+   "KeyPadBottom",
+   "0",
+   "463",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:129",
+   "KeyPadLeft",
+   "0",
+   "110",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:129",
+   "KeyPadRight",
+   "0",
+   "620",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:129",
+   "KeyPadTop",
+   "0",
+   "100",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:129",
+   "TitleHeight",
+   "0",
+   "34",
+   "KPD-01"
+  ],
+  [
+   "xoá trang trí",
+   "2:130",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:131",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:132",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:135",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:136",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:139",
+   "TT-AP3"
+  ],
+  [
+   "xoá trang trí",
+   "2:140",
+   "TT-AP3"
+  ],
+  [
+   "đổi",
+   "2:137",
+   "KeyPadBottom",
+   "0",
+   "463",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:137",
+   "KeyPadLeft",
+   "0",
+   "110",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:137",
+   "KeyPadRight",
+   "0",
+   "620",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:137",
+   "KeyPadTop",
+   "0",
+   "100",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:137",
+   "TitleHeight",
+   "0",
+   "34",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:146",
+   "KeyPadBottom",
+   "0",
+   "463",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:146",
+   "KeyPadLeft",
+   "0",
+   "110",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:146",
+   "KeyPadRight",
+   "0",
+   "620",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:146",
+   "KeyPadTop",
+   "0",
+   "100",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:146",
+   "TitleHeight",
+   "0",
+   "34",
+   "KPD-01"
+  ],
+  [
+   "đổi",
+   "2:11",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "DOCK-03"
+  ],
+  [
+   "xoá",
+   "2:63",
+   "DOCK-01b"
+  ],
+  [
+   "đổi",
+   "2:149",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "DOCK-03"
+  ],
+  [
+   "xoá",
+   "2:150",
+   "DOCK-01b"
+  ],
+  [
+   "xoá",
+   "2:152",
+   "SRC-01"
+  ],
+  [
+   "xoá",
+   "2:7",
+   "DOCK-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:25",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:22",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:15",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:45",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:44",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:1",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:7",
+   "TT-AP4E"
+  ],
+  [
+   "đổi",
+   "1:2",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-1"
+  ],
+  [
+   "xoá",
+   "1:13",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:20",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:14",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:26",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:27",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:16",
+   "TT-AP4E"
+  ],
+  [
+   "đổi",
+   "1:111",
+   "DotNum",
+   "1",
+   "2",
+   "CAN-02"
+  ],
+  [
+   "xoá trang trí",
+   "1:112",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:113",
+   "TT-AP4E"
+  ],
+  [
+   "đổi trạng thái",
+   "1:115",
+   [
+    "State 1 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá trang trí",
+   "1:31",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:33",
+   "E-XOA-01"
+  ],
+  [
+   "xoá",
+   "1:34",
+   "E-XOA-01"
+  ],
+  [
+   "đổi",
+   "1:9",
+   "MaxValue",
+   "7",
+   "30",
+   "CAN-04"
+  ],
+  [
+   "đổi macro",
+   "1:9",
+   "AfterExecMacroLen",
+   "CAN-04"
+  ],
+  [
+   "xoá",
+   "1:17",
+   "E-XOA-02"
+  ],
+  [
+   "xoá trang trí",
+   "1:55",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:19",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:32",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:11",
+   "TT-AP4E"
+  ],
+  [
+   "đổi",
+   "1:12",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-1"
+  ],
+  [
+   "đổi trạng thái",
+   "1:12",
+   [
+    "State 1 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá trang trí",
+   "1:6",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:3",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:5",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:4",
+   "E-XOA-01"
+  ],
+  [
+   "xoá",
+   "1:28",
+   "E-XOA-01"
+  ],
+  [
+   "xoá",
+   "1:30",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:35",
+   "TT-AP4E"
+  ],
+  [
+   "đổi",
+   "1:36",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-1"
+  ],
+  [
+   "xoá",
+   "1:37",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:38",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:39",
+   "E-XOA-01"
+  ],
+  [
+   "xoá",
+   "1:40",
+   "E-XOA-01"
+  ],
+  [
+   "xoá",
+   "1:42",
+   "E-XOA-01"
+  ],
+  [
+   "xoá",
+   "1:43",
+   "E-XOA-01"
+  ],
+  [
+   "xoá",
+   "1:18",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:21",
+   "TT-AP4E"
+  ],
+  [
+   "xoá",
+   "1:24",
+   "E-XOA-01"
+  ],
+  [
+   "xoá trang trí",
+   "1:41",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:46",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:47",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:48",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:50",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:51",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:52",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:53",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:54",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:57",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "1:58",
+   "TT-AP4E"
+  ],
+  [
+   "xoá trang trí",
+   "5:1",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:2",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:3",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:4",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:5",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:6",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:7",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:8",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:9",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:11",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:13",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:15",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:16",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:18",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:20",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:27",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "5:28",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:1",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:2",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:3",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:4",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:5",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:6",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:7",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:8",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:9",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:10",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:11",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "25:12",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "25:13",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:15",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "25:16",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "25:17",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:18",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "25:19",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "25:20",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "25:21",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "25:22",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "25:23",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "25:24",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "25:25",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "25:26",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "25:27",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:1",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:2",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:3",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:4",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:5",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:6",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:7",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:8",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:9",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:10",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:11",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:13",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:15",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:17",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:18",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:20",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:22",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "24:23",
+   "DotNum",
+   "0",
+   "1",
+   "DOT-01"
+  ],
+  [
+   "xoá trang trí",
+   "24:24",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:25",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:27",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "24:29",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "6:234",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:1",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:2",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:4",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:5",
+   "TT-AP4B"
+  ],
+  [
+   "đổi",
+   "6:6",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:7",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:8",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:9",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:10",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:11",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:12",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:13",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "6:14",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "xoá trang trí",
+   "6:23",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:25",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:27",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:29",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:31",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:33",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:35",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:37",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:16",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:20",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:40",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:44",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:48",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:52",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:56",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:60",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:64",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:68",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:72",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:76",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:80",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:84",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:88",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:92",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:96",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:100",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:104",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:108",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:21",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:45",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:53",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:61",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:69",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:77",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:85",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:93",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:101",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:109",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:112",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:113",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:114",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:115",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:119",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:120",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:121",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:122",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:126",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:127",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:128",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:130",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:131",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:132",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:133",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:137",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:138",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:139",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:142",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:143",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:144",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:147",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:148",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:149",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:150",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:154",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:155",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:159",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:162",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:164",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:165",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:189",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:190",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:193",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:196",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:199",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:202",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:205",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:208",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:211",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:214",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:217",
+   "TT-AP4B"
+  ],
+  [
+   "đổi trạng thái",
+   "6:220",
+   [
+    "State 0 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "đổi",
+   "6:221",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "xoá trang trí",
+   "6:222",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:225",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:145",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:226",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:227",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:228",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:229",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:230",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:231",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:232",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:233",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:158",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:166",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:157",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "6:169",
+   "TT-AP4B"
+  ],
+  [
+   "đổi trạng thái",
+   "6:170",
+   [
+    "State 0 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "đổi",
+   "6:140",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-XOA"
+  ],
+  [
+   "đổi",
+   "6:141",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-XOA"
+  ],
+  [
+   "xoá",
+   "3:1",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:2",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:3",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:4",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:5",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:7",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:8",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:9",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:10",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:11",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:12",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:13",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:14",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:16",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:17",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:18",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:20",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:21",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:23",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:24",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:25",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:26",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:27",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:28",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:29",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:30",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:31",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:32",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:33",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:34",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:35",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:36",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:37",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:38",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:39",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:40",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:41",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:42",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:43",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:44",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:45",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:46",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:47",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:48",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:49",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:50",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:51",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:52",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:53",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:54",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:55",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:56",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:57",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:58",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:59",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:60",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:61",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:62",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:63",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:64",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:65",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:66",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:67",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:68",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:69",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:70",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:71",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:72",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:73",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:74",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:78",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:81",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:82",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:83",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:84",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:85",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:86",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:87",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:88",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:91",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:92",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:93",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:94",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:95",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:96",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:97",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:98",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:99",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:100",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:101",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:103",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:104",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:105",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:106",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:107",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:108",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:109",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:110",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:111",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:112",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:113",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:114",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:115",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:116",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:6",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:79",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:77",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:15",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:19",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:80",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:102",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:22",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:89",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:75",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:76",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:118",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:90",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:117",
+   "MOD-01a"
+  ],
+  [
+   "xoá",
+   "3:119",
+   "MOD-01a"
+  ],
+  [
+   "xoá trang trí",
+   "8:3",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "11:3",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "9:10",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:1",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:14",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "9:57",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "đổi",
+   "9:2",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "9:4",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "9:5",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "9:6",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "9:7",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "9:15",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:20",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:9",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "9:11",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "9:8",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:12",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:13",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "9:16",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "đổi",
+   "9:17",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "xoá trang trí",
+   "9:18",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:19",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:28",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "9:27",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2"
+  ],
+  [
+   "đổi trạng thái",
+   "9:27",
+   [
+    "State 1 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá trang trí",
+   "9:21",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:22",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:23",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:25",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:26",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "9:29",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "10:2",
+   "GoToScreenID",
+   "5",
+   "9",
+   "C-NK-01"
+  ],
+  [
+   "xoá trang trí",
+   "10:3",
+   "TT-AP4C"
+  ],
+  [
+   "xoá trang trí",
+   "10:4",
+   "TT-AP4C"
+  ],
+  [
+   "xoá trang trí",
+   "12:10",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:2",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:88",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:89",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:90",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:91",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:92",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:93",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:97",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:98",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:99",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:100",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:104",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:105",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:106",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:108",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:109",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:110",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:111",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:156",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:157",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:158",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:166",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:167",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:168",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:170",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:171",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:172",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:173",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:176",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:177",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:178",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:179",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:182",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:184",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:185",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:186",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:187",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:190",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:191",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:192",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:193",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:194",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:195",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:196",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:197",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:198",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:199",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:201",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:203",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:205",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:207",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:209",
+   "TT-AP4B"
+  ],
+  [
+   "đổi",
+   "12:211",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:212",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:213",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:214",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:215",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "xoá trang trí",
+   "12:221",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:238",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:254",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:257",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:260",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:263",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:266",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:269",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:272",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:275",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:278",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:281",
+   "TT-AP4B"
+  ],
+  [
+   "đổi trạng thái",
+   "12:284",
+   [
+    "State 0 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá trang trí",
+   "12:288",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:289",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:290",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:291",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:294",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:299",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:305",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:311",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:317",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:323",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:331",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:335",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:336",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:340",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:341",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:345",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:346",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:350",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:351",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:355",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:356",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:360",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:361",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:365",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:366",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:370",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:371",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:375",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:376",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:378",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:380",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:382",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:384",
+   "TT-AP4B"
+  ],
+  [
+   "đổi",
+   "12:391",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:392",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:393",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:394",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "12:395",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "xoá trang trí",
+   "12:16",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:69",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "12:30",
+   "TT-AP4B"
+  ],
+  [
+   "đổi trạng thái",
+   "12:31",
+   [
+    "State 0 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "đổi",
+   "12:32",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-XOA"
+  ],
+  [
+   "đổi",
+   "12:36",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-XOA"
+  ],
+  [
+   "xoá trang trí",
+   "13:1",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:2",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:3",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:4",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:5",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:6",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:7",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:11",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:12",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:13",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:14",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:18",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:19",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:20",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:22",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:23",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:24",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:25",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:29",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:30",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:31",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:32",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:33",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:34",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:36",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:37",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:38",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:39",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:42",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:43",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:44",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:45",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:48",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:50",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:51",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:52",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:53",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:55",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:56",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:57",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:58",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:59",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:60",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:61",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:62",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:63",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:64",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:66",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:68",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:70",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:72",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:74",
+   "TT-AP4B"
+  ],
+  [
+   "đổi",
+   "13:76",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:77",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:78",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:79",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:80",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "xoá trang trí",
+   "13:86",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:90",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:106",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:109",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:112",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:115",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:118",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:121",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:124",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:127",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:130",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:133",
+   "TT-AP4B"
+  ],
+  [
+   "đổi trạng thái",
+   "13:136",
+   [
+    "State 0 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá trang trí",
+   "13:140",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:141",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:142",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:143",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:146",
+   "TT-AP4B"
+  ],
+  [
+   "đổi",
+   "13:147",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-XOA"
+  ],
+  [
+   "đổi",
+   "13:148",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-XOA"
+  ],
+  [
+   "đổi",
+   "13:149",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:150",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:151",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:152",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "đổi",
+   "13:153",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-B2b"
+  ],
+  [
+   "xoá trang trí",
+   "13:157",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:163",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:169",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:175",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:181",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:189",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:193",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:194",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:198",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:199",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:203",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:204",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:208",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:209",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:213",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:214",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:218",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:219",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:223",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:224",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:228",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:229",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:233",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:234",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:236",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:238",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:240",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:242",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:65",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:156",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "13:84",
+   "TT-AP4B"
+  ],
+  [
+   "đổi trạng thái",
+   "13:92",
+   [
+    "State 0 Twinkles: 1 -> 0"
+   ],
+   "COL-07"
+  ],
+  [
+   "xoá trang trí",
+   "15:6",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "15:2",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "15:5",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "15:7",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "16:2",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "16:3",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "30:1",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "30:2",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "30:3",
+   "TT-AP4A"
+  ],
+  [
+   "xoá",
+   "30:4",
+   "CAN-01"
+  ],
+  [
+   "xoá trang trí",
+   "30:5",
+   "TT-AP4A"
+  ],
+  [
+   "xoá",
+   "30:6",
+   "CAN-01"
+  ],
+  [
+   "xoá trang trí",
+   "30:7",
+   "TT-AP4A"
+  ],
+  [
+   "xoá",
+   "30:8",
+   "CAN-01"
+  ],
+  [
+   "xoá trang trí",
+   "30:9",
+   "TT-AP4A"
+  ],
+  [
+   "xoá",
+   "30:10",
+   "CAN-01"
+  ],
+  [
+   "xoá trang trí",
+   "30:11",
+   "TT-AP4A"
+  ],
+  [
+   "xoá",
+   "30:12",
+   "CAN-01"
+  ],
+  [
+   "xoá trang trí",
+   "30:13",
+   "TT-AP4A"
+  ],
+  [
+   "xoá",
+   "30:14",
+   "CAN-01"
+  ],
+  [
+   "xoá trang trí",
+   "30:15",
+   "TT-AP4A"
+  ],
+  [
+   "đổi",
+   "30:16",
+   "DotNum",
+   "0",
+   "1",
+   "DOT-01"
+  ],
+  [
+   "xoá trang trí",
+   "30:18",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "30:19",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "30:20",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "30:21",
+   "TT-AP4A"
+  ],
+  [
+   "xoá trang trí",
+   "17:2",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "17:3",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "18:2",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "18:3",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "19:8",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:7",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:2",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:1",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:3",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:4",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:5",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:6",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:9",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:10",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:11",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:12",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:13",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:14",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:28",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:31",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:35",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:38",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:42",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:45",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:49",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "19:52",
+   "TT-AP4B"
+  ],
+  [
+   "xoá trang trí",
+   "20:3",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:16",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:6",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:3",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:8",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:10",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:12",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:11",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:13",
+   "TT-AP4D"
+  ],
+  [
+   "đổi",
+   "14:17",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-14"
+  ],
+  [
+   "xoá trang trí",
+   "14:18",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:19",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:20",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:21",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:22",
+   "TT-AP4D"
+  ],
+  [
+   "đổi",
+   "14:23",
+   "InterLockViewMode",
+   "1",
+   "0",
+   "KHOA-14"
+  ],
+  [
+   "xoá trang trí",
+   "14:24",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:25",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:26",
+   "TT-AP4D"
+  ],
+  [
+   "đổi",
+   "14:15",
+   "InterLockLevel",
+   "1",
+   "0",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:15",
+   "InterLockLink",
+   null,
+   "1",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:15",
+   "InterLockVar",
+   null,
+   "{Link2}1@B2",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:28",
+   "InterLockLevel",
+   "1",
+   "0",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:28",
+   "InterLockLink",
+   null,
+   "1",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:28",
+   "InterLockVar",
+   null,
+   "{Link2}1@B2",
+   "KHOA-14"
+  ],
+  [
+   "xoá trang trí",
+   "14:29",
+   "TT-AP4D"
+  ],
+  [
+   "xoá trang trí",
+   "14:30",
+   "TT-AP4D"
+  ],
+  [
+   "đổi",
+   "14:14",
+   "InterLockLevel",
+   "1",
+   "0",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:14",
+   "InterLockLink",
+   null,
+   "1",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:14",
+   "InterLockVar",
+   null,
+   "{Link2}1@B2",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:27",
+   "InterLockLevel",
+   "1",
+   "0",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:27",
+   "InterLockLink",
+   null,
+   "1",
+   "KHOA-14"
+  ],
+  [
+   "đổi",
+   "14:27",
+   "InterLockVar",
+   null,
+   "{Link2}1@B2",
+   "KHOA-14"
+  ],
+  [
+   "xoá",
+   "23:1",
+   "C-TT-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "1",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "1",
+   "SubScreenX",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "1",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "5",
+   "CenterSubScreen",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "5",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "5",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "25",
+   "CenterSubScreen",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "25",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "25",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "24",
+   "CenterSubScreen",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "24",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "24",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "xoá màn",
+   "3",
+   "MOD-01a"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "8",
+   "CenterSubScreen",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "8",
+   "Height",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "8",
+   "IsUseTitleBar",
+   "TB-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "8",
+   "SubScreenX",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "8",
+   "SubScreenY",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "8",
+   "Width",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "11",
+   "CenterSubScreen",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "11",
+   "Height",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "11",
+   "IsUseTitleBar",
+   "TB-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "11",
+   "SubScreenX",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "11",
+   "SubScreenY",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "11",
+   "Width",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "9",
+   "CenterSubScreen",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "9",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "9",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "10",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "16",
+   "CenterSubScreen",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "16",
+   "Height",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "16",
+   "SubScreenX",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "16",
+   "SubScreenY",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "16",
+   "Width",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "30",
+   "CenterSubScreen",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "30",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "30",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "17",
+   "CenterSubScreen",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "17",
+   "Height",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "17",
+   "SubScreenX",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "17",
+   "SubScreenY",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "17",
+   "Width",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "18",
+   "CenterSubScreen",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "18",
+   "Height",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "18",
+   "SubScreenX",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "18",
+   "SubScreenY",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "18",
+   "Width",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "19",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "19",
+   "IsUseTitleBar",
+   "TB-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "19",
+   "SubScreenX",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "19",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "20",
+   "CenterSubScreen",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "20",
+   "Height",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "20",
+   "IsUseTitleBar",
+   "TB-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "20",
+   "SubScreenX",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "20",
+   "SubScreenY",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "20",
+   "Width",
+   "HOP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "14",
+   "CenterSubScreen",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "14",
+   "Height",
+   "MP-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "14",
+   "IsUseTitleBar",
+   "TB-01"
+  ],
+  [
+   "đổi khoá cấp màn",
+   "14",
+   "Width",
+   "MP-01"
+  ],
+  [
+   "thêm màn",
+   "21",
+   "C-MAN-01"
+  ],
+  [
+   "thêm màn",
+   "22",
+   "C-MAN-02"
+  ],
+  [
+   "thêm dòng cảnh báo chốt",
+   [
+    "401",
+    "402",
+    "403",
+    "404",
+    "405",
+    "406",
+    "407",
+    "408",
+    "409",
+    "410",
+    "411",
+    "412",
+    "413",
+    "414",
+    "417",
+    "moi:45",
+    "moi:46",
+    "moi:47",
+    "moi:48",
+    "moi:49",
+    "moi:50",
+    "moi:413",
+    "moi:414",
+    "moi:415",
+    "moi:416",
+    "moi:417",
+    "moi:418",
+    "moi:419",
+    "moi:420",
+    "moi:421"
+   ],
+   "ALM-05d"
+  ],
+  [
+   "cấu hình",
+   "ElementSmoothFont",
+   "1",
+   "TXT-02"
+  ],
+  [
+   "cấu hình",
+   "SaveScrDelayTime",
+   "30",
+   "SCR-01"
+  ]
+ ],
+ "no_ban_giao": [],
+ "so_phan_tu": [
+  1222,
+  1767
+ ]
+}

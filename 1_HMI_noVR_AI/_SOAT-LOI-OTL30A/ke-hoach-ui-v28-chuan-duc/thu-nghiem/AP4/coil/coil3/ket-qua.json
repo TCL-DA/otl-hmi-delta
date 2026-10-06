@@ -1,0 +1,62 @@
+[
+ {
+  "hang": "B21 (dong ho)",
+  "hien_=1_so_khung": 20,
+  "hien_=0_so_khung": 0,
+  "den_do_toi": [
+   0
+  ],
+  "khoa": "mở",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "hang": "B22 (nen)",
+  "hien_=1_so_khung": 20,
+  "hien_=0_so_khung": 0,
+  "den_do_toi": [
+   0
+  ],
+  "khoa": "mở",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "hang": "B4 (nen v26)",
+  "hien_=1_so_khung": 20,
+  "hien_=0_so_khung": 0,
+  "den_do_toi": [
+   0
+  ],
+  "khoa": "mở",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ]
+ },
+ {
+  "hang": "B11 (dong ho v26)",
+  "hien_=1_so_khung": 20,
+  "hien_=0_so_khung": 0,
+  "den_do_toi": [
+   0
+  ],
+  "khoa": "mở",
+  "gia_tri": [
+   0,
+   1,
+   0,
+   1
+  ]
+ }
+]

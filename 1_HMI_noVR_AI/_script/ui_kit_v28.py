@@ -255,7 +255,9 @@ def nen_man_cua(ini, sid):
 
 RX_DIA_CHI_BIT = r'@B\d+$|^\$M?\d+\.\d+$'          # coil của link · bit ô nhớ trong (PH-39)
 RX_BIT_TRONG_WORD_LINK = r'\}\d+@W\d+\.\d+$'      # '{Link2}1@W40015.1' — link Modbus Slave không có (PH-39)
-RX_KHOA_COIL = r'\{Link\d+\}\d+@B\d+'             # khoá liên động: chỉ coil của link (65/65 khoá của v26; bit ô nhớ trong chưa đo)
+RX_KHOA_COIL = r'\{Link\d+\}\d+@B\d+|\$9[23]\d\.0'   # khoá liên động: coil của link (v26) hoặc bit 0 của ô cờ nội bộ $920…$939 (L46: đo panel
+                                                      # thật T-COIL — khoá theo coil do MACRO HMI ghi KHÔNG tác dụng, theo bit nội bộ thì đúng)
+COIL_BOARD = ('{Link2}1@B1', '{Link2}1@B2', '{Link2}1@B6')  # coil do BOARD ghi (firmware Define.h:918-923): đèn / khoá đọc đúng, ẩn/hiện ra rác
 
 
 class Kit28:
@@ -663,6 +665,21 @@ class Kit28:
             raise LoiKit('%d dòng cỡ %d cần %d px, hộp chỉ cao %d px: %r / %r' % (so_dong, co, can_cao, h, d_en, d_vi))
         ngang = CAN.get(can, can) & 7
         dx = {'anh': {2: -1, 4: 1}, 'chay': {4: -1}}[cach].get(ngang, 0)
+        if hien and hien[0] in COIL_BOARD:
+            # L46 (đo panel thật T-COIL, T-COIL3): ẩn / hiện theo coil {Link2}B… mà BOARD ghi (B1, B2, B6) ra RÁC trên panel thật
+            # (HMIApp không lộ); ĐÈN đọc đúng vùng board ghi -> dựng chữ bằng đèn 2.1: trạng thái hien[1] mang chữ (+ mặt đặc nếu mat),
+            # trạng thái kia rỗng, trong suốt.
+            c = ('\r\n'.join(d_en), '\r\n'.join(d_vi))
+            i = self.them_den(sid, hien[0], c if hien[1] == 0 else ('', ''), c if hien[1] == 1 else ('', ''))
+            self.hop(sid, i, (x0 + dx, y0, x1 + dx, y1))
+            for st in (0, 1):
+                self.chu_kieu(sid, i, vai, mau_, can, state=st, hep=hep)
+            if mat:
+                self.dat_anh(sid, i, self.mat_anh('mat-den_%s_%dx%d' % (mat, w, h), w, h,
+                                                  lambda dr, S_: dr.rectangle([0, 0, w * S_, h * S_], fill=mau(mat)), nen=mat),
+                             states=[int(hien[1])])
+            self.ghi_vai(sid, i, None, dong=[len(d_en), len(d_vi)], hop=[x0, y0, x1, y1], den_thay_an_hien=hien[0])
+            return i
         props = {'Width': w, 'Height': h, 'Style': 0 if mat else 32768}
         if hien:
             props.update({'VisibleVar': hien[0], 'VisibleCondition': 0 if hien[1] else 1})
