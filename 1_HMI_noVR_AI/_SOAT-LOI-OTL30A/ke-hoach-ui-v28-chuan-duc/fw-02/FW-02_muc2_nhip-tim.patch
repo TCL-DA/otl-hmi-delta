@@ -1,0 +1,51 @@
+diff --git a/include/Define.h b/include/Define.h
+index f544787..a1e9e81 100644
+--- a/include/Define.h
++++ b/include/Define.h
+@@ -390,6 +390,9 @@ uint32_t loaderDbgPrintMs = 0;  //Timestamp to print loader debug once/1s
+ #define MARK_CODE_W         48      //40048 - mã mốc 1 Charge · 2 TP · 3 DE · 4 FCs · 5 Drop, giữ MARK_HOLD_MS rồi về 0
+ #define MARK_T_W            49      //40049 - giây của mốc theo đồng hồ rang (0 = Charge; TP = đáy thật), giữ MARK_HOLD_MS rồi về 0
+ #define MARK_HOLD_MS        15000   // > chu kỳ History 12,5 s (HMI T-B13: khung gốc 35 phút) để bộ ghi HMI chắc chắn bắt được
++#define HEARTBEAT_W         59      //40059 - NHỊP TIM board -> HMI (FW-02 mục 2, R-SEM-07): tăng 1 mỗi HEARTBEAT_MS, ghi vô điều kiện;
++                                    //        HMI thấy số đứng yên > 3 s = board treo / mất truyền thông (kể cả lúc máy rảnh)
++#define HEARTBEAT_MS        1000
+ #define TREND_SAMPLE_W      58      //40058 - bản word của coil SAMPLE (B1): panel thật không đọc được coil Link2 cho điều kiện ghi History (07/10/2026)
+ 
+ #define GAS_SIGNAL_HMI_W    60      //40060 - Gas signal
+diff --git a/include/Program.h b/include/Program.h
+index 1166cdc..80cabdd 100644
+--- a/include/Program.h
++++ b/include/Program.h
+@@ -1668,6 +1668,20 @@ static uint32_t trendStopMs = 0;
+ void trendStopLater() { trendStopPending = true; trendStopMs = millis(); }
+ void trendStopCancel() { trendStopPending = false; }
+ 
++/* Nhịp tim board -> HMI (FW-02 mục 2, 08/10/2026): W40059 tăng 1 mỗi giây, ghi VÔ ĐIỀU KIỆN (rảnh hay đang rang).
++   HMI so giá trị: đứng yên quá 3 s thì hiện "MẤT KẾT NỐI BOARD" — trước đây chỉ phát hiện được khi đồng hồ rang chạy.
++   Gọi trong loop(), không trong ISR. Đang mất HMI (đếm lỗi HMI > 0) thì bỏ lượt: lệnh ghi sẽ chờ hết giờ làm vòng lặp
++   chậm thêm, trong khi rwHMI vẫn hỏi HMI mỗi vòng — HMI trả lời lại thì bộ đếm về 0 và nhịp chạy tiếp. */
++void heartbeatTask() {
++    static uint32_t hbMs = 0;
++    static uint16_t hb = 0;
++    if (millis() - hbMs < HEARTBEAT_MS) return;
++    hbMs = millis();
++    hb++;                                           // tràn 65535 -> 0 là bình thường: HMI chỉ xét có đổi hay không
++    if (modbusFailCount[MB_DEV_HMI] > 0) return;
++    nodeHMI.writeSingleRegister(HEARTBEAT_W - 1, hb);
++}
++
+ /* Max RoR (TP → FCs) + đánh dấu mốc Charge/TP/DE/FCs/Drop cho đồ thị HMI và web PC (07/10/2026, chủ máy).
+    CHỈ ĐỌC profileData (hồ sơ SD) — không ghi gì vào hồ sơ. Gọi trong loop(), không trong ISR; chỉ ghi bus khi đổi.
+    Max RoR chỉ tính khi BT đã qua đáy hiện tại (timeRoast > TIME_TP_DIP): RoR còn sót của preheat ngay sau Charge
+diff --git a/src/main.cpp b/src/main.cpp
+index 0495e67..ec2983b 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -144,6 +144,7 @@ void loop() {
+   updateStatusMC();         // cập nhật cờ ready/not-ready theo sức khỏe Modbus runtime
+   updateRoastPhaseFlags();  // cập nhật cờ giai đoạn rang (Dry/Maillard/DEV) lên HMI
+   roastMarkTask();          // max RoR TP→FCs + đánh dấu mốc cho đồ thị HMI / web PC (không đụng hồ sơ SD)
++  heartbeatTask();          // FW-02: nhịp tim W40059 mỗi giây cho HMI biết board còn chạy
+   mbs.task();               // lúc rang programScan có thể ghi SD lâu — phục vụ app trước khi sang vòng mới
+   profTock(PF_PRG);         // gồm cả loadAllProfileDates hiếm gặp ở trên — chấp nhận
+ 
