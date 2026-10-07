@@ -11,9 +11,9 @@ import sys
 HS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = os.path.join(HS, 'trang-thai.json')
 FW = 'F:/Project/100_OTL_06ALS - CMS - Cacao'
-THEM = ('../../_script/ui_g4i.py', 'thu-nghiem/AP4/kiem_i.py', 'thu-nghiem/AP4/thi_nghiem_b13.py', 'script/sua_cho_phep_l49.py')
+THEM = ('../../_script/ui_g4i.py', 'thu-nghiem/AP4/kiem_i.py', 'thu-nghiem/AP4/thi_nghiem_b13.py', 'script/sua_cho_phep_l49.py', 'thu-nghiem/AP4/kiem_giay.py')
 GHI_CHU = ('Sau L49 (AP4I = AP4H + T-B11..T-B14: vach moc kenh 7 $612, xoa do thi $945.0, tu gian 11,7/17,5/35 phut $944/$946..$949, '
-           'mau duong theo do thi mau WinCC, GridNumber 8): ban AP4I bo gac 0/0/0 (goi AP4c); test_v28 don-vi %s; HMIApp kiem_i %s. '
+           'mau duong theo do thi mau WinCC, GridNumber 8; L50 o giay RoR max 2:407 GainValue 0.1 -> 1): ban AP4I bo gac 0/0/0 (goi AP4c); test_v28 don-vi %s; HMIApp kiem_i %s. '
            'AP4I CHUA nap panel that (panel dang chay T-B14). Doi tiep phai co lenh va ghi moc moi')
 
 

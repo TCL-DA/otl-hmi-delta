@@ -50,6 +50,9 @@ KENH = {6: (12608789, mau(24, 40, 210), 3),     # BT
         4: (2367259, mau(40, 112, 176), 2),     # RoR
         1: (5706925, mau(204, 64, 120), 2)}     # Gas
 CHU_GIAI = {'2': {'182': 6, '184': 5, '186': 4, '188': 1}, '21': {'14': 6, '16': 5, '18': 4, '20': 1}}
+# I6 (L50) ô giây "RoR max" 2:407 (W40045 = giây từ TP, số nguyên) chép khuôn ô RoR 2:405 nên mang GainValue 0.1:
+# firmware 107 -> panel "10", 94 -> "9" (PH ô giây). Hệ số về 1, giữ rộng 36 px ("999" cỡ 16 lọt — soi ảnh kiem_i)
+O_GIAY, GAIN_GIAY = '407', '1.000000'
 LUOI = 8
 # I2 + I4 — macro đồng hồ (thi_nghiem_b12.py, thi_nghiem_b13.py)
 NHIP_S = 1.95
@@ -158,13 +161,18 @@ def chuoi_i(d):
     a, b = G4H._khoi(k.ini, 'History')                                            # I2 bộ ghi, I3, (T-B11 $600 × 13)
     k.ini = k.ini[:a] + khoi['History'] + k.ini[b:]
     for sid, pid in DO_THI.items():                                               # I1, I5
-        items, n_dt, n_cg = [], 0, 0
+        items, n_dt, n_cg, n_giay = [], 0, 0, 0
         for e, sts in W.elements_of(k.ini, sid):
             e, sts = bytes(e), [bytes(s) for s in sts]
             p = W.getk(e, 'nPartsID')
             if p == pid:
                 n_dt += 1
                 e = _do_thi(e)
+            elif sid == '2' and p == O_GIAY:                                      # I6
+                if W.getk(e, 'ReadVar') != '{Link2}1@W40045' or W.getk(e, 'GainValue') != '0.1':
+                    raise SystemExit('2:%s không còn là ô giây RoR max hệ số 0.1 — xét lại I6' % O_GIAY)
+                n_giay += 1
+                e = W.setk(e, 'GainValue', GAIN_GIAY)
             elif p in CHU_GIAI[sid]:
                 n_cg += 1
                 cu, moi, _ = KENH[CHU_GIAI[sid][p]]
@@ -173,13 +181,13 @@ def chuoi_i(d):
                     raise SystemExit('%s:%s không có màu cũ để đổi' % (sid, p))
                 e, sts = e2, sts2
             items.append((e, sts))
-        if n_dt != 1 or n_cg != 4:
-            raise SystemExit('màn %s: đồ thị %d, chú giải %d' % (sid, n_dt, n_cg))
+        if n_dt != 1 or n_cg != 4 or n_giay != (1 if sid == '2' else 0):
+            raise SystemExit('màn %s: đồ thị %d, chú giải %d, ô giây %d' % (sid, n_dt, n_cg, n_giay))
         k.ini = W._rebuild_screen(k.ini, sid, items)
     m = G3.noi_cuoi_macro(k, 'ClockMacro', MACRO_DH)                              # I2 macro, I4
     d.viec.append('đợt I (L49): gộp bản thử xưởng T-B11…T-B14 — vạch mốc kênh 7 + thu phóng $944 (2 đồ thị), xoá đồ thị '
                   '$945.0, bộ ghi 1 12,5 s (khung 35 phút) theo khối T-B14, tự giãn 3 cấp, màu đường + chú giải, lưới 8; '
-                  'macro đồng hồ +%d dòng' % m)
+                  'macro đồng hồ +%d dòng; ô giây RoR max 2:%s hệ số 0.1 -> 1 (L50)' % (m, O_GIAY))
 
 
 def dung_i():

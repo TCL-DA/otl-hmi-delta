@@ -1,6 +1,6 @@
 {
  "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1007-v28-AP4I.dpa",
- "sha256_16": "f100f2eaa46ea24d",
+ "sha256_16": "6bb70cd0c6faccb8",
  "nguon_sha256_16": "7351ef51786ad029",
  "thao_tac": 10484,
  "viec": [
@@ -14,11 +14,11 @@
   "đợt F (L46): 57 khoá / đèn / ẩn-hiện chuyển sang cờ nội bộ $920…$939; macro đồng hồ nối 14 dòng",
   "đợt G (L47): ô xác nhận 23 phủ khi không có mã, nút xác nhận tối, tiêu đề cột VI màn 10, dòng \"#\" 7 màn, icon nút chế độ / START, \"°C\" trục Y màn 2, 21, mục Cài đặt đang mở (6 màn, macro đồng hồ +21 dòng)",
   "đợt H (L48): gộp bản thử xưởng 07/10 — bỏ khoá B6 14 nút, xoá 16 đèn khoá B6, bộ ghi 1 theo $942.0 / 9 s, trục 0–400 (2 đồ thị), RoR max màn 2 (nPartsID 404…408), bộ ghi 2 USB, Lua thẻ nhớ, macro đồng hồ +44 dòng",
-  "đợt I (L49): gộp bản thử xưởng T-B11…T-B14 — vạch mốc kênh 7 + thu phóng $944 (2 đồ thị), xoá đồ thị $945.0, bộ ghi 1 12,5 s (khung 35 phút) theo khối T-B14, tự giãn 3 cấp, màu đường + chú giải, lưới 8; macro đồng hồ +52 dòng",
+  "đợt I (L49): gộp bản thử xưởng T-B11…T-B14 — vạch mốc kênh 7 + thu phóng $944 (2 đồ thị), xoá đồ thị $945.0, bộ ghi 1 12,5 s (khung 35 phút) theo khối T-B14, tự giãn 3 cấp, màu đường + chú giải, lưới 8; macro đồng hồ +52 dòng; ô giây RoR max 2:407 hệ số 0.1 -> 1 (L50)",
   "xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2",
   "macro nền: giữ nguyên 68 bản ghi của v26, dịch mới 118 dòng",
   "macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)",
-  "ra OTL-30A-AI-1007-v28-AP4I.dpa f100f2eaa46ea24d (10484 thao tác)"
+  "ra OTL-30A-AI-1007-v28-AP4I.dpa 6bb70cd0c6faccb8 (10484 thao tác)"
  ],
  "xoa_co_muc": [
   [

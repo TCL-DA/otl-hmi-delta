@@ -381,7 +381,7 @@
    "script/sua_cho_phep_l48.py": "5830b21f602249b7"
   },
   "thu_vien_AP4I": {
-   "_ghi_chu": "Sau L49 (AP4I = AP4H + T-B11..T-B14: vach moc kenh 7 $612, xoa do thi $945.0, tu gian 11,7/17,5/35 phut $944/$946..$949, mau duong theo do thi mau WinCC, GridNumber 8): ban AP4I bo gac 0/0/0 (goi AP4c); test_v28 don-vi 337/337; HMIApp kiem_i xoa do thi dat (tinh lai bo hang chu giai, 2 ca pha bat) + tu gian 3 cap dat. AP4I CHUA nap panel that (panel dang chay T-B14). Doi tiep phai co lenh va ghi moc moi",
+   "_ghi_chu": "Sau L49 (AP4I = AP4H + T-B11..T-B14: vach moc kenh 7 $612, xoa do thi $945.0, tu gian 11,7/17,5/35 phut $944/$946..$949, mau duong theo do thi mau WinCC, GridNumber 8; L50 o giay RoR max 2:407 GainValue 0.1 -> 1): ban AP4I bo gac 0/0/0 (goi AP4c); test_v28 don-vi 337/337; HMIApp kiem_i kiem_i dat (xoa do thi + tu gian 3 cap) + kiem_giay 94/107/999 hien du. AP4I CHUA nap panel that (panel dang chay T-B14). Doi tiep phai co lenh va ghi moc moi",
    "../../_script/ui_kit_v28.py": "433bc78e2e0c516a",
    "../../_script/ui_parts_v28.py": "1c4033c9c9356d3d",
    "../../_script/ui_guard2.py": "eaf6cf9c996c84c8",
@@ -425,10 +425,11 @@
    "thu-nghiem/AP4/kiem_h.py": "3785d4216f3e352f",
    "thu-nghiem/AP4/lua_ghi_me_usb.lua": "6847bdf858266958",
    "script/sua_cho_phep_l48.py": "5830b21f602249b7",
-   "../../_script/ui_g4i.py": "72949fe832d7ed67",
+   "../../_script/ui_g4i.py": "c80ad4bb5dca96f6",
    "thu-nghiem/AP4/kiem_i.py": "606bcd6a3fd49321",
    "thu-nghiem/AP4/thi_nghiem_b13.py": "a62f7e71868f36d2",
-   "script/sua_cho_phep_l49.py": "a070465129502b84"
+   "script/sua_cho_phep_l49.py": "a070465129502b84",
+   "thu-nghiem/AP4/kiem_giay.py": "3636c532d144542f"
   }
  },
  "quyet_dinh_nguon": "Chu may uy quyen cho Claude quyet (L11) va duyet (L13) ngay 04/10/2026. Ly do: SOAT-KE-HOACH-Rev2.md §3. Doi truoc cong lien quan: chu may noi la doi; sau cong: qua DNTD.",

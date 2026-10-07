@@ -547,6 +547,7 @@ Chỉ ghi khi có lệnh "làm".
 | 07/10 16:41 | AP4.H | L48 đợt H: gộp bản thử xưởng T-B6…T-B9 vào AP4H (bỏ khoá B6, xoá 16 đèn khoá, bộ ghi 1 $942.0 / 9 s, trục 0–400, RoR max y 131, macro $600…$626, bộ ghi 2 USB, Lua thẻ nhớ) | _script/ui_g4h.py dung; script/sua_cho_phep_l48.py | AP4G + T-B9 a3f452405891e58f | OTL-30A-AI-1007-v28-AP4H.dpa | gác 0/0/0 (gói AP4b); HMIApp kiem_h 13/13 | bao-cao/AP4H_gop-ban-thu-xuong.md |
 | 07/10 16:41 | AP4.H | Bộ gác L48: luật muc_cau_hinh ([History]/[LuaData] = khối bản thử ghim mã băm); điều kiện xoá lọc doi_phan_tu theo gói | _script/ui_guard2.py; test_v28 don_vi_l48 | thu_vien_AP4G | thu_vien_AP4H | 11 ca đúng/phá L48 | script/ghi_moc_l48.py |
 | 07/10 23:24 | AP4.I | Kiem AP4I tren HMIApp: xoa do thi ($945.0) + tu gian 3 cap; sua bai do bo hang chu giai (Y_DO 156..500); ghi moc thu_vien_AP4I | thu-nghiem/AP4/kiem_i.py; script/ghi_moc_l49.py | OTL-30A-AI-1007-v28-AP4I.dpa | kiem-H/i/ket-qua.json, kiem-H/i13/ | Tu gian dat 3 cap (3->2->1->0); xoa do thi dat khi tinh lai (truoc 56..116, sau trong, me moi 56..80; 2 ca pha bat); B0 dat 80/80 moc AP4I; don-vi 337/337 | kiem-H/i/i1..i3, kiem-H/kiem_i_L49.log |
+| 08/10 00:00 | AP4.I6 | O giay RoR max 2:407 GainValue 0.1 -> 1 (firmware 107 s hien "10", 94 hien "9" - loi he so, khong phai o hep) | _script/ui_g4i.py (I6); thu-nghiem/AP4/kiem_giay.py | AP4I L49 | AP4I 6bb70cd0 | Gac 0/0/0, don-vi 337/337, kiem_i dat, kiem_giay 94/107/999 hien du (ca pha: anh L48 h_2_ror-1970 hien 10) | kiem-H/giay/giay_ghep.png |
 
 ## Danh sách phát hiện — KHÔNG sửa trong lúc thi công (Q4)
 

@@ -3,36 +3,14 @@
  "xoa": {
   "truoc_xoa": [
    56,
-   403
-  ],
-  "ca_pha_mau_cu": [
-   514,
-   535
-  ],
-  "sau_xoa": [
-   382,
-   403
-  ],
-  "me_moi": [
-   56,
-   403
-  ],
-  "dat": false
- },
- "xoa_tinh_lai": {
-  "truoc_xoa": [
-   56,
    116
   ],
+  "ca_pha_mau_cu": null,
   "sau_xoa": null,
   "me_moi": [
    56,
    80
   ],
-  "ca_pha_mau_cu": null,
-  "dat": true,
-  "ca_pha_khong_xoa": false,
-  "ca_pha_noi_me": false,
-  "ghi_chu": "L49: tinh lai tren anh luot chay 23:21 sau khi bo hang chu giai (Y_DO 156..500)"
+  "dat": true
  }
 }
