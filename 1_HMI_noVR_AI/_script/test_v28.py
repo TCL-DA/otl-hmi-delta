@@ -1104,6 +1104,38 @@ def don_vi_l47():
              mong='MACRO chung sai luật', trong='$942', tho=True)
 
 
+def don_vi_l48():
+    """L48 (đợt H, gói AP4b): muc_cau_hinh — [History] / [LuaData] chỉ nhận ĐÚNG khối của bản thử T-B9 (sai một byte, kiểm gói
+    AP4, khối ghép từ chỗ khác đều bị bắt); bỏ khoá B6 đúng 4 nút gốc (None, không phải coil khác); macro đồng hồ chỉ nối $942,
+    $600…$618, $620…$626."""
+    import ui_g3 as G3
+    import ui_g4h as G4H
+    muc, _ror = G4H.khoi_tb9()
+
+    def khoi(ten, sua=None):
+        def f(k):
+            k.flush()
+            a, b = G4H._khoi(k.ini, ten)
+            blk = muc[ten] if sua is None else sua(muc[ten])
+            k.ini = k.ini[:a] + blk + k.ini[b:]
+        return f
+    for ten, ma in (('History', 'History#1'), ('LuaData', 'LuaData#1')):
+        _thu_gac('L48: [%s] = khối T-B9 (gói AP4b)' % ten, khoi(ten), goi='AP4b', khong='', tho=True)
+        _thu_gac('L48: [%s] = khối T-B9 kiểm gói AP4' % ten, khoi(ten), goi='AP4', mong='mục cấu hình', trong=ma, tho=True)
+    _thu_gac('L48: [History] chu kỳ 9001 ms (lệch 1 byte)', khoi('History', lambda b: b.replace(b'SampleCycle01=9000', b'SampleCycle01=9001')),
+             goi='AP4b', mong='MỤC CẤU HÌNH khác khối', trong='History#1', tho=True)
+    _thu_gac('L48: [LuaData] thêm một dòng Lua', khoi('LuaData', lambda b: b.replace(b'LuaPriority=0', b'LuaPriority=1')),
+             goi='AP4b', mong='MỤC CẤU HÌNH khác khối', trong='LuaData#1', tho=True)
+    _thu_gac('L48: 2:11 bỏ khoá B6 (gói AP4b)', lambda k: _dat_tho(k, '2', '11', 'InterLockVar', 'None'), goi='AP4b', khong='', tho=True)
+    _thu_gac('L48: 2:11 khoá B6 -> B5 (không khai)', lambda k: _dat_tho(k, '2', '11', 'InterLockVar', '{Link2}1@B5'), goi='AP4b',
+             mong='ĐỔI khoá bảo vệ ngoài danh sách', trong='B5', tho=True)
+    _thu_gac('L48: 2:10 bỏ khoá (không thuộc KHOA-L48)', lambda k: _dat_tho(k, '2', '10', 'InterLockVar', 'None'), goi='AP4b',
+             mong='ĐỔI khoá bảo vệ ngoài danh sách', tho=True)
+    _thu_gac('L48: đồng hồ nối cuối $942 / $600… (gói AP4b)', lambda k: G3.noi_cuoi_macro(k, 'ClockMacro', G4H.MACRO_DH), goi='AP4b', khong='', tho=True)
+    _thu_gac('L48: đồng hồ nối cuối ghi $619 (không khai)', lambda k: G3.noi_cuoi_macro(k, 'ClockMacro', G4H.MACRO_DH + '$619 = 1\n'),
+             goi='AP4b', mong='MACRO chung sai luật', trong='$619', tho=True)
+
+
 def don_vi():
     don_vi_kit()
     don_vi_gac()
@@ -1117,6 +1149,7 @@ def don_vi():
     don_vi_l45()
     don_vi_l46()
     don_vi_l47()
+    don_vi_l48()
     don_vi_kieu()
     return luu_kq('don-vi')
 

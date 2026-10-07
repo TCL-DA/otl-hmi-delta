@@ -1,0 +1,67 @@
+[
+ {
+  "muc": "DIAScreen dịch được",
+  "dat": true,
+  "ct": "{'build': 'F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\OTL-30A-AI-1007-v28-AP4H', 'sap_khi_dong': False}"
+ },
+ {
+  "muc": "B6 = 1: chạm 2:11 ghi W40004 0 -> 1 (không bị khoá)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B6 = 1: chạm 2:149 ghi W40005 0 -> 1 (không bị khoá)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B6 = 1: chạm 12:222 ghi W40005 0 -> 1 (không bị khoá)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "B6 = 1: chạm 12:224 ghi W40004 0 -> 1 (không bị khoá)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 12: B6 = 0 / 1 không còn khác gì (dải \"Locked by controller\" đã bỏ) — vùng khác None",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "màn 2: W40044 = 1970, W40045 = 107 -> chỉ vùng dòng RoR max đổi ([186, 135, 265, 147])",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "macro đồng hồ chép 25 ô board -> $600…$626, $942",
+  "dat": true,
+  "ct": "[]"
+ },
+ {
+  "muc": "$618 theo $615 (= 1)",
+  "dat": true,
+  "ct": "1"
+ },
+ {
+  "muc": "W40058 = 0 -> $942 = 0, $615 = 0, $618 = 0",
+  "dat": true,
+  "ct": "(0, 0, 0)"
+ },
+ {
+  "muc": "sau 20 s: Lua đã chạy ($515 = 2: 1 có pcall / 2 không), $509 = 1 (EM: 0 chưa xong, 1 được, 2 lỗi)",
+  "dat": true,
+  "ct": ""
+ },
+ {
+  "muc": "không có hộp \"Lua run error\" (điểm chữ đỏ giữa màn 21 = 0)",
+  "dat": true,
+  "ct": "0"
+ },
+ {
+  "muc": "HMI vẫn đổi màn (W40022 = 12)",
+  "dat": true,
+  "ct": ""
+ }
+]

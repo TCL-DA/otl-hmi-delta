@@ -26,6 +26,8 @@ A — CHỨC NĂNG (mọi màn). Vân tay MẶC ĐỊNH CHẶN: so MỌI khoá c
       canh_bao_chot (L39, R-ALM-05) khối [Alarm]: phần cũ giữ nguyên từng byte; phần nối chỉ gồm dòng đánh số liên tiếp, mỗi
                     dòng là bản sao dòng nguồn (cùng 'nguon_var', mã ma_tu…ma_den) chỉ khác AlarmVar = 'o_chot', chữ (phải
                     chứa đúng mã) và màu; mỗi mã một dòng.
+      muc_cau_hinh  (L48) mục cấu hình ngoài màn ([History], [LuaData]…) chỉ đổi thành ĐÚNG khối có mã băm sha1_12 khai ở
+                    mục, và khối đó phải là khối cùng tên trong bản thử 'tep_mau' (đúng sha256_16) — bản đã chạy trên panel.
     Gói: mục của gói TRƯỚC vẫn có hiệu lực khi kiểm gói sau (bản AP4 chứa cả thay đổi của AP3); --goi bỏ trống = bản phát
     hành, mọi mục có hiệu lực và mọi 'nợ bàn giao' thành vi phạm. Màn thử (--man-thu) miễn luật thêm phần tử.
 B — KIỂU (các màn ở --kieu, đọc sổ vai <bản sửa>.v28.json do Kit28 ghi): cỡ chữ có thật · ≥ 16 (trừ trục) · cỡ 18 chỉ
@@ -476,6 +478,32 @@ def _kiem_bang_chung(bc, ma, sha_nguon, goc):
     return loi
 
 
+_KHOI_MAU = {}
+
+
+def _kiem_muc_cau_hinh(m, sha_b):
+    """L48: mục cấu hình ngoài màn (bộ ghi [History], [LuaData]…) chỉ được thành ĐÚNG khối khai ở muc_cau_hinh: mã băm khối
+    của bản sửa = sha1_12 của mục, và sha1_12 phải là khối cùng tên trong file bản thử 'tep_mau' (đúng mã băm file
+    sha256_16) — khối được duyệt là khối đã chạy trên panel thật, không phải số gõ tay. Trả danh sách lỗi."""
+    loi = []
+    if sha_b != m['sha1_12']:
+        loi.append('khối bản sửa %s, mục khai %s' % (sha_b, m['sha1_12']))
+    tep = m.get('tep_mau')
+    if not tep:
+        return loi + ['mục %s thiếu tep_mau (khối phải lấy từ bản thử đã chạy)' % m['ma']]
+    if tep not in _KHOI_MAU:
+        try:
+            _KHOI_MAU[tep] = (hashlib.sha256(open(tep, 'rb').read()).hexdigest()[:16], chup(tep)[0]['sec'])
+        except OSError as e:
+            return loi + ['không đọc được bản thử %s: %s' % (tep, e)]
+    sha_tep, sec = _KHOI_MAU[tep]
+    if sha_tep != m.get('sha256_16'):
+        loi.append('bản thử %s mã băm %s, mục khai %s' % (os.path.basename(tep), sha_tep, m.get('sha256_16')))
+    if sec.get(m['muc']) != m['sha1_12']:
+        loi.append('khối %s của bản thử là %s, không phải %s' % (m['muc'], sec.get(m['muc']), m['sha1_12']))
+    return loi
+
+
 def _dieu_kien_xoa(m, sid, pid, A, B, ds, goi, da_them, bang_chung):
     """Điều kiện máy kiểm được của một mục xoá phần tử. Trả (lỗi, nợ bàn giao)."""
     dk = m.get('dieu_kien_may')
@@ -483,7 +511,8 @@ def _dieu_kien_xoa(m, sid, pid, A, B, ds, goi, da_them, bang_chung):
         return ['mục %s chưa có điều kiện máy kiểm được (dieu_kien_may)' % m['ma']], []
     loi, no = [], []
     if dk.get('con_ban_sao'):
-        p2, ly = _ban_sao(A, B, sid, pid, tuple(dk.get('khac_ban_sao', ())), _cho_phep(ds)[0])
+        doi_goi = {pt: [m for m in ms if _dung_goi(m, goi)] for pt, ms in _cho_phep(ds)[0].items()}   # L48: chỉ mục của gói đang
+        p2, ly = _ban_sao(A, B, sid, pid, tuple(dk.get('khac_ban_sao', ())), doi_goi)                  # kiểm (KHOA-L48 lọt xuống AP3)
         if p2 is None:
             loi.append('không còn bản sao chức năng trên màn %s (%s)' % (sid, '; '.join(ly)))
     if 'can_co' in dk:
@@ -1082,6 +1111,12 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
                 (vp.append(('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', cb[0]['ma'], loi[:4])) if loi
                  else ok.append(('thêm dòng cảnh báo chốt', da, cb[0]['ma'])))
                 continue
+        mc = [m for m in ds.get('muc_cau_hinh', []) if _dung_goi(m, goi) and m['muc'] == sec]
+        if mc and sec in B['sec']:
+            loi = _kiem_muc_cau_hinh(mc[0], B['sec'][sec])
+            (vp.append(('MỤC CẤU HÌNH khác khối đã khai (muc_cau_hinh)', sec, mc[0]['ma'], loi)) if loi
+             else ok.append(('đổi mục cấu hình đúng khối đã khai', sec, mc[0]['ma'])))
+            continue
         vp.append((('ĐỔI' if sec in A['sec'] and sec in B['sec'] else ('MẤT' if sec in A['sec'] else 'THÊM')) + ' mục cấu hình', sec))
     if A['app_khac'] != B['app_khac']:
         vp.append(('ĐỔI mục Application ngoài macro chung và khoá project đã khai', A['app_khac'], B['app_khac']))

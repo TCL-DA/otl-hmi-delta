@@ -544,6 +544,8 @@ Chỉ ghi khi có lệnh "làm".
 | 06/10 11:02 | AP4.2-C | Nút "Xác nhận đã xem" (R-ALM-05): nút đặt giá trị 1.7 nhập từ ví dụ Delta "Alarm function - EN.dpa" màn 8 #26 (v26 không có 1.7); bộ gác thêm nhu_mau (phần tử gốc ở file mẫu, đúng mã băm) + mục ALM-05b + nhãn $990 | _script/ui_g4c.py nhap_nut17 (chèn khối ngôn ngữ 1 + FgFill đúng chỗ, xoá macro chú thích); thu-nghiem/AP4/thi_nghiem_nut_17.py; script/sua_cho_phep_l40.py | OTL30A-T-ALM2.dpa 88044314… | thu-nghiem/AP4/OTL30A-T-ACK.dpa; mốc thu_vien_AP4C ghi lại | HMIApp 12/12 (chốt 410, giữ khi mã về 0, chạm → $990 = 0, mã còn thì chốt lại, VI hiện đúng); test_v28 don-vi 286/286 (CX-03 đổi kỳ vọng); gác AP4B 0/0/0; B0 ĐẠT. Chưa dựng màn nào của đợt C | thu-nghiem/AP4/nut17/ (to_nut_en_vi.png đã soi), bao-cao §8 |
 | 06/10 22:44 | AP4.F | Dot F (L46): co HMI coil Link2 -> o guong $920..$939; bo gac co_noi_bo + C5-nen-L46 + mien PH-61 den trong suot chi chu | python _script/ui_g4f.py dung; script/sua_cho_phep_l46.py | AP4E + ban giao L46 (gac 72) | OTL-30A-AI-1006-v28-AP4F.dpa | gac 0/0/0; don-vi 319/319; HMIApp kiem_f 16/16, B/C/D/E/L45 tren AP4F dat | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §14 |
 | 07/10 00:24 | AP4.G | Dot G (L47) theo ban cham UI/UX AP4F: o xac nhan 23 phu khi khong co ma, nut xac nhan toi, tieu de cot VI man 10, dong # 7 man, icon nut che do / START, °C truc Y, muc Cai dat dang mo ($940) | python _script/ui_g4g.py dung; script/sua_cho_phep_l47.py | AP4F + bao-cao/AP4F_cham-diem-UIUX.md | OTL-30A-AI-1006-v28-AP4G.dpa | gac 0/0/0; don-vi 326/326; HMIApp kiem_g 8/8, B/C/D/E/L45/F tren AP4G dat | bao-cao/AP4_thiet-ke-bo-sung_dot-BE.md §15 |
+| 07/10 16:41 | AP4.H | L48 đợt H: gộp bản thử xưởng T-B6…T-B9 vào AP4H (bỏ khoá B6, xoá 16 đèn khoá, bộ ghi 1 $942.0 / 9 s, trục 0–400, RoR max y 131, macro $600…$626, bộ ghi 2 USB, Lua thẻ nhớ) | _script/ui_g4h.py dung; script/sua_cho_phep_l48.py | AP4G + T-B9 a3f452405891e58f | OTL-30A-AI-1007-v28-AP4H.dpa | gác 0/0/0 (gói AP4b); HMIApp kiem_h 13/13 | bao-cao/AP4H_gop-ban-thu-xuong.md |
+| 07/10 16:41 | AP4.H | Bộ gác L48: luật muc_cau_hinh ([History]/[LuaData] = khối bản thử ghim mã băm); điều kiện xoá lọc doi_phan_tu theo gói | _script/ui_guard2.py; test_v28 don_vi_l48 | thu_vien_AP4G | thu_vien_AP4H | 11 ca đúng/phá L48 | script/ghi_moc_l48.py |
 
 ## Danh sách phát hiện — KHÔNG sửa trong lúc thi công (Q4)
 
@@ -654,6 +656,8 @@ Chỉ ghi khi có lệnh "làm".
 | PH-102 | AP4.2-C | Màn 10 v26 là bảng số 9.2, không phải đồ thị — hồ sơ B–E mô tả nhầm | vừa | hồ sơ thiết kế | dpa: 10:1 Type 9.2 | L39: 2 tab Đồ thị + Bảng số |
 | PH-103 | AP4.2-C | v26 không có màn cảnh báo; 23 = nhật ký thao tác 9.5; dải 11.1 màn 1 là bảng cảnh báo duy nhất | cao | thiếu chức năng | dpa: 23:1 9.5, 1:32 11.1 | L39: màn 23 theo mockup 06 |
 | PH-104 | AP4.2-C | 9.1/9.2/9.5/11.1 không có khoá ẩn/hiện -> tab phải là màn riêng | vừa | ràng buộc Delta | khoá phần tử v26 | cần mục them_man ở bộ gác |
+| PH-111 | AP4.H | Lua T-B8L/T-B9 gọi pcall — HMIApp không có pcall: "Main.lua:49: attempt to call a nil value (global 'pcall')", Lua chết, hộp Error đè màn; bài đo lượt đầu báo ĐẠT sai ($509 = 0) | lua_ghi_me_usb.lua | Lua — hàm không có trên runtime | ảnh chủ máy 16:23; kiem-H/ca-pha_T-B9_nap/ | Đã sửa: thu = pcall or gọi thẳng, $515 = có pcall; T-B10; bài đo đòi $515 ≠ 0 + không hộp lỗi. Panel thật có pcall không: chưa biết |
+| PH-112 | AP4.H | Bộ gác: điều kiện xoá "bản sao còn nguyên" đọc doi_phan_tu của MỌI gói — mục AP4b lọt xuống khi kiểm AP3 | ui_guard2._dieu_kien_xoa | bộ gác — lọc gói | test_v28 ca ĐNTĐ-18 LỖI 336/337 | Đã sửa: lọc _dung_goi |
 
 ## Đề nghị thay đổi kế hoạch
 
@@ -714,6 +718,7 @@ Chỉ ghi khi có lệnh "làm".
 | ĐNTĐ-55/59/60 | 06/10 | Hỏi lại chỗ lệch (L36) | L35 giữ 3 công tắc trùng dock trái với việc bỏ các phần tử trùng khác; câu 9 chưa chốt; $777 chưa hỏi | Bỏ 3 công tắc / 2 số lẻ / bỏ $777 | DUYỆT (L36): màn 1 một trang, huỷ ĐNTĐ-59 |
 | ĐNTĐ-61/64 | 06/10 | Đèn cân 24 kg (khớp LOADER_MIN_NETW); bảo vệ màn hình 1 → 30 phút | Hỏi lại chỗ xung đột với firmware / cấu hình panel | 24 kg / 30 phút | DUYỆT (L37) |
 | ĐNTĐ-65 | 06/10 | Đợt C: màn 10 hai tab, màn 23 theo mockup 06, R-ALM-05 trong đợt C | PH-102…104 | Tab = màn riêng; bộ gác thêm them_man + canh_bao_chot | DUYỆT (L39) — chưa dựng |
+| ĐNTĐ-69 | 07/10 | Xoá 16 đèn "Locked by controller" đọc B6 thay vì giữ $943.0 như T-B3 | Khoá B6 đã bỏ (chủ máy chốt) — đèn không bao giờ sáng; giữ thì phải nới luật che / địa chỉ cho bit luôn 0 | A xoá (cùng hình trên panel) / B giữ $943.0 như T-B3 | Claude làm A, chờ chủ máy xác nhận |
 
 
 ## Codex review G2 — 05/10/2026
