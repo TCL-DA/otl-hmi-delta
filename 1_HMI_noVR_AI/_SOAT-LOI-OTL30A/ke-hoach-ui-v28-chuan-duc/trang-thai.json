@@ -1749,7 +1749,7 @@
    "bao_ve_man_hinh": "30 phut — DNTD-64 L37"
   }
  },
- "ph_ke_tiep": "PH-105",
+ "ph_ke_tiep": "PH-117",
  "ap4_be_thi_cong_06_10": {
   "trang_thai": "DOT B XONG; DOT C: BO GAC DA MO + NUT XAC NHAN DA THU (L40) - CHUA DUNG MAN NAO (chu may tao session moi)",
   "dot_b": {
@@ -1881,5 +1881,40 @@
    "tick nut chuc nang 1 bang lam mau"
   ],
   "ma_ke": "DNTD-68, PH-110"
+ },
+ "ap4_dot_hi_l48_l50": {
+  "trang_thai": "AP4I = ban phat hanh hien tai (L49 + L50 o giay); gac 0/0/0, don-vi 337/337, kiem_i + kiem_giay dat, B0 80/80 - CHUA nap panel that (panel dang chay T-B14 cb95df53)",
+  "ban": "OTL-30A-AI-1007-v28-AP4I.dpa 6bb70cd0 (dung lai: python _script/ui_g4i.py dung)",
+  "commit": [
+   "5916b20 L48 dot H",
+   "2f32633 ban thu T-B11..T-B14",
+   "4209341 L49 AP4I",
+   "41e343a L50 o giay RoR max",
+   "2e880b4 tai lieu dem 08/10"
+  ],
+  "kiem": "kiem_i: xoa do thi dat (tinh lai bo hang chu giai), tu gian 3 cap dat; kiem_giay 94/107/999 hien du; rang10_i (10 me tron he AP4I + board ao 6e33f60 x1 + web 6092) dang chay dem 08/10",
+  "bao_cao": [
+   "bao-cao/AP4I_phieu-thu-xuong.md",
+   "bao-cao/RA-SOAT_canh-bao_firmware-vs-AP4I.md",
+   "bao-cao/AP4J_thiet-ke_thanh-3-giai-doan.md",
+   "bao-cao/DE-XUAT_bo-dem-bao-tri.md",
+   "bao-cao/DE-XUAT_don-git-113_HMI.md",
+   "fw-02/README.md"
+  ],
+  "viec_ke": [
+   "O XUONG: theo bao-cao/AP4I_phieu-thu-xuong.md (buoc 2 Lua $515 la buoc chan)",
+   "thanh 3 giai doan: cho duyet thiet ke AP4J, roi dung T-B15 + do px/giay do thi tren HMIApp",
+   "cham moc: chay thu-nghiem/AP4/thi_nghiem_b16_cham_moc.py do (6 bien the CurveStyle7)",
+   "H0003 1 dong/me: bo ghi 3 kich theo bit (Trigger03=1?) + bang 9.2 ReadBuffer=3 - can thu tren HMIApp",
+   "Lua: doc giay moc tre 1 nhip; lay giay tu dong ho HMI $620..$625 (PH-113, PH-114)"
+  ],
+  "cho_chu_may": [
+   "ĐNTĐ-70 ma 421 to do + chot",
+   "ĐNTĐ-71 thanh 3 giai doan (vi tri, mau, nhan)",
+   "ĐNTĐ-72 bo dem gio chay bao tri (tan suat tung hang muc)",
+   "don git 113_HMI (de xuat nhom A-I)",
+   "lenh lay mau byte lenh ve RECTANGLE/CIRCLE trong DIAScreen (go 1 dong) de ve cham moc / thanh giai doan bang macro"
+  ],
+  "ma_ke": "PH-117, ĐNTĐ-73"
  }
 }

@@ -660,6 +660,10 @@ Chỉ ghi khi có lệnh "làm".
 | PH-104 | AP4.2-C | 9.1/9.2/9.5/11.1 không có khoá ẩn/hiện -> tab phải là màn riêng | vừa | ràng buộc Delta | khoá phần tử v26 | cần mục them_man ở bộ gác |
 | PH-111 | AP4.H | Lua T-B8L/T-B9 gọi pcall — HMIApp không có pcall: "Main.lua:49: attempt to call a nil value (global 'pcall')", Lua chết, hộp Error đè màn; bài đo lượt đầu báo ĐẠT sai ($509 = 0) | lua_ghi_me_usb.lua | Lua — hàm không có trên runtime | ảnh chủ máy 16:23; kiem-H/ca-pha_T-B9_nap/ | Đã sửa: thu = pcall or gọi thẳng, $515 = có pcall; T-B10; bài đo đòi $515 ≠ 0 + không hộp lỗi. Panel thật có pcall không: chưa biết |
 | PH-112 | AP4.H | Bộ gác: điều kiện xoá "bản sao còn nguyên" đọc doi_phan_tu của MỌI gói — mục AP4b lọt xuống khi kiểm AP3 | ui_guard2._dieu_kien_xoa | bộ gác — lọc gói | test_v28 ca ĐNTĐ-18 LỖI 336/337 | Đã sửa: lọc _dung_goi |
+| PH-113 | AP4.Lua | Lua the nho ghi giay Drop = 0 (doc $616 ngay luc $614 doi; macro doc W40048 va W40049 bang 2 lan Modbus rieng). Me 07/10 17:11 (the nho, me so 5) | Lua ghi me | Doc so lieu sai | web du-lieu-me/261007_171148/me.json | Web tu cuu tu ban ghi 10 s; sua goc o dot HMI sau (doc tre 1 nhip) |
+| PH-114 | AP4.Lua | Dong ho giay Lua cham ~6 % (dem 4 vong x 250 ms): BT cham 197 °C luc 557 s theo Lua, firmware bao FCs 594 s | Lua ghi me | Sai thoi gian | so sanh 261007_171148 vs 171232 | Web gian truc gio theo moc firmware; sua goc: lay giay tu $620..$625 |
+| PH-115 | AP4.I6 | O giay RoR max 2:407 GainValue 0.1 chep tu khuon o RoR: 107 s hien "10", 94 hien "9" (kiem_h L48 chi xem vung doi nen lot) | Man 2 | Hien thi sai | kiem-H/h_2_ror-1970.png | DA SUA L50 (41e343a), kiem_giay 94/107/999 |
+| PH-116 | web | Web keo me tu the nho khi chinh me do con dang ghi truc tiep (cho chot 30 s sau Drop) -> me trung 261007_171148 | Web 6081 | Trung du lieu | du-lieu-me/261007_171148 | DA SUA o web (bo qua khi GHI.me trung gio); me trung CHUA xoa - cho chu may |
 
 ## Đề nghị thay đổi kế hoạch
 
@@ -721,6 +725,9 @@ Chỉ ghi khi có lệnh "làm".
 | ĐNTĐ-61/64 | 06/10 | Đèn cân 24 kg (khớp LOADER_MIN_NETW); bảo vệ màn hình 1 → 30 phút | Hỏi lại chỗ xung đột với firmware / cấu hình panel | 24 kg / 30 phút | DUYỆT (L37) |
 | ĐNTĐ-65 | 06/10 | Đợt C: màn 10 hai tab, màn 23 theo mockup 06, R-ALM-05 trong đợt C | PH-102…104 | Tab = màn riêng; bộ gác thêm them_man + canh_bao_chot | DUYỆT (L39) — chưa dựng |
 | ĐNTĐ-69 | 07/10 | Xoá 16 đèn "Locked by controller" đọc B6 thay vì giữ $943.0 như T-B3 | Khoá B6 đã bỏ (chủ máy chốt) — đèn không bao giờ sáng; giữ thì phải nới luật che / địa chỉ cho bit luôn 0 | A xoá (cùng hình trên panel) / B giữ $943.0 như T-B3 | Claude làm A, chờ chủ máy xác nhận |
+| ĐNTĐ-70 | 08/10 | Ma 421 (bu het muc ma BT khong len) to do + dong chot $990 nhu 414 | Ma doi tho hanh dong ngay (can nhac xa tay) | Them dong chot + mau 192 | Cho chu may |
+| ĐNTĐ-71 | 08/10 | Thanh 3 giai doan duoi truc thoi gian man 2 + nhan % o hang chu giai | Chu may duyet 07/10 (lam thanh 3 giai doan) | bao-cao/AP4J_thiet-ke_thanh-3-giai-doan.md | Cho chu may |
+| ĐNTĐ-72 | 08/10 | Bo dem gio chay dong co + man Bao tri (Lua dem, HMI hien, web xuat mau Maintenance) | Mau bao cao bao tri can so lieu may chua co | bao-cao/DE-XUAT_bo-dem-bao-tri.md | Cho chu may |
 
 
 ## Codex review G2 — 05/10/2026
