@@ -59,7 +59,7 @@ def do():
         b = t_exact.dpa_build(ban(k))
         if not b.get('build'):
             kq[k] = {'loi_dich': str(b)[:200]}
-            print('T-B16s%d: dịch lỗi' % k)
+            print('T-B16s%s: dịch lỗi' % k)
             continue
         C.STATE = T3.STATE
         C.bat(b['build'])
@@ -78,7 +78,7 @@ def do():
                 C.ghi('W40046', bt if ma else 0)
                 C.ghi('W40048', ma)
                 time.sleep(1.0)
-            C.chup(RA, 's%d_man2' % k)
+            C.chup(RA, 's%s_man2' % k)
             kq[k] = {'ok': True}
         finally:
             C.tat()

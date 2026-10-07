@@ -16,8 +16,9 @@ import ui_guard2 as G  # noqa: E402
 import dpa_writer as W  # noqa: E402
 
 C, T3, t_exact, man = KB.C, KB.T3, KB.t_exact, KB.man
-BAN = json.load(open(HERE + '/dung_AP4F.json', encoding='utf-8'))['ban']
-RA = HERE + '/cham-diem'
+DOT = sys.argv[1] if len(sys.argv) > 1 else 'AP4F'          # python cham_diem_uiux.py AP4I -> cham-diem-AP4I/ (AP4F giữ thư mục cũ)
+BAN = json.load(open(HERE + '/dung_%s.json' % DOT, encoding='utf-8'))['ban']
+RA = HERE + ('/cham-diem' if DOT == 'AP4F' else '/cham-diem-' + DOT)
 NEN_CUA = {'8': '6', '11': '6', '19': '12'}                 # màn phụ mở trên màn nền nào (còn lại: màn 2)
 VDI_O, VDI_KHE, SKILL_O, SKILL_KHE = 70, 14, 44, 8
 
