@@ -1,0 +1,114 @@
+{
+ "ban": "T-B11b_nap.dpa",
+ "cap": [
+  {
+   "buoc": "mac-dinh",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 22.3,
+   "px_moi_mau": 18.27,
+   "phut_ca_khung": 5.7
+  },
+  {
+   "buoc": "thu",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 22.9,
+   "px_moi_mau": 17.85,
+   "phut_ca_khung": 5.8
+  },
+  {
+   "buoc": "thu",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 23.4,
+   "px_moi_mau": 17.44,
+   "phut_ca_khung": 5.9
+  },
+  {
+   "buoc": "thu",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 23.9,
+   "px_moi_mau": 17.06,
+   "phut_ca_khung": 6.1
+  },
+  {
+   "buoc": "ve",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 24.4,
+   "px_moi_mau": 16.68,
+   "phut_ca_khung": 6.2
+  },
+  {
+   "buoc": "phong",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 24.9,
+   "px_moi_mau": 16.33,
+   "phut_ca_khung": 6.3
+  },
+  {
+   "buoc": "phong",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 25.4,
+   "px_moi_mau": 15.99,
+   "phut_ca_khung": 6.5
+  },
+  {
+   "buoc": "phong",
+   "bt_x": [
+    13,
+    413
+   ],
+   "mau": 25.9,
+   "px_moi_mau": 16.06,
+   "phut_ca_khung": 6.4
+  },
+  {
+   "buoc": "phong",
+   "bt_x": [
+    13,
+    538
+   ],
+   "mau": 26.4,
+   "px_moi_mau": 20.66,
+   "phut_ca_khung": 5.0
+  },
+  {
+   "buoc": "ve",
+   "bt_x": [
+    13,
+    403
+   ],
+   "mau": 26.9,
+   "px_moi_mau": 15.05,
+   "phut_ca_khung": 6.9
+  }
+ ],
+ "duong_0_cam": [
+  567,
+  301,
+  [
+   56,
+   57,
+   58
+  ]
+ ]
+}

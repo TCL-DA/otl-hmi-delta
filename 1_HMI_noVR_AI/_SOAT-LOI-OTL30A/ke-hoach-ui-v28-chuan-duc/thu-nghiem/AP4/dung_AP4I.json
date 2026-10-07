@@ -1,0 +1,182 @@
+{
+ "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1007-v28-AP4I.dpa",
+ "sha256_16": "f100f2eaa46ea24d",
+ "nguon_sha256_16": "7351ef51786ad029",
+ "thao_tac": 10484,
+ "viec": [
+  "NAV-02 (L41): Before Execute của 2:75, 2:87, bản sao Cảnh báo đóng 10 màn phụ (thêm 21)",
+  "CMP-01: nối cuối macro đồng hồ 17 dòng (cờ $3041…$3044)",
+  "ALM-05d: 12 dòng chốt 276…287 (mã 401…412, $990); ALM-05m: nối cuối macro đồng hồ 9 dòng",
+  "đợt D: hộp 8, 11, 16, 17, 18, 20 (HOP-01), màn 14 (MP-01, KHOA-14), màn 15",
+  "L45: 15 dòng cảnh báo mã FW-01 + 3 dòng chờ xác nhận",
+  "đợt E: màn 1 (lưới 3×3, bỏ 18 phần tử), $M14 sang màn 30, cân 2 số lẻ, 2 macro cân, bảo vệ màn hình 30 phút, ô ⚠ trên 6 màn chính (macro cờ 6 dòng)",
+  "xoá 388 phần tử trang trí thuần của màn 6, 12, 13, 19, 10, 21, 23, 22, 8, 11, 16, 17, 18, 20, 14, 15, 1",
+  "đợt F (L46): 57 khoá / đèn / ẩn-hiện chuyển sang cờ nội bộ $920…$939; macro đồng hồ nối 14 dòng",
+  "đợt G (L47): ô xác nhận 23 phủ khi không có mã, nút xác nhận tối, tiêu đề cột VI màn 10, dòng \"#\" 7 màn, icon nút chế độ / START, \"°C\" trục Y màn 2, 21, mục Cài đặt đang mở (6 màn, macro đồng hồ +21 dòng)",
+  "đợt H (L48): gộp bản thử xưởng 07/10 — bỏ khoá B6 14 nút, xoá 16 đèn khoá B6, bộ ghi 1 theo $942.0 / 9 s, trục 0–400 (2 đồ thị), RoR max màn 2 (nPartsID 404…408), bộ ghi 2 USB, Lua thẻ nhớ, macro đồng hồ +44 dòng",
+  "đợt I (L49): gộp bản thử xưởng T-B11…T-B14 — vạch mốc kênh 7 + thu phóng $944 (2 đồ thị), xoá đồ thị $945.0, bộ ghi 1 12,5 s (khung 35 phút) theo khối T-B14, tự giãn 3 cấp, màu đường + chú giải, lưới 8; macro đồng hồ +52 dòng",
+  "xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2",
+  "macro nền: giữ nguyên 68 bản ghi của v26, dịch mới 118 dòng",
+  "macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)",
+  "ra OTL-30A-AI-1007-v28-AP4I.dpa f100f2eaa46ea24d (10484 thao tác)"
+ ],
+ "xoa_co_muc": [
+  [
+   "40",
+   "DOCK-01"
+  ],
+  [
+   "46",
+   "DOCK-01"
+  ],
+  [
+   "7",
+   "DOCK-01"
+  ],
+  [
+   "150",
+   "DOCK-01b"
+  ],
+  [
+   "63",
+   "DOCK-01b"
+  ],
+  [
+   "43",
+   "DOCK-01c"
+  ],
+  [
+   "38",
+   "DOCK-01d"
+  ],
+  [
+   "79",
+   "DOCK-02"
+  ],
+  [
+   "152",
+   "SRC-01"
+  ],
+  [
+   "74",
+   "DNTD-11"
+  ],
+  [
+   "67",
+   "C4-M11"
+  ]
+ ],
+ "xoa_trang_tri": [
+  "1",
+  "3",
+  "4",
+  "6",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "34",
+  "35",
+  "41",
+  "44",
+  "47",
+  "48",
+  "49",
+  "50",
+  "52",
+  "53",
+  "55",
+  "56",
+  "57",
+  "58",
+  "59",
+  "60",
+  "62",
+  "65",
+  "69",
+  "70",
+  "72",
+  "73",
+  "78",
+  "80",
+  "81",
+  "82",
+  "83",
+  "84",
+  "86",
+  "89",
+  "92",
+  "93",
+  "94",
+  "98",
+  "99",
+  "100",
+  "102",
+  "103",
+  "104",
+  "105",
+  "106",
+  "107",
+  "109",
+  "111",
+  "112",
+  "123",
+  "124",
+  "125",
+  "128",
+  "130",
+  "131",
+  "132",
+  "135",
+  "136",
+  "139",
+  "140"
+ ],
+ "ten_ho_so_pid": "71",
+ "canh_bao_pid": "243",
+ "le_dong_thuc_gio": 9.362499999999997,
+ "nguong_nhip_s": 2,
+ "khe_chu_nguon": {
+  "gio / ap hut": {
+   "en": 7.5,
+   "vi": 12.0
+  },
+  "trong": {
+   "en": 10.0,
+   "vi": 7.5
+  }
+ },
+ "canh_bao_bo_cuc": [],
+ "hop_che_hau_qua": [
+  864,
+  451,
+  1012,
+  473
+ ],
+ "ly_do_start_pid": [
+  "241",
+  "242"
+ ],
+ "ly_do_b6_pid": [
+  "255",
+  "256"
+ ],
+ "khung_ban_phim": {
+  "KeyPadLeft": 110,
+  "KeyPadTop": 100,
+  "KeyPadRight": 620,
+  "KeyPadBottom": 463,
+  "TitleHeight": 34
+ }
+}

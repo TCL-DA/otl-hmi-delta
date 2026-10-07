@@ -1575,6 +1575,61 @@
   "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối ghi $942 (1 ô, lệnh GAN) ngoài dải được khai'])"
  },
  {
+  "muc": "bộ gác cho qua: L48: [History] = khối T-B9 (gói AP4b)",
+  "dat": true,
+  "chi_tiet": "['HIS-L48']"
+ },
+ {
+  "muc": "bộ gác bắt: L48: [History] = khối T-B9 kiểm gói AP4",
+  "dat": true,
+  "chi_tiet": "('ĐỔI mục cấu hình', 'History#1')"
+ },
+ {
+  "muc": "bộ gác cho qua: L48: [LuaData] = khối T-B9 (gói AP4b)",
+  "dat": true,
+  "chi_tiet": "['LUA-L48']"
+ },
+ {
+  "muc": "bộ gác bắt: L48: [LuaData] = khối T-B9 kiểm gói AP4",
+  "dat": true,
+  "chi_tiet": "('ĐỔI mục cấu hình', 'LuaData#1')"
+ },
+ {
+  "muc": "bộ gác bắt: L48: [History] chu kỳ 9001 ms (lệch 1 byte)",
+  "dat": true,
+  "chi_tiet": "('MỤC CẤU HÌNH khác khối đã khai (muc_cau_hinh)', 'History#1', 'HIS-L48', ['khối bản sửa 59e668667065, mục khai b8de64edfe80'])"
+ },
+ {
+  "muc": "bộ gác bắt: L48: [LuaData] thêm một dòng Lua",
+  "dat": true,
+  "chi_tiet": "('MỤC CẤU HÌNH khác khối đã khai (muc_cau_hinh)', 'LuaData#1', 'LUA-L48', ['khối bản sửa 02b104a28f65, mục khai 78452bba5d4b'])"
+ },
+ {
+  "muc": "bộ gác cho qua: L48: 2:11 bỏ khoá B6 (gói AP4b)",
+  "dat": true,
+  "chi_tiet": "['KHOA-L48']"
+ },
+ {
+  "muc": "bộ gác bắt: L48: 2:11 khoá B6 -> B5 (không khai)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:11', 'InterLockVar', '{Link2}1@B6', '{Link2}1@B5')"
+ },
+ {
+  "muc": "bộ gác bắt: L48: 2:10 bỏ khoá (không thuộc KHOA-L48)",
+  "dat": true,
+  "chi_tiet": "('ĐỔI khoá bảo vệ ngoài danh sách', '2:10', 'InterLockVar', '{Link2}1@B3', 'None')"
+ },
+ {
+  "muc": "bộ gác cho qua: L48: đồng hồ nối cuối $942 / $600… (gói AP4b)",
+  "dat": true,
+  "chi_tiet": "[\"['DNTD-07', 'ALM-05m', 'CMP-01', 'ALM-05h', 'DH-L46', 'DH-L47', 'DH-L48']\"]"
+ },
+ {
+  "muc": "bộ gác bắt: L48: đồng hồ nối cuối ghi $619 (không khai)",
+  "dat": true,
+  "chi_tiet": "('MACRO chung sai luật', 'Application.ClockMacroLen', ['phần nối cuối ghi $619 (1 ô, lệnh GAN) ngoài dải được khai'])"
+ },
+ {
   "muc": "bộ gác kiểu bắt: MÀU DẢI NỀN",
   "dat": true,
   "chi_tiet": "[('MÀU DẢI NỀN chữ mượt ≠ màu nền dưới (PH-40)', '90:3', ['FgColor'], '#FFFFFF', 'pid 2')]"

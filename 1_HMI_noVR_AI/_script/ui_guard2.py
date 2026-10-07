@@ -67,7 +67,7 @@ import tokens as T  # noqa: E402
 
 DS_CHO_PHEP = K.TK + '/cho-phep-doi-chuc-nang.json'
 DS_NHAN = K.TK + '/nhan-chuc-nang.json'                 # PH-60: nhãn được phép của từng chức năng (ngoài nhãn có ở v26)
-THU_TU_GOI = ('AP2', 'AP3', 'AP4', 'AP4b', 'AP5', 'AP6', 'AP7')
+THU_TU_GOI = ('AP2', 'AP3', 'AP4', 'AP4b', 'AP4c', 'AP5', 'AP6', 'AP7')
 # ---- khoá CHỈ-HIỂN-THỊ (không vào vân tay). Mọi khoá KHÔNG khớp các mẫu này đều được bảo vệ (CX-02).
 HT_EL = re.compile(r'''^(?:
     X|Y|Width|Height|Style|ShowBorder|BorderType|BdrDashType|BdrTwinkleSpd|LineStyle|FillStyle|ImageStretch|
@@ -318,6 +318,11 @@ def _dung_goi(m, goi):
         return False
     i = THU_TU_GOI.index(goi)
     return any(g in THU_TU_GOI and THU_TU_GOI.index(g) <= i for g in gs)
+
+
+def _goi_sau_cung(m):
+    """L49: thứ tự gói muộn nhất của mục — nhiều mục muc_cau_hinh cùng một khối thì mục của gói sau thay mục gói trước."""
+    return max(THU_TU_GOI.index(g) if g in THU_TU_GOI else -1 for g in (x.strip() for x in m['goi'].split(',')))
 
 
 KHOA_CO = ('InterLockVar', 'ReadVar', 'VisibleVar')       # L46: khoá đọc cờ — coil HMI Bn đổi được sang ô gương '$9(20+n).0'
@@ -1111,7 +1116,8 @@ def so_chuc_nang(A, B, ds, goi=None, man_thu=(), bang_chung=None):
                 (vp.append(('CẢNH BÁO: khối [Alarm] đổi ngoài luật canh_bao_chot', cb[0]['ma'], loi[:4])) if loi
                  else ok.append(('thêm dòng cảnh báo chốt', da, cb[0]['ma'])))
                 continue
-        mc = [m for m in ds.get('muc_cau_hinh', []) if _dung_goi(m, goi) and m['muc'] == sec]
+        mc = sorted((m for m in ds.get('muc_cau_hinh', []) if _dung_goi(m, goi) and m['muc'] == sec),
+                    key=_goi_sau_cung, reverse=True)                              # L49: mục gói sau cùng thắng
         if mc and sec in B['sec']:
             loi = _kiem_muc_cau_hinh(mc[0], B['sec'][sec])
             (vp.append(('MỤC CẤU HÌNH khác khối đã khai (muc_cau_hinh)', sec, mc[0]['ma'], loi)) if loi

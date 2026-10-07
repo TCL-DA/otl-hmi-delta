@@ -1,5 +1,5 @@
 {
- "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co); AP4 L45 06/10/2026 (15 dong canh bao FW-01, chot 401..414 + 417); AP4 L46 06/10/2026 (dot F: co HMI coil Link2 -> o guong noi bo $920..$939); AP4 L47 06/10/2026 (dot G: cham diem UI/UX - co $940 muc Cai dat dang mo); AP4b L48 07/10/2026 (dot H: gop ban thu xuong T-B6..T-B9 - bo khoa B6, do thi 25 phut / 0-400, RoR max, USB, Lua)",
+ "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co); AP4 L45 06/10/2026 (15 dong canh bao FW-01, chot 401..414 + 417); AP4 L46 06/10/2026 (dot F: co HMI coil Link2 -> o guong noi bo $920..$939); AP4 L47 06/10/2026 (dot G: cham diem UI/UX - co $940 muc Cai dat dang mo); AP4b L48 07/10/2026 (dot H: gop ban thu xuong T-B6..T-B9 - bo khoa B6, do thi 25 phut / 0-400, RoR max, USB, Lua); AP4c L49 07/10/2026 (dot I: gop ban thu xuong T-B11..T-B14 - vach moc, xoa do thi $945.0, khung 35 phut tu gian 3 cap, mau duong)",
  "nguon": {
   "file": "OTL-30A-AI-1002-v26.dpa",
   "sha256_16": "7351ef51786ad029"
@@ -599,6 +599,27 @@
     "MainScale": "9"
    },
    "ly_do": "ET thuong > 300 C (truc cu 0-300 cat mat ET) -> truc 0-400, vach 50 C (MainScale 9) (ban thu T-B2)"
+  },
+  {
+   "ma": "DT-L49",
+   "yeu_cau": "L49 (chu may o xuong 07/10 toi; panel that chay T-B14 cb95df53, me thu 19:54 du 5 vach moc, gian 3 cap dung 90 %)",
+   "goi": "AP4c",
+   "pt": [
+    "2:77"
+   ],
+   "khoa": {
+    "CurveEnable7": "1",
+    "MemPos7": "12",
+    "CurveWidth1": "2",
+    "CurveWidth4": "2",
+    "CurveWidth5": "2",
+    "CurveWidth7": "2",
+    "GridNumber": "8",
+    "XZoomInVar": "$944.0",
+    "XZoomOutVar": "$944.1",
+    "XZoomResetVar": "$944.2"
+   },
+   "ly_do": "kenh 7 cam doc $612 (macro dong ho chep W40046 = BT tai moc, firmware giu 15 s) -> vach dung o moi moc Charge/TP/DE/FCs/Drop (T-B11); XZoomIn/Out/ResetVar = $944.0/.1/.2 do macro tu gian bam (T-B13); do day kenh BT 3 / ET, RoR, Gas 2 + luoi ngang 8 theo do thi mau WinCC (T-B14)"
   }
  ],
  "xoa_phan_tu": [
@@ -1680,6 +1701,234 @@
     ]
    },
    "ly_do": "tab Do thi = ban sao chuc nang do thi 9.1 man 2 (ReadBuffer = 1: cung bo dem voi bang 9.2 man 10), bo con tro CUR-01 (tra ve dung khoa v26) — L48: truc 0-400 nhu TRUC-L48"
+  },
+  {
+   "ma": "C-DT-01-L49",
+   "yeu_cau": "L39 (DNTD-65, PH-102); mockup C1; L48 (chu may chot o xuong 07/10; ban thu T-B6..T-B9 chay me that 0 loi); L49 (chu may o xuong 07/10 toi; panel that chay T-B14 cb95df53, me thu 19:54 du 5 vach moc, gian 3 cap dung 90 %)",
+   "goi": "AP4c",
+   "man": [
+    "21"
+   ],
+   "nhu_pt": "2:77",
+   "khac": {
+    "CurveMax": [
+     "400"
+    ],
+    "LineCurveMax1": [
+     "400"
+    ],
+    "LineCurveMax2": [
+     "400"
+    ],
+    "LineCurveMax3": [
+     "400"
+    ],
+    "LineCurveMax4": [
+     "400"
+    ],
+    "LineCurveMax5": [
+     "400"
+    ],
+    "LineCurveMax6": [
+     "400"
+    ],
+    "LineCurveMax7": [
+     "400"
+    ],
+    "LineCurveMax8": [
+     "400"
+    ],
+    "LineCurveMax9": [
+     "400"
+    ],
+    "LineCurveMax10": [
+     "400"
+    ],
+    "LineCurveMax11": [
+     "400"
+    ],
+    "LineCurveMax12": [
+     "400"
+    ],
+    "LineCurveMax13": [
+     "400"
+    ],
+    "LineCurveMax14": [
+     "400"
+    ],
+    "LineCurveMax15": [
+     "400"
+    ],
+    "LineCurveMax16": [
+     "400"
+    ],
+    "LineCurveMax17": [
+     "400"
+    ],
+    "LineCurveMax18": [
+     "400"
+    ],
+    "LineCurveMax19": [
+     "400"
+    ],
+    "LineCurveMax20": [
+     "400"
+    ],
+    "LineCurveMax21": [
+     "400"
+    ],
+    "LineCurveMax22": [
+     "400"
+    ],
+    "LineCurveMax23": [
+     "400"
+    ],
+    "LineCurveMax24": [
+     "400"
+    ],
+    "LineCurveMax25": [
+     "400"
+    ],
+    "LineCurveMax26": [
+     "400"
+    ],
+    "LineCurveMax27": [
+     "400"
+    ],
+    "LineCurveMax28": [
+     "400"
+    ],
+    "LineCurveMax29": [
+     "400"
+    ],
+    "LineCurveMax30": [
+     "400"
+    ],
+    "LineCurveMax31": [
+     "400"
+    ],
+    "LineCurveMax32": [
+     "400"
+    ],
+    "LineCurveMax33": [
+     "400"
+    ],
+    "LineCurveMax34": [
+     "400"
+    ],
+    "LineCurveMax35": [
+     "400"
+    ],
+    "LineCurveMax36": [
+     "400"
+    ],
+    "LineCurveMax37": [
+     "400"
+    ],
+    "LineCurveMax38": [
+     "400"
+    ],
+    "LineCurveMax39": [
+     "400"
+    ],
+    "LineCurveMax40": [
+     "400"
+    ],
+    "LineCurveMax41": [
+     "400"
+    ],
+    "LineCurveMax42": [
+     "400"
+    ],
+    "LineCurveMax43": [
+     "400"
+    ],
+    "LineCurveMax44": [
+     "400"
+    ],
+    "LineCurveMax45": [
+     "400"
+    ],
+    "LineCurveMax46": [
+     "400"
+    ],
+    "LineCurveMax47": [
+     "400"
+    ],
+    "LineCurveMax48": [
+     "400"
+    ],
+    "LineCurveMax49": [
+     "400"
+    ],
+    "LineCurveMax50": [
+     "400"
+    ],
+    "LineCurveMax51": [
+     "400"
+    ],
+    "LineCurveMax52": [
+     "400"
+    ],
+    "LineCurveMax53": [
+     "400"
+    ],
+    "LineCurveMax54": [
+     "400"
+    ],
+    "LineCurveMax55": [
+     "400"
+    ],
+    "LineCurveMax56": [
+     "400"
+    ],
+    "LineCurveMax57": [
+     "400"
+    ],
+    "LineCurveMax58": [
+     "400"
+    ],
+    "LineCurveMax59": [
+     "400"
+    ],
+    "LineCurveMax60": [
+     "400"
+    ],
+    "MainScale": [
+     "9"
+    ],
+    "CurveEnable7": [
+     "1"
+    ],
+    "MemPos7": [
+     "12"
+    ],
+    "CurveWidth1": [
+     "2"
+    ],
+    "CurveWidth4": [
+     "2"
+    ],
+    "CurveWidth5": [
+     "2"
+    ],
+    "CurveWidth7": [
+     "2"
+    ],
+    "GridNumber": [
+     "8"
+    ],
+    "XZoomInVar": [
+     "$944.0"
+    ],
+    "XZoomOutVar": [
+     "$944.1"
+    ],
+    "XZoomResetVar": [
+     "$944.2"
+    ]
+   },
+   "ly_do": "tab Do thi = ban sao chuc nang do thi 9.1 man 2 (ReadBuffer = 1: cung bo dem voi bang 9.2 man 10), bo con tro CUR-01 (tra ve dung khoa v26) — L48: truc 0-400 nhu TRUC-L48 — L49: vach moc, thu phong $944, do day, luoi nhu DT-L49"
   }
  ],
  "macro": [
@@ -1939,6 +2188,24 @@
     ]
    },
    "ly_do": "$942 = (W40058 == 1): co ghi do thi (dieu kien History 1, panel khong doc coil Link2 B1); $600..$616 chep W40060..69, W40044..48, W40058, W40049 cho web PC (cong 502 chi phoi $0..$1023) + Lua; $617 / $618 nhip cat file USB khi $615 1 -> 0; $620..$625 gio HMI W40033..38 cho Lua (os.date lam sap Lua); $626 = W40041"
+  },
+  {
+   "ma": "DH-L49",
+   "yeu_cau": "L49 (chu may o xuong 07/10 toi; panel that chay T-B14 cb95df53, me thu 19:54 du 5 vach moc, gian 3 cap dung 90 %)",
+   "goi": "AP4c",
+   "noi": "Application.ClockMacroLen",
+   "luat": {
+    "chi_noi_cuoi": true,
+    "duoc_ghi": [
+     "$944",
+     "$945",
+     "$946",
+     "$947",
+     "$948",
+     "$949"
+    ]
+   },
+   "ly_do": "$945 = (W40054 == 1): lenh xoa do thi (DataClearVar01 = $945.0 — panel khong doc word Link2 cho History, T-B12); $948 nhip ghi trong me, $949 cap dich (<1232 nhip x3, <1843 x2, con lai x1 — 90 % khung, macro panel ~1,95 nhip/giay), $946 cap dang ap, $947 giu bit $944 8 nhip (T-B13)"
   }
  ],
  "giu_nguyen": {
@@ -2325,6 +2592,16 @@
    "tep_mau": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/nap/T-B10_nap.dpa",
    "sha256_16": "84a4684bde39ac97",
    "ly_do": "Lua ghi me + su kien vao the nho EM0 (USB tren HMI) va phuc vu web doc tu xa $500..$515 (T-B8L, T-B9); nguon thu-nghiem/AP4/lua_ghi_me_usb.lua; khong dung os.date (lam sap may Lua cua panel). L48: T-B9 goi pcall -> HMIApp bao \"attempt to call a nil value (global pcall)\", Lua chet; T-B10 = T-B9 + Lua dung pcall neu co, khong thi goi thang, $515 = co pcall. T-B10 CHUA chay panel that — nap thu truoc khi phat hanh"
+  },
+  {
+   "ma": "HIS-L49",
+   "yeu_cau": "L49 (chu may o xuong 07/10 toi; panel that chay T-B14 cb95df53, me thu 19:54 du 5 vach moc, gian 3 cap dung 90 %)",
+   "goi": "AP4c",
+   "muc": "History#1",
+   "sha1_12": "79be6dfbe0cb",
+   "tep_mau": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/nap/T-B14_nap.dpa",
+   "sha256_16": "cb95df536fd21a1c",
+   "ly_do": "bo ghi 1: doc $600 x 13 (them $610..$612 — T-B11), DataClearVar01 = $945.0, HistoryClearVar = None (khong xoa bo ghi 2 USB — T-B12), chu ky 9000 -> 12500 ms = khung goc 35 phut (T-B13); bo ghi 2 USB giu nhu HIS-L48"
   }
  ]
 }

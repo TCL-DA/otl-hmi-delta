@@ -1,0 +1,61 @@
+{
+ "doc_lai": {
+  "$600": 200,
+  "$601": 400,
+  "$602": 600,
+  "$603": 800,
+  "$604": 1000,
+  "$605": 1200,
+  "$606": 1400,
+  "$607": 1600,
+  "$608": 1800,
+  "$609": 2000,
+  "$610": 2200,
+  "$611": 2400,
+  "$612": 2600,
+  "$613": 2800,
+  "$614": 3000,
+  "$615": 1,
+  "$616": 3400
+ },
+ "kenh1": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh2": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh3": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh4": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh5": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh6": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh7": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh8": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh9": {
+  "diem": 0,
+  "y_trung_vi": null
+ },
+ "kenh10": {
+  "diem": 0,
+  "y_trung_vi": null
+ }
+}
