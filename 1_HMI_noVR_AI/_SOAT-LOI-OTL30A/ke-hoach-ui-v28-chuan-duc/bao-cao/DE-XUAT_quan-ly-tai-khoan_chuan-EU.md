@@ -2,7 +2,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| Bản | **Rev 5 — 08/10/2026** (Rev 1–4 cùng ngày ở `luu-tru/tai-khoan-rev1…4/`) |
+| Bản | **Rev 6 — 08/10/2026** (Rev 1–5 cùng ngày ở `luu-tru/tai-khoan-rev1…5/`) |
 | Trạng thái | Đề xuất chờ duyệt — **chưa sửa file .dpa, firmware, web hay mạng nào** |
 | Phạm vi | Máy OTL-30A: board STM32, HMI Delta DOP-110WS (v28, đo trên bản AP4I và panel thật tại xưởng 08/10), cổng web 6081 / noVNC, mọi đường nối ra ngoài |
 | Khung | IEC 62443-3-2 (rủi ro) → 62443-3-3 / 4-2 (yêu cầu) / 4-1 (phát triển) → Quy định Máy (EU) 2023/1230 + CRA (EU) 2024/2847 |
@@ -17,7 +17,7 @@
 - **Lịch:** Đợt A (an toàn + việc nhanh) xong **trước 20/01/2027**; Đợt B (tài khoản đầy đủ, tối ưu thao tác, nhật ký, tài liệu) trong v29, khoảng tháng 5/2027 (đã trừ Tết) — dưới hạn CRA 11/12/2027. 61 người-ngày, một người làm 50 % thời gian. Chi phí vật tư / dịch vụ: khung dự toán §8.2.
 - **Cần quyết ngay:** Q1 (bộ đốt có EN 298?), Q9 (lớp bảo vệ cứng §3.6), Q12 (tạo một tài khoản thử trong DIAScreen để đo nốt).
 
-Lịch sử phản biện ("kỹ sư châu Âu khó tính"): Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77. Rev 5 sửa: khả năng "sau biện pháp" đúng theo chính thang §3.1 (đổi kết luận: lớp cứng bắt buộc), liệt kê mọi chỗ có thể cháy, thêm 2 ca đo cơ chế HMI chưa kiểm, khung dự toán chi phí, trừ Tết, làm rõ GDPR ↔ 5 năm; **thêm §5.13 tối ưu thao tác** (8 điểm, mục tiêu đo được, ca thử với thợ).
+Lịch sử phản biện ("kỹ sư châu Âu khó tính"): Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81. Rev 5 sửa: khả năng "sau biện pháp" đúng theo chính thang §3.1 (đổi kết luận: lớp cứng bắt buộc), liệt kê mọi chỗ có thể cháy, khung dự toán chi phí, trừ Tết, làm rõ GDPR ↔ 5 năm; thêm §5.13 tối ưu thao tác. **Rev 6:** đo đạt lớp chạm phủ (T-ACC-09) trên HMIApp; sửa "nâng quyền tạm" cho khớp giới hạn **một phiên** của Delta (tách "người vận hành" khỏi "phiên quyền", nút việc của thợ khoá bằng lớp chạm thay cho `Level`); thêm 3 ca đo T-ACC-11…13, mỗi ca có đường lui.
 
 ---
 
@@ -345,9 +345,12 @@ Phạm vi: firmware board, project HMI (.dpa + Lua + macro), web 6081, script n�
 
 **Thiết kế (8 điểm):**
 
-1. **Đăng nhập một chạm.** Màn đăng nhập v28 (màn 15) hiện **danh sách tên thợ** dạng nút lớn 70 px (tối đa 12 người / trang, người đăng nhập gần nhất lên đầu); chạm tên → bàn phím PIN số **70 px, khe 14 px** (không dùng bàn phím chữ của Delta — đo 08/10: hơn 50 phím nhỏ). Có đầu đọc RFID thì chỉ cần quẹt thẻ. Tên đăng nhập gõ tay chỉ còn cho cấp 8 / 10.
+1. **Đăng nhập một chạm.** Màn đăng nhập v28 (màn 15) hiện **danh sách tên thợ** dạng nút lớn 70 px (tối đa 12 người / trang, người đăng nhập gần nhất lên đầu); chạm tên → bàn phím PIN số **70 px, khe 14 px** (không dùng bàn phím chữ của Delta — đo 08/10: hơn 50 phím nhỏ). Có đầu đọc RFID thì chỉ cần quẹt thẻ. Tên đăng nhập gõ tay chỉ còn cho cấp 8 / 10. Nguồn danh sách tên: đọc lúc chạy nếu Delta cho; không thì bảng Recipe chuỗi do Quản trị sửa trên panel (T-ACC-12).
 2. **Hết phiên theo trạng thái máy** (macro tính, không dùng hẹn giờ cố định của Delta): đang rang / đang làm nguội → không bao giờ hạ quyền; máy rảnh + 10 phút không chạm → hạ về cấp 0; cấp ≥ 3 không chạm 2 phút → về cấp của người đăng nhập trước đó. Đăng xuất bằng tham số nội bộ `Logout` từ macro (đo ở T-ACC-10).
-3. **Nâng quyền tạm tại chỗ.** Thợ đang đăng nhập, trưởng ca / kỹ thuật chạm "Nâng quyền" → quẹt thẻ hoặc PIN → làm việc → xong việc hoặc sau 2 phút tự trả về phiên của thợ. Nhật ký ghi **cả hai tên** (người đang vận hành + người nâng quyền).
+3. **Nâng quyền tạm tại chỗ** — làm theo đúng giới hạn của Delta: panel chỉ giữ **một** phiên đăng nhập, không có "chồng phiên", và **không được** lưu mật khẩu thợ để tự đăng nhập lại. Vì vậy tách hai khái niệm:
+   - **"Người vận hành"** của mẻ = tên thợ, macro chép vào một ô `$` riêng lúc thợ đăng nhập; giữ nguyên suốt mẻ, dùng cho nhật ký mẻ và dải tiêu đề.
+   - **"Phiên quyền"** = phiên đăng nhập Delta. Trưởng ca chạm "Nâng quyền" → quẹt thẻ / PIN → phiên Delta đổi sang trưởng ca → làm việc → xong hoặc sau 2 phút macro gọi `Logout` → **về cấp 0 nhưng "người vận hành" vẫn là thợ**, mẻ chạy tiếp. Để làm được việc này, **nút việc của thợ không dùng `Level` của Delta** (Delta hạ về cấp 0 là khoá luôn) mà khoá bằng **lớp chạm phủ** (đã đo đạt ở T-ACC-09) với bit "có người vận hành" do macro giữ; `Level` của Delta chỉ dùng cho việc cấp ≥ 3. Hai cách khoá đều ở phía HMI — lớp bảo vệ thật vẫn là board + chìa khoá (§5.2), nên không giảm an toàn.
+   - Nhật ký ghi **cả hai tên**. Nếu T-ACC-11 cho thấy macro không giữ / không mở lại được như trên → đường lui: thợ quẹt thẻ / nhập PIN lại (1 bước).
 4. **Đổi người một nút** ("Đổi người") ở dải tiêu đề: không cần đăng xuất; nhật ký tự gắn tên ca.
 5. **Bị chặn thì giải thích rõ:** lớp chạm thiếu quyền (§5.3) hiện "Cần trưởng ca — quẹt thẻ tại đây" (mở thẳng bước 3, không phải đăng xuất); board từ chối thì hiện lý do của board, ví dụ "Đang rang — sửa được khi BT dưới 60 °C" / "Cần chìa DỊCH VỤ".
 6. **Hỏi lại theo mức rủi ro:** thông số bảo vệ → hộp xác nhận hiện **giá trị cũ → mới** + giữ nút 1 giây (kiểu "giữ 1 giây" dự án đã có); thông số kỹ thuật → hiện cũ → mới, chạm OK; thông số vận hành thường (gas, gió, trống, chọn hồ sơ) → **không hỏi**. Có nút **"Trả lại giá trị trước"** trong 10 phút sau mỗi lần đổi thông số kỹ thuật / bảo vệ, và **"Khôi phục bộ thông số đã duyệt"** (cần chìa DỊCH VỤ, máy rảnh).
@@ -387,7 +390,7 @@ Ma sát **có chủ đích** giữ nguyên: chìa khoá DỊCH VỤ, điều ki�
 | ACC-25 | Lớp cứng mọi chỗ có thể cháy (§3.6) | từng dòng bảng §3.6 có thiết bị + đã thử cắt khi board ra lệnh sai | ATK-14 | A |
 | ACC-26 | Đăng nhập một chạm | UX-01, UX-07 đạt | đo HMIApp + 3 thợ | B |
 | ACC-27 | Hết phiên theo trạng thái máy | đang rang / làm nguội không hạ quyền; rảnh 10 phút → cấp 0 | HMIApp + board ảo | B |
-| ACC-28 | Nâng quyền tạm | UX-04 đạt; tự trả sau 2 phút; nhật ký đủ 2 tên | HMIApp | B |
+| ACC-28 | Nâng quyền tạm | UX-04 đạt; sau 2 phút về cấp 0 mà "người vận hành" vẫn giữ, thợ tiếp tục chỉnh gas / gió / trống không đăng nhập lại; nhật ký đủ 2 tên | HMIApp (T-ACC-11) | B |
 | ACC-29 | Đổi người một nút | UX-05 đạt | HMIApp | B |
 | ACC-30 | Chặn có giải thích | UX-06 = 100 % trên mọi nút có cấp và mọi mã từ chối của board | bộ gác + HMIApp | B |
 | ACC-31 | Hỏi lại theo rủi ro + trả lại / khôi phục | thông số bảo vệ: cũ → mới + giữ 1 s; thường: 0 hộp hỏi; trả lại trong 10 phút chạy đúng | HMIApp + board ảo | B |
@@ -395,7 +398,7 @@ Ma sát **có chủ đích** giữ nguyên: chìa khoá DỊCH VỤ, điều ki�
 
 ## 7. Kiểm chứng
 
-### 7.1 GĐ0 — đo khả thi (3 xong, 2 một phần, 6 còn lại)
+### 7.1 GĐ0 — đo khả thi (4 xong, 2 một phần, 8 còn lại — 6 trong đó chờ một tài khoản thử, Q12)
 
 | Mã | Đo | Ở đâu | Trạng thái |
 |---|---|---|---|
@@ -408,10 +411,16 @@ Ma sát **có chủ đích** giữ nguyên: chìa khoá DỊCH VỤ, điều ki�
 | T-ACC-06 | Lọc IP Modbus / VNC chỉ xem / TLS | panel thật | chưa (cổng đang mở đã xác nhận 08/10) |
 | T-ACC-07 | RFID | panel + đầu đọc | chưa (nếu chọn) |
 | T-ACC-08 | Mật khẩu nạp + cấm tải ngược | panel thật | chưa |
-| T-ACC-09 | **Lớp chạm trong suốt** (§5.3, §5.13-5): khi lớp **ẩn**, chạm có xuyên xuống nút thật không; khi **hiện**, có chặn nút thật không | HMIApp | chưa — làm được ngay, không cần tài khoản (giả cấp bằng bit macro) |
+| T-ACC-09 | **Lớp chạm phủ** (§5.3, §5.13-5): khi lớp **ẩn**, chạm có xuyên xuống nút thật không; khi **hiện**, có chặn nút thật không | HMIApp | ✅ **đạt** 08/10 (`kiem-H/acc9/`, bản `nap/T-ACC9.dpa`): bit = 0 → lớp hiện → chạm mở màn 15; bit = 1 → lớp ẩn → chạm xuyên xuống nút "Sau" → màn 12. Bẫy: nút đi-màn gốc **không có khoá `VisibleVar`** → chép xong phải chèn khoá (`chen_khoa`) |
 | T-ACC-10 | **Hạ quyền bằng macro** theo trạng thái máy (`Logout` / `CurrentUserLevel` từ macro) | HMIApp | chờ T-ACC-01 |
+| T-ACC-11 | **Một phiên Delta + "người vận hành" giữ trong macro** (§5.13-3): trưởng ca đăng nhập đè lên thợ → macro có giữ tên thợ ở ô `$` riêng không; `Logout` từ macro xong → về cấp 0, tên thợ vẫn còn trên dải tiêu đề | HMIApp | chờ T-ACC-01 |
+| T-ACC-12 | **Danh sách tên thợ** (§5.13-1): đọc được danh sách tài khoản lúc chạy không; nếu không → tên đặt trong **bảng công thức (Recipe) dạng chuỗi**, Quản trị sửa trên panel | HMIApp | chưa — phần Recipe đo được ngay |
+| T-ACC-13 | **Ngôn ngữ theo người** (§5.13-7): macro so tên đăng nhập (`ACCOUNT`) với bảng người → ghi `W40057` | HMIApp | chờ T-ACC-01 |
 
-Kết quả GĐ0 quyết định chọn §5.3 hay phương án B (§5.4) **trước** khi làm Đợt B. Nếu T-ACC-09 không đạt: thay lớp chạm bằng nút riêng "Cần cấp N" đặt cạnh nút bị khoá (tốn chỗ hơn, cùng tác dụng).
+Kết quả GĐ0 quyết định chọn §5.3 hay phương án B (§5.4) **trước** khi làm Đợt B. Mỗi ca có đường lui ghi sẵn:
+- T-ACC-11 không đạt → bỏ "tự trả về phiên thợ"; trưởng ca xong thì thợ quẹt thẻ / nhập PIN lại (UX-04 thêm 1 bước).
+- T-ACC-12 không đạt cả hai cách → tên thợ cố định trong project, thêm / bớt người qua OTL.
+- T-ACC-13 không đạt → giữ nút đổi ngôn ngữ bằng tay như hiện tại.
 
 ### 7.2 Thử tấn công
 

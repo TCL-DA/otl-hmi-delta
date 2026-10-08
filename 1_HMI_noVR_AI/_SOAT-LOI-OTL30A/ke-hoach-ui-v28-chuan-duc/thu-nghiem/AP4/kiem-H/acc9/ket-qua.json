@@ -1,0 +1,11 @@
+{
+ "lop_hien": {
+  "bit": 0,
+  "man_sau_cham": 15
+ },
+ "lop_an": {
+  "bit": 1,
+  "man_sau_cham": 12
+ },
+ "dat": true
+}
