@@ -67,7 +67,7 @@ import tokens as T  # noqa: E402
 
 DS_CHO_PHEP = K.TK + '/cho-phep-doi-chuc-nang.json'
 DS_NHAN = K.TK + '/nhan-chuc-nang.json'                 # PH-60: nhãn được phép của từng chức năng (ngoài nhãn có ở v26)
-THU_TU_GOI = ('AP2', 'AP3', 'AP4', 'AP4b', 'AP4c', 'AP5', 'AP6', 'AP7')
+THU_TU_GOI = ('AP2', 'AP3', 'AP4', 'AP4b', 'AP4c', 'R0', 'AP5', 'AP6', 'AP7')     # R0 = gói Khoá Cơ Bản (08/10/2026), nối sau AP4c
 # ---- khoá CHỈ-HIỂN-THỊ (không vào vân tay). Mọi khoá KHÔNG khớp các mẫu này đều được bảo vệ (CX-02).
 HT_EL = re.compile(r'''^(?:
     X|Y|Width|Height|Style|ShowBorder|BorderType|BdrDashType|BdrTwinkleSpd|LineStyle|FillStyle|ImageStretch|

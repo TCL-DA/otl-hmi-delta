@@ -1,5 +1,5 @@
 {
- "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co); AP4 L45 06/10/2026 (15 dong canh bao FW-01, chot 401..414 + 417); AP4 L46 06/10/2026 (dot F: co HMI coil Link2 -> o guong noi bo $920..$939); AP4 L47 06/10/2026 (dot G: cham diem UI/UX - co $940 muc Cai dat dang mo); AP4b L48 07/10/2026 (dot H: gop ban thu xuong T-B6..T-B9 - bo khoa B6, do thi 25 phut / 0-400, RoR max, USB, Lua); AP4c L49 07/10/2026 (dot I: gop ban thu xuong T-B11..T-B14 - vach moc, xoa do thi $945.0, khung 35 phut tu gian 3 cap, mau duong)",
+ "ban": "v28 — AP2 buoc 3 (04/10/2026); sua sau review G2 cua Codex 05/10/2026 (CX-01..CX-04, CX-08); ap quyet dinh chu may L22 05/10/2026 (DNTD-16 B, DNTD-17, DNTD-18 A, DNTD-19 A). Danh sach DOI CHUC NANG DUOC PHEP so voi nguon v26; moi doi khac bi ui_guard2.py chan.; vong sua G3 L29 05/10/2026 (B15..B19, MOD-07c, DOCK-03, KPD-01); AP4 dot A L33 06/10/2026 (MP-01, TT-AP4A, VH-01, NAV-02, KHOA-B2, DOT-01, CAN-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot B L38 06/10/2026 (NAV-02/01 mo rong, NAV-03, DOCK-04, KHOA-B2b, DNTD-11b 3 trang, TT-AP4B, MP-01 + 19, VH-02, CMP-01); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d); AP4 dot C L40 06/10/2026 (them_man C-MAN-01/02, canh_bao_chot ALM-05d, ALM-05b nut 1.7 mau ngoai); AP4 dot C L41 06/10/2026 (man 10/21 nhat ky, man 23/22 canh bao / thao tac: C-TAB-01, C-DT-01, C-CB-01/02, C-TT-01, C-NK-01); AP4 L42 06/10/2026 (DNTD-66: cot bang canh bao dang co); AP4 L45 06/10/2026 (15 dong canh bao FW-01, chot 401..414 + 417); AP4 L46 06/10/2026 (dot F: co HMI coil Link2 -> o guong noi bo $920..$939); AP4 L47 06/10/2026 (dot G: cham diem UI/UX - co $940 muc Cai dat dang mo); AP4b L48 07/10/2026 (dot H: gop ban thu xuong T-B6..T-B9 - bo khoa B6, do thi 25 phut / 0-400, RoR max, USB, Lua); AP4c L49 07/10/2026 (dot I: gop ban thu xuong T-B11..T-B14 - vach moc, xoa do thi $945.0, khung 35 phut tu gian 3 cap, mau duong); R0 08/10/2026 (R0-KHOA-WEB, R0-XOA-LOCK, DH-R0, TCP-R0)",
  "nguon": {
   "file": "OTL-30A-AI-1002-v26.dpa",
   "sha256_16": "7351ef51786ad029"
@@ -852,6 +852,18 @@
    "ly_do": "$M14 chuyen sang man 30 (E-M14)",
    "dieu_kien_may": {
     "can_co": "E-M14"
+   }
+  },
+  {
+   "ma": "R0-XOA-LOCK",
+   "yeu_cau": "Ke hoach tai khoan Rev 15 goi R0 (chu may 08/10/2026: \"lam phan quan ly truoc\", \"bat dau sua di\"); W-4",
+   "goi": "R0",
+   "pt": [
+    "9:31"
+   ],
+   "ly_do": "nut Lock cu (chuyen man dang nhap 15) thay bang nut Khoa web R0-KHOA-WEB cung cho; man 15 giu nguyen",
+   "dieu_kien_may": {
+    "can_co": "R0-KHOA-WEB"
    }
   }
  ],
@@ -1929,6 +1941,27 @@
     ]
    },
    "ly_do": "tab Do thi = ban sao chuc nang do thi 9.1 man 2 (ReadBuffer = 1: cung bo dem voi bang 9.2 man 10), bo con tro CUR-01 (tra ve dung khoa v26) — L48: truc 0-400 nhu TRUC-L48 — L49: vach moc, thu phong $944, do day, luoi nhu DT-L49"
+  },
+  {
+   "ma": "R0-KHOA-WEB",
+   "yeu_cau": "Ke hoach tai khoan Rev 15 goi R0 (chu may 08/10/2026: \"lam phan quan ly truoc\", \"bat dau sua di\"); W-4, ACC-38",
+   "goi": "R0",
+   "man": [
+    "9"
+   ],
+   "nhu_pt": "9:24",
+   "khac": {
+    "ReadVar": [
+     "$M1500"
+    ],
+    "WriteVar": [
+     "$M1500"
+    ],
+    "ConFirmWindow": [
+     "0"
+    ]
+   },
+   "ly_do": "nut Khoa web: nut nhieu trang thai ghi word $M1500 (giu khi mat dien, ngoai vung board doc va ngoai bang Modbus TCP hep) — 1 = web chi xem (cau VNC cua web 6081 bo moi thao tac), 0 = web dieu khien duoc; chep chuc nang nut gat khay 9:24 ($M53), bo hop xac nhan de bam mot cham"
   }
  ],
  "macro": [
@@ -2206,6 +2239,19 @@
     ]
    },
    "ly_do": "$945 = (W40054 == 1): lenh xoa do thi (DataClearVar01 = $945.0 — panel khong doc word Link2 cho History, T-B12); $948 nhip ghi trong me, $949 cap dich (<1232 nhip x3, <1843 x2, con lai x1 — 90 % khung, macro panel ~1,95 nhip/giay), $946 cap dang ap, $947 giu bit $944 8 nhip (T-B13)"
+  },
+  {
+   "ma": "DH-R0",
+   "yeu_cau": "Ke hoach tai khoan Rev 15 goi R0 (chu may 08/10/2026: \"lam phan quan ly truoc\", \"bat dau sua di\"); W-4",
+   "goi": "R0",
+   "noi": "Application.ClockMacroLen",
+   "luat": {
+    "chi_noi_cuoi": true,
+    "duoc_ghi": [
+     "$627"
+    ]
+   },
+   "ly_do": "$627 = $M1500: trang thai Khoa web cho web 6081 doc qua Modbus TCP ($M1500 nam ngoai bang TCP hep; web khong bao gio ghi $627)"
   }
  ],
  "giu_nguyen": {
@@ -2312,7 +2358,8 @@
   "$3043.0": "bit an/hien \"--:--\" cua man 19 (DNTD-63, CMP-01)",
   "$3044.0": "bit an/hien \"--:--\" cua man 19 (DNTD-63, CMP-01)",
   "{Link2}1@W40044": "max RoR BT tu TP toi FCs, x100 nhu RoR (firmware roastMarkTask, MAXROR_W) — dong \"RoR max\" man 2 (L48)",
-  "{Link2}1@W40045": "so giay tu day TP toi luc dat max RoR (firmware MAXROR_SEC_W) — dong \"RoR max\" man 2 (L48)"
+  "{Link2}1@W40045": "so giay tu day TP toi luc dat max RoR (firmware MAXROR_SEC_W) — dong \"RoR max\" man 2 (L48)",
+  "$M1500": "Khoa web tai may (W-4, goi R0): word giu khi mat dien, 0 = web dieu khien duoc, 1 = web chi xem"
  },
  "ghi_chu_dia_chi_moi": "DNTD-25 (L28, 05/10/2026): dia chi ma phan tu hien thi MOI duoc doc du v26 chua phan tu nao doc (luat PH-63 cua ui_guard2). Firmware ghi W40094-96 (Program.h); $961..$966 do do thi 2:77 chep gia tri con tro (CUR-01).",
  "doi_man": [
@@ -2602,6 +2649,16 @@
    "tep_mau": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/nap/T-B14_nap.dpa",
    "sha256_16": "cb95df536fd21a1c",
    "ly_do": "bo ghi 1: doc $600 x 13 (them $610..$612 — T-B11), DataClearVar01 = $945.0, HistoryClearVar = None (khong xoa bo ghi 2 USB — T-B12), chu ky 9000 -> 12500 ms = khung goc 35 phut (T-B13); bo ghi 2 USB giu nhu HIS-L48"
+  },
+  {
+   "ma": "TCP-R0",
+   "yeu_cau": "Ke hoach tai khoan Rev 15 goi R0 (chu may 08/10/2026: \"lam phan quan ly truoc\", \"bat dau sua di\"); ACC-03, T-ACC-15",
+   "goi": "R0",
+   "muc": "Modbus_TCP_Server#1",
+   "sha1_12": "769235627364",
+   "tep_mau": "F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/nap/T-R0.dpa",
+   "sha256_16": "87354932c07aa65b",
+   "ly_do": "bang Modbus TCP 502 chi con vung web 6081: $300 x 100, $500 x 16, $600 x 28 ($627 khoa web), $M32 x 1 — mang khong ghi duoc $M (thong so board), $0.., coil; bang noi tiep cho board giu nguyen (do HMIApp: thi_nghiem_acc15, thi_nghiem_r0)"
   }
  ]
 }

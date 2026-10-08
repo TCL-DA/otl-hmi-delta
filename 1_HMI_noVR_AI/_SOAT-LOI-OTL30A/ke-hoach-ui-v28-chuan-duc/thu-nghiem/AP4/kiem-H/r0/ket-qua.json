@@ -1,0 +1,78 @@
+{
+ "ban": "OTL-30A-AI-1008-v28-R0.dpa",
+ "tcp_web_can": {
+  "doc $600x28": true,
+  "doc $300x10": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "doc $506x9": [
+   1005,
+   0,
+   45,
+   1,
+   4,
+   0,
+   39,
+   194,
+   0
+  ],
+  "doc $M32": [
+   0
+  ],
+  "ghi $501..$503": true
+ },
+ "tcp_phai_chan": {
+  "ghi $M28": [
+   "ngoai_le",
+   2
+  ],
+  "ghi $M22": [
+   "ngoai_le",
+   2
+  ],
+  "ghi $M1020": [
+   "ngoai_le",
+   2
+  ],
+  "doc $M0x40": [
+   "ngoai_le",
+   2
+  ],
+  "doc $0x10": [
+   "ngoai_le",
+   2
+  ],
+  "ghi coil 1": [
+   "ngoai_le",
+   2
+  ],
+  "ghi coil 1025": [
+   "ngoai_le",
+   2
+  ]
+ },
+ "627_dau": [
+  0
+ ],
+ "627_sau_cham_1": [
+  1
+ ],
+ "627_sau_cham_2": [
+  0
+ ],
+ "627_truoc_tat": [
+  1
+ ],
+ "627_sau_bat_lai": [
+  0
+ ]
+}
