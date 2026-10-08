@@ -2,9 +2,9 @@
 
 | Mục | Nội dung |
 |---|---|
-| Bản | **Rev 10 — 08/10/2026** (Rev 1–9 cùng ngày ở `luu-tru/tai-khoan-rev1…9/`) |
+| Bản | **Rev 11 — 08/10/2026** (Rev 1–10 cùng ngày ở `luu-tru/tai-khoan-rev1…10/`) |
 | Trạng thái | Đề xuất chờ duyệt — **chưa sửa file .dpa, firmware, web hay mạng nào** |
-| Ràng buộc (chủ máy 08/10) | **Không thêm phần cứng** (không STB, không công tắc chìa, không rơ le, không switch), **không sửa bản vẽ EPLAN**, **không có Codex** — mọi biện pháp bằng phần mềm, firmware, cấu hình, quy trình. **Rang qua web 6081 (màn panel nhúng) là cách dùng chính của cả chủ lẫn thợ — phải giữ** |
+| Ràng buộc (chủ máy 08/10) | **Không thêm phần cứng** (không STB, không công tắc chìa, không rơ le, không switch), **không sửa bản vẽ EPLAN**, **không có Codex** — mọi biện pháp bằng phần mềm, firmware, cấu hình, quy trình. **Rang qua web 6081 (màn panel nhúng) là cách dùng chính của cả chủ lẫn thợ — phải giữ; đã đăng nhập bằng mật khẩu thì web toàn quyền** |
 | Phạm vi | Máy OTL-30A: board STM32, HMI Delta DOP-110WS (v28, đo trên AP4I và panel thật 08/10), cổng web 6081 / noVNC, mọi đường nối ra ngoài |
 | Khung | IEC 62443-3-2 (rủi ro) → 62443-3-3 / 4-2 (yêu cầu) / 4-1 (phát triển) → Quy định Máy (EU) 2023/1230 + CRA (EU) 2024/2847 |
 
@@ -13,16 +13,16 @@
 - **Hiện trạng:** 5 / 1 780 phần tử HMI có cấp quyền; VNC, eRemote mật khẩu mặc định và **đang mở trên panel thật**; cổng web chạy trên máy kỹ thuật Windows 10 hết hỗ trợ, noVNC mở cho cả LAN, web chưa chống lệnh giả.
 - **Phát hiện nặng nhất (H26):** vùng nhớ HMI mà board đọc thông số **trùng hệt** vùng mở ra mạng qua Modbus TCP 502 → **máy nào tới được cổng 502 cũng đổi được thông số bảo vệ của board** (giới hạn gas `$M28`, thời gian làm nguội `$M22`…), vượt mọi cấp quyền HMI.
 - **Hướng giải (không phần cứng):**
-  1. **Thu hẹp vùng Modbus TCP** chỉ còn đúng những ô web cần → mạng không còn chạm tới thông số board; ô "chế độ dịch vụ" đặt ngoài vùng mạng → chỉ người **chạm tại panel** mới mở được (thay chìa khoá cứng).
-  2. **Chốt chặn trong firmware board:** giới hạn cứng trong mã, chỉ nhận đổi thông số bảo vệ khi có phiên dịch vụ từ panel + máy an toàn, ép làm nguội sau xả, cắt gas khi báo cháy — lệnh mạng không vượt được.
+  1. **Thu hẹp vùng Modbus TCP** chỉ còn đúng những ô web cần → máy lạ gửi Modbus thô không còn chạm tới thông số board; ô "chế độ dịch vụ" đặt ngoài vùng Modbus → chỉ mở được bằng **bấm màn panel** (tại máy hoặc qua web đã đăng nhập).
+  2. **Chốt chặn trong firmware board:** giới hạn cứng trong mã, chỉ nhận đổi thông số bảo vệ khi có phiên dịch vụ + máy an toàn, ép làm nguội sau xả, cắt gas khi báo cháy — áp cho mọi nguồn lệnh.
   3. Đổi mật khẩu, tắt dịch vụ, web có đăng nhập + chống lệnh giả, panel chỉ cắm thẳng vào cổng web (tách mạng **không cần switch**).
-  3b. **Rang qua web giữ nguyên cho cả chủ lẫn thợ** (§5.14) nhưng kiểm **theo người, phía máy chủ**: mỗi người một tài khoản web; quyền bấm do máy chủ cấp (không còn tin cờ `?dk=1` trên trình duyệt); mật khẩu VNC không lộ ra trang; một người điều khiển tại một thời điểm; máy chỉ nhận điều khiển từ xa khi người **tại máy** đã bật "Cho phép từ xa"; còi + dải chữ báo **5 s trước** mọi lệnh khởi động (Start batch, bật lửa, Charge); mất kết nối người điều khiển từ xa → máy giữ an toàn + gọi người.
+  3b. **Rang qua web: đã đăng nhập = toàn quyền** (quyết định chủ máy, §5.14) — chủ và thợ làm mọi thứ như tại panel, kể cả cài đặt và chế độ dịch vụ. Chỉ thêm những thứ **không bớt quyền**: mỗi người một tài khoản + mật khẩu chắc (chưa đăng nhập thì không thấy gì — hiện ai trong mạng cũng bấm được); quyền bấm do máy chủ cấp, mật khẩu VNC không lộ ra trang; một người điều khiển mỗi lúc; còi + dải chữ **5 s trước** lệnh khởi động; mất kết nối giữa mẻ → không tăng gas + còi. "Cho phép từ xa" tại máy chỉ là **tuỳ chọn theo máy** (mặc định tắt; bật cho máy bán EU).
   4. Tài khoản theo người, thao tác nhanh, nhật ký chống sửa, hồ sơ CRA.
 - **Cái giá của "không phần cứng":** chống cháy chỉ còn nhờ **phần mềm board** (không có lớp cứng dự phòng) → rủi ro cháy sau biện pháp ở **vùng B** (khách ký), không xuống A. **Bán EU từ 20/01/2027** cần hồ sơ an toàn máy chứng minh chống cháy (bộ đốt EN 298 có sẵn + đánh giá chốt chặn firmware) — **phải hỏi chuyên gia CE trước khi bán EU** (Q14).
 - **Phát hành 6 gói, gói nào xong bán được ngay:** R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → R1 Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (tuần 50) → R2 Cổng web an toàn (tuần 52) → R3 Tài khoản (tuần 9/2027) → R4 Thao tác thông minh (tuần 11) → R5 Truy vết và tuân thủ EU (tuần 17, trước hạn CRA 11/12/2027). **63 người-ngày**, một người làm 50 % thời gian, **không vật tư bắt buộc**.
 - **Cần quyết ngay:** Q1 (bộ đốt loại gì, EN 298?), Q12 (tạo một tài khoản thử trong DIAScreen), Q14 (hỏi chuyên gia CE về bán EU không lớp cứng).
 
-Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối "kỹ sư châu Âu khó tính"). **Rev 9:** áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.
+Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối "kỹ sư châu Âu khó tính"). **Rev 10:** giữ rang qua web cho chủ và thợ (§5.14). **Rev 11:** chủ máy chốt *"đã có mật khẩu thì web toàn quyền"* → bỏ cổng "Cho phép từ xa" bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. **Rev 9:** áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.
 
 ---
 
@@ -151,14 +151,15 @@ A chấp nhận · B chỉ chấp nhận khi biện pháp đã kiểm + chủ t�
 | R-15 | Ai nạp được project có Lua đọc mọi mật khẩu (H24) | 2,3 B | cấm tải ngược + mật khẩu nạp; project chỉ ở kho OTL (R0) | 1,3 A | 1,3 A |
 | R-16 | Phiên dịch vụ bỏ ngỏ | 3,3 **C** | board tự đóng sau 15 phút, cấm bắt đầu mẻ khi đang mở (R1) | — | 1,3 A |
 | R-17 | **Lỗi trong chốt chặn firmware** → không có lớp cứng dự phòng → cháy | — | giới hạn cứng trong mã, thử ATK-14 (board ảo + máy thật), soát mã bằng công cụ, kiểm thử biên (R1) | — | 1,4 **B — rủi ro còn lại, khách ký** |
-| R-18 | **Khởi động từ xa khi có người ở máy** (người văn phòng bấm Start batch / bật lửa / Charge / mixer lúc có người đang ở phễu, cửa lồng, khay) → thương tích | 3,4 **C** | máy chỉ nhận điều khiển từ xa khi người tại máy bật "Cho phép từ xa"; còi + dải chữ 5 s trước lệnh khởi động; dải "Đang điều khiển từ xa: tên" trên HMI; dừng tại máy luôn thắng (R1) | 3,4 C | 1,4 **B — khách ký** (vẫn còn người bỏ qua cảnh báo) |
-| R-19 | Người điều khiển từ xa mở **chế độ dịch vụ** bằng cách bấm qua VNC (bấm qua VNC = chạm tại panel) | 2,3 B | nút "Vào chế độ dịch vụ" **ẩn khi "Cho phép từ xa" đang bật**; tắt "Cho phép từ xa" thì máy chủ ngừng chuyển thao tác bấm (R1) | 2,3 B | 1,3 A |
+| R-18 | **Khởi động từ xa khi có người ở máy** (người văn phòng bấm Start batch / bật lửa / Charge / mixer lúc có người đang ở phễu, cửa lồng, khay) → thương tích | 3,4 **C** | còi + dải chữ 5 s trước lệnh khởi động; dải "Đang điều khiển từ xa: tên" trên HMI; dừng tại máy luôn thắng (R1). **Theo quyết định "web toàn quyền": không có bước người tại máy cho phép** | 3,4 C | **2,4 C** khi tuỳ chọn W-4 tắt (mặc định) — **chủ tài sản chấp nhận theo quyết định toàn quyền**; 1,4 B khi bật W-4 (máy EU) |
+| R-19 | Người đăng nhập web mở **chế độ dịch vụ** / đổi thông số bảo vệ từ văn phòng | — | **được phép** theo quyết định toàn quyền; giới hạn cứng G-1 + điều kiện máy an toàn + nhật ký 5 năm (R1, R5) | — | 2,3 B (đổi được trong biên G-1, có dấu vết) |
 | R-20 | Hai người cùng điều khiển (thợ tại máy + chủ ở văn phòng, hoặc hai máy văn phòng) → lệnh chồng nhau | 3,2 B | máy chủ chỉ cấp quyền bấm cho **một** phiên từ xa; HMI hiện ai đang điều khiển; nhật ký ghi người giữ quyền (R0, R1) | 2,2 A | 2,2 A |
 | R-21 | Mất mạng giữa mẻ khi người văn phòng đang lái | 3,3 **C** | nhịp sống của phiên điều khiển → board: mất quá N s → không cho tăng gas, còi gọi người, quá M s không ai nhận → theo Q15 (R1) | 3,3 C | 2,2 A |
 
 **Kết luận:**
 - **Chỉ R0:** máy **không nối mạng xưởng** (panel + PC cổng đứng riêng) bán được, rủi ro còn lại B; máy **nối mạng xưởng** còn **C** (R-01 nếu VNC còn điều khiển, R-03, R-06) → cần R1.
-- **R0 + R1:** không còn C. Còn **B** (khách ký): R-01, R-02, R-03, R-06, R-08, R-13, **R-17**. Sau R2 / R3 / R5 hạ thêm R-05, R-06, R-09, R-11.
+- **R0 + R1:** còn **B** (khách ký): R-01, R-02, R-03, R-06, R-08, R-13, R-17, R-19. Sau R2 / R3 / R5 hạ thêm R-05, R-06, R-09, R-11.
+- **R-18 (khởi động từ xa khi có người ở máy) còn C** khi để web toàn quyền (tuỳ chọn W-4 tắt) — đây là **lựa chọn có chủ ý của chủ máy**, ghi vào phiếu bàn giao để khách ký; máy bán EU bật W-4 → R-18 về B (Q14).
 - Vì không có lớp cứng, **R-08 và R-17 ở B vĩnh viễn** trong kế hoạch này — đây là cái giá của ràng buộc "không phần cứng", ghi rõ trong hồ sơ giao khách.
 
 ### 3.5 Mức mục tiêu (SL-T) và khả năng thực (SL-C)
@@ -214,7 +215,7 @@ Không thêm phần cứng nên **board là lớp bảo vệ cuối**. Chốt ch
 | Chưa đăng nhập | 0 | — | xem; **Dừng, tắt gas, xả, làm nguội, xác nhận cảnh báo an toàn** |
 | Thợ rang | 1 | — | bắt đầu mẻ, Charge / Drop, chỉnh gas / gió / trống trong giới hạn, chọn hồ sơ, ghi chú mẻ |
 | Trưởng ca | 3 | — | sửa / lưu / xoá hồ sơ, chế độ xả khay, xuất dữ liệu, xoá đồ thị / nhật ký mẻ |
-| Kỹ thuật | 5 | **cần** (mở tại panel) | thời gian cửa, PID, cân, cảm biến, mixer, Preheat |
+| Kỹ thuật | 5 | **cần** (bấm màn panel — tại máy hoặc qua web đã đăng nhập) | thời gian cửa, PID, cân, cảm biến, mixer, Preheat |
 | Kỹ thuật — nhóm bảo vệ | 5 | **cần** + máy an toàn | giới hạn gas, giới hạn ET / BT, ngưỡng báo sớm, thời gian làm nguội — trong biên cứng G-1 |
 | Quản trị (khách) | 8 | — | tài khoản, mật khẩu, mạng, xuất nhật ký |
 | OTL — siêu mật khẩu | 10 | — | nạp / tải project; riêng từng máy, niêm phong |
@@ -223,7 +224,7 @@ Không thêm phần cứng nên **board là lớp bảo vệ cuối**. Chốt ch
 
 - Người cấp ≥ 5 đăng nhập **tại panel** → chạm "Vào chế độ dịch vụ" → nút ghi cờ phiên vào ô **ngoài vùng Modbus TCP** (G-3) → board đọc qua RS485, mở phiên **15 phút** nếu máy an toàn (gas tắt, không mẻ, BT dưới ngưỡng).
 - Mạng không giả được: ô cờ không nằm trong vùng TCP (đo H28: ghi ngoài vùng → ngoại lệ 2).
-- **Rang qua web (§5.14) bấm qua VNC = chạm tại panel** → để người văn phòng không mở được chế độ dịch vụ: nút "Vào chế độ dịch vụ" **ẩn khi "Cho phép từ xa" đang bật**, và "Cho phép từ xa" không bật được khi phiên dịch vụ đang mở. Muốn vào dịch vụ phải ra máy, tắt "Cho phép từ xa" (máy chủ lập tức ngừng chuyển thao tác bấm từ xa).
+- **Bấm qua web (§5.14) = bấm màn panel** → theo quyết định "web toàn quyền", người đã đăng nhập web **mở được chế độ dịch vụ** từ văn phòng. Cái chặn được là **Modbus thô từ máy lạ** (không qua web, không đăng nhập) — vì ô cờ nằm ngoài vùng TCP. Nếu máy bật tuỳ chọn W-4 (máy EU), nút dịch vụ chỉ hiện cho người tại máy.
 - Trong phiên: board nhận thông số kỹ thuật / bảo vệ (trong biên G-1); **không cho bắt đầu mẻ**; hết 15 phút hoặc chạm "Thoát dịch vụ" → đóng; mỗi lần mở / đóng / từ chối → mã sự kiện.
 - **Kiểm tra bắt buộc (GĐ0):** soát toàn bộ macro + phần tử để **không có đường nào chép từ ô trong vùng TCP sang ô cờ phiên** (`dpa_addr_usage`), nếu có thì mạng gián tiếp mở được phiên.
 - Ghép vào lát 2 kế hoạch chế độ vận hành (W40126–129).
@@ -351,20 +352,21 @@ Giới hạn ghi rõ: **không có người soát độc lập thứ hai** → m
 7. **Theo người:** ngôn ngữ VI / EN theo người đăng nhập (T-ACC-13).
 8. **Cảnh báo mở đường:** mã 401–430 → nút an toàn hiện ngay ở cấp 0.
 
-### 5.14 Rang qua web — chủ và thợ (điều khiển từ xa có kiểm soát)
+### 5.14 Rang qua web — chủ và thợ: **đã đăng nhập = toàn quyền**
 
-Cả chủ lẫn thợ thường xuyên rang bằng web 6081 (màn panel nhúng, H29) — đây là tính năng chính, **giữ nguyên trải nghiệm** (vẫn bấm thẳng vào màn panel), chỉ thêm kiểm soát **phía máy chủ** và **phía board**.
+Cả chủ lẫn thợ thường xuyên rang bằng web 6081 (màn panel nhúng, H29) — tính năng chính, giữ nguyên trải nghiệm (bấm thẳng vào màn panel).
 
-**Vai trò trên web** (tài khoản riêng từng người; bỏ cách cấp quyền theo địa chỉ IP `cho_bam.txt`):
+**Quyết định chủ máy 08/10/2026:** *"nếu đã có mật khẩu rồi thì web nên toàn quyền"* → **người đăng nhập web làm được mọi thứ như đứng tại panel**: Start batch, bật lửa, Charge, Drop, mọi nút, Settings, hồ sơ, PC control, **chế độ dịch vụ và thông số bảo vệ**. **Không** cần người tại máy bật "Cho phép từ xa" (W-4 thành tuỳ chọn theo máy, mặc định TẮT).
 
-| Vai trò web | Xem màn + số liệu, xuất báo cáo | Rang qua web (bấm màn panel) | Bật "Cho phép từ xa" | Quản lý tài khoản web |
-|---|---|---|---|---|
-| Chỉ xem (kế toán, khách tham quan) | ✅ | ❌ | ❌ | ❌ |
-| Thợ rang | ✅ | ✅ khi đang giữ quyền điều khiển | chỉ tại máy | ❌ |
-| Chủ / trưởng ca | ✅ | ✅ | chỉ tại máy | ✅ thợ, chỉ xem |
-| Quản trị (khách) | ✅ | ✅ | chỉ tại máy | ✅ |
+| Tài khoản web | Quyền |
+|---|---|
+| **Có mật khẩu** (mỗi người một tài khoản — chủ, thợ, kỹ thuật) | **toàn quyền** như tại panel; cấp quyền HMI (`Level`) vẫn áp như khi đứng tại panel |
+| Chỉ xem (tuỳ chọn — kế toán, khách tham quan) | xem màn + số liệu, xuất báo cáo |
+| **Chưa đăng nhập** | **không thấy gì** (hiện ai trong mạng cũng bấm được — H30, H31) |
 
-Bấm qua web đi qua HMI nên **cấp quyền HMI vẫn áp** (vd thợ không vào được Settings cấp ≥ 3 dù bấm từ web).
+Vì **mật khẩu = toàn quyền**, mật khẩu web phải chắc: mỗi người một tài khoản (không dùng chung), ≥ 10 ký tự, khoá sau 5 lần sai (đã có trong `bao_ve.py`), HTTPS, phiên 12 h, nhật ký đăng nhập; quản trị khách tạo / khoá tài khoản khi người vào / nghỉ việc.
+
+Những quy tắc dưới đây **không bớt quyền** của người đã đăng nhập — chỉ lo người lạ, bấm chồng lệnh và an toàn người đứng ở máy.
 
 **Quy tắc điều khiển từ xa:**
 
@@ -373,11 +375,11 @@ Bấm qua web đi qua HMI nên **cấp quyền HMI vẫn áp** (vd thợ không 
 | W-1 | Trình duyệt **không bao giờ** nối thẳng VNC; web 6081 tự mở VNC và chuyển hình cho phiên đã đăng nhập; mật khẩu VNC chỉ nằm phía máy chủ (sửa H30, H31) | web (R0) |
 | W-2 | Phiên **không giữ quyền điều khiển** → máy chủ **bỏ mọi thao tác chuột / phím** trong luồng VNC (lọc gói bấm của giao thức VNC) — không tin cờ trình duyệt | web (R0) |
 | W-3 | **Một người giữ quyền điều khiển** tại một thời điểm: nút "Xin quyền" / "Trả quyền"; người khác xem trực tiếp | web (R0) |
-| W-4 | Quyền điều khiển từ xa chỉ cấp khi **"Cho phép từ xa" đang bật** — nút trên HMI, **chỉ bật được tại máy** (từ xa chưa có quyền thì không bấm được; màn cạnh máy luôn được); tự tắt khi hết ca / máy rảnh quá 2 giờ / tắt nguồn (Q16) | HMI + web (R1) |
+| W-4 | **Tuỳ chọn theo máy, mặc định TẮT:** "Cho phép từ xa" — khi bật tuỳ chọn này (khuyên cho máy bán EU, Q14), web chỉ được điều khiển khi người tại máy đã bật nút trên HMI. Máy bán VN / châu Á để tắt = web toàn quyền | HMI + web (R1) |
 | W-5 | HMI tại máy luôn hiện dải **"Đang điều khiển từ xa: <tên> — <máy>"** khi có người giữ quyền | HMI + web (R1) |
 | W-6 | **Cảnh báo trước khởi động:** Start batch, bật lửa (Gas command), Charge, chạy mixer / xả khay → board kêu còi + dải chữ **5 s** trước khi làm (Q17); áp cho **mọi nguồn lệnh**, không chỉ web (đúng tinh thần EN 60204-1 về khởi động khi không nhìn thấy cả máy ⚑) | firmware (R1) — dùng còi sẵn có |
 | W-7 | **Nhịp sống phiên điều khiển:** web ghi nhịp mỗi giây khi có người giữ quyền; board mất nhịp quá 10 s giữa mẻ → không cho tăng gas + còi gọi người; quá 60 s không ai nhận → theo Q15 (giữ mẻ hay đóng gas như watchdog PC_Link) | web + firmware (R1) |
-| W-8 | **Không bao giờ từ xa:** thông số bảo vệ, chế độ dịch vụ (nút ẩn khi "Cho phép từ xa" bật — R-19), bật / tắt PC control, nạp project / firmware | HMI + firmware (R1) |
+| W-8 | **Được từ web khi đã đăng nhập:** thông số bảo vệ, chế độ dịch vụ, PC control (theo quyết định toàn quyền). **Chỉ còn không làm từ web:** nạp project / firmware (cần cáp + mật khẩu cấp 10 tại máy). Giới hạn cứng firmware G-1 vẫn áp cho mọi nguồn — chặn giá trị vô lý, không chặn người | HMI + firmware (R1) |
 | W-9 | Nhật ký: mở / đóng phiên, xin / trả quyền, ai giữ quyền lúc nào, từ máy nào; thao tác trên HMI ghi theo tài khoản HMI | web (R0) + R5 |
 | W-10 | **Dừng tại máy luôn thắng:** nút Dừng / E-stop / tắt gas tại panel có hiệu lực bất kể ai đang giữ quyền từ xa | sẵn có — kiểm ATK-18 |
 
@@ -423,11 +425,11 @@ Bấm qua web đi qua HMI nên **cấp quyền HMI vẫn áp** (vd thợ không 
 | ACC-34 | Soát mã bằng công cụ | cppcheck / bandit / pip-audit / ZAP 0 lỗi mức cao mỗi bản | biên bản | mọi gói |
 | ACC-35 | Quyền bấm do máy chủ cấp (W-1, W-2) | mở `panel.html?dk=1` / nối thẳng 6080 / gửi thao tác từ phiên chỉ xem → không bấm được; mã trang không chứa mật khẩu VNC | ATK-16, 17 | R0 |
 | ACC-36 | Một người giữ quyền (W-3) | phiên thứ hai bấm → bị bỏ, hiện "Đang do <tên> điều khiển" | pytest + 2 trình duyệt | R0 |
-| ACC-37 | Vai trò web theo người | 4 vai trò §5.14; bỏ `cho_bam.txt` | pytest | R0 |
-| ACC-38 | "Cho phép từ xa" chỉ bật tại máy (W-4) | từ xa không bật được; tự tắt theo Q16; tắt → máy chủ ngừng chuyển bấm ≤ 1 s | HMIApp + web | R1 |
+| ACC-37 | Tài khoản web theo người: đăng nhập = toàn quyền; chưa đăng nhập = không thấy gì; tuỳ chọn "chỉ xem" | đúng bảng §5.14; bỏ `cho_bam.txt`; mật khẩu ≥ 10 ký tự, khoá 5 lần sai | pytest | R0 |
+| ACC-38 | Tuỳ chọn "Cho phép từ xa" theo máy (W-4) | **tắt (mặc định):** web đã đăng nhập bấm được ngay; **bật (máy EU):** chỉ bấm được khi người tại máy đã bật, tắt → máy chủ ngừng chuyển bấm ≤ 1 s | HMIApp + web | R1 |
 | ACC-39 | Cảnh báo trước khởi động (W-6) | còi + dải chữ đủ 5 s trước Start / bật lửa / Charge / mixer, từ mọi nguồn | board ảo + máy thật | R1 |
 | ACC-40 | Mất nhịp phiên điều khiển (W-7) | rút mạng giữa mẻ → 10 s không tăng gas + còi; 60 s → đúng Q15 | board ảo + web | R1 |
-| ACC-41 | Dịch vụ không mở được từ xa (W-8, R-19) | nút dịch vụ ẩn khi "Cho phép từ xa" bật; không bật được "Cho phép từ xa" khi phiên dịch vụ mở | HMIApp | R1 |
+| ACC-41 | Chế độ dịch vụ qua web có dấu vết (W-8, R-19) | mở / đóng / đổi thông số từ web → nhật ký 5 năm ghi tài khoản web + máy; Modbus thô không mở được (ATK-15) | HMIApp + web | R1 |
 
 ## 7. Kiểm chứng
 
@@ -489,7 +491,7 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 | Gói | Tên đề xuất | Gồm | Khách được gì | Máy đã giao | Công | Tuần |
 |---|---|---|---|---|---|---|
 | **R0** | Bảo mật cơ bản + rang web theo người | mật khẩu riêng từng máy, tắt dịch vụ, `CyberSecurity=1`, cấm tải ngược, **thu hẹp vùng Modbus TCP**, web đăng nhập + chống CSRF; **rang qua web: tài khoản + vai trò, quyền bấm cấp phía máy chủ, một người giữ quyền, giấu mật khẩu VNC** (ACC-01, 02, 03, 16, 18, 21, 35, 36, 37) | đóng mọi lỗ đang mở; mạng không đổi được thông số board; **chủ và thợ vẫn rang trên web như cũ, nhưng theo tài khoản** | **miễn phí** + bản tin | 11 | 42–45 |
-| **R1** | Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa | G-1…G-8, phiên dịch vụ tại panel, RDP; **"Cho phép từ xa" bật tại máy, dải "Đang điều khiển từ xa", còi 5 s trước khởi động, nhịp sống phiên từ xa, ẩn nút dịch vụ khi cho phép từ xa** (ACC-09, 10, 11, 19, 20, 25, 33, 38, 39, 40, 41) | lệnh từ mạng / Artisan không gây được cháy; rang từ văn phòng mà người ở máy luôn được báo trước | cập nhật firmware + HMI, có phí | 14 | 45–50 |
+| **R1** | Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa | G-1…G-8, phiên dịch vụ (bấm màn panel — tại máy hoặc web đã đăng nhập), RDP; **dải "Đang điều khiển từ xa", còi 5 s trước khởi động, nhịp sống phiên từ xa, tuỳ chọn "Cho phép từ xa" theo máy (mặc định tắt)** (ACC-09, 10, 11, 19, 20, 25, 33, 38, 39, 40, 41) | lệnh Modbus lạ / Artisan không gây được cháy; web toàn quyền mà người ở máy luôn được báo trước | cập nhật firmware + HMI, có phí | 14 | 45–50 |
 | **R2** | Cổng web an toàn | PC cổng riêng cấu hình cứng (dùng PC có sẵn; mini PC tuỳ chọn) (ACC-15) | xem / xuất dữ liệu từ văn phòng an toàn | cấu hình lại PC, có phí | 4 | 51–52 |
 | **R3** | Tài khoản và phân quyền | tài khoản (hoặc phương án B), ma trận quyền, lớp chạm, khoá sai, hết phiên, báo cáo ẩn danh, break-glass (ACC-04…08, 17, 22) + GĐ0 còn lại | biết ai làm gì; thợ không sửa cài đặt | cập nhật phần mềm | 13 | 2–9/2027 (Tết tuần 5–6) |
 | **R4** | Thao tác thông minh | §5.13 (ACC-26…32) | đăng nhập ≤ 8 s, không thêm chạm | cập nhật phần mềm (+ đầu đọc nếu mua) | 5 | 9–11 |
@@ -637,7 +639,7 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 | Q13 | Danh sách thợ tối đa bao nhiêu người / máy? | §5.13 |
 | **Q14** | Hỏi chuyên gia CE: chống cháy hạt / khay **chỉ bằng chốt chặn firmware** (không STB) có đủ cho Quy định Máy không? Kèm câu: **điều khiển từ văn phòng (không nhìn thấy máy)** với cảnh báo 5 s + cho phép tại máy có đủ không? | bán EU từ 20/01/2027 |
 | Q15 | Mất kết nối người điều khiển từ xa quá 60 s giữa mẻ: **giữ mẻ chạy** (chỉ khoá tăng gas + còi) hay **đóng gas** như watchdog PC_Link? | W-7, R1 |
-| Q16 | "Cho phép từ xa": ai được bật (thợ cấp 1 hay chủ cấp 3), tự tắt sau bao lâu? | W-4, R1 |
+| ~~Q16~~ | ~~"Cho phép từ xa" ai bật~~ — **đã chốt 08/10: web đã đăng nhập = toàn quyền**; "Cho phép từ xa" chỉ còn là tuỳ chọn theo máy (mặc định tắt, bật cho máy EU) | W-4 |
 | Q17 | Cảnh báo trước khởi động: 5 s đủ chưa, áp cho những lệnh nào? | W-6, R1 |
 
 ## Phụ lục A — Điều khoản cần đối chiếu nguyên văn
