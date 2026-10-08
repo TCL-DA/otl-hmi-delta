@@ -40,18 +40,19 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <a class="c3" href="#m23">5.12 Máy đã giao</a>
 <a class="c3" href="#m24">5.13 Tối ưu thao tác (EN ISO 9241-110 / -11, VDI 3850)</a>
 <a class="c3" href="#m25">5.14 Rang qua web — chủ và thợ: đã đăng nhập = toàn quyền</a>
-<a class="c2" href="#m26">6. Yêu cầu</a>
-<a class="c2" href="#m27">7. Kiểm chứng</a>
-<a class="c3" href="#m28">7.1 GĐ0 — đo khả thi</a>
-<a class="c3" href="#m29">7.2 Thử tấn công</a>
-<a class="c2" href="#m30">8. Thực hiện</a>
-<a class="c3" href="#m31">8.1 Phát hành theo gói — mỗi gói bán được ngay</a>
-<a class="c3" href="#m32">8.2 Chi phí</a>
-<a class="c3" href="#m33">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</a>
-<a class="c3" href="#m34">8.4 Đặc tả từng gói</a>
-<a class="c2" href="#m35">9. FMEA rút gọn</a>
-<a class="c2" href="#m36">10. Câu hỏi chờ quyết</a>
-<a class="c2" href="#m37">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</a></nav><main><h1 id="m0">Kế hoạch an ninh truy cập và quản lý tài khoản — máy rang OTL-30A (HMI Delta DOP-110WS)</h1>
+<a class="c3" href="#m26">5.15 Master / Công nhân — ẩn công thức rang (gói VH, yêu cầu khách 08/10/2026)</a>
+<a class="c2" href="#m27">6. Yêu cầu</a>
+<a class="c2" href="#m28">7. Kiểm chứng</a>
+<a class="c3" href="#m29">7.1 GĐ0 — đo khả thi</a>
+<a class="c3" href="#m30">7.2 Thử tấn công</a>
+<a class="c2" href="#m31">8. Thực hiện</a>
+<a class="c3" href="#m32">8.1 Phát hành theo gói — mỗi gói bán được ngay</a>
+<a class="c3" href="#m33">8.2 Chi phí</a>
+<a class="c3" href="#m34">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</a>
+<a class="c3" href="#m35">8.4 Đặc tả từng gói</a>
+<a class="c2" href="#m36">9. FMEA rút gọn</a>
+<a class="c2" href="#m37">10. Câu hỏi chờ quyết</a>
+<a class="c2" href="#m38">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</a></nav><main><h1 id="m0">Kế hoạch an ninh truy cập và quản lý tài khoản — máy rang OTL-30A (HMI Delta DOP-110WS)</h1>
 <table>
 <thead>
 <tr>
@@ -62,7 +63,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tbody>
 <tr>
 <td>Bản</td>
-<td><strong>Rev 12 — 08/10/2026</strong> (Rev 1–11 cùng ngày ở <code>luu-tru/tai-khoan-rev1…11/</code>)</td>
+<td><strong>Rev 13 — 08/10/2026</strong> (Rev 1–12 cùng ngày ở <code>luu-tru/tai-khoan-rev1…12/</code>)</td>
 </tr>
 <tr>
 <td>Trạng thái</td>
@@ -96,10 +97,10 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </ol>
 </li>
 <li><strong>Cái giá của &quot;không phần cứng&quot;:</strong> chống cháy chỉ còn nhờ <strong>phần mềm board</strong> (không có lớp cứng dự phòng) → rủi ro cháy sau biện pháp ở <strong>vùng B</strong> (khách ký), không xuống A. <strong>Bán EU từ 20/01/2027</strong> cần hồ sơ an toàn máy chứng minh chống cháy (bộ đốt EN 298 có sẵn + đánh giá chốt chặn firmware) — <strong>phải hỏi chuyên gia CE trước khi bán EU</strong> (Q14).</li>
-<li><strong>Phát hành 6 gói, gói nào xong bán được ngay:</strong> R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → R1 Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (tuần 50) → R2 Cổng web an toàn (tuần 52) → R3 Tài khoản (tuần 9/2027) → R4 Thao tác thông minh (tuần 11) → R5 Truy vết và tuân thủ EU (tuần 17, trước hạn CRA 11/12/2027). <strong>63 người-ngày</strong>, một người làm 50 % thời gian, <strong>không vật tư bắt buộc</strong>.</li>
+<li><strong>Phát hành 7 gói, gói nào xong bán được ngay:</strong> R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → R1 Chốt chặn board + chế độ dịch vụ + an toàn điều khiển từ xa (tuần 50) → <strong>VH Master / Công nhân — ẩn công thức rang</strong> (yêu cầu khách, tuần 5/2027) → R2 Cổng web an toàn (tuần 7) → R3 Tài khoản (tuần 13) → R4 Thao tác thông minh (tuần 15) → R5 Truy vết và tuân thủ EU (tuần 22, trước hạn CRA 11/12/2027). <strong>≈ 77 người-ngày</strong>, một người làm 50 % thời gian, <strong>không vật tư bắt buộc</strong>.</li>
 <li><strong>Cần quyết ngay:</strong> Q1 (bộ đốt loại gì, EN 298?), Q12 (tạo một tài khoản thử trong DIAScreen), Q14 (hỏi chuyên gia CE về bán EU không lớp cứng).</li>
 </ul>
-<p>Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối &quot;kỹ sư châu Âu khó tính&quot;). <strong>Rev 10:</strong> giữ rang qua web cho chủ và thợ (§5.14). <strong>Rev 11:</strong> chủ máy chốt <em>&quot;đã có mật khẩu thì web toàn quyền&quot;</em> → bỏ cổng &quot;Cho phép từ xa&quot; bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. <strong>Rev 12:</strong> chủ máy chốt <strong>nút Khoá web tại máy</strong> (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. <strong>Rev 9:</strong> áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.</p>
+<p>Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối &quot;kỹ sư châu Âu khó tính&quot;). <strong>Rev 10:</strong> giữ rang qua web cho chủ và thợ (§5.14). <strong>Rev 11:</strong> chủ máy chốt <em>&quot;đã có mật khẩu thì web toàn quyền&quot;</em> → bỏ cổng &quot;Cho phép từ xa&quot; bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. <strong>Rev 13:</strong> yêu cầu khách <strong>Master / Công nhân</strong> — thêm §5.15 + gói VH (PIN công nhân, web chỉ tiến độ, 30 hồ sơ, dựng trên v28). <strong>Rev 12:</strong> chủ máy chốt <strong>nút Khoá web tại máy</strong> (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. <strong>Rev 9:</strong> áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.</p>
 <hr />
 <h2 id="m1">1. Mục tiêu, vai trò, ranh giới, giả định</h2>
 <p><strong>Mục tiêu đo được:</strong></p>
@@ -866,6 +867,12 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>bắt đầu mẻ, Charge / Drop, chỉnh gas / gió / trống trong giới hạn, chọn hồ sơ, ghi chú mẻ</td>
 </tr>
 <tr>
+<td><strong>Công nhân</strong> (chế độ VH)</td>
+<td>1 + PIN</td>
+<td>—</td>
+<td><strong>chỉ rang auto</strong> theo &quot;Hồ sơ số N&quot; Master cho phép; <strong>không thấy</strong> đồ thị, BT / ET / RoR, gas / gió / trống, mốc, nội dung hồ sơ; vẫn bấm Xả khẩn, Tắt lửa, Sấy lồng, Làm nguội, Tắt chuông (§5.15)</td>
+</tr>
+<tr>
 <td>Trưởng ca</td>
 <td>3</td>
 <td>—</td>
@@ -1236,6 +1243,10 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td><strong>toàn quyền</strong> như tại panel; cấp quyền HMI (<code>Level</code>) vẫn áp như khi đứng tại panel</td>
 </tr>
 <tr>
+<td><strong>Công nhân</strong> (PIN, chế độ VH)</td>
+<td><strong>chỉ màn tiến độ như HMI</strong> (§5.15); không thấy thanh số liệu, mẻ cũ, báo cáo, Excel, Artisan, thẻ nhớ</td>
+</tr>
+<tr>
 <td>Chỉ xem (tuỳ chọn — kế toán, khách tham quan)</td>
 <td>xem màn + số liệu, xuất báo cáo</td>
 </tr>
@@ -1310,7 +1321,48 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tbody>
 </table>
 <p><strong>Thao tác giữ nhanh:</strong> thợ đăng nhập web một lần mỗi ca (cookie 12 h, đã có trong <code>bao_ve.py</code>); &quot;Xin quyền&quot; một chạm; nếu không ai giữ quyền thì người đầu tiên bấm vào màn panel được cấp luôn (không cần nút).</p>
-<h2 id="m26">6. Yêu cầu</h2>
+<h3 id="m26">5.15 Master / Công nhân — ẩn công thức rang (gói VH, yêu cầu khách 08/10/2026)</h3>
+<p>Khách muốn: <strong>Master</strong> (thợ rang giỏi) toàn quyền; <strong>công nhân</strong> chỉ rang auto, <strong>không được xem giản đồ, nhiệt độ, gas, gió</strong> — chỉ biết đang rang <strong>hồ sơ số mấy</strong>. Chi tiết đã có ở kế hoạch riêng <code>100_OTL_06ALS - CMS - Cacao\docs\plan\2026-09-11-che-do-van-hanh-an-thong-so.md</code> (Rev 3: chốt #16–#19; lát code 1 xong, chưa nạp).</p>
+<table>
+<thead>
+<tr>
+<th>Mục</th>
+<th>Master</th>
+<th>Công nhân</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vào máy</td>
+<td>tài khoản HMI / web (mật khẩu)</td>
+<td><strong>chọn tên + PIN 6 số</strong> (chốt #16) — biết ai rang mẻ nào</td>
+</tr>
+<tr>
+<td>Rang</td>
+<td>toàn quyền (tay, auto, soạn hồ sơ)</td>
+<td><strong>chỉ auto</strong>, chọn &quot;Hồ sơ số N&quot; trong <strong>30 hồ sơ</strong> Master tích cho phép (mặt nạ 2 ô <code>$M63</code> + <code>$M66</code>)</td>
+</tr>
+<tr>
+<td>Thấy</td>
+<td>mọi thứ</td>
+<td>vòng tiến độ %, giai đoạn, thời gian còn lại, mẻ số N, số mẻ còn của ca, đèn 3 màu, mã lỗi E1–E9</td>
+</tr>
+<tr>
+<td>Không thấy</td>
+<td>—</td>
+<td>đồ thị, BT / ET / RoR, gas / gió / trống, mốc nhiệt, ngày giờ hồ sơ, nội dung hồ sơ</td>
+</tr>
+<tr>
+<td>Web 6081</td>
+<td>toàn quyền (§5.14)</td>
+<td><strong>chỉ tiến độ như HMI</strong> (chốt #17); mẻ cũ, báo cáo, Excel, Artisan chỉ Master</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ẩn ở nguồn, không chỉ giấu màn:</strong> khi máy ở chế độ VH (<code>opMode = 1</code>), <strong>board ngừng gửi số lên HMI</strong> (ghi 0) và tắt ghi đồ thị → màn HMI, hình VNC trên web, Lua ghi USB đều trống theo; màn hồ sơ / lịch sử / so sánh khoá bằng cấp quyền HMI; Lua không ghi đường cong. Máy <strong>tự về chế độ công nhân</strong> sau 10 phút không ai chạm (trừ khi đang rang / sấy lồng).</p>
+<p><strong>Không bịt được bằng phần mềm</strong> (ghi biên bản bàn giao): cổng Artisan / RS485 trong tủ, thẻ nhớ → khoá tủ có sẵn + niêm phong.</p>
+<p><strong>Liên quan an ninh:</strong> lớp ẩn này là chống <strong>nhân viên đứng máy</strong> đọc công thức; chống người có laptop / mạng là việc của R0–R2. Công nhân không vào được chế độ dịch vụ, không đổi cài đặt.</p>
+<h2 id="m27">6. Yêu cầu</h2>
 <table>
 <thead>
 <tr>
@@ -1603,6 +1655,34 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>R1</td>
 </tr>
 <tr>
+<td>ACC-42</td>
+<td>Chế độ VH ẩn ở nguồn</td>
+<td><code>opMode = 1</code>: mọi ô số (BT / ET / RoR / gas / gió / trống / mốc / hồ sơ) trên HMI = 0, đồ thị không ghi, hình VNC trên web không có số</td>
+<td>board ảo + HMIApp</td>
+<td>VH</td>
+</tr>
+<tr>
+<td>ACC-43</td>
+<td>Công nhân chỉ chọn hồ sơ được phép</td>
+<td>chọn số ngoài mặt nạ 30 bit → board từ chối, giữ hồ sơ cũ</td>
+<td>board ảo</td>
+<td>VH</td>
+</tr>
+<tr>
+<td>ACC-44</td>
+<td>PIN công nhân + nhật ký</td>
+<td>sai PIN 5 lần khoá; tên công nhân vào <code>oplog.csv</code> + nhật ký web theo từng mẻ</td>
+<td>HMIApp + web</td>
+<td>VH</td>
+</tr>
+<tr>
+<td>ACC-45</td>
+<td>Web vai trò Công nhân</td>
+<td>chỉ thấy màn tiến độ; gọi thẳng API mẻ cũ / Excel / Artisan → 403</td>
+<td>pytest</td>
+<td>VH</td>
+</tr>
+<tr>
 <td>ACC-41</td>
 <td>Chế độ dịch vụ qua web có dấu vết (W-8, R-19)</td>
 <td>mở / đóng / đổi thông số từ web → nhật ký 5 năm ghi tài khoản web + máy; Modbus thô không mở được (ATK-15)</td>
@@ -1611,8 +1691,8 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h2 id="m27">7. Kiểm chứng</h2>
-<h3 id="m28">7.1 GĐ0 — đo khả thi</h3>
+<h2 id="m28">7. Kiểm chứng</h2>
+<h3 id="m29">7.1 GĐ0 — đo khả thi</h3>
 <table>
 <thead>
 <tr>
@@ -1728,7 +1808,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tbody>
 </table>
 <p>Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại; T-ACC-12 → tên cố định trong project; T-ACC-13 → nút ngôn ngữ tay; <strong>T-ACC-15 không thu hẹp được</strong> → R-02 giữ C khi máy nối mạng → chỉ bán máy không nối mạng cho tới khi có cách khác (tách bảng nối tiếp / TCP bằng đổi vùng nhớ board đọc).</p>
-<h3 id="m29">7.2 Thử tấn công</h3>
+<h3 id="m30">7.2 Thử tấn công</h3>
 <table>
 <thead>
 <tr>
@@ -1831,8 +1911,8 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tbody>
 </table>
 <p><strong>Người kiểm (không Codex):</strong> công cụ tự động (ACC-34) + phiên soát riêng của Claude + <strong>chủ máy tự chạy phiếu thử</strong> (script có sẵn, ghi kết quả). Thử với 3 thợ cho UX. Tuỳ chọn: kiểm xâm nhập bên ngoài trước lô EU đầu tiên (Q11).</p>
-<h2 id="m30">8. Thực hiện</h2>
-<h3 id="m31">8.1 Phát hành theo gói — mỗi gói bán được ngay</h3>
+<h2 id="m31">8. Thực hiện</h2>
+<h3 id="m32">8.1 Phát hành theo gói — mỗi gói bán được ngay</h3>
 <p><strong>Luật &quot;bán được&quot;</strong> (mọi gói): chỉ dựa gói trước, có cờ bật / tắt · lắp được lên máy đã giao bằng <strong>cập nhật phần mềm</strong>, không mất dữ liệu · không kém an toàn / không chậm thao tác hơn bản trước · đạt kiểm của gói + ACC-34 · có ghi chú phát hành + phần manual + <strong>rủi ro còn lại khi dừng ở gói</strong> · có số phiên bản + mã băm · có tên thương mại + một câu giá trị (Q8).</p>
 <table>
 <thead>
@@ -1866,13 +1946,22 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>45–50</td>
 </tr>
 <tr>
+<td><strong>VH</strong></td>
+<td>Master / Công nhân — ẩn công thức rang</td>
+<td>chế độ VẬN HÀNH (kế hoạch 11/09 Rev 3): board ngừng gửi số khi <code>opMode = 1</code>, màn VẬN HÀNH trên v28 (lưới 30 &quot;Hồ sơ N&quot;, vòng %), PIN công nhân, mặt nạ 30 hồ sơ, 3 chốt chống rang lố, 9 mã lỗi E, <code>oplog.csv</code>, web vai trò Công nhân chỉ tiến độ, Lua không ghi đường cong (ACC-42…45)</td>
+<td><strong>Master giữ bí mật công thức rang</strong>, công nhân vẫn rang được đều tay</td>
+<td>cập nhật firmware + HMI + web, có phí</td>
+<td>13,5</td>
+<td>51/2026–5/2027</td>
+</tr>
+<tr>
 <td><strong>R2</strong></td>
 <td>Cổng web an toàn</td>
 <td>PC cổng riêng cấu hình cứng (dùng PC có sẵn; mini PC tuỳ chọn) (ACC-15)</td>
 <td>xem / xuất dữ liệu từ văn phòng an toàn</td>
 <td>cấu hình lại PC, có phí</td>
 <td>4</td>
-<td>51–52</td>
+<td>6–7/2027</td>
 </tr>
 <tr>
 <td><strong>R3</strong></td>
@@ -1881,7 +1970,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>biết ai làm gì; thợ không sửa cài đặt</td>
 <td>cập nhật phần mềm</td>
 <td>13</td>
-<td>2–9/2027 (Tết tuần 5–6)</td>
+<td>8–13/2027</td>
 </tr>
 <tr>
 <td><strong>R4</strong></td>
@@ -1890,7 +1979,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>đăng nhập ≤ 8 s, không thêm chạm</td>
 <td>cập nhật phần mềm (+ đầu đọc nếu mua)</td>
 <td>5</td>
-<td>9–11</td>
+<td>13–15</td>
 </tr>
 <tr>
 <td><strong>R5</strong></td>
@@ -1899,7 +1988,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>hồ sơ cho thanh tra; bằng chứng 5 năm</td>
 <td>có phí</td>
 <td>16</td>
-<td>11–17</td>
+<td>15–22</td>
 </tr>
 <tr>
 <td></td>
@@ -1907,7 +1996,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td></td>
 <td></td>
 <td></td>
-<td><strong>63</strong></td>
+<td><strong>76,5</strong></td>
 <td></td>
 </tr>
 </tbody>
@@ -1943,14 +2032,14 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>+ R3 + R5</td>
 </tr>
 <tr>
-<td>R4</td>
-<td>gói bán thêm, không bắt buộc</td>
+<td>R4, VH</td>
+<td>gói bán thêm theo nhu cầu khách (VH: khách muốn giữ bí mật công thức rang), không bắt buộc pháp lý</td>
 <td></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Lịch</strong> (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được <strong>tuần 45/2026</strong> · R1 tuần 50 · R2 tuần 52 · R3 tuần 9/2027 · R4 tuần 11 · R5 tuần 17 (khoảng cuối tháng 4/2027). Chậm thì giữ R0 → R1 → R2, lùi R3–R5.</p>
-<h3 id="m32">8.2 Chi phí</h3>
+<p><strong>Lịch</strong> (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được <strong>tuần 45/2026</strong> · R1 tuần 50 · <strong>VH tuần 5/2027</strong> (sau Tết) · R2 tuần 7 · R3 tuần 13 · R4 tuần 15 · R5 tuần 22 (khoảng đầu tháng 6/2027). Muốn VH sớm hơn thì đổi chỗ VH lên trước R1 (VH không phụ thuộc R1, chỉ cần R0 cho phần web). Chậm thì giữ R0 → R1 → R2, lùi R3–R5.</p>
+<h3 id="m33">8.2 Chi phí</h3>
 <p><strong>Không có vật tư bắt buộc.</strong> Chi phí gồm:</p>
 <table>
 <thead>
@@ -1962,7 +2051,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </thead>
 <tbody>
 <tr>
-<td>Công phát triển 63 người-ngày</td>
+<td>Công phát triển ≈ 77 người-ngày (63 + gói VH 13,5)</td>
 <td>có</td>
 <td>§8.1</td>
 </tr>
@@ -1998,7 +2087,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h3 id="m33">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</h3>
+<h3 id="m34">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</h3>
 <table>
 <thead>
 <tr>
@@ -2061,8 +2150,8 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h3 id="m34">8.4 Đặc tả từng gói</h3>
-<h4 id="m35">R0 — Bảo mật cơ bản + rang web theo người (11 ngày · tuần 42–45/2026)</h4>
+<h3 id="m35">8.4 Đặc tả từng gói</h3>
+<h4 id="m36">R0 — Bảo mật cơ bản + rang web theo người (11 ngày · tuần 42–45/2026)</h4>
 <table>
 <thead>
 <tr>
@@ -2130,7 +2219,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <li><strong>Rủi ro còn lại:</strong> máy không nối mạng: B (khách ký). Máy nối mạng: R-03, R-06 còn C → cần R1.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Không còn mật khẩu mặc định; từ mạng không ai đổi được cài đặt máy; chủ và thợ vẫn rang trên web, mỗi người một tài khoản, mỗi lúc một người điều khiển.&quot;</em></li>
 </ul>
-<h4 id="m35">R1 — Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (14 ngày · tuần 45–50)</h4>
+<h4 id="m36">R1 — Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (14 ngày · tuần 45–50)</h4>
 <table>
 <thead>
 <tr>
@@ -2194,35 +2283,94 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <li><strong>Rủi ro còn lại:</strong> không còn C; B: R-01, 02, 03, 06, 08, 13, <strong>17, 18</strong> (khách ký).</li>
 <li><strong>Câu bán:</strong> <em>&quot;Rang từ văn phòng được, nhưng máy luôn kêu báo trước khi khởi động và người ở máy luôn dừng được; lệnh từ mạng không thể làm máy cháy.&quot;</em></li>
 </ul>
-<h4 id="m35">R2 — Cổng web an toàn (4 ngày · tuần 51–52)</h4>
+<h4 id="m36">VH — Master / Công nhân: ẩn công thức rang (13,5 ngày · tuần 51/2026 – 5/2027)</h4>
+<table>
+<thead>
+<tr>
+<th>Việc</th>
+<th>Ở đâu</th>
+<th>Công</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spec máy phụ <code>opState</code> + <code>Config.h</code> (<code>MACHINE_HAS_OPERATOR_MODE</code>, <code>OP_RELOCK_SEC</code>)</td>
+<td>skill <code>quy-trinh-dieu-khien-may-rang</code>, <code>Config.h</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Nền thanh ghi <code>$M62…$M66</code>, <code>40126…40129</code>, khung <code>rwMemHMICfg()</code> 5 ô</td>
+<td><code>Define.h</code>, <code>Modbus_Master.h</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Móc lát 1 (<code>OperatorMode.h</code>, đã có + test 31/31) vào luồng: ngừng ghi số, tắt đồ thị, chặn hồ sơ ngoài mặt nạ 30 bit, 3 chốt chống rang lố, giữ / xả theo lỗi, <code>oplog.csv</code></td>
+<td><code>Program.h</code>, <code>Modbus_Master.h</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td>Màn VẬN HÀNH trên v28 (lưới 30 &quot;Hồ sơ N&quot;, vòng %, giai đoạn, còn lại, đèn 3 màu, E1–E9) + chọn tên + PIN công nhân + khoá màn hồ sơ / lịch sử / so sánh bằng cấp HMI</td>
+<td>project v28</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Lua: không ghi đường cong khi <code>opMode = 1</code></td>
+<td>Lua USB</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td>Web: vai trò Công nhân chỉ tiến độ; API mẻ cũ / Excel / Artisan chỉ Master</td>
+<td><code>panel_web.py</code>, <code>ui.html</code></td>
+<td>2</td>
+</tr>
+<tr>
+<td>Thử 12 kịch bản trên board ảo + 2 mẻ máy thật</td>
+<td><code>fw_sim</code>, xưởng</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td>Tờ A4 dán máy (9 mã lỗi + nút), 2 trang cho Master, biên bản bàn giao (giới hạn: cổng Artisan, RS485, thẻ nhớ → khoá tủ + niêm phong)</td>
+<td><code>manual-otl</code></td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Cần có trước:</strong> R0 (đăng nhập web theo người). Không phụ thuộc R1 → đổi chỗ lên trước R1 được nếu khách cần sớm.</li>
+<li><strong>Máy đã giao:</strong> dừng ≈ 2 giờ (nạp firmware + HMI + web, tạo PIN công nhân, Master tích hồ sơ cho phép).</li>
+<li><strong>Kiểm để bán:</strong> ACC-42…45, release-check, RAM &lt; 88 %, 12 kịch bản board ảo.</li>
+<li><strong>Còn chờ:</strong> dải kg công nhân được nhập (giả định 24–36 kg); xác nhận công nhân được chỉnh kg / số mẻ cả ca / nạp tay ↔ tự động.</li>
+<li><strong>Câu bán:</strong> <em>&quot;Master giữ bí mật công thức rang; công nhân chỉ chọn số hồ sơ và bấm rang, máy tự rang đúng hồ sơ, mẻ nào ai rang đều có ghi.&quot;</em></li>
+</ul>
+<h4 id="m36">R2 — Cổng web an toàn (4 ngày · tuần 6–7/2027)</h4>
 <ul>
 <li><strong>Việc:</strong> chọn / chuẩn bị PC riêng cho máy, nâng HĐH còn hỗ trợ, tắt SMB / RDP, tường lửa, không bắc cầu 2 card, HTTPS, tài khoản dịch vụ không quản trị, sao lưu hằng ngày, ảnh cài đặt chuẩn; quét nmap + ZAP.</li>
 <li><strong>Máy đã giao:</strong> ≈ 2 giờ cấu hình lại PC (hoặc thay PC nếu khách muốn).</li>
 <li><strong>Kiểm:</strong> ACC-15, 34; ATK-01, 02, 12.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Xem mẻ và tải báo cáo từ văn phòng, máy tính cổng được khoá chặt và cập nhật đều.&quot;</em></li>
 </ul>
-<h4 id="m35">R3 — Tài khoản và phân quyền (13 ngày · tuần 2–9/2027)</h4>
+<h4 id="m36">R3 — Tài khoản và phân quyền (13 ngày · tuần 8–13/2027)</h4>
 <ul>
 <li><strong>Việc:</strong> GĐ0 còn lại (cần Q12) → chốt §5.3 / §5.4; ma trận quyền; nút thợ khoá bằng lớp chạm, cấp ≥ 3 dùng <code>Level</code>; màn đăng nhập v28; khoá sai, <code>FirstLogin</code>; lớp chạm &quot;cần cấp N&quot;; báo cáo ẩn danh; break-glass; phụ lục manual; chấm UI/UX ≥ 84.</li>
 <li><strong>Máy đã giao:</strong> 1–2 giờ + tạo tài khoản cùng khách.</li>
 <li><strong>Kiểm:</strong> ACC-04…08, 17, 22, 34.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Mỗi thợ một tài khoản; thợ chỉ rang, không đổi cài đặt; xem được ai làm gì.&quot;</em></li>
 </ul>
-<h4 id="m35">R4 — Thao tác thông minh (5 ngày · tuần 9–11)</h4>
+<h4 id="m36">R4 — Thao tác thông minh (5 ngày · tuần 13–15)</h4>
 <ul>
 <li><strong>Việc:</strong> §5.13 điểm 1–8; đo UX-01…09 trên HMIApp; thử 3 thợ đeo găng.</li>
 <li><strong>Máy đã giao:</strong> 1 giờ (+ đầu đọc nếu mua).</li>
 <li><strong>Kiểm:</strong> ACC-26…32.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Đăng nhập trong vài giây, trưởng ca sửa ngay trên máy thợ, máy tự nói vì sao bị chặn.&quot;</em></li>
 </ul>
-<h4 id="m35">R5 — Truy vết và tuân thủ EU (16 ngày · tuần 11–17)</h4>
+<h4 id="m36">R5 — Truy vết và tuân thủ EU (16 ngày · tuần 15–22)</h4>
 <ul>
 <li><strong>Việc:</strong> nhật ký chuỗi băm + neo (2 tệp 1 năm / 5 năm); kiểm phiên bản lúc chạy; báo cáo Excel nhật ký theo người; SBOM; thời gian hỗ trợ; quy trình lỗ hổng CRA; DPIA; manual VI / EN / DE (skill <code>manual-otl</code>, PDF có bookmark); đối chiếu điều khoản Phụ lục A.</li>
 <li><strong>Máy đã giao:</strong> 1 giờ + giao tài liệu.</li>
 <li><strong>Kiểm:</strong> ACC-12, 13, 14, 23, 24, 34; ATK-08, 12.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Đủ hồ sơ an ninh mạng theo luật EU, mọi can thiệp vào máy có bằng chứng 5 năm.&quot;</em></li>
 </ul>
-<h2 id="m35">9. FMEA rút gọn</h2>
+<h2 id="m36">9. FMEA rút gọn</h2>
 <table>
 <thead>
 <tr>
@@ -2294,7 +2442,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h2 id="m36">10. Câu hỏi chờ quyết</h2>
+<h2 id="m37">10. Câu hỏi chờ quyết</h2>
 <table>
 <thead>
 <tr>
@@ -2381,7 +2529,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h2 id="m37">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</h2>
+<h2 id="m38">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</h2>
 <table>
 <thead>
 <tr>

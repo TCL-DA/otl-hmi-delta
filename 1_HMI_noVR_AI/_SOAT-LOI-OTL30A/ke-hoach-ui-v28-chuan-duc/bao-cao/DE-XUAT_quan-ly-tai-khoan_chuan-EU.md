@@ -2,7 +2,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| Bản | **Rev 12 — 08/10/2026** (Rev 1–11 cùng ngày ở `luu-tru/tai-khoan-rev1…11/`) |
+| Bản | **Rev 13 — 08/10/2026** (Rev 1–12 cùng ngày ở `luu-tru/tai-khoan-rev1…12/`) |
 | Trạng thái | Đề xuất chờ duyệt — **chưa sửa file .dpa, firmware, web hay mạng nào** |
 | Ràng buộc (chủ máy 08/10) | **Không thêm phần cứng** (không STB, không công tắc chìa, không rơ le, không switch), **không sửa bản vẽ EPLAN**, **không có Codex** — mọi biện pháp bằng phần mềm, firmware, cấu hình, quy trình. **Rang qua web 6081 (màn panel nhúng) là cách dùng chính của cả chủ lẫn thợ — phải giữ; đã đăng nhập bằng mật khẩu thì web toàn quyền** |
 | Phạm vi | Máy OTL-30A: board STM32, HMI Delta DOP-110WS (v28, đo trên AP4I và panel thật 08/10), cổng web 6081 / noVNC, mọi đường nối ra ngoài |
@@ -19,10 +19,10 @@
   3b. **Rang qua web: đã đăng nhập = toàn quyền** (quyết định chủ máy, §5.14) — chủ và thợ làm mọi thứ như tại panel, kể cả cài đặt và chế độ dịch vụ. **Nút "Khoá web" tại máy** (nút Lock có sẵn, đổi nghĩa): khoá → web chỉ xem, người tại máy vẫn dùng panel bình thường; chỉ mở được tại máy; giữ trạng thái khi mất điện. Thêm những thứ **không bớt quyền**: mỗi người một tài khoản + mật khẩu chắc (chưa đăng nhập thì không thấy gì); quyền bấm do máy chủ cấp, mật khẩu VNC không lộ; một người điều khiển mỗi lúc; còi + dải chữ **5 s trước** lệnh khởi động; mất kết nối giữa mẻ → không tăng gas + còi.
   4. Tài khoản theo người, thao tác nhanh, nhật ký chống sửa, hồ sơ CRA.
 - **Cái giá của "không phần cứng":** chống cháy chỉ còn nhờ **phần mềm board** (không có lớp cứng dự phòng) → rủi ro cháy sau biện pháp ở **vùng B** (khách ký), không xuống A. **Bán EU từ 20/01/2027** cần hồ sơ an toàn máy chứng minh chống cháy (bộ đốt EN 298 có sẵn + đánh giá chốt chặn firmware) — **phải hỏi chuyên gia CE trước khi bán EU** (Q14).
-- **Phát hành 6 gói, gói nào xong bán được ngay:** R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → R1 Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (tuần 50) → R2 Cổng web an toàn (tuần 52) → R3 Tài khoản (tuần 9/2027) → R4 Thao tác thông minh (tuần 11) → R5 Truy vết và tuân thủ EU (tuần 17, trước hạn CRA 11/12/2027). **63 người-ngày**, một người làm 50 % thời gian, **không vật tư bắt buộc**.
+- **Phát hành 7 gói, gói nào xong bán được ngay:** R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → R1 Chốt chặn board + chế độ dịch vụ + an toàn điều khiển từ xa (tuần 50) → **VH Master / Công nhân — ẩn công thức rang** (yêu cầu khách, tuần 5/2027) → R2 Cổng web an toàn (tuần 7) → R3 Tài khoản (tuần 13) → R4 Thao tác thông minh (tuần 15) → R5 Truy vết và tuân thủ EU (tuần 22, trước hạn CRA 11/12/2027). **≈ 77 người-ngày**, một người làm 50 % thời gian, **không vật tư bắt buộc**.
 - **Cần quyết ngay:** Q1 (bộ đốt loại gì, EN 298?), Q12 (tạo một tài khoản thử trong DIAScreen), Q14 (hỏi chuyên gia CE về bán EU không lớp cứng).
 
-Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối "kỹ sư châu Âu khó tính"). **Rev 10:** giữ rang qua web cho chủ và thợ (§5.14). **Rev 11:** chủ máy chốt *"đã có mật khẩu thì web toàn quyền"* → bỏ cổng "Cho phép từ xa" bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. **Rev 12:** chủ máy chốt **nút Khoá web tại máy** (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. **Rev 9:** áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.
+Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối "kỹ sư châu Âu khó tính"). **Rev 10:** giữ rang qua web cho chủ và thợ (§5.14). **Rev 11:** chủ máy chốt *"đã có mật khẩu thì web toàn quyền"* → bỏ cổng "Cho phép từ xa" bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. **Rev 13:** yêu cầu khách **Master / Công nhân** — thêm §5.15 + gói VH (PIN công nhân, web chỉ tiến độ, 30 hồ sơ, dựng trên v28). **Rev 12:** chủ máy chốt **nút Khoá web tại máy** (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. **Rev 9:** áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.
 
 ---
 
@@ -214,6 +214,7 @@ Không thêm phần cứng nên **board là lớp bảo vệ cuối**. Chốt ch
 |---|---|---|---|
 | Chưa đăng nhập | 0 | — | xem; **Dừng, tắt gas, xả, làm nguội, xác nhận cảnh báo an toàn** |
 | Thợ rang | 1 | — | bắt đầu mẻ, Charge / Drop, chỉnh gas / gió / trống trong giới hạn, chọn hồ sơ, ghi chú mẻ |
+| **Công nhân** (chế độ VH) | 1 + PIN | — | **chỉ rang auto** theo "Hồ sơ số N" Master cho phép; **không thấy** đồ thị, BT / ET / RoR, gas / gió / trống, mốc, nội dung hồ sơ; vẫn bấm Xả khẩn, Tắt lửa, Sấy lồng, Làm nguội, Tắt chuông (§5.15) |
 | Trưởng ca | 3 | — | sửa / lưu / xoá hồ sơ, chế độ xả khay, xuất dữ liệu, xoá đồ thị / nhật ký mẻ |
 | Kỹ thuật | 5 | **cần** (bấm màn panel — tại máy hoặc qua web đã đăng nhập) | thời gian cửa, PID, cân, cảm biến, mixer, Preheat |
 | Kỹ thuật — nhóm bảo vệ | 5 | **cần** + máy an toàn | giới hạn gas, giới hạn ET / BT, ngưỡng báo sớm, thời gian làm nguội — trong biên cứng G-1 |
@@ -369,6 +370,7 @@ Cả chủ lẫn thợ thường xuyên rang bằng web 6081 (màn panel nhúng,
 | Tài khoản web | Quyền |
 |---|---|
 | **Có mật khẩu** (mỗi người một tài khoản — chủ, thợ, kỹ thuật) | **toàn quyền** như tại panel; cấp quyền HMI (`Level`) vẫn áp như khi đứng tại panel |
+| **Công nhân** (PIN, chế độ VH) | **chỉ màn tiến độ như HMI** (§5.15); không thấy thanh số liệu, mẻ cũ, báo cáo, Excel, Artisan, thẻ nhớ |
 | Chỉ xem (tuỳ chọn — kế toán, khách tham quan) | xem màn + số liệu, xuất báo cáo |
 | **Chưa đăng nhập** | **không thấy gì** (hiện ai trong mạng cũng bấm được — H30, H31) |
 
@@ -392,6 +394,24 @@ Những quy tắc dưới đây **không bớt quyền** của người đã đ�
 | W-10 | **Dừng tại máy luôn thắng:** nút Dừng / E-stop / tắt gas tại panel có hiệu lực bất kể ai đang giữ quyền từ xa | sẵn có — kiểm ATK-18 |
 
 **Thao tác giữ nhanh:** thợ đăng nhập web một lần mỗi ca (cookie 12 h, đã có trong `bao_ve.py`); "Xin quyền" một chạm; nếu không ai giữ quyền thì người đầu tiên bấm vào màn panel được cấp luôn (không cần nút).
+
+### 5.15 Master / Công nhân — ẩn công thức rang (gói VH, yêu cầu khách 08/10/2026)
+
+Khách muốn: **Master** (thợ rang giỏi) toàn quyền; **công nhân** chỉ rang auto, **không được xem giản đồ, nhiệt độ, gas, gió** — chỉ biết đang rang **hồ sơ số mấy**. Chi tiết đã có ở kế hoạch riêng `100_OTL_06ALS - CMS - Cacao\docs\plan\2026-09-11-che-do-van-hanh-an-thong-so.md` (Rev 3: chốt #16–#19; lát code 1 xong, chưa nạp).
+
+| Mục | Master | Công nhân |
+|---|---|---|
+| Vào máy | tài khoản HMI / web (mật khẩu) | **chọn tên + PIN 6 số** (chốt #16) — biết ai rang mẻ nào |
+| Rang | toàn quyền (tay, auto, soạn hồ sơ) | **chỉ auto**, chọn "Hồ sơ số N" trong **30 hồ sơ** Master tích cho phép (mặt nạ 2 ô `$M63` + `$M66`) |
+| Thấy | mọi thứ | vòng tiến độ %, giai đoạn, thời gian còn lại, mẻ số N, số mẻ còn của ca, đèn 3 màu, mã lỗi E1–E9 |
+| Không thấy | — | đồ thị, BT / ET / RoR, gas / gió / trống, mốc nhiệt, ngày giờ hồ sơ, nội dung hồ sơ |
+| Web 6081 | toàn quyền (§5.14) | **chỉ tiến độ như HMI** (chốt #17); mẻ cũ, báo cáo, Excel, Artisan chỉ Master |
+
+**Ẩn ở nguồn, không chỉ giấu màn:** khi máy ở chế độ VH (`opMode = 1`), **board ngừng gửi số lên HMI** (ghi 0) và tắt ghi đồ thị → màn HMI, hình VNC trên web, Lua ghi USB đều trống theo; màn hồ sơ / lịch sử / so sánh khoá bằng cấp quyền HMI; Lua không ghi đường cong. Máy **tự về chế độ công nhân** sau 10 phút không ai chạm (trừ khi đang rang / sấy lồng).
+
+**Không bịt được bằng phần mềm** (ghi biên bản bàn giao): cổng Artisan / RS485 trong tủ, thẻ nhớ → khoá tủ có sẵn + niêm phong.
+
+**Liên quan an ninh:** lớp ẩn này là chống **nhân viên đứng máy** đọc công thức; chống người có laptop / mạng là việc của R0–R2. Công nhân không vào được chế độ dịch vụ, không đổi cài đặt.
 
 ## 6. Yêu cầu
 
@@ -437,6 +457,10 @@ Những quy tắc dưới đây **không bớt quyền** của người đã đ�
 | ACC-38 | Nút Khoá web tại máy (W-4) | khoá → mọi phiên web chỉ xem trong ≤ 1 s, người tại máy vẫn bấm được; mở chỉ làm được tại máy; tắt / bật nguồn giữ nguyên trạng thái; web hiện "Máy đang khoá điều khiển từ xa" | HMIApp + web | R0 |
 | ACC-39 | Cảnh báo trước khởi động (W-6) | còi + dải chữ đủ 5 s trước Start / bật lửa / Charge / mixer, từ mọi nguồn | board ảo + máy thật | R1 |
 | ACC-40 | Mất nhịp phiên điều khiển (W-7) | rút mạng giữa mẻ → 10 s không tăng gas + còi; 60 s → đúng Q15 | board ảo + web | R1 |
+| ACC-42 | Chế độ VH ẩn ở nguồn | `opMode = 1`: mọi ô số (BT / ET / RoR / gas / gió / trống / mốc / hồ sơ) trên HMI = 0, đồ thị không ghi, hình VNC trên web không có số | board ảo + HMIApp | VH |
+| ACC-43 | Công nhân chỉ chọn hồ sơ được phép | chọn số ngoài mặt nạ 30 bit → board từ chối, giữ hồ sơ cũ | board ảo | VH |
+| ACC-44 | PIN công nhân + nhật ký | sai PIN 5 lần khoá; tên công nhân vào `oplog.csv` + nhật ký web theo từng mẻ | HMIApp + web | VH |
+| ACC-45 | Web vai trò Công nhân | chỉ thấy màn tiến độ; gọi thẳng API mẻ cũ / Excel / Artisan → 403 | pytest | VH |
 | ACC-41 | Chế độ dịch vụ qua web có dấu vết (W-8, R-19) | mở / đóng / đổi thông số từ web → nhật ký 5 năm ghi tài khoản web + máy; Modbus thô không mở được (ATK-15) | HMIApp + web | R1 |
 
 ## 7. Kiểm chứng
@@ -500,11 +524,12 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 |---|---|---|---|---|---|---|
 | **R0** | Bảo mật cơ bản + rang web theo người | mật khẩu riêng từng máy, tắt dịch vụ, `CyberSecurity=1`, cấm tải ngược, **thu hẹp vùng Modbus TCP**, web đăng nhập + chống CSRF; **rang qua web: tài khoản + vai trò, quyền bấm cấp phía máy chủ, một người giữ quyền, giấu mật khẩu VNC** (ACC-01, 02, 03, 16, 18, 21, 35, 36, 37) | đóng mọi lỗ đang mở; mạng không đổi được thông số board; **chủ và thợ vẫn rang trên web như cũ, nhưng theo tài khoản** | **miễn phí** + bản tin | 11 | 42–45 |
 | **R1** | Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa | G-1…G-8, phiên dịch vụ (bấm màn panel — tại máy hoặc web đã đăng nhập), RDP; **dải "Đang điều khiển từ xa", còi 5 s trước khởi động, nhịp sống phiên từ xa, nút Khoá web tại máy (W-4)** (ACC-09, 10, 11, 19, 20, 25, 33, 38, 39, 40, 41) | lệnh Modbus lạ / Artisan không gây được cháy; web toàn quyền mà người ở máy luôn được báo trước | cập nhật firmware + HMI, có phí | 14 | 45–50 |
-| **R2** | Cổng web an toàn | PC cổng riêng cấu hình cứng (dùng PC có sẵn; mini PC tuỳ chọn) (ACC-15) | xem / xuất dữ liệu từ văn phòng an toàn | cấu hình lại PC, có phí | 4 | 51–52 |
-| **R3** | Tài khoản và phân quyền | tài khoản (hoặc phương án B), ma trận quyền, lớp chạm, khoá sai, hết phiên, báo cáo ẩn danh, break-glass (ACC-04…08, 17, 22) + GĐ0 còn lại | biết ai làm gì; thợ không sửa cài đặt | cập nhật phần mềm | 13 | 2–9/2027 (Tết tuần 5–6) |
-| **R4** | Thao tác thông minh | §5.13 (ACC-26…32) | đăng nhập ≤ 8 s, không thêm chạm | cập nhật phần mềm (+ đầu đọc nếu mua) | 5 | 9–11 |
-| **R5** | Truy vết và tuân thủ EU | nhật ký chuỗi băm + neo, kiểm phiên bản, SBOM, hỗ trợ 5 năm, quy trình CRA, DPIA, manual VI / EN / DE (ACC-12, 13, 14, 23, 24) | hồ sơ cho thanh tra; bằng chứng 5 năm | có phí | 16 | 11–17 |
-| | | | | | **63** | |
+| **VH** | Master / Công nhân — ẩn công thức rang | chế độ VẬN HÀNH (kế hoạch 11/09 Rev 3): board ngừng gửi số khi `opMode = 1`, màn VẬN HÀNH trên v28 (lưới 30 "Hồ sơ N", vòng %), PIN công nhân, mặt nạ 30 hồ sơ, 3 chốt chống rang lố, 9 mã lỗi E, `oplog.csv`, web vai trò Công nhân chỉ tiến độ, Lua không ghi đường cong (ACC-42…45) | **Master giữ bí mật công thức rang**, công nhân vẫn rang được đều tay | cập nhật firmware + HMI + web, có phí | 13,5 | 51/2026–5/2027 |
+| **R2** | Cổng web an toàn | PC cổng riêng cấu hình cứng (dùng PC có sẵn; mini PC tuỳ chọn) (ACC-15) | xem / xuất dữ liệu từ văn phòng an toàn | cấu hình lại PC, có phí | 4 | 6–7/2027 |
+| **R3** | Tài khoản và phân quyền | tài khoản (hoặc phương án B), ma trận quyền, lớp chạm, khoá sai, hết phiên, báo cáo ẩn danh, break-glass (ACC-04…08, 17, 22) + GĐ0 còn lại | biết ai làm gì; thợ không sửa cài đặt | cập nhật phần mềm | 13 | 8–13/2027 |
+| **R4** | Thao tác thông minh | §5.13 (ACC-26…32) | đăng nhập ≤ 8 s, không thêm chạm | cập nhật phần mềm (+ đầu đọc nếu mua) | 5 | 13–15 |
+| **R5** | Truy vết và tuân thủ EU | nhật ký chuỗi băm + neo, kiểm phiên bản, SBOM, hỗ trợ 5 năm, quy trình CRA, DPIA, manual VI / EN / DE (ACC-12, 13, 14, 23, 24) | hồ sơ cho thanh tra; bằng chứng 5 năm | có phí | 16 | 15–22 |
+| | | | | | **76,5** | |
 
 **Gói tối thiểu để bán:**
 
@@ -514,9 +539,9 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 | EU, giao trước 20/01/2027 | R0 + R1 | R0 + R1 + R2 |
 | EU, giao từ 20/01/2027 | R0 + R1 **+ ý kiến chuyên gia CE về chống cháy không lớp cứng (Q14)** | R0 + R1 + R2 + Q14 |
 | EU, giao từ 11/12/2027 (CRA) | + R3 + R5 | + R3 + R5 |
-| R4 | gói bán thêm, không bắt buộc | |
+| R4, VH | gói bán thêm theo nhu cầu khách (VH: khách muốn giữ bí mật công thức rang), không bắt buộc pháp lý | |
 
-**Lịch** (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được **tuần 45/2026** · R1 tuần 50 · R2 tuần 52 · R3 tuần 9/2027 · R4 tuần 11 · R5 tuần 17 (khoảng cuối tháng 4/2027). Chậm thì giữ R0 → R1 → R2, lùi R3–R5.
+**Lịch** (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được **tuần 45/2026** · R1 tuần 50 · **VH tuần 5/2027** (sau Tết) · R2 tuần 7 · R3 tuần 13 · R4 tuần 15 · R5 tuần 22 (khoảng đầu tháng 6/2027). Muốn VH sớm hơn thì đổi chỗ VH lên trước R1 (VH không phụ thuộc R1, chỉ cần R0 cho phần web). Chậm thì giữ R0 → R1 → R2, lùi R3–R5.
 
 ### 8.2 Chi phí
 
@@ -524,7 +549,7 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 
 | Mục | Bắt buộc? | Ghi chú |
 |---|---|---|
-| Công phát triển 63 người-ngày | có | §8.1 |
+| Công phát triển ≈ 77 người-ngày (63 + gói VH 13,5) | có | §8.1 |
 | PC riêng cho máy (nếu khách chưa có PC riêng đạt §5.6) | tuỳ máy | dùng PC có sẵn nếu nâng được HĐH |
 | Bản quyền Windows 11 / IoT (nếu chọn Windows và máy chưa có) | tuỳ | Linux thì không tốn |
 | Đầu đọc RFID + thẻ | tuỳ chọn (R4) | Q3 |
@@ -586,28 +611,47 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 - **Rủi ro còn lại:** không còn C; B: R-01, 02, 03, 06, 08, 13, **17, 18** (khách ký).
 - **Câu bán:** *"Rang từ văn phòng được, nhưng máy luôn kêu báo trước khi khởi động và người ở máy luôn dừng được; lệnh từ mạng không thể làm máy cháy."*
 
-#### R2 — Cổng web an toàn (4 ngày · tuần 51–52)
+#### VH — Master / Công nhân: ẩn công thức rang (13,5 ngày · tuần 51/2026 – 5/2027)
+
+| Việc | Ở đâu | Công |
+|---|---|---|
+| Spec máy phụ `opState` + `Config.h` (`MACHINE_HAS_OPERATOR_MODE`, `OP_RELOCK_SEC`) | skill `quy-trinh-dieu-khien-may-rang`, `Config.h` | 1 |
+| Nền thanh ghi `$M62…$M66`, `40126…40129`, khung `rwMemHMICfg()` 5 ô | `Define.h`, `Modbus_Master.h` | 1 |
+| Móc lát 1 (`OperatorMode.h`, đã có + test 31/31) vào luồng: ngừng ghi số, tắt đồ thị, chặn hồ sơ ngoài mặt nạ 30 bit, 3 chốt chống rang lố, giữ / xả theo lỗi, `oplog.csv` | `Program.h`, `Modbus_Master.h` | 3 |
+| Màn VẬN HÀNH trên v28 (lưới 30 "Hồ sơ N", vòng %, giai đoạn, còn lại, đèn 3 màu, E1–E9) + chọn tên + PIN công nhân + khoá màn hồ sơ / lịch sử / so sánh bằng cấp HMI | project v28 | 3 |
+| Lua: không ghi đường cong khi `opMode = 1` | Lua USB | 0,5 |
+| Web: vai trò Công nhân chỉ tiến độ; API mẻ cũ / Excel / Artisan chỉ Master | `panel_web.py`, `ui.html` | 2 |
+| Thử 12 kịch bản trên board ảo + 2 mẻ máy thật | `fw_sim`, xưởng | 1,5 |
+| Tờ A4 dán máy (9 mã lỗi + nút), 2 trang cho Master, biên bản bàn giao (giới hạn: cổng Artisan, RS485, thẻ nhớ → khoá tủ + niêm phong) | `manual-otl` | 1,5 |
+
+- **Cần có trước:** R0 (đăng nhập web theo người). Không phụ thuộc R1 → đổi chỗ lên trước R1 được nếu khách cần sớm.
+- **Máy đã giao:** dừng ≈ 2 giờ (nạp firmware + HMI + web, tạo PIN công nhân, Master tích hồ sơ cho phép).
+- **Kiểm để bán:** ACC-42…45, release-check, RAM < 88 %, 12 kịch bản board ảo.
+- **Còn chờ:** dải kg công nhân được nhập (giả định 24–36 kg); xác nhận công nhân được chỉnh kg / số mẻ cả ca / nạp tay ↔ tự động.
+- **Câu bán:** *"Master giữ bí mật công thức rang; công nhân chỉ chọn số hồ sơ và bấm rang, máy tự rang đúng hồ sơ, mẻ nào ai rang đều có ghi."*
+
+#### R2 — Cổng web an toàn (4 ngày · tuần 6–7/2027)
 
 - **Việc:** chọn / chuẩn bị PC riêng cho máy, nâng HĐH còn hỗ trợ, tắt SMB / RDP, tường lửa, không bắc cầu 2 card, HTTPS, tài khoản dịch vụ không quản trị, sao lưu hằng ngày, ảnh cài đặt chuẩn; quét nmap + ZAP.
 - **Máy đã giao:** ≈ 2 giờ cấu hình lại PC (hoặc thay PC nếu khách muốn).
 - **Kiểm:** ACC-15, 34; ATK-01, 02, 12.
 - **Câu bán:** *"Xem mẻ và tải báo cáo từ văn phòng, máy tính cổng được khoá chặt và cập nhật đều."*
 
-#### R3 — Tài khoản và phân quyền (13 ngày · tuần 2–9/2027)
+#### R3 — Tài khoản và phân quyền (13 ngày · tuần 8–13/2027)
 
 - **Việc:** GĐ0 còn lại (cần Q12) → chốt §5.3 / §5.4; ma trận quyền; nút thợ khoá bằng lớp chạm, cấp ≥ 3 dùng `Level`; màn đăng nhập v28; khoá sai, `FirstLogin`; lớp chạm "cần cấp N"; báo cáo ẩn danh; break-glass; phụ lục manual; chấm UI/UX ≥ 84.
 - **Máy đã giao:** 1–2 giờ + tạo tài khoản cùng khách.
 - **Kiểm:** ACC-04…08, 17, 22, 34.
 - **Câu bán:** *"Mỗi thợ một tài khoản; thợ chỉ rang, không đổi cài đặt; xem được ai làm gì."*
 
-#### R4 — Thao tác thông minh (5 ngày · tuần 9–11)
+#### R4 — Thao tác thông minh (5 ngày · tuần 13–15)
 
 - **Việc:** §5.13 điểm 1–8; đo UX-01…09 trên HMIApp; thử 3 thợ đeo găng.
 - **Máy đã giao:** 1 giờ (+ đầu đọc nếu mua).
 - **Kiểm:** ACC-26…32.
 - **Câu bán:** *"Đăng nhập trong vài giây, trưởng ca sửa ngay trên máy thợ, máy tự nói vì sao bị chặn."*
 
-#### R5 — Truy vết và tuân thủ EU (16 ngày · tuần 11–17)
+#### R5 — Truy vết và tuân thủ EU (16 ngày · tuần 15–22)
 
 - **Việc:** nhật ký chuỗi băm + neo (2 tệp 1 năm / 5 năm); kiểm phiên bản lúc chạy; báo cáo Excel nhật ký theo người; SBOM; thời gian hỗ trợ; quy trình lỗ hổng CRA; DPIA; manual VI / EN / DE (skill `manual-otl`, PDF có bookmark); đối chiếu điều khoản Phụ lục A.
 - **Máy đã giao:** 1 giờ + giao tài liệu.
