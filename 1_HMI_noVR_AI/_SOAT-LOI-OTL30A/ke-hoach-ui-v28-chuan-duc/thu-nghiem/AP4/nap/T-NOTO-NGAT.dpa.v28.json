@@ -1,0 +1,789 @@
+{
+ "ban": "T-NOTO-NGAT.dpa",
+ "sha256_16": "0fbc62209959b876",
+ "nguon": "OTL-30A-AI-1002-v26.dpa",
+ "so_thao_tac": 492,
+ "chu_tinh": "chay",
+ "so_vai": {
+  "92:1": {
+   "vai": "the",
+   "nen": "line-card",
+   "vien": null,
+   "lop": "ngoai"
+  },
+  "92:2": {
+   "vai": "the-trong",
+   "nen": "card",
+   "vien": "line-card",
+   "lop": "trong"
+  },
+  "92:3": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    14,
+    320,
+    36
+   ]
+  },
+  "92:4": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    50,
+    320,
+    72
+   ]
+  },
+  "92:5": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    86,
+    320,
+    108
+   ]
+  },
+  "92:6": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    122,
+    320,
+    144
+   ]
+  },
+  "92:7": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    158,
+    320,
+    180
+   ]
+  },
+  "92:8": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    194,
+    320,
+    216
+   ]
+  },
+  "92:9": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    230,
+    320,
+    252
+   ]
+  },
+  "92:10": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    266,
+    320,
+    288
+   ]
+  },
+  "92:11": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    302,
+    320,
+    324
+   ]
+  },
+  "92:12": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    338,
+    320,
+    360
+   ]
+  },
+  "92:13": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    374,
+    320,
+    396
+   ]
+  },
+  "92:14": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    410,
+    320,
+    432
+   ]
+  },
+  "92:15": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    446,
+    320,
+    468
+   ]
+  },
+  "92:16": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    482,
+    320,
+    504
+   ]
+  },
+  "92:17": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    518,
+    320,
+    540
+   ]
+  },
+  "92:18": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    20,
+    554,
+    320,
+    576
+   ]
+  },
+  "92:19": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    14,
+    650,
+    36
+   ]
+  },
+  "92:20": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    50,
+    650,
+    72
+   ]
+  },
+  "92:21": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    86,
+    650,
+    108
+   ]
+  },
+  "92:22": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    122,
+    650,
+    144
+   ]
+  },
+  "92:23": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    158,
+    650,
+    180
+   ]
+  },
+  "92:24": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    194,
+    650,
+    216
+   ]
+  },
+  "92:25": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    230,
+    650,
+    252
+   ]
+  },
+  "92:26": {
+   "chu": "nhan-dam",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    266,
+    650,
+    288
+   ]
+  },
+  "92:27": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    302,
+    650,
+    324
+   ]
+  },
+  "92:28": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    338,
+    650,
+    360
+   ]
+  },
+  "92:29": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    374,
+    650,
+    396
+   ]
+  },
+  "92:30": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    410,
+    650,
+    432
+   ]
+  },
+  "92:31": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    446,
+    650,
+    468
+   ]
+  },
+  "92:32": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    482,
+    650,
+    504
+   ]
+  },
+  "92:33": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    518,
+    650,
+    540
+   ]
+  },
+  "92:34": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    350,
+    554,
+    650,
+    576
+   ]
+  },
+  "92:35": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    14,
+    980,
+    36
+   ]
+  },
+  "92:36": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    50,
+    980,
+    72
+   ]
+  },
+  "92:37": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    86,
+    980,
+    108
+   ]
+  },
+  "92:38": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    122,
+    980,
+    144
+   ]
+  },
+  "92:39": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    158,
+    980,
+    180
+   ]
+  },
+  "92:40": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    194,
+    980,
+    216
+   ]
+  },
+  "92:41": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    230,
+    980,
+    252
+   ]
+  },
+  "92:42": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    266,
+    980,
+    288
+   ]
+  },
+  "92:43": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    302,
+    980,
+    324
+   ]
+  },
+  "92:44": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    338,
+    980,
+    360
+   ]
+  },
+  "92:45": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    374,
+    980,
+    396
+   ]
+  },
+  "92:46": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    410,
+    980,
+    432
+   ]
+  },
+  "92:47": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    446,
+    980,
+    468
+   ]
+  },
+  "92:48": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    482,
+    980,
+    504
+   ]
+  },
+  "92:49": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    518,
+    980,
+    540
+   ]
+  },
+  "92:50": {
+   "chu": "nhan",
+   "mau": "ink",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    1,
+    1
+   ],
+   "hop": [
+    680,
+    554,
+    980,
+    576
+   ]
+  }
+ }
+}

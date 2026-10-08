@@ -347,6 +347,8 @@ def bang_chung_tt(out):
     va = A['el'][('23', '1')]
     vb = B['el'].get(('22', '1'))
     khac = G._khac_nhau(va, vb) if vb else ['22:1 không có']
+    # R0-6 (08/10): DateFmt chỉ là cách hiện ngày; giá trị mới do mục R0-NGAY-22 của danh sách cho phép kiểm -> không tính ở đây
+    khac = [x for x in khac if not str(x).startswith('DateFmt:')]
     tab = [p for (s, p), v in B['el'].items() if s == '23' and G._g(v, 'GoToScreenID') == '22']
     dat = vb is not None and G._g(vb, 'Type') == '9' and G._g(vb, 'SubType') == '5' and not khac and bool(tab)
     import hashlib

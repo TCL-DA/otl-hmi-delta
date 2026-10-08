@@ -85,7 +85,8 @@ HT_ST = re.compile(r'''^(?:
 HT_SCR = re.compile(r'^(?:BgColor|TitleTextFont\w*|w\w*TextLen\d*)$')
 DANH_TINH = ('nPartsID', 'ID')                           # khoá định danh: là chìa của vân tay, không so giá trị
 MUC_RIENG = ('Screen', 'Element', 'State', 'Application', 'Picture')   # Picture = kho ảnh (chỉ hiển thị); còn lại so riêng
-PROJECT_KEYS = ('ElementSmoothFont', 'SaveScrDelayTime')       # L42: bảo vệ màn hình (ĐNTĐ-64) — đổi phải có mục cau_hinh đúng giá trị
+PROJECT_KEYS = ('ElementSmoothFont', 'SaveScrDelayTime',       # L42: bảo vệ màn hình (ĐNTĐ-64) — đổi phải có mục cau_hinh đúng giá trị
+                'ElementFontName', 'MultiLangFontName')       # R0-5 (08/10): font mặc định phần tử / đa ngôn ngữ Arial -> Noto Sans
 LOAI_HIEN_THI = ('2', '3', '5', '10')                    # đèn · thanh đo · ô hiển thị số/chữ/ngày/giờ · hình và chữ tĩnh
 RX_HANH_DONG = re.compile(r'^(?:WriteVar|TriggerVar|OffsetWriteVar|ValueCopyAddr\d+|GoToScreenID)$')
 RX_TRO_MAN = re.compile(r'ScreenID\d*$|^DefaultScreen$|^GotoSaveScrID$')
@@ -1305,6 +1306,8 @@ def kiem_kieu(ini, so_vai, man, ngoai_le):
                         vp.append(('CHỮ %d dòng cao hơn hộp %d px (PH-42)' % (so_dong, hop[3] - hop[1]), key, txt[:24]))
                     le = min(ax0 - fr[0], fr[2] - ax1)
                     mien = [x for x in ngoai_le.get('le_chu', []) if x['vai'] == sv.get('vai') and x['chu'] == txt and le >= x['toi_thieu']]
+                    if K.FONT_UI != 'Arial' and (sv.get('vai') in VAI_LE_NOTO or key in PT_LE_NOTO) and le >= LE_NOTO - 0.5:
+                        mien = ['ĐNTĐ-73']        # chủ máy 08/10: nhãn ô điều hướng / dock dùng Noto Sans được lề ≥ 6 px
                     if le < 8 - 0.5 and not mien:
                         vp.append(('LỀ CHỮ %.1f px < 8 (R-QA-04)' % le, key, txt[:24]))
                     led = min(ay0 - fr[1], fr[3] - ay1)
@@ -1347,6 +1350,8 @@ def kiem_kieu(ini, so_vai, man, ngoai_le):
     return vp
 
 
+VAI_LE_NOTO, LE_NOTO = ('nhan-dieu-huong', 'nhan-o-lenh'), 6   # ĐNTĐ-73 (chủ máy 08/10, phương án A): Noto rộng hơn Arial, không bản hẹp
+PT_LE_NOTO = {'2:196', '2:233', '2:237'}   # ĐNTĐ-73: 3 nhãn còn lại trong 36 nhãn đã duyệt — 'BT' thẻ con trỏ, chữ nút chế độ, chữ nút START
 NGOAI_LE = {   # ngoại lệ đã duyệt ở G1 (STYLEGUIDE §9; ĐNTĐ-14)
     'o_cham': {'o-ten-ho-so': 44,                                      # ABW-03
                'gieng-day': 56, 'cong-tac-cham': 56, 'nut-the': 56},   # ABW-04 (L32, ĐNTĐ-39): màn cài đặt dày 3×3 — STYLEGUIDE §2 ≥ 56 px

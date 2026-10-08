@@ -1,0 +1,37 @@
+[
+ {
+  "man": null,
+  "noi": "ui_g3.py:245 hang_moc",
+  "loi": "dòng 'Threshold' rộng tới 76 px > giới hạn 62 px (hộp 62 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "man": null,
+  "noi": "ui_g3.py:245 hang_moc",
+  "loi": "dòng 'Ngưỡng' rộng tới 64 px > giới hạn 62 px (hộp 62 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "man": "2",
+  "noi": "ui_g3.py:245 hang_moc",
+  "loi": "chữ phải nằm trên một dòng nhưng không vừa hộp 62 px: ['‹', 'Threshold'] / ['‹', 'Ngưỡng']"
+ },
+ {
+  "man": "2",
+  "noi": "ui_g3.py:245 hang_moc",
+  "loi": "2 dòng cỡ 16 cần 44 px, hộp chỉ cao 20 px: ['‹', 'Threshold'] / ['‹', 'Ngưỡng']"
+ },
+ {
+  "man": null,
+  "noi": "ui_g3.py:245 hang_moc",
+  "loi": "dòng 'Threshold' rộng tới 76 px > giới hạn 68 px (hộp 68 px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu (R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác"
+ },
+ {
+  "man": "2",
+  "noi": "ui_g3.py:245 hang_moc",
+  "loi": "chữ phải nằm trên một dòng nhưng không vừa hộp 68 px: ['‹', 'Threshold'] / ['‹', 'Ngưỡng']"
+ },
+ {
+  "man": "2",
+  "noi": "ui_g3.py:245 hang_moc",
+  "loi": "2 dòng cỡ 16 cần 44 px, hộp chỉ cao 20 px: ['‹', 'Threshold'] / ['‹', 'Ngưỡng']"
+ }
+]

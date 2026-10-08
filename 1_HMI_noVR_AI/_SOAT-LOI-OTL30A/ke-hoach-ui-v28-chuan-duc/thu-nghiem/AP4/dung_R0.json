@@ -1,8 +1,8 @@
 {
  "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1008-v28-R0.dpa",
- "sha256_16": "87354932c07aa65b",
+ "sha256_16": "4aa60a0561655de9",
  "nguon_sha256_16": "7351ef51786ad029",
- "thao_tac": 10509,
+ "thao_tac": 10550,
  "viec": [
   "NAV-02 (L41): Before Execute của 2:75, 2:87, bản sao Cảnh báo đóng 10 màn phụ (thêm 21)",
   "CMP-01: nối cuối macro đồng hồ 17 dòng (cờ $3041…$3044)",
@@ -15,11 +15,12 @@
   "đợt G (L47): ô xác nhận 23 phủ khi không có mã, nút xác nhận tối, tiêu đề cột VI màn 10, dòng \"#\" 7 màn, icon nút chế độ / START, \"°C\" trục Y màn 2, 21, mục Cài đặt đang mở (6 màn, macro đồng hồ +21 dòng)",
   "đợt H (L48): gộp bản thử xưởng 07/10 — bỏ khoá B6 14 nút, xoá 16 đèn khoá B6, bộ ghi 1 theo $942.0 / 9 s, trục 0–400 (2 đồ thị), RoR max màn 2 (nPartsID 404…408), bộ ghi 2 USB, Lua thẻ nhớ, macro đồng hồ +44 dòng",
   "đợt I (L49): gộp bản thử xưởng T-B11…T-B14 — vạch mốc kênh 7 + thu phóng $944 (2 đồ thị), xoá đồ thị $945.0, bộ ghi 1 12,5 s (khung 35 phút) theo khối T-B14, tự giãn 3 cấp, màu đường + chú giải, lưới 8; macro đồng hồ +52 dòng; ô giây RoR max 2:407 hệ số 0.1 -> 1 (L50)",
+  "font: {'Arial': 3657} -> Noto Sans; hạ cỡ 25 chuỗi (12/12->12, 12/14->14, 12/16->14, 12/16->16, 14/14->14, 16/16->14, 20/12->20, 24/24->22, 32/24->32); nới hộp 11 nhãn",
   "gói R0: bảng Modbus TCP 4 dòng ($300×100, $500×16, $600×28, $M32) — mạng không ghi $M/coil; nút Lock màn 9 -> nút Khoá web ghi $M1500 (viền + icon đỏ khi khoá, nhãn Web / Locked); macro đồng hồ +2 dòng ($627 = $M1500)",
   "xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2",
   "macro nền: giữ nguyên 68 bản ghi của v26, dịch mới 118 dòng",
   "macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)",
-  "ra OTL-30A-AI-1008-v28-R0.dpa 87354932c07aa65b (10509 thao tác)"
+  "ra OTL-30A-AI-1008-v28-R0.dpa 4aa60a0561655de9 (10550 thao tác)"
  ],
  "xoa_co_muc": [
   [
@@ -146,16 +147,16 @@
  ],
  "ten_ho_so_pid": "71",
  "canh_bao_pid": "243",
- "le_dong_thuc_gio": 9.362499999999997,
+ "le_dong_thuc_gio": 9.5,
  "nguong_nhip_s": 2,
  "khe_chu_nguon": {
   "gio / ap hut": {
-   "en": 7.5,
-   "vi": 12.0
+   "en": 8.0,
+   "vi": 8.0
   },
   "trong": {
-   "en": 10.0,
-   "vi": 7.5
+   "en": 27.1,
+   "vi": 27.1
   }
  },
  "canh_bao_bo_cuc": [],

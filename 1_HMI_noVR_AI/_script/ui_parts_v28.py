@@ -100,7 +100,8 @@ def gieng(k, sid, hop, khoa=False):
 
 
 def chu(k, sid, hop, en, vi, vai='nhan', mau_='ink', can='l', nen=None, hep=False, **them):
-    """Chữ tĩnh trang trí (mượt; màu nền, ngắt dòng, bù lệch căn lề do Kit lo)."""
+    """Chữ tĩnh trang trí (mượt; màu nền, ngắt dòng, bù lệch căn lề do Kit lo). Font Noto: nhãn ngắn ở chỗ chật theo K.NHAN_NOTO."""
+    en, vi = K.nhan(en, vi)
     return k.them_chu(sid, hop, en, vi, vai, mau_, can, nen, hep, **them)
 
 
@@ -114,6 +115,7 @@ def o_so(k, sid, idx, hop, vai='so-the', mau_='ink', can='c', hep=False):
     k.hop(sid, idx, hop)
     k.op('set_prop', sid=str(sid), index=idx, props={'Style': 3})
     k.chu_kieu(sid, idx, vai, mau_, can, hep=hep)
+    K.SO_KIT.add((str(sid), k.pid(sid, idx)))       # hộp do nơi gọi tính theo số thực tế -> ui_font không hạ cỡ theo mẫu '888…'
 
 
 # ------------------------------------------------------------------ dải trạng thái (D14) — chỉ hiển thị
@@ -192,6 +194,7 @@ def dong_thuc(k, sid, o, so_idx, so_mau, don_vi, hep=False, le_toi_thieu=LE, nha
     """Dòng 'Thực 53 %' trong giếng o: nhãn chữ tĩnh căn PHẢI + ô số căn phải (rộng theo chuỗi mẫu so_mau) + đơn vị chữ
     tĩnh căn trái; cả cụm căn giữa giếng theo nhãn dài nhất. hep=True: ô số dùng Arial Narrow (vẽ lúc chạy, Latin-1).
     Lề cụm tới khung < le_toi_thieu -> LoiKit (R-QA-04; ngoại lệ phải có ĐNTĐ)."""
+    nhan = K.nhan(*nhan)
     y0, y1 = o[1] + 49, o[1] + 68
     wl = max(k.rong(t, 16, 0) for t in nhan)
     wn = K.rong_chu(so_mau, 16, 0, hep, 'chay', True)
@@ -369,13 +372,19 @@ def o_lenh(k, sid, idx, hop, icon, en, vi, hep=False, le_nhan=LE):
     le_nhan nhỏ hơn 8 là NỚI LỀ CÓ CHỦ Ý, nơi gọi phải khai rõ (bản thử chữ tĩnh dạng ảnh: 4 — cái giá ghi ở ĐNTĐ-15).
     Chỗ xuống dòng do nơi gọi ghi bằng '\\r\\n' theo mockup, thiếu thì Kit tự ngắt ở dấu cách. hep='en': khe tiếng Anh
     dùng Arial Narrow — chỉ khi chữ tĩnh vẽ lúc chạy (PH-41)."""
+    # Noto Sans (08/10): 2 dòng cỡ 16 cần 44 px (bước 22 — panel thật T-FONT5 cắt chân dòng 2 trong ô 38 px) -> icon + chấm lên
+    # 1 px, ô nhãn y+26 … đáy nút (44 px), lề nhãn 4 (= lề ô nhãn tới viền nút; ngoại lệ ghi ở ui_guard2.NGOAI_LE)
+    y_icon, y_nhan, d_nhan = (5, 29, 3) if K.FONT_UI == 'Arial' else (4, 26, 0)
+    if K.FONT_UI != 'Arial':
+        le_nhan = 4
+        en, vi = K.nhan(en, vi)
     w, h = hop[2] - hop[0], hop[3] - hop[1]
 
     def mat(bat):
         def ve(d, S):
             _khung(d, S, w, h, 'card', 'state-run' if bat else 'line-ctrl', 2.5 if bat else 1, BO['nut'])
-            _dan_icon(d, S, icon, 24, 'muc', 8, 5)
-            _cham(d, S, w - 18, 17, 8, bat)
+            _dan_icon(d, S, icon, 24, 'muc', 8, y_icon)
+            _cham(d, S, w - 18, y_icon + 12, 8, bat)
         return ve
     k.hop(sid, idx, hop)
     _nut_trong(k, sid, idx)
@@ -384,7 +393,7 @@ def o_lenh(k, sid, idx, hop, icon, en, vi, hep=False, le_nhan=LE):
         k.dat_anh(sid, idx, k.mat_anh('lenh_%s_%d_%dx%d' % (icon, min(st, 1), w, h), w, h, mat(st >= 1)), states=[st])
     k.text(sid, idx, en='', vi='')
     k.ghi_vai(sid, idx, 'o-lenh', mat='card')
-    i = chu(k, sid, (hop[0] + 4, hop[1] + 29, hop[2] - 4, hop[3] - 3), en, vi, 'nhan', 'ink', 'c', nen='card', hep=hep,
+    i = chu(k, sid, (hop[0] + 4, hop[1] + y_nhan, hop[2] - 4, hop[3] - d_nhan), en, vi, 'nhan', 'ink', 'c', nen='card', hep=hep,
             rong_dong=w - 2 * le_nhan)
     k.ghi_vai(sid, i, 'nhan-o-lenh')
     return i
@@ -464,24 +473,24 @@ def do_thi(k, sid, idx, hop=None, chep=None, mau_duong=None):
     return nen
 
 
-def the_con_tro(k, sid, hop, so_idx, nhan=('BT', 'ET', 'RoR', 'Gas'), so_mau=('399.9', '399.9', '-50.0', '100'), khe_toi_thieu=8):
+def the_con_tro(k, sid, hop, so_idx, nhan=('BT', 'ET', 'RoR', 'Gas'), so_mau=('399.9', '399.9', '-50.0', '100'), khe_toi_thieu=8,
+                le=LE, vai_nhan='nhan-dam', mau_nhan='ink-2', g1=3):
     """Thẻ số con trỏ (ĐNTĐ-09): 4 cặp nhãn + ô số đọc $966 · $965 · $964 · $961 (BT · ET · RoR · Gas), chỉ hiển thị.
     SỐ = ô số 16 đậm Arial Narrow (vẽ lúc chạy, Latin-1). NHÃN = chữ tĩnh 16 đậm: Arial Narrow khi chữ tĩnh vẽ lúc chạy
     (như mockup), Arial thường khi chữ tĩnh dạng ảnh (Arial Narrow không có tác dụng — PH-41). Bề rộng từng cặp tính theo
     nhãn và chuỗi số DÀI NHẤT (so_mau); khe giữa các cặp chia đều, nhỏ hơn khe_toi_thieu -> LoiKit."""
     nen = [the(k, sid, hop)]
     hep_nhan = k.chu_tinh == 'chay'
-    wl = [int(math.ceil(K.rong_chu(t, 16, 1, hep_nhan, k.chu_tinh, True))) for t in nhan]
+    wl = [int(math.ceil(K.rong_chu(t, 16, K.VAI[vai_nhan][1], hep_nhan, k.chu_tinh, True))) for t in nhan]
     wn = [int(math.ceil(K.rong_chu(t, 16, 1, 1, 'chay', True))) for t in so_mau]
-    g1 = 3
     tong = sum(wl) + sum(wn) + g1 * len(nhan)
-    khe = (hop[2] - hop[0] - 2 * LE - tong) / float(max(1, len(nhan) - 1))
+    khe = (hop[2] - hop[0] - 2 * le - tong) / float(max(1, len(nhan) - 1))
     if khe < khe_toi_thieu:
-        raise K.LoiKit('thẻ con trỏ: 4 cặp cần %d px + 3 khe ≥ %d trong %d px — khe %.1f px' % (tong, khe_toi_thieu, hop[2] - hop[0] - 2 * LE, khe))
-    x = float(hop[0] + LE)
+        raise K.LoiKit('thẻ con trỏ: 4 cặp cần %d px + 3 khe ≥ %d trong %d px — khe %.1f px' % (tong, khe_toi_thieu, hop[2] - hop[0] - 2 * le, khe))
+    x = float(hop[0] + le)
     for i, idx in enumerate(so_idx):
         x0 = int(round(x))
-        chu(k, sid, (x0, hop[1] + 2, x0 + wl[i] + 1, hop[3] - 2), nhan[i], nhan[i], 'nhan-dam', 'ink-2', 'l', hep=hep_nhan, mot_dong=True)
+        chu(k, sid, (x0, hop[1] + 2, x0 + wl[i] + 1, hop[3] - 2), nhan[i], nhan[i], vai_nhan, mau_nhan, 'l', hep=hep_nhan, mot_dong=True)
         o_so(k, sid, idx, (x0 + wl[i] + g1, hop[1] + 2, x0 + wl[i] + g1 + wn[i] + 2, hop[3] - 2), 'nhan-dam', 'ink', 'l', hep=True)
         x += wl[i] + g1 + wn[i] + khe
     return nen
@@ -504,6 +513,7 @@ def chu_giai(k, sid, x, y, muc):
 def hang_tieu_de(k, sid, ve_idx, tieu_de_en, tieu_de_vi, x1=466, ve_chu=('Operate', 'Vận hành')):
     """Hàng tiêu đề màn phụ: nút 'Vận hành' 86×70 (về màn 2) + tiêu đề 24 đậm MỘT DÒNG trên nền trang."""
     o_dieu_huong(k, sid, ve_idx, K.L['ve'], 've-van-hanh', ve_chu[0], ve_chu[1])
+    tieu_de_en, tieu_de_vi = K.nhan(tieu_de_en, tieu_de_vi)
     return chu(k, sid, (106, 8, x1, 78), tieu_de_en, tieu_de_vi, 'tieu-de', 'ink', 'l', mot_dong=True)
 
 
@@ -511,7 +521,8 @@ def the_cai_dat(k, sid, hop, o_idx, nhan_en, nhan_vi, dai_en, dai_vi, can_quyen=
     """Thẻ ô cài đặt (màn 5): tiêu đề 16 đậm có đơn vị, giếng số 32 đậm, 'Dải cho phép' + dải, dòng khoá quyền (D17)."""
     x0, y0, x1, y1 = hop
     nen = [the(k, sid, hop)]
-    chu(k, sid, (x0 + 12, y0 + 8, x1 - 12, y0 + 48), nhan_en, nhan_vi, 'nhan-dam', 'ink', 'l')
+    t0, t1 = (8, 48) if K.FONT_UI == 'Arial' else (6, 50)     # Noto: 2 dòng cỡ 16 cần 44 px (panel thật T-FONT5)
+    chu(k, sid, (x0 + 12, y0 + t0, x1 - 12, y0 + t1), nhan_en, nhan_vi, 'nhan-dam', 'ink', 'l')
     g = (x0 + 12, y0 + 54, x0 + 126, y0 + 124)
     nen += gieng_nguong(k, sid, o_idx, g)
     chu(k, sid, (x0 + 134, y0 + 60, x1 - LE, y0 + 82), 'Allowed range', 'Dải cho phép', 'nhan', 'ink-2', 'l', mot_dong=True)

@@ -169,7 +169,8 @@ def den_cai_dat(k):
         k.ghi_vai(s, m, 'dieu-huong-dang-mo', mat='header')
         c = k.them_den(s, CO_CAI_DAT + '.0', ('', ''), ('Settings', 'Cài đặt'))
         k.hop(s, c, (hop[0] + 2, hop[1] + 43, hop[2] - 2, hop[1] + 63))
-        k.chu_kieu(s, c, 'nhan-dam', 'on-header', 'c', state=1)
+        for st in (0, 1):                                            # 08/10: State 0 rỗng cũng đặt cỡ 16 (chấm AP4I mục 3.3 đếm cỡ 14)
+            k.chu_kieu(s, c, 'nhan-dam', 'on-header', 'c', state=st)
         k.ghi_vai(s, c, 'nhan-dieu-huong', mat='header', dong=[1, 1], hop=[hop[0] + 2, hop[1] + 43, hop[2] - 2, hop[1] + 63])
 
 

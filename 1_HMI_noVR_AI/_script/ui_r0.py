@@ -30,6 +30,7 @@ import ui_g4f as G4F  # noqa: E402
 import ui_g4h as G4H  # noqa: E402
 import ui_g4i as G4I  # noqa: E402
 import ui_parts_v28 as P  # noqa: E402
+import ui_font as F  # noqa: E402
 from ui_kit_v28 import W, BO  # noqa: E402
 
 GOI = 'R0'
@@ -44,6 +45,11 @@ PT_LOCK, PT_NHAN_LOCK, PT_MAU_NUT = '31', '36', '24'      # màn 9: nút Lock (g
 HOP_NUT = (648, 8, 718, 78)
 HOP_NHAN = (650, 51, 716, 71)
 PT_MOI = (900, 901)                  # nPartsID nút + nhãn mới: không trùng mã nào của v26 (bộ gác so theo mã của nguồn)
+PT_TIEU_DE_1 = '400'                 # màn 1: chữ tiêu đề 'Settings · Machine functions' (hộp 106..600, mực tới ~355)
+HOP_TIEU_DE_1 = (106, 8, 514, 78)
+HOP_NUT_1 = (528, 8, 598, 78)        # cách nút Parameters (x 614) 16 px >= khe 14 px (VDI 3850)
+HOP_NHAN_1 = (530, 51, 596, 71)
+PT_MOI_1 = (900, 901)
 
 
 def out_r0():
@@ -81,17 +87,10 @@ def _icon_do(d, S, x, y):
     d._image.paste(do, (int(x * S), int(y * S)), do)
 
 
-def nut_khoa_web(k):
-    sid = '9'
-    i_lock = k.idx(sid, PT_LOCK)
-    if W.getk(k.el(sid, i_lock)[0], 'GoToScreenID') != '15':
-        raise SystemExit('9:%s không còn là nút chuyển màn 15' % PT_LOCK)
-    i_mau = k.idx(sid, PT_MAU_NUT)
-    e0 = k.el(sid, i_mau)[0]
-    if (W.getk(e0, 'Type'), W.getk(e0, 'SubType'), W.getk(e0, 'WriteVar')) != ('1', '5', '$M53'):
-        raise SystemExit('9:%s không còn là nút nhiều trạng thái ghi $M53' % PT_MAU_NUT)
-    w, h = HOP_NUT[2] - HOP_NUT[0], HOP_NUT[3] - HOP_NUT[1]
-    i = k.op('copy_element', sid=sid, index=i_mau, to_screen=sid, x=HOP_NUT[0], y=HOP_NUT[1],
+def _dat_nut(k, sid, i_mau, hop_nut, hop_nhan, pid):
+    """Nút Khoá web + nhãn đèn trên màn sid, chép chức năng nút gạt khay 9:24 (i_mau ở màn 9). Trả (nút, nhãn)."""
+    w, h = hop_nut[2] - hop_nut[0], hop_nut[3] - hop_nut[1]
+    i = k.op('copy_element', sid='9', index=i_mau, to_screen=sid, x=hop_nut[0], y=hop_nut[1],
              props={'Width': w, 'Height': h, 'ReadVar': KHOA_WEB, 'WriteVar': KHOA_WEB, 'ConFirmWindow': 0})['to']['index']
     P._nut_trong(k, sid, i)
 
@@ -108,21 +107,56 @@ def nut_khoa_web(k):
     for st in (0, 1):
         k.text(sid, i, en='', vi='', state=st)
     k.ghi_vai(sid, i, 'nut-khoa-web', mat='card')
-    # nhãn đổi theo trạng thái (đèn đọc cùng word): 'Web' chữ đậm mực / 'Locked' chữ trắng trên mặt đỏ
+    # nhãn đổi theo trạng thái (đèn đọc cùng word): 'Web' / 'Locked', chữ mực (chữ đỏ chỉ cho lỗi / dừng — D1)
     j = k.them_den(sid, KHOA_WEB, ('Web', 'Web'), ('Locked', 'Khoá'))
-    k.hop(sid, j, HOP_NHAN)
+    k.hop(sid, j, hop_nhan)
     k.op('set_prop', sid=sid, index=j, props={'Style': 3})
-    k.chu_kieu(sid, j, 'nhan', 'ink', 'c', state=0)
-    k.chu_kieu(sid, j, 'nhan', 'ink', 'c', state=1)          # chữ đỏ chỉ cho lỗi / dừng (D1); viền + icon đỏ đã báo khoá
-    for x, p in ((i, PT_MOI[0]), (j, PT_MOI[1])):
+    for st in (0, 1):
+        k.chu_kieu(sid, j, 'nhan', 'ink', 'c', state=st)
+    for x, p in ((i, pid[0]), (j, pid[1])):
         if str(p) in [k.pid(sid, y) for y in range(k.n(sid))]:
-            raise SystemExit('9: nPartsID %s đã có' % p)
+            raise SystemExit('%s: nPartsID %s đã có' % (sid, p))
         k.op('set_prop', sid=sid, index=x, props={'nPartsID': p})
     k.ghi_vai(sid, j, 'nhan-khoa-web')
+    return i, j
+
+
+def nut_khoa_web(k):
+    sid = '9'
+    i_lock = k.idx(sid, PT_LOCK)
+    if W.getk(k.el(sid, i_lock)[0], 'GoToScreenID') != '15':
+        raise SystemExit('9:%s không còn là nút chuyển màn 15' % PT_LOCK)
+    i_mau = k.idx(sid, PT_MAU_NUT)
+    e0 = k.el(sid, i_mau)[0]
+    if (W.getk(e0, 'Type'), W.getk(e0, 'SubType'), W.getk(e0, 'WriteVar')) != ('1', '5', '$M53'):
+        raise SystemExit('9:%s không còn là nút nhiều trạng thái ghi $M53' % PT_MAU_NUT)
+    # R0-2b (chủ máy 08/10 "tiếp đi" sau thử panel): màn 9 nằm sau đăng nhập (Parameters) -> thêm nút ở màn 1 Settings ·
+    # Machine functions (không cần đăng nhập) để người ra phễu / cửa lồng / khay bấm ngay; hai nút cùng ghi $M1500.
+    # Màn 1 làm trước: chỉ số mẫu i_mau ở màn 9 chưa đổi.
+    i_tieu_de = k.idx('1', PT_TIEU_DE_1)
+    k.hop('1', i_tieu_de, HOP_TIEU_DE_1)
+    _dat_nut(k, '1', i_mau, HOP_NUT_1, HOP_NHAN_1, PT_MOI_1)
+    r = _dat_nut(k, sid, i_mau, HOP_NUT, HOP_NHAN, PT_MOI)
     # bỏ nút Lock cũ (chuyển màn 15) và chữ 'Lock' của nó — xoá chỉ số lớn trước
     for x in sorted((k.idx(sid, PT_LOCK), k.idx(sid, PT_NHAN_LOCK)), reverse=True):
         k.op('delete_element', sid=sid, index=x)
-    return i, j
+    return r
+
+
+NGAY_DD_MM = (('10', '9', '2'), ('22', '9', '5'))     # màn, Type, SubType: bảng Nhật ký rang 9.2, Nhật ký thao tác 9.5
+
+
+def ngay_dd_mm(k):
+    """R0-6 (chấm UI/UX AP4I mục 3.2; chủ máy 08/10 chọn ngày/tháng): DateFmt 1 = DD/MM/YYYY ở hai bảng. Đo HMIApp
+    (thi_nghiem_datefmt.py): 0 MM/DD/YYYY · 1 DD/MM/YYYY · 2 DD.MM.YYYY · 3 YYYY.MM.DD · 4 YYYY/MM/DD · 5 MM.DD · 6 MM/DD ·
+    7..10 như 1 — Delta KHÔNG có dạng ngắn ngày/tháng -> màn 10 cũng DD/MM/YYYY (cột Ngày 112 px vừa '08/10/2026')."""
+    for sid, ty, st in NGAY_DD_MM:
+        k.flush()
+        ds = [i for i, (e, _) in enumerate(W.elements_of(k.ini, sid))
+              if (W.getk(bytes(e), 'Type'), W.getk(bytes(e), 'SubType')) == (ty, st)]
+        if len(ds) != 1:
+            raise SystemExit('màn %s: %d bảng %s.%s' % (sid, len(ds), ty, st))
+        k.op('set_prop', sid=sid, index=ds[0], props={'DateFmt': 1})
 
 
 def chuoi_r0(d):
@@ -135,6 +169,21 @@ def chuoi_r0(d):
     bang_tcp(k)
     nut_khoa_web(k)
     m = G3.noi_cuoi_macro(k, 'ClockMacro', MACRO_R0)
+    ngay_dd_mm(k)
+    # R0-5 (chủ máy 08/10: "font chữ bị méo mó và chưa đẹp, nâng cấp lại"): Arial / Arial Narrow -> Noto Sans, tự hạ cỡ chỗ tràn
+    k.flush()
+    k.ini, bc = F.doi(k.ini)
+    F.dung_do_font_noto()
+    import json as _j
+    _j.dump(bc, open(G4B.RA + '/font_R0.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if K.LOI_GOM:                           # OTL_GOM_LOI=1: lượt soát, KHÔNG ghi bản ra
+        _j.dump(K.LOI_GOM, open(G4B.RA + '/gom_loi_R0.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        raise SystemExit('gom lỗi: %d chỗ chữ tràn khi dựng + %d chuỗi tràn sau đổi font — gom_loi_R0.json, font_R0.json'
+                         % (len(K.LOI_GOM), len(bc['con_tran'])))
+    if bc['con_tran']:
+        raise SystemExit('font Noto: còn %d chuỗi tràn — xem font_R0.json' % len(bc['con_tran']))
+    d.viec.append('font: %s -> %s; hạ cỡ %d chuỗi (%s); nới hộp %d nhãn' % (bc['doi_font'], F.FONT, len(bc['ha_co']),
+                  ', '.join(sorted(set(x['co'] for x in bc['ha_co']))), len(bc['noi_hop'])))
     d.viec.append('gói R0: bảng Modbus TCP 4 dòng ($300×100, $500×16, $600×28, $M32) — mạng không ghi $M/coil; nút Lock màn 9 '
                   '-> nút Khoá web ghi %s (viền + icon đỏ khi khoá, nhãn Web / Locked); macro đồng hồ '
                   '+%d dòng (%s = %s)' % (KHOA_WEB, m, O_WEB, KHOA_WEB))
@@ -142,6 +191,7 @@ def chuoi_r0(d):
 
 def dung_r0():
     os.makedirs(G4B.RA, exist_ok=True)
+    K.dung_font(F.FONT)                     # R0-5: cả chuỗi dựng đo chữ bằng Noto Sans -> bố cục tự vừa ở gốc
     with G4E.DenCanThap(), G4F.NenNoiBo():
         o, h = G3.dung(out=out_r0(), them=chuoi_r0, ra_json=G4B.RA + '/dung_R0.json')
     print('  ra %s %s' % (os.path.basename(o), h))
@@ -152,6 +202,7 @@ def dung_r0():
 
 def gac(ban=None):
     import ui_guard2 as G
+    K.dung_font(F.FONT)
     import ui_g4d as G4D
     kieu = tuple(dict.fromkeys(G4H.KIEU + tuple(G4D.MAN_D)))
     r = G.chay(K.SRC, ban or out_r0(), goi=GOI, kieu=kieu, ra=G4B.RA + '/gac_R0.json')

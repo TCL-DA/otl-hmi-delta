@@ -93,12 +93,87 @@ def rong_chu(s, co, dam=0, hep=0, cach='chay', tran=False):
     hs = HS_RONG[cach]['max' if tran else 'tb'][1 if dam else 0]
     if tran and dam and cach == 'anh' and co <= 16:
         hs = 1.0                                             # ảnh chữ đậm cỡ 16 chưa bao giờ rộng hơn PIL (20 mẫu đo)
+    if tran and dam and cach == 'chay' and FONT_UI != 'Arial':
+        # Noto Sans đậm vẽ lúc chạy (đo HMIApp 08/10, thi_nghiem_noto_ngat.py): Delta ngắt dòng khi hộp < PIL + 1 ('Charge'),
+        # + 3 ('Tray discharge'), + 4 ('FCs °C' — chủ máy chụp màn 2); số đậm cỡ 48 rộng 1,07 × PIL. Noto thường hẹp hơn PIL ~10 %.
+        # Mô hình phủ cả 4 mẫu: 1,03 × PIL + 1, thêm 2 px khi có '°'; cỡ ≥ 24: 1,08 × PIL + 1
+        return LY.rong(s, co, dam, 1 if hep else 0) * (1.08 if co >= 24 else 1.03) + 1 + (2 if '°' in s else 0)
     return LY.rong(s, co, dam, 1 if hep else 0) * hs + (1 if tran else 0)
 
 
+FONT_UI = 'Arial'          # font chữ của giao diện; đổi bằng dung_font() TRƯỚC khi dựng (mặc định Arial = bản cũ dựng lại y hệt)
+HS_DONG = 1.15             # bước dòng / cỡ: Arial vẽ lúc chạy 16 -> 18–19 px
+
+
+def dung_font(ten):
+    """08/10/2026 (chủ máy: font 'méo mó, chưa đẹp' -> chọn Noto Sans + chỉnh bố cục, giữ chữ ≥ 16): 'Noto Sans' đo bằng
+    NotoSans-Regular/Bold (không có bản hẹp: hep = thường), bước dòng 1,375 (đo panel thật T-FONT5: cỡ 16 -> 22 px)."""
+    global FONT_UI, HS_DONG
+    if ten == 'Noto Sans':
+        LY.FNT.update({(0, 0): 'NotoSans-Regular.ttf', (0, 1): 'NotoSans-Bold.ttf',
+                       (1, 0): 'NotoSans-Regular.ttf', (1, 1): 'NotoSans-Bold.ttf'})
+        HS_RONG['chay'] = {'tb': (1.0, 1.0), 'max': (1.0, 1.0)}      # chưa đo hệ số runtime của Noto: lấy PIL làm chuẩn
+        FONT_UI, HS_DONG = ten, 1.375
+        L.update(BO_CUC_NOTO)
+        VAI['tieu-de'] = (22, 1)      # Noto 22 đậm ≈ Arial 24 (chữ thường Noto cao hơn); tiêu đề dài nhất 346 px vừa ô
+    elif ten != 'Arial':
+        raise LoiKit('font %r chưa có số đo' % ten)
+
+
+# Noto Sans rộng hơn Arial ~10 % và không có bản hẹp: các chỗ chật dàn lại (tổng bề rộng giữ nguyên) + vài nhãn ngắn hơn.
+# Hàng mốc màn 2 (710 px): Noto cần ~758 px với bố cục cũ -> Nạp 68 -> 80 ('Charge' đậm 58 px + chấm), TP 68 -> 64,
+# DE / FCs 156 -> 146 ('‹ Threshold' 86 px -> '‹ Set', như 'Set 200' của cột Nạp), DEV / Xả 70 -> 72; giếng ngưỡng giữ 70 (ô chạm).
+BO_CUC_NOTO = {
+    'moc.nap': (130, 8, 210, 78), 'moc.tp': (210, 8, 274, 78),
+    'moc.de': (274, 8, 417, 78), 'moc.de.gieng': (278, 8, 348, 78),          # 08/10: FCs lấn 3 px — 'FCs °C' đậm đo HMIApp cần 54 px
+    'moc.fcs': (417, 8, 566, 78), 'moc.fcs.gieng': (421, 8, 491, 78),
+    'moc.dev': (566, 8, 638, 78), 'moc.xa': (638, 8, 710 + 8, 78),
+}
+CRLF = chr(13) + chr(10)
+NHAN_NOTO = {'Profile invalid': ('Bad profile', 'Hồ sơ lỗi'),       # 'Profile error' đậm 101 px > 100 px (ô 106 mặt đặc, đệm 3 + 3)
+             'Settings · Doors, gas correction': ('Settings · Doors, gas offset', 'Cài đặt · Mở cửa, bù gas'),   # tiêu đề 22 đậm: 353 > 346
+             '‹ Threshold': ('‹ Set', '‹ Đặt'),
+             'Actual': ('Act.', 'Thực'),                                      # ô ± 116 px: 'Actual -250 Pa' hết lề -> cặp Set / Act.
+             'Gas will shut off': ('Gas shuts off', 'Gas sẽ tắt'),             # nút Start 158 px: chấm + câu ≤ 114 px
+             'Gas stays ON': ('Gas stays ON', 'Gas vẫn bật'),
+             'Settings · Charge, smoke, destoner': ('Settings · Charge, destoner', 'Cài đặt · Nạp, khói, tách đá'),
+             'Afterburner': ('After-' + CRLF + 'burner', 'Buồng' + CRLF + 'đốt khói'),    # dock 2 dòng, mỗi dòng ≤ 80 px
+             'Cooling' + CRLF + 'fan': ('Cooling' + CRLF + 'fan', 'Quạt làm' + CRLF + 'nguội'),
+             # thẻ công tắc màn 25 (chữ mô tả 174 × 52 px = 2 dòng): 'Không chờ tín hiệu lửa;' 175 px -> 3 dòng
+             'No flame signal wait;' + CRLF + 'gas limit max. 50 %': ('No flame signal wait;' + CRLF + 'gas limit max. 50 %',
+                                                                    'Bỏ chờ tín hiệu lửa;' + CRLF + 'trần gas tối đa 50 %'),
+             'Locked by controller': ('Locked by controller', 'Bộ điều khiển khoá'),   # dải 182 × 38 px: một dòng
+             'Batch running': ('Batch active', 'Đang có mẻ'),            # lý do khoá nút chế độ: ô 104 px, Noto 108 px
+             # thẻ công tắc PC/app màn 1 (174 × 52): 'drum when not on auto' 181 px -> 3 dòng
+             'PC/app drives gas, air,' + CRLF + 'drum when not on auto': ('PC/app drives gas,' + CRLF + 'air, drum if not Auto',
+                                                                         'PC/app cầm gas, gió,' + CRLF + 'trống khi không Auto')}
+
+
+def nhan(en, vi):
+    """Nhãn theo font đang dựng: Noto Sans dùng bản ngắn ở chỗ chật (NHAN_NOTO), Arial giữ nguyên."""
+    return NHAN_NOTO.get(en, (en, vi)) if FONT_UI != 'Arial' else (en, vi)
+
+
 def buoc_dong(co):
-    """Bước dòng của chữ nhiều dòng (đo: cỡ 16 -> 18 px ảnh chữ, 18–19 px vẽ lúc chạy)."""
-    return int(round(co * 1.15))
+    """Bước dòng của chữ nhiều dòng (đo: cỡ 16 -> 18 px ảnh chữ, 18–19 px vẽ lúc chạy; Noto Sans 22 px)."""
+    return int(round(co * HS_DONG))
+
+
+SO_KIT = set()     # (màn, nPartsID) ô số mà nơi gọi đã đặt hộp theo số thực tế (P.o_so) — ui_font.doi không hạ cỡ theo mẫu '888…'
+GOM_LOI = os.environ.get('OTL_GOM_LOI') == '1'    # 08/10: 1 = gom mọi chỗ chữ tràn của cả lượt dựng vào LOI_GOM (không dừng ở lỗi đầu)
+LOI_GOM = []
+
+
+def loi_chu(thong_bao, sid=None):
+    """Chữ không vừa hộp: mặc định LoiKit; OTL_GOM_LOI=1 thì ghi lại (kèm hàm + dòng nơi gọi) rồi dựng tiếp. Bản gom KHÔNG được
+    dùng làm bản phát hành — ui_r0 dừng trước khi ghi nếu LOI_GOM khác rỗng."""
+    if not GOM_LOI:
+        raise LoiKit(thong_bao)
+    import traceback
+    noi = [f for f in traceback.extract_stack()[:-1] if not f.filename.endswith(('ui_kit_v28.py', 'ui_parts_v28.py'))]
+    goi = noi[-1] if noi else None
+    LOI_GOM.append({'man': sid, 'noi': '%s:%d %s' % (os.path.basename(goi.filename), goi.lineno, goi.name) if goi else '?',
+                    'loi': thong_bao})
 
 
 def ngat_dong(s, co, dam, rong_hop, cach='chay', hep=0, rong_dong=None):
@@ -123,7 +198,7 @@ def ngat_dong(s, co, dam, rong_hop, cach='chay', hep=0, rong_dong=None):
         dong.append(cur)
     for d in dong:
         if len(d) > 1 and rong_chu(d, co, dam, hep, cach, True) > muc:     # một ký tự thì không có gì để ngắt
-            raise LoiKit('dòng %r rộng tới %d px > giới hạn %d px (hộp %d px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu '
+            loi_chu('dòng %r rộng tới %d px > giới hạn %d px (hộp %d px): Delta ngắt GIỮA TỪ (PH-42) hoặc lề chữ thiếu '
                          '(R-QA-04) — đổi chữ, đổi bố cục, hoặc nơi gọi khai rõ giới hạn khác'
                          % (d, rong_chu(d, co, dam, hep, cach, True), muc, rong_hop))
     return dong
@@ -551,7 +626,9 @@ class Kit28:
         co, dam = VAI[vai]
         kiem_co(co, dam, vai)
         e, sts = self.el(sid, idx)
-        f0 = f1 = 'Arial'
+        f0 = f1 = FONT_UI
+        if hep and FONT_UI != 'Arial':                  # font không có bản hẹp (Noto Sans): bố cục phải đủ chỗ cho chữ thường
+            hep = False
         if hep:                                         # hep=True: cả hai ngôn ngữ; hep='en': chỉ khe tiếng Anh (FontName0)
             if chu_tinh_anh(e):
                 raise LoiKit('Arial Narrow không có tác dụng với chữ tĩnh dạng ảnh (PH-41, đo AP2): đổi nhãn / bố cục, '
@@ -659,10 +736,12 @@ class Kit28:
         d_vi = ngat_dong(vi, co, dam, w_chu, cach, hep_vi, rong_dong) if vi else ['']
         so_dong = max(len(d_en), len(d_vi))
         if mot_dong and so_dong > 1:
-            raise LoiKit('chữ phải nằm trên một dòng nhưng không vừa hộp %d px: %r / %r' % (w, d_en, d_vi))
+            loi_chu('chữ phải nằm trên một dòng nhưng không vừa hộp %d px: %r / %r' % (w, d_en, d_vi), sid)
         can_cao = (so_dong - 1) * buoc_dong(co) + co
+        if FONT_UI != 'Arial' and so_dong > 1:
+            can_cao = so_dong * buoc_dong(co)     # đo panel thật T-FONT5: 2 dòng Noto 16 cần 44 px — ô 38 px cụt chân dòng 2
         if can_cao > h + 2:
-            raise LoiKit('%d dòng cỡ %d cần %d px, hộp chỉ cao %d px: %r / %r' % (so_dong, co, can_cao, h, d_en, d_vi))
+            loi_chu('%d dòng cỡ %d cần %d px, hộp chỉ cao %d px: %r / %r' % (so_dong, co, can_cao, h, d_en, d_vi), sid)
         ngang = CAN.get(can, can) & 7
         dx = {'anh': {2: -1, 4: 1}, 'chay': {4: -1}}[cach].get(ngang, 0)
         if hien and hien[0] in COIL_BOARD:

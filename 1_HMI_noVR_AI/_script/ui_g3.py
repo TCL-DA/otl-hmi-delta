@@ -215,7 +215,7 @@ def hang_moc(d):
     d.hien(ten, B5, 1)
     d.ten_ho_so = k.pid(S, ten)
     # ---- ĐNTĐ-33 (a), PH-77: hồ sơ không hợp lệ giữa mẻ tự động (B17) -> che tên bằng "Hồ sơ lỗi" (chữ mặt đặc, đỏ lỗi — D1)
-    ploi = P.chu(k, S, (h[0] + LE, h[1] + 3, h[2] - LE, h[1] + 20), 'Profile invalid', 'Hồ sơ lỗi', 'nhan-dam', 'state-fault', 'l',
+    ploi = P.chu(k, S, (h[0] + LE, h[1] + 3, h[2] - LE, h[1] + 20), *K.nhan('Profile invalid', 'Hồ sơ lỗi'), 'nhan-dam', 'state-fault', 'l',
                  mot_dong=True, hien=(B17, 1), mat='card', hep='en')
     k.ghi_vai(S, ploi, 'ho-so-loi')
     # ---- đồng hồ mẻ 32 đậm: phút 2:17 ':' giây 2:16
@@ -242,7 +242,7 @@ def hang_moc(d):
         x0 = g[2] + 2
         nh = 'DE °C' if ten_ == 'de' else 'FCs °C'
         d.moc((x0, c[1], c[2], c[3]), nh, nh, None, d.den(LK + den_dc))
-        P.chu(k, S, (x0 + 3, c[1] + 25, c[2] - 2, c[1] + 45), '‹ Threshold', '‹ Ngưỡng', 'nhan', 'ink-2', 'l', mot_dong=True, hep='en')
+        P.chu(k, S, (x0 + 3, c[1] + 25, c[2] - 2, c[1] + 45), *K.nhan('‹ Threshold', '‹ Ngưỡng'), 'nhan', 'ink-2', 'l', mot_dong=True, hep='en')
         d.gio(x0 + 6, c[1] + 46, phut, giay)
     # ---- DEV: % 2:97 + giờ 2:85 : 2:91 (pha phát triển bắt đầu ở FCs -> cùng cờ W40096)
     m = L['moc.dev']
@@ -267,7 +267,12 @@ def do_thi(d):
     rong = sum(26 + int(math.ceil(max(k.rong(m_[0], 16, 0, True), k.rong(m_[1], 16, 0, True)))) + 2 for m_ in muc) + 16 * (len(muc) - 1)
     P.chu_giai(k, S, x1 - 10 - rong, L['do-thi.dai-con-tro'][3] + 6, muc)
     d.nen += P.the_con_tro(k, S, L['con-tro'], [d.so(a, 'nhan-dam', so_nguyen=3, so_le=1 if a != '$961' else 0, co_dau=(a == '$964'),
-                                                     he_so='0.1' if a == '$964' else None) for a in ('$966', '$965', '$964', '$961')])
+                                                     he_so='0.1' if a == '$964' else None) for a in ('$966', '$965', '$964', '$961')],
+                           **(dict(le=6, khe_toi_thieu=4, vai_nhan='nhan', g1=1) if K.FONT_UI != 'Arial' else {}))
+    # 08/10: số đậm Noto đo rộng hơn PIL (thi_nghiem_noto_ngat) -> ô số rộng ra; khe nhãn–số 2 -> 1 px (chữ thường Noto lúc chạy
+    # hẹp hơn PIL ~10 % nên khe thật ≈ 3 px), lề thẻ giữ 6 (ĐNTĐ-73)
+    # Noto Sans (08/10): 4 cặp cỡ 16 cần ~260 px trong thẻ 284 px -> nhãn chữ thường xám (số đậm đen tách bằng độ đậm + màu),
+    # lề 6, khe ≥ 4 — thẻ chỉ hiển thị, không chạm (ngoại lệ ghi ở ui_guard2.NGOAI_LE)
 
 
 def cot_phai(d):
@@ -290,10 +295,10 @@ def cot_phai(d):
     # ---- nút chế độ: khoá B12, ẩn biển cấm Delta, icon khoá (MOD-04a, ĐNTĐ-16)
     k.khoa(S, ix(5), B12, xem=0)
     P.nut_che_do(k, S, ix(5), L['che-do'], d.den(LK + 'W40023', ('Manual', 'Rang thường'), ('Auto', 'Tự động')),
-                 d.den(B12, chu1=('Batch running', 'Đang có mẻ')), khoa_idx=d.den(B12))
+                 d.den(B12, chu1=K.nhan('Batch running', 'Đang có mẻ')), khoa_idx=d.den(B12))
     # ---- START / STOP: chữ theo W40001 (trạng thái thật của firmware — NGU-NGHIA 1.5), khoá chiều bật B3 của v26 giữ nguyên
     k.khoa(S, ix(10), B3, muc=0, xem=0)                       # MOD-07c (ĐNTĐ-29): giữ khoá B3 của v26, ẩn biển cấm Delta (PH-71)
-    hq = d.den('$M37', ('Gas stays ON', 'Gas KHÔNG tắt'), ('Gas will shut off', 'Gas sẽ tắt'))     # hậu quả theo $M37 (auto-off) — ĐNTĐ-27
+    hq = d.den('$M37', K.nhan('Gas stays ON', 'Gas KHÔNG tắt'), K.nhan('Gas will shut off', 'Gas sẽ tắt'))     # hậu quả theo $M37 (auto-off) — ĐNTĐ-27
     P.nut_start(k, S, ix(10), L['start'], d.den(LK + 'W40001', ('Start batch', 'Bắt đầu mẻ'), ('Stop program', 'Dừng chương trình')), hq)
     s = L['start']
     w, h = s[2] - s[0], s[3] - s[1]
@@ -336,6 +341,22 @@ def nguon_ho_so(d, o, nhan, hep=False, ten='', hep_nhan_vi=False):
     Hộp vừa chữ dài nhất, căn phải. Ghi khe tới nhãn của TỪNG ngôn ngữ (STYLEGUIDE K5: ≥ 6 px) — dưới 6 thì ghi cảnh báo để báo
     cáo, không tự đổi nhãn đã duyệt."""
     k = d.k
+    if K.FONT_UI != 'Arial':
+        # Chủ máy 08/10 (ĐNTĐ-74): Noto đậm 'Vacuum' + 'Profile' không vừa giếng 116 px (đè 18 px) -> ICON hồ sơ 24 px góc phải
+        # (cùng icon nút 'Hồ sơ' của thanh dưới), đèn đọc B14: trạng thái 1 = icon, 0 = trống. Khe tới nhãn dài nhất tính lại.
+        x1 = o[2] - LE
+        w_nh = max(K.rong_chu(t, 16, 1, 0, 'chay', True) for t in nhan)
+        khe = round((x1 - 24) - (o[0] + LE + w_nh), 1)
+        d.khe_nguon[ten or nhan[0]] = {'en': khe, 'vi': khe}
+        if khe < 6:
+            d.canh_bao.append('icon nguồn hồ sơ cách nhãn "%s" / "%s" %.1f px (< 6, STYLEGUIDE K5)' % (nhan[0], nhan[1], khe))
+        ic = d.den(B14)
+        k.hop(S, ic, (x1 - 24, o[1] + 1, x1, o[1] + 25))
+        k.op('set_prop', sid=S, index=ic, props={'Style': 3})
+        k.text(S, ic, '', '')
+        k.dat_anh(S, ic, k.icon('ho-so', 24, 'muc', 'well'), states=[1])
+        k.ghi_vai(S, ic, 'icon-nguon-ho-so', mat='well')
+        return ic
     hep_en = bool(hep)
     w_ng = (K.rong_chu('Profile', 16, 0, hep_en, 'chay', True), K.rong_chu('Hồ sơ', 16, 0, 0, 'chay', True))
     w_nh = (K.rong_chu(nhan[0], 16, 1, hep_en, 'chay', True), K.rong_chu(nhan[1], 16, 1, 1 if hep_nhan_vi else 0, 'chay', True))   # ĐNTĐ-35
@@ -373,7 +394,7 @@ def bo_gio(d):
     d.hien(gio_thuc, B10, 0)
     d.hien(ix(110), B11, 0)                                   # VAC-01 (ĐNTĐ-22a)
     y0, y1 = o[1] + 49, o[1] + 68
-    nhan = ('Actual', 'Thực')
+    nhan = K.nhan('Actual', 'Thực')
     cap = [(gio_thuc, '100', ('%', '%'), False, (B10, 0)), (ix(110), '-250', ('Pa', 'Pa'), True, (B11, 0))]
     wl = max(k.rong(t, 16, 0) for t in nhan)
     wn = max(K.rong_chu(m_, 16, 0, hp, 'chay', True) for _i, m_, _dv, hp, _h in cap)
@@ -435,7 +456,7 @@ def khoa_b6(d):
     k.dat_anh(S, dai, k.mat_anh('khoa-b6_%dx%d' % (w, h), w, h, ve, nen='page'), states=[1])
     k.ghi_vai(S, dai, 'khoa-b6', mat_st={'1': 'card'})
     i = P.chu(k, S, (x0 + 4, y0 + 1, x1 - 4, y1 - 1), 'Locked by controller', 'Bộ điều khiển đang khoá', 'nhan', 'ink-2', 'c', nen='card',
-              hien=(B6, 1), rong_dong=110)
+              hien=(B6, 1), rong_dong=110 if K.FONT_UI == 'Arial' else None)   # Noto: 2 dòng cần 44 px > dải 38 -> một dòng
     k.ghi_vai(S, i, 'ly-do-khoa', mat='card')                 # chỉ hiện khi B6 = 1, lúc đó nằm trọn trên dải trắng (State 1 của đèn dải)
     d.ly_do_b6 = [k.pid(S, dai), k.pid(S, i)]
 

@@ -81,6 +81,7 @@ def hang_tieu_de(a, sid, en, vi, nut):
         else:
             i = a.ix(sid, pid)
         P.o_dieu_huong(k, sid, i, hop, ic, e_, v_)
+    en, vi = K.nhan(en, vi)
     P.chu(k, sid, (106, 8, x1, 78), en, vi, 'tieu-de', 'ink', 'l', mot_dong=True, hep='en')   # tiêu đề EN: Arial Narrow (Latin-1)
     chip = a.den(sid, LK + 'W40023')
     a.nen[sid] += P.dai_trang_thai(k, sid, chip)

@@ -2,7 +2,7 @@
  "nguon": "OTL-30A-AI-1002-v26.dpa",
  "nguon_sha256_16": "7351ef51786ad029",
  "ban": "OTL-30A-AI-1008-v28-R0.dpa",
- "ban_sha256_16": "87354932c07aa65b",
+ "ban_sha256_16": "4aa60a0561655de9",
  "goi": "R0",
  "man_thu": [],
  "kieu": [
@@ -51,6 +51,14 @@
     "GoToScreenID": "2"
    },
    "VH-01"
+  ],
+  [
+   "thêm",
+   "1:900",
+   {
+    "WriteVar": "$M1500"
+   },
+   "R0-KHOA-WEB"
   ],
   [
    "thêm",
@@ -623,9 +631,10 @@
    "C-MAN-02"
   ],
   [
-   "thêm theo màn chép",
+   "thêm",
    "22:1",
-   "C-MAN-02"
+   {},
+   "R0-NGAY-22"
   ],
   [
    "thêm",
@@ -4403,6 +4412,14 @@
    "C-NK-01"
   ],
   [
+   "đổi",
+   "10:1",
+   "DateFmt",
+   "6",
+   "1",
+   "R0-NGAY-10"
+  ],
+  [
    "xoá trang trí",
    "10:3",
    "TT-AP4C"
@@ -6591,11 +6608,23 @@
    "SaveScrDelayTime",
    "30",
    "SCR-01"
+  ],
+  [
+   "cấu hình",
+   "ElementFontName",
+   "Noto Sans",
+   "FONT-R0"
+  ],
+  [
+   "cấu hình",
+   "MultiLangFontName",
+   "Noto Sans",
+   "FONT-R0"
   ]
  ],
  "no_ban_giao": [],
  "so_phan_tu": [
   1222,
-  1780
+  1782
  ]
 }

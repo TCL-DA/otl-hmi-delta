@@ -1,0 +1,900 @@
+{
+ "tom_tat": {
+  "FCs °C": {
+   "muc_pil": 48,
+   "d_nho_nhat_khong_ngat": 3,
+   "muc_that": 51
+  },
+  "Charge": {
+   "muc_pil": 57,
+   "d_nho_nhat_khong_ngat": 0,
+   "muc_that": 57
+  },
+  "Tray discharge": {
+   "muc_pil": 117,
+   "d_nho_nhat_khong_ngat": 2,
+   "muc_that": 119
+  },
+  "Vận hành": {
+   "muc_pil": 72,
+   "d_nho_nhat_khong_ngat": 0,
+   "muc_that": 66
+  },
+  "Hệ thống": {
+   "muc_pil": 71,
+   "d_nho_nhat_khong_ngat": 0,
+   "muc_that": 63
+  },
+  "Afterburner": {
+   "muc_pil": 91,
+   "d_nho_nhat_khong_ngat": 0,
+   "muc_that": 81
+  }
+ },
+ "chi_tiet": [
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 0,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    14,
+    68,
+    36
+   ],
+   "pid": "3",
+   "muc_that": [
+    39,
+    40
+   ],
+   "ngat": true
+  },
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 1,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    50,
+    69,
+    72
+   ],
+   "pid": "4",
+   "muc_that": [
+    39,
+    40
+   ],
+   "ngat": true
+  },
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 2,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    86,
+    70,
+    108
+   ],
+   "pid": "5",
+   "muc_that": [
+    39,
+    40
+   ],
+   "ngat": true
+  },
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 3,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    122,
+    71,
+    144
+   ],
+   "pid": "6",
+   "muc_that": [
+    39,
+    22
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 4,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    158,
+    72,
+    180
+   ],
+   "pid": "7",
+   "muc_that": [
+    51,
+    12
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 5,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    194,
+    73,
+    216
+   ],
+   "pid": "8",
+   "muc_that": [
+    51,
+    12
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 6,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    230,
+    74,
+    252
+   ],
+   "pid": "9",
+   "muc_that": [
+    51,
+    12
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "FCs °C",
+   "dam": 1,
+   "d": 7,
+   "muc_pil": 48,
+   "hop": [
+    20,
+    266,
+    75,
+    288
+   ],
+   "pid": "10",
+   "muc_that": [
+    51,
+    34
+   ],
+   "ngat": true
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 0,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    302,
+    77,
+    324
+   ],
+   "pid": "11",
+   "muc_that": [
+    46,
+    22
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 1,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    338,
+    78,
+    360
+   ],
+   "pid": "12",
+   "muc_that": [
+    57,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 2,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    374,
+    79,
+    396
+   ],
+   "pid": "13",
+   "muc_that": [
+    57,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 3,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    410,
+    80,
+    432
+   ],
+   "pid": "14",
+   "muc_that": [
+    57,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 4,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    446,
+    81,
+    468
+   ],
+   "pid": "15",
+   "muc_that": [
+    57,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 5,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    482,
+    82,
+    504
+   ],
+   "pid": "16",
+   "muc_that": [
+    57,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 6,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    518,
+    83,
+    540
+   ],
+   "pid": "17",
+   "muc_that": [
+    57,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Charge",
+   "dam": 1,
+   "d": 7,
+   "muc_pil": 57,
+   "hop": [
+    20,
+    554,
+    84,
+    576
+   ],
+   "pid": "18",
+   "muc_that": [
+    57,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 0,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    14,
+    467,
+    36
+   ],
+   "pid": "19",
+   "muc_that": [
+    108,
+    40
+   ],
+   "ngat": true
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 1,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    50,
+    468,
+    72
+   ],
+   "pid": "20",
+   "muc_that": [
+    108,
+    40
+   ],
+   "ngat": true
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 2,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    86,
+    469,
+    108
+   ],
+   "pid": "21",
+   "muc_that": [
+    108,
+    22
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 3,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    122,
+    470,
+    144
+   ],
+   "pid": "22",
+   "muc_that": [
+    119,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 4,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    158,
+    471,
+    180
+   ],
+   "pid": "23",
+   "muc_that": [
+    119,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 5,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    194,
+    472,
+    216
+   ],
+   "pid": "24",
+   "muc_that": [
+    119,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 6,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    230,
+    473,
+    252
+   ],
+   "pid": "25",
+   "muc_that": [
+    119,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Tray discharge",
+   "dam": 1,
+   "d": 7,
+   "muc_pil": 117,
+   "hop": [
+    350,
+    266,
+    474,
+    288
+   ],
+   "pid": "26",
+   "muc_that": [
+    119,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 0,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    302,
+    422,
+    324
+   ],
+   "pid": "27",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 1,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    338,
+    423,
+    360
+   ],
+   "pid": "28",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 2,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    374,
+    424,
+    396
+   ],
+   "pid": "29",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 3,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    410,
+    425,
+    432
+   ],
+   "pid": "30",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 4,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    446,
+    426,
+    468
+   ],
+   "pid": "31",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 5,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    482,
+    427,
+    504
+   ],
+   "pid": "32",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 6,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    518,
+    428,
+    540
+   ],
+   "pid": "33",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Vận hành",
+   "dam": 0,
+   "d": 7,
+   "muc_pil": 72,
+   "hop": [
+    350,
+    554,
+    429,
+    576
+   ],
+   "pid": "34",
+   "muc_that": [
+    66,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 0,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    14,
+    751,
+    36
+   ],
+   "pid": "35",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 1,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    50,
+    752,
+    72
+   ],
+   "pid": "36",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 2,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    86,
+    753,
+    108
+   ],
+   "pid": "37",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 3,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    122,
+    754,
+    144
+   ],
+   "pid": "38",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 4,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    158,
+    755,
+    180
+   ],
+   "pid": "39",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 5,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    194,
+    756,
+    216
+   ],
+   "pid": "40",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 6,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    230,
+    757,
+    252
+   ],
+   "pid": "41",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Hệ thống",
+   "dam": 0,
+   "d": 7,
+   "muc_pil": 71,
+   "hop": [
+    680,
+    266,
+    758,
+    288
+   ],
+   "pid": "42",
+   "muc_that": [
+    63,
+    16
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 0,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    302,
+    771,
+    324
+   ],
+   "pid": "43",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 1,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    338,
+    772,
+    360
+   ],
+   "pid": "44",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 2,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    374,
+    773,
+    396
+   ],
+   "pid": "45",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 3,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    410,
+    774,
+    432
+   ],
+   "pid": "46",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 4,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    446,
+    775,
+    468
+   ],
+   "pid": "47",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 5,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    482,
+    776,
+    504
+   ],
+   "pid": "48",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 6,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    518,
+    777,
+    540
+   ],
+   "pid": "49",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  },
+  {
+   "chu": "Afterburner",
+   "dam": 0,
+   "d": 7,
+   "muc_pil": 91,
+   "hop": [
+    680,
+    554,
+    778,
+    576
+   ],
+   "pid": "50",
+   "muc_that": [
+    81,
+    13
+   ],
+   "ngat": false
+  }
+ ]
+}

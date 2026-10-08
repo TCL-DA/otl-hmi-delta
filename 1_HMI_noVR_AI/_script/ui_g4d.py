@@ -178,15 +178,18 @@ def the_cong_tru(a, s, x, y, nhan, tru, o, cong, don_vi, dai):
     k = a.k
     a.nen[s].append(P.the(k, s, (x, y, x + 326, y + 194)))
     P.chu(k, s, (x + 12, y + 4, x + 314, y + 34), nhan[0], nhan[1], 'nhan-dam', 'ink', 'l', mot_dong=True)
-    for idx, h, dau in ((tru, (x + 21, y + 44, x + 91, y + 114), 'tru'), (cong, (x + 235, y + 44, x + 305, y + 114), 'cong')):
+    # Noto Sans (08/10): 'phút' 37 px không vừa giếng 116 px còn lề 8 -> nút − / + ra sát lề thẻ 12 px (khe 14, nút 70 giữ nguyên),
+    # giếng 116 -> 134 px: ô số = vùng chạm 70 px, đơn vị 40 px, lề 8
+    xt, xg0, xg1, xc = (21, 105, 221, 235) if K.FONT_UI == 'Arial' else (12, 96, 230, 244)
+    for idx, h, dau in ((tru, (x + xt, y + 44, x + xt + 70, y + 114), 'tru'), (cong, (x + xc, y + 44, x + xc + 70, y + 114), 'cong')):
         P.nut_cong_tru(k, s, idx, h, dau)
         k.khoa(s, idx, B2, muc=0, xem=0)
-    g = (x + 105, y + 44, x + 221, y + 114)
+    g = (x + xg0, y + 44, x + xg1, y + 114)
     a.nen[s].append(P.gieng(k, s, g))
     P.o_so(k, s, o, (g[0] + 6, g[1], g[0] + 76, g[3]), 'so-the', 'ink', 'r')
     k.khoa(s, o, B2, muc=0, xem=0)
     k.ghi_vai(s, o, 'gieng-nguong')
-    P.chu(k, s, (g[0] + 78, g[1] + 24, g[2] - 4, g[1] + 48), don_vi[0], don_vi[1], 'nhan', 'ink-2', 'l', nen='well', mot_dong=True)
+    P.chu(k, s, (g[0] + 78, g[1] + 24, g[2] - 8 if K.FONT_UI != 'Arial' else g[2] - 4, g[1] + 48), don_vi[0], don_vi[1], 'nhan', 'ink-2', 'l', nen='well', mot_dong=True)
     P.chu(k, s, (x + 12, y + 122, x + 314, y + 146), 'Allowed range ' + dai[0], 'Dải cho phép ' + dai[1], 'nhan', 'ink-2', 'l', mot_dong=True)
     den = a.den(s, B2)
     k.hop(s, den, (x + 12, y + 157, x + 36, y + 181))
@@ -213,9 +216,11 @@ def man_14(a):
     a.nen[s].append(P.the(k, s, b))
     P.chu(k, s, (b[0] + 12, b[1] + 6, b[2] - 12, b[1] + 28), 'BT °C', 'BT °C', 'nhan-dam', 'ink-2', 'l', mot_dong=True)
     P.o_so(k, s, a.ix(s, '7'), (b[0] + 12, b[1] + 30, b[2] - 12, b[1] + 84), 'pv', 'ch-bt', 'l')
-    P.chu(k, s, (b[0] + 12, b[1] + 92, b[0] + 72, b[1] + 118), 'Target', 'Đích', 'nut', 'ink', 'l', mot_dong=True)
-    P.o_so(k, s, a.ix(s, '9'), (b[0] + 72, b[1] + 92, b[0] + 116, b[1] + 118), 'nut', 'ink', 'r')
-    P.chu(k, s, (b[0] + 120, b[1] + 92, b[0] + 160, b[1] + 118), '°C', '°C', 'nut', 'ink', 'l', mot_dong=True)
+    # Noto Sans (08/10): 'Target' 60 px đúng bằng ô 60 px -> cả hàng dời phải 8 px
+    dx = 8 if K.FONT_UI != 'Arial' else 0
+    P.chu(k, s, (b[0] + 12, b[1] + 92, b[0] + 72 + dx, b[1] + 118), 'Target', 'Đích', 'nut', 'ink', 'l', mot_dong=True)
+    P.o_so(k, s, a.ix(s, '9'), (b[0] + 72 + dx, b[1] + 92, b[0] + 116 + dx, b[1] + 118), 'nut', 'ink', 'r')
+    P.chu(k, s, (b[0] + 120 + dx, b[1] + 92, b[0] + 160 + dx, b[1] + 118), '°C', '°C', 'nut', 'ink', 'l', mot_dong=True)
     a.nen[s].append(k.pid(s, P.net(k, s, (b[0] + 12, b[1] + 132, b[2] - 12, b[1] + 133), 'line-card')))
     P.chu(k, s, (b[0] + 12, b[1] + 142, b[2] - 12, b[1] + 164), 'Progress', 'Tiến trình', 'nhan', 'ink-2', 'l', mot_dong=True)
     thanh_pt(k, s, a.ix(s, '1'), (b[0] + 12, b[1] + 172, b[2] - 84, b[1] + 196))

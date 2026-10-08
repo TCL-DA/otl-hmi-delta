@@ -107,7 +107,7 @@ def thanh_duoi_ban_sao(a, sid, mo):
     k.dat_anh(sid, dai, k.mat_anh('khoa-b6_%dx%d' % (w, h), w, h, ve, nen='page'), states=[1])
     k.ghi_vai(sid, dai, 'khoa-b6', mat_st={'1': 'card'})
     i = P.chu(k, sid, (x0 + 4, y0 + 1, x1 - 4, y1 - 1), 'Locked by controller', 'Bộ điều khiển đang khoá', 'nhan', 'ink-2', 'c', nen='card',
-              hien=(B6, 1), rong_dong=110)
+              hien=(B6, 1), rong_dong=110 if K.FONT_UI == 'Arial' else None)   # Noto: 2 dòng cần 44 px > dải 38 -> một dòng
     k.ghi_vai(sid, i, 'ly-do-khoa', mat='card')
 
 
