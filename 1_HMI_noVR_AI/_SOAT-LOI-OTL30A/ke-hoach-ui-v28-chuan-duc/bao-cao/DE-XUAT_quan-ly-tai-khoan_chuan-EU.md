@@ -686,7 +686,7 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 | ~~Q4~~ | **Chốt:** biên cứng = **cài đặt hiện tại của từng máy** (gas tối đa `maxGasSet`, ngưỡng báo cháy 414 / 417, `coolTimer`); chỉ chế độ dịch vụ đổi được | §3.6, R1 |
 | ~~Q5~~ | **Chốt:** khách giữ Quản trị (tạo / xoá thợ), OTL giữ tài khoản bảo trì riêng, mỗi lần vào ghi nhật ký | §5.10 |
 | ~~Q6~~ | **Chốt:** dùng **PC có sẵn, Windows** (khoá lại cấu hình); mini PC chỉ là tuỳ chọn có phí | §5.6, R2 |
-| Q8 | Tên thương mại các gói — **OTL đề xuất bảng dưới, chờ chủ máy duyệt** | §8.1 |
+| ~~Q8~~ | **Chốt:** chủ máy duyệt tên gói ở bảng dưới (08/10) | §8.1 |
 | ~~Q10~~ | **Chốt:** ma trận §3.1 là mặc định OTL, khách đổi được | §3 |
 | ~~Q11~~ | **Chốt: không thuê** kiểm xâm nhập ngoài; tự thử theo danh sách ACC | §5.11, §7.2 |
 | **Q12** | **Chủ máy tạo** 1 tài khoản Master + 1 Công nhân trong DIAScreen trên bản sao AP4I, gửi file → Claude thử trên HMIApp | R3 |
@@ -696,7 +696,7 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 | ~~Q16~~ | **Đã chốt 08/10:** web đã đăng nhập = toàn quyền; **nút Khoá web tại máy** (chỉ khoá web, giữ trạng thái khi mất điện) | W-4 |
 | ~~Q17~~ | **Chốt: 5 s, chỉ lệnh khởi động** (Start batch, bật lửa, Charge, mixer / xả khay); tăng giảm gas / gió / trống không kêu | W-6, R1 |
 
-**Tên gói đề xuất (Q8 — chờ chủ máy duyệt):**
+**Tên gói (Q8 — chủ máy duyệt 08/10/2026):**
 
 | Mã | Tên tiếng Việt | Tên tiếng Anh |
 |---|---|---|
