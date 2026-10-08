@@ -47,7 +47,8 @@ BAN_DO = [
 
 
 def may_dang_rang():
-    """Đọc $M qua Modbus TCP 502. True = đang rang -> không được bấm gì."""
+    """Đọc số liệu sống $600.. qua Modbus TCP 502. True = đang rang -> không được bấm gì.
+    Từ gói R0 (08/10/2026) cổng 502 chỉ mở $300.., $500.., $600..$626, $M32 — không đọc $M0.. được nữa."""
     try:
         from pymodbus.client import ModbusTcpClient
     except ImportError:
@@ -56,11 +57,11 @@ def may_dang_rang():
     if not c.connect():
         print("! không nối được Modbus 502 — coi như không an toàn"); return True
     try:
-        r = c.read_holding_registers(2000, 40, slave=1)
+        r = c.read_holding_registers(600, 16, slave=1)
         if r.isError():
             return True
-        trong = r.registers[34]          # $M34 = toc do trong dat (%)
-        return trong > 0
+        lua, trong, co_ghi = r.registers[0], r.registers[6], r.registers[15]   # $600 lửa · $606 trống · $615 cờ ghi đồ thị
+        return lua > 0 or trong > 0 or co_ghi > 0
     finally:
         c.close()
 
