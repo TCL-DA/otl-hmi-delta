@@ -1,0 +1,10 @@
+{
+ "dich": {
+  "build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\T-ACC2",
+  "cache": "False",
+  "log": "['đã nạp sau 16s', 'đã gửi ID_COMPILE', 'biên dịch xong sau 9s -> C:\\\\ProgramData\\\\Delta Industrial Automation\\\\DIAStudio\\\\DIAScreen 1.8\\\\ScrEditApp\\\\out\\\\out0000000116', 'đã chép bản biên dịch -> F:\\\\Project\\\\112_Quanly\\\\mcp-dpa\\\\emu\\\\builds\\\\T-ACC2', \"  hộp thoại khi đóng: 'DIAScreen' ['Do you wan",
+  "sap_khi_dong": "False",
+  "canh_bao_kho_anh": "False"
+ },
+ "w22_sau_cham": 6
+}

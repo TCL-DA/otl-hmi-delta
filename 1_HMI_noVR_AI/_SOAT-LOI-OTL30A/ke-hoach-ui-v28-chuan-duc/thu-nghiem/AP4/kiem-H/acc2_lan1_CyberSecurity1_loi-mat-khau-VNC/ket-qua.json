@@ -1,0 +1,10 @@
+{
+ "dich": {
+  "build": "None",
+  "loi_bien_dich": "[]",
+  "output_cuoi": "['Rectangle (9, 229)', 'Rectangle (20, 272)', 'Rectangle (21, 273)', 'Multistate Indicator (20, 272)', 'Rectangle (349, 228)', 'Rectangle (350, 229)', 'Rectangle (361, 272)', 'Rectangle (362, 273)', 'Multistate Indicator (361, 272)', 'Rectangle (690, 228)', 'Rectangle (691, 229)', 'Rectangle (702, 2",
+  "anh": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\T-ACC2\\_loi_bien_dich.png",
+  "log": "['đã nạp sau 16s', 'đã gửi ID_COMPILE', \"  hộp thoại khi biên dịch: 'DIAScreen' ['Find 2 error(s)! 3 warning(s); please refer to the output table for correction.'] ['OK']\", '  -> bấm OK/Yes', 'BIÊN DỊCH HỎNG sau 4s (hộp báo lỗi): []', \"  -> đóng DIAScreen, bấm No (không lưu): ['Do you want to save t",
+  "goi_y": "đọc dòng lỗi; ID trong '(ID:n)' thường là số bộ ghi/số mục bị sai"
+ }
+}
