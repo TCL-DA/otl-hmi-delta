@@ -63,7 +63,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tbody>
 <tr>
 <td>Bản</td>
-<td><strong>Rev 13 — 08/10/2026</strong> (Rev 1–12 cùng ngày ở <code>luu-tru/tai-khoan-rev1…12/</code>)</td>
+<td><strong>Rev 14 — 08/10/2026</strong> (Rev 1–13 cùng ngày ở <code>luu-tru/tai-khoan-rev1…13/</code>)</td>
 </tr>
 <tr>
 <td>Trạng thái</td>
@@ -97,10 +97,10 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </ol>
 </li>
 <li><strong>Cái giá của &quot;không phần cứng&quot;:</strong> chống cháy chỉ còn nhờ <strong>phần mềm board</strong> (không có lớp cứng dự phòng) → rủi ro cháy sau biện pháp ở <strong>vùng B</strong> (khách ký), không xuống A. <strong>Bán EU từ 20/01/2027</strong> cần hồ sơ an toàn máy chứng minh chống cháy (bộ đốt EN 298 có sẵn + đánh giá chốt chặn firmware) — <strong>phải hỏi chuyên gia CE trước khi bán EU</strong> (Q14).</li>
-<li><strong>Phát hành 7 gói, gói nào xong bán được ngay:</strong> R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → R1 Chốt chặn board + chế độ dịch vụ + an toàn điều khiển từ xa (tuần 50) → <strong>VH Master / Công nhân — ẩn công thức rang</strong> (yêu cầu khách, tuần 5/2027) → R2 Cổng web an toàn (tuần 7) → R3 Tài khoản (tuần 13) → R4 Thao tác thông minh (tuần 15) → R5 Truy vết và tuân thủ EU (tuần 22, trước hạn CRA 11/12/2027). <strong>≈ 77 người-ngày</strong>, một người làm 50 % thời gian, <strong>không vật tư bắt buộc</strong>.</li>
+<li><strong>Phát hành 7 gói, gói nào xong bán được ngay:</strong> R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → <strong>VH Master / Công nhân — ẩn công thức rang</strong> (yêu cầu khách, tuần 51/2026) → R1 Chốt chặn board + chế độ dịch vụ + an toàn điều khiển từ xa (tuần 5/2027) → R2 Cổng web an toàn (tuần 7) → R3 Tài khoản (tuần 13) → R4 Thao tác thông minh (tuần 15) → R5 Truy vết và tuân thủ EU (tuần 22, trước hạn CRA 11/12/2027). <strong>≈ 77 người-ngày</strong>, một người làm 50 % thời gian, <strong>không vật tư bắt buộc</strong>.</li>
 <li><strong>Cần quyết ngay:</strong> Q1 (bộ đốt loại gì, EN 298?), Q12 (tạo một tài khoản thử trong DIAScreen), Q14 (hỏi chuyên gia CE về bán EU không lớp cứng).</li>
 </ul>
-<p>Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối &quot;kỹ sư châu Âu khó tính&quot;). <strong>Rev 10:</strong> giữ rang qua web cho chủ và thợ (§5.14). <strong>Rev 11:</strong> chủ máy chốt <em>&quot;đã có mật khẩu thì web toàn quyền&quot;</em> → bỏ cổng &quot;Cho phép từ xa&quot; bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. <strong>Rev 13:</strong> yêu cầu khách <strong>Master / Công nhân</strong> — thêm §5.15 + gói VH (PIN công nhân, web chỉ tiến độ, 30 hồ sơ, dựng trên v28). <strong>Rev 12:</strong> chủ máy chốt <strong>nút Khoá web tại máy</strong> (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. <strong>Rev 9:</strong> áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.</p>
+<p>Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối &quot;kỹ sư châu Âu khó tính&quot;). <strong>Rev 10:</strong> giữ rang qua web cho chủ và thợ (§5.14). <strong>Rev 11:</strong> chủ máy chốt <em>&quot;đã có mật khẩu thì web toàn quyền&quot;</em> → bỏ cổng &quot;Cho phép từ xa&quot; bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. <strong>Rev 14:</strong> chủ máy trả lời: <strong>VH làm trước R1</strong>; công nhân nhập kg <strong>trong dải Master đặt</strong>, được chỉnh <strong>số mẻ cả ca</strong> và <strong>nạp tay ↔ tự động</strong>; <strong>Q15 chốt: rớt mạng &gt; 60 s → rang tiếp + chuông</strong>. <strong>Rev 13:</strong> yêu cầu khách <strong>Master / Công nhân</strong> — thêm §5.15 + gói VH (PIN công nhân, web chỉ tiến độ, 30 hồ sơ, dựng trên v28). <strong>Rev 12:</strong> chủ máy chốt <strong>nút Khoá web tại máy</strong> (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. <strong>Rev 9:</strong> áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.</p>
 <hr />
 <h2 id="m1">1. Mục tiêu, vai trò, ranh giới, giả định</h2>
 <p><strong>Mục tiêu đo được:</strong></p>
@@ -629,7 +629,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>R-21</td>
 <td>Mất mạng giữa mẻ khi người văn phòng đang lái</td>
 <td>3,3 <strong>C</strong></td>
-<td>nhịp sống của phiên điều khiển → board: mất quá N s → không cho tăng gas, còi gọi người, quá M s không ai nhận → theo Q15 (R1)</td>
+<td>nhịp sống của phiên điều khiển → board: mất quá N s → không cho tăng gas, còi gọi người, quá 60 s không ai nhận → <strong>rang tiếp theo hồ sơ, chuông + chữ &quot;Mất kết nối web&quot; trên panel</strong> (Q15 đã chốt) (R1)</td>
 <td>3,3 C</td>
 <td>2,2 A</td>
 </tr>
@@ -1300,7 +1300,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 <tr>
 <td>W-7</td>
-<td><strong>Nhịp sống phiên điều khiển:</strong> web ghi nhịp mỗi giây khi có người giữ quyền; board mất nhịp quá 10 s giữa mẻ → không cho tăng gas + còi gọi người; quá 60 s không ai nhận → theo Q15 (giữ mẻ hay đóng gas như watchdog PC_Link)</td>
+<td><strong>Nhịp sống phiên điều khiển:</strong> web ghi nhịp mỗi giây khi có người giữ quyền; board mất nhịp quá 10 s giữa mẻ → không cho tăng gas + còi gọi người; quá 60 s không ai nhận → <strong>rang tiếp theo hồ sơ / giá trị đang đặt, chuông + chữ &quot;Mất kết nối web&quot; trên panel</strong> (Q15 chốt 08/10); các chốt board G-1…G-8 vẫn bảo vệ</td>
 <td>web + firmware (R1)</td>
 </tr>
 <tr>
@@ -1341,6 +1341,11 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>Rang</td>
 <td>toàn quyền (tay, auto, soạn hồ sơ)</td>
 <td><strong>chỉ auto</strong>, chọn &quot;Hồ sơ số N&quot; trong <strong>30 hồ sơ</strong> Master tích cho phép (mặt nạ 2 ô <code>$M63</code> + <code>$M66</code>)</td>
+</tr>
+<tr>
+<td>Được chỉnh</td>
+<td>mọi thứ</td>
+<td><strong>kg mẻ trong dải Master đặt</strong> (min / max theo máy, ngoài dải máy từ chối), <strong>số mẻ cả ca</strong>, <strong>nạp tay ↔ tự động</strong> — không gì khác</td>
 </tr>
 <tr>
 <td>Thấy</td>
@@ -1650,7 +1655,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tr>
 <td>ACC-40</td>
 <td>Mất nhịp phiên điều khiển (W-7)</td>
-<td>rút mạng giữa mẻ → 10 s không tăng gas + còi; 60 s → đúng Q15</td>
+<td>rút mạng giữa mẻ → 10 s không tăng gas + còi; 60 s → mẻ vẫn chạy, panel chuông + &quot;Mất kết nối web&quot;</td>
 <td>board ảo + web</td>
 <td>R1</td>
 </tr>
@@ -1937,21 +1942,21 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>42–45</td>
 </tr>
 <tr>
-<td><strong>R1</strong></td>
-<td>Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa</td>
-<td>G-1…G-8, phiên dịch vụ (bấm màn panel — tại máy hoặc web đã đăng nhập), RDP; <strong>dải &quot;Đang điều khiển từ xa&quot;, còi 5 s trước khởi động, nhịp sống phiên từ xa, nút Khoá web tại máy (W-4)</strong> (ACC-09, 10, 11, 19, 20, 25, 33, 38, 39, 40, 41)</td>
-<td>lệnh Modbus lạ / Artisan không gây được cháy; web toàn quyền mà người ở máy luôn được báo trước</td>
-<td>cập nhật firmware + HMI, có phí</td>
-<td>14</td>
-<td>45–50</td>
-</tr>
-<tr>
 <td><strong>VH</strong></td>
 <td>Master / Công nhân — ẩn công thức rang</td>
 <td>chế độ VẬN HÀNH (kế hoạch 11/09 Rev 3): board ngừng gửi số khi <code>opMode = 1</code>, màn VẬN HÀNH trên v28 (lưới 30 &quot;Hồ sơ N&quot;, vòng %), PIN công nhân, mặt nạ 30 hồ sơ, 3 chốt chống rang lố, 9 mã lỗi E, <code>oplog.csv</code>, web vai trò Công nhân chỉ tiến độ, Lua không ghi đường cong (ACC-42…45)</td>
 <td><strong>Master giữ bí mật công thức rang</strong>, công nhân vẫn rang được đều tay</td>
 <td>cập nhật firmware + HMI + web, có phí</td>
 <td>13,5</td>
+<td>45–51</td>
+</tr>
+<tr>
+<td><strong>R1</strong></td>
+<td>Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa</td>
+<td>G-1…G-8, phiên dịch vụ (bấm màn panel — tại máy hoặc web đã đăng nhập), RDP; <strong>dải &quot;Đang điều khiển từ xa&quot;, còi 5 s trước khởi động, nhịp sống phiên từ xa, nút Khoá web tại máy (W-4)</strong> (ACC-09, 10, 11, 19, 20, 25, 33, 38, 39, 40, 41)</td>
+<td>lệnh Modbus lạ / Artisan không gây được cháy; web toàn quyền mà người ở máy luôn được báo trước</td>
+<td>cập nhật firmware + HMI, có phí</td>
+<td>14</td>
 <td>51/2026–5/2027</td>
 </tr>
 <tr>
@@ -2038,7 +2043,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<p><strong>Lịch</strong> (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được <strong>tuần 45/2026</strong> · R1 tuần 50 · <strong>VH tuần 5/2027</strong> (sau Tết) · R2 tuần 7 · R3 tuần 13 · R4 tuần 15 · R5 tuần 22 (khoảng đầu tháng 6/2027). Muốn VH sớm hơn thì đổi chỗ VH lên trước R1 (VH không phụ thuộc R1, chỉ cần R0 cho phần web). Chậm thì giữ R0 → R1 → R2, lùi R3–R5.</p>
+<p><strong>Lịch</strong> (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được <strong>tuần 45/2026</strong> · <strong>VH tuần 51</strong> (chủ máy chốt làm trước R1 vì khách đang đòi) · R1 tuần 5/2027 · R2 tuần 7 · R3 tuần 13 · R4 tuần 15 · R5 tuần 22 (khoảng đầu tháng 6/2027). ⚠ R1 xong <strong>sau</strong> mốc 20/01/2027 của Quy định Máy: máy giao EU trong khoảng 20/01 – tuần 5/2027 phải chờ R1 hoặc làm R1 riêng cho máy đó trước. Chậm thì giữ R0 → R1 → R2, lùi R3–R5.</p>
 <h3 id="m33">8.2 Chi phí</h3>
 <p><strong>Không có vật tư bắt buộc.</strong> Chi phí gồm:</p>
 <table>
@@ -2219,7 +2224,66 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <li><strong>Rủi ro còn lại:</strong> máy không nối mạng: B (khách ký). Máy nối mạng: R-03, R-06 còn C → cần R1.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Không còn mật khẩu mặc định; từ mạng không ai đổi được cài đặt máy; chủ và thợ vẫn rang trên web, mỗi người một tài khoản, mỗi lúc một người điều khiển.&quot;</em></li>
 </ul>
-<h4 id="m36">R1 — Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (14 ngày · tuần 45–50)</h4>
+<h4 id="m36">VH — Master / Công nhân: ẩn công thức rang (13,5 ngày · tuần 45–51/2026)</h4>
+<table>
+<thead>
+<tr>
+<th>Việc</th>
+<th>Ở đâu</th>
+<th>Công</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spec máy phụ <code>opState</code> + <code>Config.h</code> (<code>MACHINE_HAS_OPERATOR_MODE</code>, <code>OP_RELOCK_SEC</code>)</td>
+<td>skill <code>quy-trinh-dieu-khien-may-rang</code>, <code>Config.h</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Nền thanh ghi <code>$M62…$M66</code>, <code>40126…40129</code>, khung <code>rwMemHMICfg()</code> 5 ô</td>
+<td><code>Define.h</code>, <code>Modbus_Master.h</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Móc lát 1 (<code>OperatorMode.h</code>, đã có + test 31/31) vào luồng: ngừng ghi số, tắt đồ thị, chặn hồ sơ ngoài mặt nạ 30 bit, 3 chốt chống rang lố, giữ / xả theo lỗi, <code>oplog.csv</code></td>
+<td><code>Program.h</code>, <code>Modbus_Master.h</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td>Màn VẬN HÀNH trên v28 (lưới 30 &quot;Hồ sơ N&quot;, vòng %, giai đoạn, còn lại, đèn 3 màu, E1–E9) + chọn tên + PIN công nhân + khoá màn hồ sơ / lịch sử / so sánh bằng cấp HMI</td>
+<td>project v28</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Lua: không ghi đường cong khi <code>opMode = 1</code></td>
+<td>Lua USB</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td>Web: vai trò Công nhân chỉ tiến độ; API mẻ cũ / Excel / Artisan chỉ Master</td>
+<td><code>panel_web.py</code>, <code>ui.html</code></td>
+<td>2</td>
+</tr>
+<tr>
+<td>Thử 12 kịch bản trên board ảo + 2 mẻ máy thật</td>
+<td><code>fw_sim</code>, xưởng</td>
+<td>1,5</td>
+</tr>
+<tr>
+<td>Tờ A4 dán máy (9 mã lỗi + nút), 2 trang cho Master, biên bản bàn giao (giới hạn: cổng Artisan, RS485, thẻ nhớ → khoá tủ + niêm phong)</td>
+<td><code>manual-otl</code></td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Cần có trước:</strong> R0 (đăng nhập web theo người). Không phụ thuộc R1 → <strong>chủ máy chốt làm trước R1</strong> (08/10).</li>
+<li><strong>Máy đã giao:</strong> dừng ≈ 2 giờ (nạp firmware + HMI + web, tạo PIN công nhân, Master tích hồ sơ cho phép).</li>
+<li><strong>Kiểm để bán:</strong> ACC-42…45, release-check, RAM &lt; 88 %, 12 kịch bản board ảo.</li>
+<li><strong>Đã chốt 08/10:</strong> kg mẻ công nhân nhập <strong>trong dải Master đặt</strong> (2 ô min / max, mặc định máy 30 kg = 24–36); công nhân chỉnh được <strong>số mẻ cả ca</strong> và <strong>nạp tay ↔ tự động</strong>.</li>
+<li><strong>Câu bán:</strong> <em>&quot;Master giữ bí mật công thức rang; công nhân chỉ chọn số hồ sơ và bấm rang, máy tự rang đúng hồ sơ, mẻ nào ai rang đều có ghi.&quot;</em></li>
+</ul>
+<h4 id="m36">R1 — Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (14 ngày · tuần 51/2026 – 5/2027)</h4>
 <table>
 <thead>
 <tr>
@@ -2282,65 +2346,6 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <li><strong>Kiểm để bán:</strong> ACC-09, 10, 11, 19, 20, 25, 33, 34; release-check; RAM &lt; 88 %.</li>
 <li><strong>Rủi ro còn lại:</strong> không còn C; B: R-01, 02, 03, 06, 08, 13, <strong>17, 18</strong> (khách ký).</li>
 <li><strong>Câu bán:</strong> <em>&quot;Rang từ văn phòng được, nhưng máy luôn kêu báo trước khi khởi động và người ở máy luôn dừng được; lệnh từ mạng không thể làm máy cháy.&quot;</em></li>
-</ul>
-<h4 id="m36">VH — Master / Công nhân: ẩn công thức rang (13,5 ngày · tuần 51/2026 – 5/2027)</h4>
-<table>
-<thead>
-<tr>
-<th>Việc</th>
-<th>Ở đâu</th>
-<th>Công</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Spec máy phụ <code>opState</code> + <code>Config.h</code> (<code>MACHINE_HAS_OPERATOR_MODE</code>, <code>OP_RELOCK_SEC</code>)</td>
-<td>skill <code>quy-trinh-dieu-khien-may-rang</code>, <code>Config.h</code></td>
-<td>1</td>
-</tr>
-<tr>
-<td>Nền thanh ghi <code>$M62…$M66</code>, <code>40126…40129</code>, khung <code>rwMemHMICfg()</code> 5 ô</td>
-<td><code>Define.h</code>, <code>Modbus_Master.h</code></td>
-<td>1</td>
-</tr>
-<tr>
-<td>Móc lát 1 (<code>OperatorMode.h</code>, đã có + test 31/31) vào luồng: ngừng ghi số, tắt đồ thị, chặn hồ sơ ngoài mặt nạ 30 bit, 3 chốt chống rang lố, giữ / xả theo lỗi, <code>oplog.csv</code></td>
-<td><code>Program.h</code>, <code>Modbus_Master.h</code></td>
-<td>3</td>
-</tr>
-<tr>
-<td>Màn VẬN HÀNH trên v28 (lưới 30 &quot;Hồ sơ N&quot;, vòng %, giai đoạn, còn lại, đèn 3 màu, E1–E9) + chọn tên + PIN công nhân + khoá màn hồ sơ / lịch sử / so sánh bằng cấp HMI</td>
-<td>project v28</td>
-<td>3</td>
-</tr>
-<tr>
-<td>Lua: không ghi đường cong khi <code>opMode = 1</code></td>
-<td>Lua USB</td>
-<td>0,5</td>
-</tr>
-<tr>
-<td>Web: vai trò Công nhân chỉ tiến độ; API mẻ cũ / Excel / Artisan chỉ Master</td>
-<td><code>panel_web.py</code>, <code>ui.html</code></td>
-<td>2</td>
-</tr>
-<tr>
-<td>Thử 12 kịch bản trên board ảo + 2 mẻ máy thật</td>
-<td><code>fw_sim</code>, xưởng</td>
-<td>1,5</td>
-</tr>
-<tr>
-<td>Tờ A4 dán máy (9 mã lỗi + nút), 2 trang cho Master, biên bản bàn giao (giới hạn: cổng Artisan, RS485, thẻ nhớ → khoá tủ + niêm phong)</td>
-<td><code>manual-otl</code></td>
-<td>1,5</td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li><strong>Cần có trước:</strong> R0 (đăng nhập web theo người). Không phụ thuộc R1 → đổi chỗ lên trước R1 được nếu khách cần sớm.</li>
-<li><strong>Máy đã giao:</strong> dừng ≈ 2 giờ (nạp firmware + HMI + web, tạo PIN công nhân, Master tích hồ sơ cho phép).</li>
-<li><strong>Kiểm để bán:</strong> ACC-42…45, release-check, RAM &lt; 88 %, 12 kịch bản board ảo.</li>
-<li><strong>Còn chờ:</strong> dải kg công nhân được nhập (giả định 24–36 kg); xác nhận công nhân được chỉnh kg / số mẻ cả ca / nạp tay ↔ tự động.</li>
-<li><strong>Câu bán:</strong> <em>&quot;Master giữ bí mật công thức rang; công nhân chỉ chọn số hồ sơ và bấm rang, máy tự rang đúng hồ sơ, mẻ nào ai rang đều có ghi.&quot;</em></li>
 </ul>
 <h4 id="m36">R2 — Cổng web an toàn (4 ngày · tuần 6–7/2027)</h4>
 <ul>
@@ -2513,8 +2518,8 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>bán EU từ 20/01/2027</td>
 </tr>
 <tr>
-<td>Q15</td>
-<td>Mất kết nối người điều khiển từ xa quá 60 s giữa mẻ: <strong>giữ mẻ chạy</strong> (chỉ khoá tăng gas + còi) hay <strong>đóng gas</strong> như watchdog PC_Link?</td>
+<td>~~Q15~~</td>
+<td><strong>Đã chốt 08/10:</strong> rớt mạng &gt; 60 s giữa mẻ → <strong>rang tiếp</strong>, khoá tăng gas, chuông + chữ trên panel</td>
 <td>W-7, R1</td>
 </tr>
 <tr>
