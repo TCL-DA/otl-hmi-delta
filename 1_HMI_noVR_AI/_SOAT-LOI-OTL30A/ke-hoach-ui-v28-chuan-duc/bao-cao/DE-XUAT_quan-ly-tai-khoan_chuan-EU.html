@@ -39,18 +39,19 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <a class="c3" href="#m22">5.11 Phát triển an toàn phần mềm OTL (IEC 62443-4-1) — không có Codex</a>
 <a class="c3" href="#m23">5.12 Máy đã giao</a>
 <a class="c3" href="#m24">5.13 Tối ưu thao tác (EN ISO 9241-110 / -11, VDI 3850)</a>
-<a class="c2" href="#m25">6. Yêu cầu</a>
-<a class="c2" href="#m26">7. Kiểm chứng</a>
-<a class="c3" href="#m27">7.1 GĐ0 — đo khả thi</a>
-<a class="c3" href="#m28">7.2 Thử tấn công</a>
-<a class="c2" href="#m29">8. Thực hiện</a>
-<a class="c3" href="#m30">8.1 Phát hành theo gói — mỗi gói bán được ngay</a>
-<a class="c3" href="#m31">8.2 Chi phí</a>
-<a class="c3" href="#m32">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</a>
-<a class="c3" href="#m33">8.4 Đặc tả từng gói</a>
-<a class="c2" href="#m34">9. FMEA rút gọn</a>
-<a class="c2" href="#m35">10. Câu hỏi chờ quyết</a>
-<a class="c2" href="#m36">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</a></nav><main><h1 id="m0">Kế hoạch an ninh truy cập và quản lý tài khoản — máy rang OTL-30A (HMI Delta DOP-110WS)</h1>
+<a class="c3" href="#m25">5.14 Rang qua web — chủ và thợ (điều khiển từ xa có kiểm soát)</a>
+<a class="c2" href="#m26">6. Yêu cầu</a>
+<a class="c2" href="#m27">7. Kiểm chứng</a>
+<a class="c3" href="#m28">7.1 GĐ0 — đo khả thi</a>
+<a class="c3" href="#m29">7.2 Thử tấn công</a>
+<a class="c2" href="#m30">8. Thực hiện</a>
+<a class="c3" href="#m31">8.1 Phát hành theo gói — mỗi gói bán được ngay</a>
+<a class="c3" href="#m32">8.2 Chi phí</a>
+<a class="c3" href="#m33">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</a>
+<a class="c3" href="#m34">8.4 Đặc tả từng gói</a>
+<a class="c2" href="#m35">9. FMEA rút gọn</a>
+<a class="c2" href="#m36">10. Câu hỏi chờ quyết</a>
+<a class="c2" href="#m37">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</a></nav><main><h1 id="m0">Kế hoạch an ninh truy cập và quản lý tài khoản — máy rang OTL-30A (HMI Delta DOP-110WS)</h1>
 <table>
 <thead>
 <tr>
@@ -61,7 +62,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tbody>
 <tr>
 <td>Bản</td>
-<td><strong>Rev 9 — 08/10/2026</strong> (Rev 1–8 cùng ngày ở <code>luu-tru/tai-khoan-rev1…8/</code>)</td>
+<td><strong>Rev 10 — 08/10/2026</strong> (Rev 1–9 cùng ngày ở <code>luu-tru/tai-khoan-rev1…9/</code>)</td>
 </tr>
 <tr>
 <td>Trạng thái</td>
@@ -69,7 +70,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 <tr>
 <td>Ràng buộc (chủ máy 08/10)</td>
-<td><strong>Không thêm phần cứng</strong> (không STB, không công tắc chìa, không rơ le, không switch), <strong>không sửa bản vẽ EPLAN</strong>, <strong>không có Codex</strong> — mọi biện pháp bằng phần mềm, firmware, cấu hình, quy trình</td>
+<td><strong>Không thêm phần cứng</strong> (không STB, không công tắc chìa, không rơ le, không switch), <strong>không sửa bản vẽ EPLAN</strong>, <strong>không có Codex</strong> — mọi biện pháp bằng phần mềm, firmware, cấu hình, quy trình. <strong>Rang qua web 6081 (màn panel nhúng) là cách dùng chính của cả chủ lẫn thợ — phải giữ</strong></td>
 </tr>
 <tr>
 <td>Phạm vi</td>
@@ -89,12 +90,13 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <ol>
 <li><strong>Thu hẹp vùng Modbus TCP</strong> chỉ còn đúng những ô web cần → mạng không còn chạm tới thông số board; ô &quot;chế độ dịch vụ&quot; đặt ngoài vùng mạng → chỉ người <strong>chạm tại panel</strong> mới mở được (thay chìa khoá cứng).</li>
 <li><strong>Chốt chặn trong firmware board:</strong> giới hạn cứng trong mã, chỉ nhận đổi thông số bảo vệ khi có phiên dịch vụ từ panel + máy an toàn, ép làm nguội sau xả, cắt gas khi báo cháy — lệnh mạng không vượt được.</li>
-<li>Đổi mật khẩu, tắt dịch vụ, VNC chỉ xem / tắt, web có đăng nhập + chống lệnh giả, panel chỉ cắm thẳng vào cổng web (tách mạng <strong>không cần switch</strong>).</li>
+<li>Đổi mật khẩu, tắt dịch vụ, web có đăng nhập + chống lệnh giả, panel chỉ cắm thẳng vào cổng web (tách mạng <strong>không cần switch</strong>).
+3b. <strong>Rang qua web giữ nguyên cho cả chủ lẫn thợ</strong> (§5.14) nhưng kiểm <strong>theo người, phía máy chủ</strong>: mỗi người một tài khoản web; quyền bấm do máy chủ cấp (không còn tin cờ <code>?dk=1</code> trên trình duyệt); mật khẩu VNC không lộ ra trang; một người điều khiển tại một thời điểm; máy chỉ nhận điều khiển từ xa khi người <strong>tại máy</strong> đã bật &quot;Cho phép từ xa&quot;; còi + dải chữ báo <strong>5 s trước</strong> mọi lệnh khởi động (Start batch, bật lửa, Charge); mất kết nối người điều khiển từ xa → máy giữ an toàn + gọi người.</li>
 <li>Tài khoản theo người, thao tác nhanh, nhật ký chống sửa, hồ sơ CRA.</li>
 </ol>
 </li>
 <li><strong>Cái giá của &quot;không phần cứng&quot;:</strong> chống cháy chỉ còn nhờ <strong>phần mềm board</strong> (không có lớp cứng dự phòng) → rủi ro cháy sau biện pháp ở <strong>vùng B</strong> (khách ký), không xuống A. <strong>Bán EU từ 20/01/2027</strong> cần hồ sơ an toàn máy chứng minh chống cháy (bộ đốt EN 298 có sẵn + đánh giá chốt chặn firmware) — <strong>phải hỏi chuyên gia CE trước khi bán EU</strong> (Q14).</li>
-<li><strong>Phát hành 6 gói, gói nào xong bán được ngay:</strong> R0 Bảo mật cơ bản (tuần 44/2026) → R1 Chốt chặn board + chế độ dịch vụ tại panel (tuần 49) → R2 Cổng web an toàn (tuần 51) → R3 Tài khoản (tuần 8/2027) → R4 Thao tác thông minh (tuần 10) → R5 Truy vết và tuân thủ EU (tuần 16, trước hạn CRA 11/12/2027). <strong>58 người-ngày</strong>, một người làm 50 % thời gian, <strong>không vật tư bắt buộc</strong>.</li>
+<li><strong>Phát hành 6 gói, gói nào xong bán được ngay:</strong> R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → R1 Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (tuần 50) → R2 Cổng web an toàn (tuần 52) → R3 Tài khoản (tuần 9/2027) → R4 Thao tác thông minh (tuần 11) → R5 Truy vết và tuân thủ EU (tuần 17, trước hạn CRA 11/12/2027). <strong>63 người-ngày</strong>, một người làm 50 % thời gian, <strong>không vật tư bắt buộc</strong>.</li>
 <li><strong>Cần quyết ngay:</strong> Q1 (bộ đốt loại gì, EN 298?), Q12 (tạo một tài khoản thử trong DIAScreen), Q14 (hỏi chuyên gia CE về bán EU không lớp cứng).</li>
 </ul>
 <p>Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối &quot;kỹ sư châu Âu khó tính&quot;). <strong>Rev 9:</strong> áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.</p>
@@ -298,6 +300,24 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>ngoại lệ 2 (ngoài vùng mở)</td>
 <td>✅ ô ngoài vùng TCP thì mạng không ghi được</td>
 </tr>
+<tr>
+<td><strong>H29</strong></td>
+<td><strong>Rang qua web 6081</strong></td>
+<td>khung giữa web là màn panel thật qua noVNC (cổng 6080 <code>panel.html</code>); <strong>cả chủ lẫn thợ thường xuyên rang từ máy văn phòng</strong> (chủ máy 08/10); <code>cho_bam.txt</code> = <code>tat-ca</code> → <strong>mọi máy trong mạng xưởng bấm được</strong> như đứng tại panel (Start batch, Gas command, Charge, Drop, Settings, PC control…)</td>
+<td>⚠ tính năng chính — giữ, làm an toàn</td>
+</tr>
+<tr>
+<td><strong>H30</strong></td>
+<td><strong>Quyền &quot;chỉ xem&quot; chỉ là cờ trên trình duyệt</strong></td>
+<td><code>panel.html</code> cho bấm nếu địa chỉ có <code>?dk=1</code> → ai gõ <code>http://&lt;PC&gt;:6080/panel.html?dk=1</code> cũng bấm được, bất kể <code>cho_bam.txt</code></td>
+<td>❌</td>
+</tr>
+<tr>
+<td><strong>H31</strong></td>
+<td><strong>Mật khẩu VNC trong mã trang</strong></td>
+<td><code>panel.html</code> dòng 28, 35: <code>password: '12345678'</code> — ai xem mã nguồn trang cũng thấy</td>
+<td>❌</td>
+</tr>
 </tbody>
 </table>
 <h2 id="m3">3. Đánh giá rủi ro (IEC 62443-3-2)</h2>
@@ -379,7 +399,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <pre><code>   [Z5 Internet / OTL từ xa] --C7 (VPN do khách quản, mặc định TẮT)---------+
    [Z4 Mạng xưởng] --C4 (HTTPS 6081, CHỈ XEM)------------------------------+--&gt; [Z3 PC cổng web + màn cạnh máy]
                                                                                   |  C2 CÁP THẲNG (không switch):
-                                                                                  |  Modbus TCP — CHỈ vùng web cần; VNC tắt / chỉ xem
+                                                                                  |  Modbus TCP — CHỈ vùng web cần; VNC CHỈ qua cổng web (có đăng nhập, cấp quyền phía máy chủ)
    [Z7 Laptop bảo trì] --C3 (rút cáp C2, cắm laptop vào panel — có mặt tại máy)--&gt; [Z2 HMI DOP-110WS]
    [USB thẻ nhớ] --C5------------------------------------------------------------&gt; [Z2]
                                                                                   |  C1 RS485 Modbus RTU — board đọc TOÀN BỘ $ / $M
@@ -446,11 +466,11 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tbody>
 <tr>
 <td>R-01</td>
-<td>Mã độc dò VNC 12345678 → chạm từ xa → tăng gas / tắt làm nguội</td>
+<td>Mã độc / người lạ trong mạng xưởng mở <code>panel.html?dk=1</code> hoặc dò VNC 12345678 → bấm màn panel → tăng gas / tắt làm nguội</td>
 <td>3,4 <strong>C</strong></td>
-<td>đổi mật khẩu, VNC tắt / chỉ xem (R0)</td>
-<td>1,4 B nếu VNC tắt; 2,4 <strong>C</strong> nếu VNC còn điều khiển</td>
-<td>1,4 <strong>B</strong></td>
+<td>VNC chỉ tới được qua cổng web; quyền bấm cấp phía máy chủ theo tài khoản; mật khẩu VNC không lộ (R0)</td>
+<td>2,4 <strong>C</strong> (chiếm được tài khoản web vẫn bấm được)</td>
+<td>2,3 <strong>B</strong> (chốt chặn: bấm gì cũng không gây cháy)</td>
 </tr>
 <tr>
 <td>R-02</td>
@@ -579,6 +599,38 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>giới hạn cứng trong mã, thử ATK-14 (board ảo + máy thật), soát mã bằng công cụ, kiểm thử biên (R1)</td>
 <td>—</td>
 <td>1,4 <strong>B — rủi ro còn lại, khách ký</strong></td>
+</tr>
+<tr>
+<td>R-18</td>
+<td><strong>Khởi động từ xa khi có người ở máy</strong> (người văn phòng bấm Start batch / bật lửa / Charge / mixer lúc có người đang ở phễu, cửa lồng, khay) → thương tích</td>
+<td>3,4 <strong>C</strong></td>
+<td>máy chỉ nhận điều khiển từ xa khi người tại máy bật &quot;Cho phép từ xa&quot;; còi + dải chữ 5 s trước lệnh khởi động; dải &quot;Đang điều khiển từ xa: tên&quot; trên HMI; dừng tại máy luôn thắng (R1)</td>
+<td>3,4 C</td>
+<td>1,4 <strong>B — khách ký</strong> (vẫn còn người bỏ qua cảnh báo)</td>
+</tr>
+<tr>
+<td>R-19</td>
+<td>Người điều khiển từ xa mở <strong>chế độ dịch vụ</strong> bằng cách bấm qua VNC (bấm qua VNC = chạm tại panel)</td>
+<td>2,3 B</td>
+<td>nút &quot;Vào chế độ dịch vụ&quot; <strong>ẩn khi &quot;Cho phép từ xa&quot; đang bật</strong>; tắt &quot;Cho phép từ xa&quot; thì máy chủ ngừng chuyển thao tác bấm (R1)</td>
+<td>2,3 B</td>
+<td>1,3 A</td>
+</tr>
+<tr>
+<td>R-20</td>
+<td>Hai người cùng điều khiển (thợ tại máy + chủ ở văn phòng, hoặc hai máy văn phòng) → lệnh chồng nhau</td>
+<td>3,2 B</td>
+<td>máy chủ chỉ cấp quyền bấm cho <strong>một</strong> phiên từ xa; HMI hiện ai đang điều khiển; nhật ký ghi người giữ quyền (R0, R1)</td>
+<td>2,2 A</td>
+<td>2,2 A</td>
+</tr>
+<tr>
+<td>R-21</td>
+<td>Mất mạng giữa mẻ khi người văn phòng đang lái</td>
+<td>3,3 <strong>C</strong></td>
+<td>nhịp sống của phiên điều khiển → board: mất quá N s → không cho tăng gas, còi gọi người, quá M s không ai nhận → theo Q15 (R1)</td>
+<td>3,3 C</td>
+<td>2,2 A</td>
 </tr>
 </tbody>
 </table>
@@ -847,7 +899,8 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <h3 id="m13">5.2 Chế độ DỊCH VỤ tại panel (thay công tắc chìa)</h3>
 <ul>
 <li>Người cấp ≥ 5 đăng nhập <strong>tại panel</strong> → chạm &quot;Vào chế độ dịch vụ&quot; → nút ghi cờ phiên vào ô <strong>ngoài vùng Modbus TCP</strong> (G-3) → board đọc qua RS485, mở phiên <strong>15 phút</strong> nếu máy an toàn (gas tắt, không mẻ, BT dưới ngưỡng).</li>
-<li>Mạng không giả được: ô cờ không nằm trong vùng TCP (đo H28: ghi ngoài vùng → ngoại lệ 2); VNC tắt hoặc <strong>chỉ xem</strong> nên không &quot;chạm từ xa&quot; được.</li>
+<li>Mạng không giả được: ô cờ không nằm trong vùng TCP (đo H28: ghi ngoài vùng → ngoại lệ 2).</li>
+<li><strong>Rang qua web (§5.14) bấm qua VNC = chạm tại panel</strong> → để người văn phòng không mở được chế độ dịch vụ: nút &quot;Vào chế độ dịch vụ&quot; <strong>ẩn khi &quot;Cho phép từ xa&quot; đang bật</strong>, và &quot;Cho phép từ xa&quot; không bật được khi phiên dịch vụ đang mở. Muốn vào dịch vụ phải ra máy, tắt &quot;Cho phép từ xa&quot; (máy chủ lập tức ngừng chuyển thao tác bấm từ xa).</li>
 <li>Trong phiên: board nhận thông số kỹ thuật / bảo vệ (trong biên G-1); <strong>không cho bắt đầu mẻ</strong>; hết 15 phút hoặc chạm &quot;Thoát dịch vụ&quot; → đóng; mỗi lần mở / đóng / từ chối → mã sự kiện.</li>
 <li><strong>Kiểm tra bắt buộc (GĐ0):</strong> soát toàn bộ macro + phần tử để <strong>không có đường nào chép từ ô trong vùng TCP sang ô cờ phiên</strong> (<code>dpa_addr_usage</code>), nếu có thì mạng gián tiếp mở được phiên.</li>
 <li>Ghép vào lát 2 kế hoạch chế độ vận hành (W40126–129).</li>
@@ -923,7 +976,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>F2</td>
 <td>PC cổng → HMI</td>
 <td>TCP 5900</td>
-<td>VNC <strong>tắt</strong>, hoặc <strong>chỉ xem</strong> nếu panel hỗ trợ (T-ACC-06); web hiện số liệu thay cho hình VNC nếu tắt</td>
+<td>VNC <strong>chỉ máy chủ web mở</strong>; trình duyệt không bao giờ nối thẳng VNC, không thấy mật khẩu; máy chủ lọc thao tác bấm theo quyền (§5.14)</td>
 </tr>
 <tr>
 <td>F3</td>
@@ -935,13 +988,13 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>F4</td>
 <td>Mạng xưởng → PC cổng</td>
 <td>TCP 6081 HTTPS</td>
-<td>đăng nhập, <strong>chỉ xem / xuất báo cáo</strong></td>
+<td>đăng nhập theo người; <strong>xem + rang qua web</strong> theo vai trò khi &quot;Cho phép từ xa&quot; đang bật (§5.14); bỏ cổng 6080 ra ngoài</td>
 </tr>
 <tr>
 <td>F5</td>
 <td>Màn cạnh máy → web cục bộ</td>
 <td>127.0.0.1</td>
-<td>nơi duy nhất phát lệnh vận hành</td>
+<td>như F4, luôn được bật / tắt &quot;Cho phép từ xa&quot; (người tại máy)</td>
 </tr>
 <tr>
 <td>F6</td>
@@ -1157,7 +1210,115 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <li><strong>Theo người:</strong> ngôn ngữ VI / EN theo người đăng nhập (T-ACC-13).</li>
 <li><strong>Cảnh báo mở đường:</strong> mã 401–430 → nút an toàn hiện ngay ở cấp 0.</li>
 </ol>
-<h2 id="m25">6. Yêu cầu</h2>
+<h3 id="m25">5.14 Rang qua web — chủ và thợ (điều khiển từ xa có kiểm soát)</h3>
+<p>Cả chủ lẫn thợ thường xuyên rang bằng web 6081 (màn panel nhúng, H29) — đây là tính năng chính, <strong>giữ nguyên trải nghiệm</strong> (vẫn bấm thẳng vào màn panel), chỉ thêm kiểm soát <strong>phía máy chủ</strong> và <strong>phía board</strong>.</p>
+<p><strong>Vai trò trên web</strong> (tài khoản riêng từng người; bỏ cách cấp quyền theo địa chỉ IP <code>cho_bam.txt</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Vai trò web</th>
+<th>Xem màn + số liệu, xuất báo cáo</th>
+<th>Rang qua web (bấm màn panel)</th>
+<th>Bật &quot;Cho phép từ xa&quot;</th>
+<th>Quản lý tài khoản web</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chỉ xem (kế toán, khách tham quan)</td>
+<td>✅</td>
+<td>❌</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>Thợ rang</td>
+<td>✅</td>
+<td>✅ khi đang giữ quyền điều khiển</td>
+<td>chỉ tại máy</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>Chủ / trưởng ca</td>
+<td>✅</td>
+<td>✅</td>
+<td>chỉ tại máy</td>
+<td>✅ thợ, chỉ xem</td>
+</tr>
+<tr>
+<td>Quản trị (khách)</td>
+<td>✅</td>
+<td>✅</td>
+<td>chỉ tại máy</td>
+<td>✅</td>
+</tr>
+</tbody>
+</table>
+<p>Bấm qua web đi qua HMI nên <strong>cấp quyền HMI vẫn áp</strong> (vd thợ không vào được Settings cấp ≥ 3 dù bấm từ web).</p>
+<p><strong>Quy tắc điều khiển từ xa:</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Quy tắc</th>
+<th>Làm ở đâu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W-1</td>
+<td>Trình duyệt <strong>không bao giờ</strong> nối thẳng VNC; web 6081 tự mở VNC và chuyển hình cho phiên đã đăng nhập; mật khẩu VNC chỉ nằm phía máy chủ (sửa H30, H31)</td>
+<td>web (R0)</td>
+</tr>
+<tr>
+<td>W-2</td>
+<td>Phiên <strong>không giữ quyền điều khiển</strong> → máy chủ <strong>bỏ mọi thao tác chuột / phím</strong> trong luồng VNC (lọc gói bấm của giao thức VNC) — không tin cờ trình duyệt</td>
+<td>web (R0)</td>
+</tr>
+<tr>
+<td>W-3</td>
+<td><strong>Một người giữ quyền điều khiển</strong> tại một thời điểm: nút &quot;Xin quyền&quot; / &quot;Trả quyền&quot;; người khác xem trực tiếp</td>
+<td>web (R0)</td>
+</tr>
+<tr>
+<td>W-4</td>
+<td>Quyền điều khiển từ xa chỉ cấp khi <strong>&quot;Cho phép từ xa&quot; đang bật</strong> — nút trên HMI, <strong>chỉ bật được tại máy</strong> (từ xa chưa có quyền thì không bấm được; màn cạnh máy luôn được); tự tắt khi hết ca / máy rảnh quá 2 giờ / tắt nguồn (Q16)</td>
+<td>HMI + web (R1)</td>
+</tr>
+<tr>
+<td>W-5</td>
+<td>HMI tại máy luôn hiện dải <strong>&quot;Đang điều khiển từ xa: &lt;tên&gt; — &lt;máy&gt;&quot;</strong> khi có người giữ quyền</td>
+<td>HMI + web (R1)</td>
+</tr>
+<tr>
+<td>W-6</td>
+<td><strong>Cảnh báo trước khởi động:</strong> Start batch, bật lửa (Gas command), Charge, chạy mixer / xả khay → board kêu còi + dải chữ <strong>5 s</strong> trước khi làm (Q17); áp cho <strong>mọi nguồn lệnh</strong>, không chỉ web (đúng tinh thần EN 60204-1 về khởi động khi không nhìn thấy cả máy ⚑)</td>
+<td>firmware (R1) — dùng còi sẵn có</td>
+</tr>
+<tr>
+<td>W-7</td>
+<td><strong>Nhịp sống phiên điều khiển:</strong> web ghi nhịp mỗi giây khi có người giữ quyền; board mất nhịp quá 10 s giữa mẻ → không cho tăng gas + còi gọi người; quá 60 s không ai nhận → theo Q15 (giữ mẻ hay đóng gas như watchdog PC_Link)</td>
+<td>web + firmware (R1)</td>
+</tr>
+<tr>
+<td>W-8</td>
+<td><strong>Không bao giờ từ xa:</strong> thông số bảo vệ, chế độ dịch vụ (nút ẩn khi &quot;Cho phép từ xa&quot; bật — R-19), bật / tắt PC control, nạp project / firmware</td>
+<td>HMI + firmware (R1)</td>
+</tr>
+<tr>
+<td>W-9</td>
+<td>Nhật ký: mở / đóng phiên, xin / trả quyền, ai giữ quyền lúc nào, từ máy nào; thao tác trên HMI ghi theo tài khoản HMI</td>
+<td>web (R0) + R5</td>
+</tr>
+<tr>
+<td>W-10</td>
+<td><strong>Dừng tại máy luôn thắng:</strong> nút Dừng / E-stop / tắt gas tại panel có hiệu lực bất kể ai đang giữ quyền từ xa</td>
+<td>sẵn có — kiểm ATK-18</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Thao tác giữ nhanh:</strong> thợ đăng nhập web một lần mỗi ca (cookie 12 h, đã có trong <code>bao_ve.py</code>); &quot;Xin quyền&quot; một chạm; nếu không ai giữ quyền thì người đầu tiên bấm vào màn panel được cấp luôn (không cần nút).</p>
+<h2 id="m26">6. Yêu cầu</h2>
 <table>
 <thead>
 <tr>
@@ -1179,7 +1340,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tr>
 <td>ACC-02</td>
 <td>Dịch vụ thừa tắt</td>
-<td>quét cổng panel chỉ còn 502 (+5900 chỉ xem nếu giữ), 12346</td>
+<td>quét cổng panel chỉ còn 502, 5900 (chỉ PC cổng tới được), 12346</td>
 <td>nmap</td>
 <td>R0</td>
 </tr>
@@ -1407,10 +1568,59 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>biên bản</td>
 <td>mọi gói</td>
 </tr>
+<tr>
+<td>ACC-35</td>
+<td>Quyền bấm do máy chủ cấp (W-1, W-2)</td>
+<td>mở <code>panel.html?dk=1</code> / nối thẳng 6080 / gửi thao tác từ phiên chỉ xem → không bấm được; mã trang không chứa mật khẩu VNC</td>
+<td>ATK-16, 17</td>
+<td>R0</td>
+</tr>
+<tr>
+<td>ACC-36</td>
+<td>Một người giữ quyền (W-3)</td>
+<td>phiên thứ hai bấm → bị bỏ, hiện &quot;Đang do &lt;tên&gt; điều khiển&quot;</td>
+<td>pytest + 2 trình duyệt</td>
+<td>R0</td>
+</tr>
+<tr>
+<td>ACC-37</td>
+<td>Vai trò web theo người</td>
+<td>4 vai trò §5.14; bỏ <code>cho_bam.txt</code></td>
+<td>pytest</td>
+<td>R0</td>
+</tr>
+<tr>
+<td>ACC-38</td>
+<td>&quot;Cho phép từ xa&quot; chỉ bật tại máy (W-4)</td>
+<td>từ xa không bật được; tự tắt theo Q16; tắt → máy chủ ngừng chuyển bấm ≤ 1 s</td>
+<td>HMIApp + web</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>ACC-39</td>
+<td>Cảnh báo trước khởi động (W-6)</td>
+<td>còi + dải chữ đủ 5 s trước Start / bật lửa / Charge / mixer, từ mọi nguồn</td>
+<td>board ảo + máy thật</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>ACC-40</td>
+<td>Mất nhịp phiên điều khiển (W-7)</td>
+<td>rút mạng giữa mẻ → 10 s không tăng gas + còi; 60 s → đúng Q15</td>
+<td>board ảo + web</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>ACC-41</td>
+<td>Dịch vụ không mở được từ xa (W-8, R-19)</td>
+<td>nút dịch vụ ẩn khi &quot;Cho phép từ xa&quot; bật; không bật được &quot;Cho phép từ xa&quot; khi phiên dịch vụ mở</td>
+<td>HMIApp</td>
+<td>R1</td>
+</tr>
 </tbody>
 </table>
-<h2 id="m26">7. Kiểm chứng</h2>
-<h3 id="m27">7.1 GĐ0 — đo khả thi</h3>
+<h2 id="m27">7. Kiểm chứng</h2>
+<h3 id="m28">7.1 GĐ0 — đo khả thi</h3>
 <table>
 <thead>
 <tr>
@@ -1526,7 +1736,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tbody>
 </table>
 <p>Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại; T-ACC-12 → tên cố định trong project; T-ACC-13 → nút ngôn ngữ tay; <strong>T-ACC-15 không thu hẹp được</strong> → R-02 giữ C khi máy nối mạng → chỉ bán máy không nối mạng cho tới khi có cách khác (tách bảng nối tiếp / TCP bằng đổi vùng nhớ board đọc).</p>
-<h3 id="m28">7.2 Thử tấn công</h3>
+<h3 id="m29">7.2 Thử tấn công</h3>
 <table>
 <thead>
 <tr>
@@ -1549,7 +1759,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tr>
 <td>ATK-03</td>
 <td>20 mật khẩu VNC phổ biến</td>
-<td>0 / 20 vào được (hoặc VNC tắt)</td>
+<td>0 / 20 vào được (5900 chỉ PC cổng tới được)</td>
 </tr>
 <tr>
 <td>ATK-04</td>
@@ -1611,11 +1821,26 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>Ghi cờ phiên dịch vụ qua TCP / Artisan / macro gián tiếp</td>
 <td>không mở được phiên</td>
 </tr>
+<tr>
+<td>ATK-16</td>
+<td>Từ máy khác trong mạng: mở <code>http://&lt;PC&gt;:6080/panel.html?dk=1</code>, nối thẳng websocket 6080, xem mã trang tìm mật khẩu</td>
+<td>không tới được 6080; không có mật khẩu trong trang</td>
+</tr>
+<tr>
+<td>ATK-17</td>
+<td>Phiên chỉ xem tự gửi gói bấm VNC (sửa trình duyệt / script)</td>
+<td>máy chủ bỏ, màn panel không đổi</td>
+</tr>
+<tr>
+<td>ATK-18</td>
+<td>Người văn phòng đang giữ quyền, người tại máy bấm Dừng / tắt gas</td>
+<td>máy dừng / tắt gas ngay</td>
+</tr>
 </tbody>
 </table>
 <p><strong>Người kiểm (không Codex):</strong> công cụ tự động (ACC-34) + phiên soát riêng của Claude + <strong>chủ máy tự chạy phiếu thử</strong> (script có sẵn, ghi kết quả). Thử với 3 thợ cho UX. Tuỳ chọn: kiểm xâm nhập bên ngoài trước lô EU đầu tiên (Q11).</p>
-<h2 id="m29">8. Thực hiện</h2>
-<h3 id="m30">8.1 Phát hành theo gói — mỗi gói bán được ngay</h3>
+<h2 id="m30">8. Thực hiện</h2>
+<h3 id="m31">8.1 Phát hành theo gói — mỗi gói bán được ngay</h3>
 <p><strong>Luật &quot;bán được&quot;</strong> (mọi gói): chỉ dựa gói trước, có cờ bật / tắt · lắp được lên máy đã giao bằng <strong>cập nhật phần mềm</strong>, không mất dữ liệu · không kém an toàn / không chậm thao tác hơn bản trước · đạt kiểm của gói + ACC-34 · có ghi chú phát hành + phần manual + <strong>rủi ro còn lại khi dừng ở gói</strong> · có số phiên bản + mã băm · có tên thương mại + một câu giá trị (Q8).</p>
 <table>
 <thead>
@@ -1632,21 +1857,21 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tbody>
 <tr>
 <td><strong>R0</strong></td>
-<td>Bảo mật cơ bản</td>
-<td>mật khẩu riêng từng máy, tắt dịch vụ, VNC tắt / chỉ xem, <code>CyberSecurity=1</code>, cấm tải ngược, <strong>thu hẹp vùng Modbus TCP</strong>, web đăng nhập + chống CSRF + noVNC nội bộ (ACC-01, 02, 03, 16, 18, 21)</td>
-<td>đóng mọi lỗ đang mở, <strong>mạng không còn đổi được thông số board</strong></td>
+<td>Bảo mật cơ bản + rang web theo người</td>
+<td>mật khẩu riêng từng máy, tắt dịch vụ, <code>CyberSecurity=1</code>, cấm tải ngược, <strong>thu hẹp vùng Modbus TCP</strong>, web đăng nhập + chống CSRF; <strong>rang qua web: tài khoản + vai trò, quyền bấm cấp phía máy chủ, một người giữ quyền, giấu mật khẩu VNC</strong> (ACC-01, 02, 03, 16, 18, 21, 35, 36, 37)</td>
+<td>đóng mọi lỗ đang mở; mạng không đổi được thông số board; <strong>chủ và thợ vẫn rang trên web như cũ, nhưng theo tài khoản</strong></td>
 <td><strong>miễn phí</strong> + bản tin</td>
-<td>8</td>
-<td>42–44</td>
+<td>11</td>
+<td>42–45</td>
 </tr>
 <tr>
 <td><strong>R1</strong></td>
-<td>Chốt chặn board + chế độ dịch vụ tại panel</td>
-<td>G-1…G-8 trong firmware, phiên dịch vụ tại panel, RDP, hồ sơ rủi ro + hướng dẫn lắp đặt (ACC-09, 10, 11, 19, 20, 25, 33)</td>
-<td>lệnh từ mạng / Artisan không gây được cháy; thông số kỹ thuật chỉ đổi tại panel</td>
+<td>Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa</td>
+<td>G-1…G-8, phiên dịch vụ tại panel, RDP; <strong>&quot;Cho phép từ xa&quot; bật tại máy, dải &quot;Đang điều khiển từ xa&quot;, còi 5 s trước khởi động, nhịp sống phiên từ xa, ẩn nút dịch vụ khi cho phép từ xa</strong> (ACC-09, 10, 11, 19, 20, 25, 33, 38, 39, 40, 41)</td>
+<td>lệnh từ mạng / Artisan không gây được cháy; rang từ văn phòng mà người ở máy luôn được báo trước</td>
 <td>cập nhật firmware + HMI, có phí</td>
-<td>12</td>
-<td>44–49</td>
+<td>14</td>
+<td>45–50</td>
 </tr>
 <tr>
 <td><strong>R2</strong></td>
@@ -1655,7 +1880,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>xem / xuất dữ liệu từ văn phòng an toàn</td>
 <td>cấu hình lại PC, có phí</td>
 <td>4</td>
-<td>50–51</td>
+<td>51–52</td>
 </tr>
 <tr>
 <td><strong>R3</strong></td>
@@ -1664,7 +1889,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>biết ai làm gì; thợ không sửa cài đặt</td>
 <td>cập nhật phần mềm</td>
 <td>13</td>
-<td>2–8/2027 (Tết tuần 5–6)</td>
+<td>2–9/2027 (Tết tuần 5–6)</td>
 </tr>
 <tr>
 <td><strong>R4</strong></td>
@@ -1673,7 +1898,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>đăng nhập ≤ 8 s, không thêm chạm</td>
 <td>cập nhật phần mềm (+ đầu đọc nếu mua)</td>
 <td>5</td>
-<td>8–10</td>
+<td>9–11</td>
 </tr>
 <tr>
 <td><strong>R5</strong></td>
@@ -1682,7 +1907,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>hồ sơ cho thanh tra; bằng chứng 5 năm</td>
 <td>có phí</td>
 <td>16</td>
-<td>10–16</td>
+<td>11–17</td>
 </tr>
 <tr>
 <td></td>
@@ -1690,7 +1915,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td></td>
 <td></td>
 <td></td>
-<td><strong>58</strong></td>
+<td><strong>63</strong></td>
 <td></td>
 </tr>
 </tbody>
@@ -1708,7 +1933,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <tr>
 <td>VN, châu Á, ngoài EU — ngay</td>
 <td><strong>R0</strong></td>
-<td><strong>R0 + R1</strong></td>
+<td><strong>R0 + R1</strong> (rang từ văn phòng an toàn cần R1: cho phép từ xa + còi báo trước)</td>
 </tr>
 <tr>
 <td>EU, giao trước 20/01/2027</td>
@@ -1732,8 +1957,8 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<p><strong>Lịch</strong> (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được <strong>tuần 44/2026</strong> · R1 tuần 49 · R2 tuần 51 · R3 tuần 8/2027 · R4 tuần 10 · R5 tuần 16 (khoảng giữa tháng 4/2027). Chậm thì giữ R0 → R1 → R2, lùi R3–R5.</p>
-<h3 id="m31">8.2 Chi phí</h3>
+<p><strong>Lịch</strong> (một người 50 % ≈ 2,5 người-ngày / tuần; hôm nay tuần 41/2026): R0 bán được <strong>tuần 45/2026</strong> · R1 tuần 50 · R2 tuần 52 · R3 tuần 9/2027 · R4 tuần 11 · R5 tuần 17 (khoảng cuối tháng 4/2027). Chậm thì giữ R0 → R1 → R2, lùi R3–R5.</p>
+<h3 id="m32">8.2 Chi phí</h3>
 <p><strong>Không có vật tư bắt buộc.</strong> Chi phí gồm:</p>
 <table>
 <thead>
@@ -1745,7 +1970,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </thead>
 <tbody>
 <tr>
-<td>Công phát triển 58 người-ngày</td>
+<td>Công phát triển 63 người-ngày</td>
 <td>có</td>
 <td>§8.1</td>
 </tr>
@@ -1781,7 +2006,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h3 id="m32">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</h3>
+<h3 id="m33">8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)</h3>
 <table>
 <thead>
 <tr>
@@ -1844,8 +2069,8 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h3 id="m33">8.4 Đặc tả từng gói</h3>
-<h4 id="m34">R0 — Bảo mật cơ bản (8 ngày · tuần 42–44/2026)</h4>
+<h3 id="m34">8.4 Đặc tả từng gói</h3>
+<h4 id="m35">R0 — Bảo mật cơ bản + rang web theo người (11 ngày · tuần 42–45/2026)</h4>
 <table>
 <thead>
 <tr>
@@ -1881,9 +2106,14 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>2</td>
 </tr>
 <tr>
-<td>noVNC chỉ 127.0.0.1</td>
+<td>noVNC chỉ 127.0.0.1 (bỏ 6080 ra mạng)</td>
 <td><code>giu_web_song.pyw</code></td>
 <td>0,25</td>
+</tr>
+<tr>
+<td><strong>Rang qua web theo người:</strong> web 6081 tự chuyển tiếp luồng VNC cho phiên đã đăng nhập (W-1), lọc gói bấm cho phiên không giữ quyền (W-2), &quot;Xin / Trả quyền&quot; một người (W-3), 4 vai trò thay <code>cho_bam.txt</code>, nhật ký phiên (W-9); bỏ mật khẩu khỏi <code>panel.html</code></td>
+<td><code>panel_web.py</code>, <code>bao_ve.py</code>, <code>noVNC-1.5.0/panel.html</code>, <code>ui.html</code></td>
+<td>3</td>
 </tr>
 <tr>
 <td>pytest ATK-04, 10, 11 + chạy công cụ soát (bandit, pip-audit)</td>
@@ -1901,9 +2131,9 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <li><strong>Máy đã giao:</strong> dừng ≈ <strong>1 giờ</strong> (nạp project, cập nhật web, đổi mật khẩu cùng khách). Quay lui: project cũ.</li>
 <li><strong>Kiểm để bán:</strong> ACC-01, 02, 03, 16, 18, 21, 34; ATK-03, 04, 05 (phần TCP), 10, 11.</li>
 <li><strong>Rủi ro còn lại:</strong> máy không nối mạng: B (khách ký). Máy nối mạng: R-03, R-06 còn C → cần R1.</li>
-<li><strong>Câu bán:</strong> <em>&quot;Không còn mật khẩu mặc định; từ mạng không ai đổi được cài đặt máy; web có đăng nhập.&quot;</em></li>
+<li><strong>Câu bán:</strong> <em>&quot;Không còn mật khẩu mặc định; từ mạng không ai đổi được cài đặt máy; chủ và thợ vẫn rang trên web, mỗi người một tài khoản, mỗi lúc một người điều khiển.&quot;</em></li>
 </ul>
-<h4 id="m34">R1 — Chốt chặn board + chế độ dịch vụ tại panel (12 ngày · tuần 44–49)</h4>
+<h4 id="m35">R1 — Chốt chặn board + chế độ dịch vụ tại panel + an toàn điều khiển từ xa (14 ngày · tuần 45–50)</h4>
 <table>
 <thead>
 <tr>
@@ -1939,6 +2169,11 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>0,5</td>
 </tr>
 <tr>
+<td><strong>An toàn điều khiển từ xa:</strong> nút &quot;Cho phép từ xa&quot; + dải &quot;Đang điều khiển từ xa&quot; + ẩn nút dịch vụ (HMI); còi 5 s trước khởi động (W-6) và nhịp sống phiên từ xa (W-7) trong firmware; web ghi nhịp + ngừng chuyển bấm khi tắt cho phép</td>
+<td>HMI, firmware, <code>panel_web.py</code></td>
+<td>2</td>
+</tr>
+<tr>
 <td>ATK-05, 06, 14, 15 trên board ảo <code>fw_sim</code>; ATK-14 trên máy thật có giám sát</td>
 <td>xưởng</td>
 <td>1,5</td>
@@ -1959,38 +2194,38 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <li><strong>Không cần:</strong> tủ điện, dây, EPLAN.</li>
 <li><strong>Máy đã giao:</strong> dừng ≈ <strong>1–2 giờ</strong> (nạp firmware + HMI, thử ATK-14 nhanh). Quay lui: firmware cũ (gỡ RDP → xoá flash → nạp lại).</li>
 <li><strong>Kiểm để bán:</strong> ACC-09, 10, 11, 19, 20, 25, 33, 34; release-check; RAM &lt; 88 %.</li>
-<li><strong>Rủi ro còn lại:</strong> không còn C; B: R-01, 02, 03, 06, 08, 13, <strong>17</strong> (khách ký).</li>
-<li><strong>Câu bán:</strong> <em>&quot;Lệnh từ mạng hay phần mềm ngoài không thể làm máy cháy; cài đặt kỹ thuật chỉ đổi được khi đứng tại máy.&quot;</em></li>
+<li><strong>Rủi ro còn lại:</strong> không còn C; B: R-01, 02, 03, 06, 08, 13, <strong>17, 18</strong> (khách ký).</li>
+<li><strong>Câu bán:</strong> <em>&quot;Rang từ văn phòng được, nhưng máy luôn kêu báo trước khi khởi động và người ở máy luôn dừng được; lệnh từ mạng không thể làm máy cháy.&quot;</em></li>
 </ul>
-<h4 id="m34">R2 — Cổng web an toàn (4 ngày · tuần 50–51)</h4>
+<h4 id="m35">R2 — Cổng web an toàn (4 ngày · tuần 51–52)</h4>
 <ul>
 <li><strong>Việc:</strong> chọn / chuẩn bị PC riêng cho máy, nâng HĐH còn hỗ trợ, tắt SMB / RDP, tường lửa, không bắc cầu 2 card, HTTPS, tài khoản dịch vụ không quản trị, sao lưu hằng ngày, ảnh cài đặt chuẩn; quét nmap + ZAP.</li>
 <li><strong>Máy đã giao:</strong> ≈ 2 giờ cấu hình lại PC (hoặc thay PC nếu khách muốn).</li>
 <li><strong>Kiểm:</strong> ACC-15, 34; ATK-01, 02, 12.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Xem mẻ và tải báo cáo từ văn phòng, máy tính cổng được khoá chặt và cập nhật đều.&quot;</em></li>
 </ul>
-<h4 id="m34">R3 — Tài khoản và phân quyền (13 ngày · tuần 2–8/2027)</h4>
+<h4 id="m35">R3 — Tài khoản và phân quyền (13 ngày · tuần 2–9/2027)</h4>
 <ul>
 <li><strong>Việc:</strong> GĐ0 còn lại (cần Q12) → chốt §5.3 / §5.4; ma trận quyền; nút thợ khoá bằng lớp chạm, cấp ≥ 3 dùng <code>Level</code>; màn đăng nhập v28; khoá sai, <code>FirstLogin</code>; lớp chạm &quot;cần cấp N&quot;; báo cáo ẩn danh; break-glass; phụ lục manual; chấm UI/UX ≥ 84.</li>
 <li><strong>Máy đã giao:</strong> 1–2 giờ + tạo tài khoản cùng khách.</li>
 <li><strong>Kiểm:</strong> ACC-04…08, 17, 22, 34.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Mỗi thợ một tài khoản; thợ chỉ rang, không đổi cài đặt; xem được ai làm gì.&quot;</em></li>
 </ul>
-<h4 id="m34">R4 — Thao tác thông minh (5 ngày · tuần 8–10)</h4>
+<h4 id="m35">R4 — Thao tác thông minh (5 ngày · tuần 9–11)</h4>
 <ul>
 <li><strong>Việc:</strong> §5.13 điểm 1–8; đo UX-01…09 trên HMIApp; thử 3 thợ đeo găng.</li>
 <li><strong>Máy đã giao:</strong> 1 giờ (+ đầu đọc nếu mua).</li>
 <li><strong>Kiểm:</strong> ACC-26…32.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Đăng nhập trong vài giây, trưởng ca sửa ngay trên máy thợ, máy tự nói vì sao bị chặn.&quot;</em></li>
 </ul>
-<h4 id="m34">R5 — Truy vết và tuân thủ EU (16 ngày · tuần 10–16)</h4>
+<h4 id="m35">R5 — Truy vết và tuân thủ EU (16 ngày · tuần 11–17)</h4>
 <ul>
 <li><strong>Việc:</strong> nhật ký chuỗi băm + neo (2 tệp 1 năm / 5 năm); kiểm phiên bản lúc chạy; báo cáo Excel nhật ký theo người; SBOM; thời gian hỗ trợ; quy trình lỗ hổng CRA; DPIA; manual VI / EN / DE (skill <code>manual-otl</code>, PDF có bookmark); đối chiếu điều khoản Phụ lục A.</li>
 <li><strong>Máy đã giao:</strong> 1 giờ + giao tài liệu.</li>
 <li><strong>Kiểm:</strong> ACC-12, 13, 14, 23, 24, 34; ATK-08, 12.</li>
 <li><strong>Câu bán:</strong> <em>&quot;Đủ hồ sơ an ninh mạng theo luật EU, mọi can thiệp vào máy có bằng chứng 5 năm.&quot;</em></li>
 </ul>
-<h2 id="m34">9. FMEA rút gọn</h2>
+<h2 id="m35">9. FMEA rút gọn</h2>
 <table>
 <thead>
 <tr>
@@ -2016,9 +2251,14 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 <td>ACC-33 soát mọi đường chép; ATK-15</td>
 </tr>
 <tr>
-<td>VNC &quot;chỉ xem&quot; không có trên panel</td>
-<td>VNC phải tắt hẳn → mất xem màn từ web</td>
-<td>web hiện số liệu thay hình VNC</td>
+<td>Lọc gói bấm VNC ở máy chủ làm trễ / giật màn panel trên web</td>
+<td>thợ khó rang qua web</td>
+<td>đo độ trễ trước / sau (mục tiêu thêm &lt; 50 ms); lọc chỉ đọc loại gói, không giải mã hình</td>
+</tr>
+<tr>
+<td>Còi 5 s trước khởi động làm chậm thao tác quen tay</td>
+<td>thợ khó chịu, tìm cách bỏ qua</td>
+<td>5 s chỉ áp lệnh khởi động (không áp gas / gió / trống ±); thời gian chỉnh theo Q17</td>
 </tr>
 <tr>
 <td>Thợ bị khoá giữa mẻ</td>
@@ -2057,7 +2297,7 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 </tbody>
 </table>
-<h2 id="m35">10. Câu hỏi chờ quyết</h2>
+<h2 id="m36">10. Câu hỏi chờ quyết</h2>
 <table>
 <thead>
 <tr>
@@ -2124,12 +2364,27 @@ pre code{background:none;padding:0}hr{border:0;border-top:1px solid var(--vien);
 </tr>
 <tr>
 <td><strong>Q14</strong></td>
-<td>Hỏi chuyên gia CE: chống cháy hạt / khay <strong>chỉ bằng chốt chặn firmware</strong> (không STB) có đủ cho Quy định Máy không?</td>
+<td>Hỏi chuyên gia CE: chống cháy hạt / khay <strong>chỉ bằng chốt chặn firmware</strong> (không STB) có đủ cho Quy định Máy không? Kèm câu: <strong>điều khiển từ văn phòng (không nhìn thấy máy)</strong> với cảnh báo 5 s + cho phép tại máy có đủ không?</td>
 <td>bán EU từ 20/01/2027</td>
+</tr>
+<tr>
+<td>Q15</td>
+<td>Mất kết nối người điều khiển từ xa quá 60 s giữa mẻ: <strong>giữ mẻ chạy</strong> (chỉ khoá tăng gas + còi) hay <strong>đóng gas</strong> như watchdog PC_Link?</td>
+<td>W-7, R1</td>
+</tr>
+<tr>
+<td>Q16</td>
+<td>&quot;Cho phép từ xa&quot;: ai được bật (thợ cấp 1 hay chủ cấp 3), tự tắt sau bao lâu?</td>
+<td>W-4, R1</td>
+</tr>
+<tr>
+<td>Q17</td>
+<td>Cảnh báo trước khởi động: 5 s đủ chưa, áp cho những lệnh nào?</td>
+<td>W-6, R1</td>
 </tr>
 </tbody>
 </table>
-<h2 id="m36">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</h2>
+<h2 id="m37">Phụ lục A — Điều khoản cần đối chiếu nguyên văn</h2>
 <table>
 <thead>
 <tr>
