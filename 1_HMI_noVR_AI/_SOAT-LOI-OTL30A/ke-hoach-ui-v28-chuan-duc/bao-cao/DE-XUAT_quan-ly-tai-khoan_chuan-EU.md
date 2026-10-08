@@ -2,7 +2,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| Bản | **Rev 14 — 08/10/2026** (Rev 1–13 cùng ngày ở `luu-tru/tai-khoan-rev1…13/`) |
+| Bản | **Rev 15 — 08/10/2026** (Rev 1–14 cùng ngày ở `luu-tru/tai-khoan-rev1…14/`) |
 | Trạng thái | Đề xuất chờ duyệt — **chưa sửa file .dpa, firmware, web hay mạng nào** |
 | Ràng buộc (chủ máy 08/10) | **Không thêm phần cứng** (không STB, không công tắc chìa, không rơ le, không switch), **không sửa bản vẽ EPLAN**, **không có Codex** — mọi biện pháp bằng phần mềm, firmware, cấu hình, quy trình. **Rang qua web 6081 (màn panel nhúng) là cách dùng chính của cả chủ lẫn thợ — phải giữ; đã đăng nhập bằng mật khẩu thì web toàn quyền** |
 | Phạm vi | Máy OTL-30A: board STM32, HMI Delta DOP-110WS (v28, đo trên AP4I và panel thật 08/10), cổng web 6081 / noVNC, mọi đường nối ra ngoài |
@@ -20,9 +20,9 @@
   4. Tài khoản theo người, thao tác nhanh, nhật ký chống sửa, hồ sơ CRA.
 - **Cái giá của "không phần cứng":** chống cháy chỉ còn nhờ **phần mềm board** (không có lớp cứng dự phòng) → rủi ro cháy sau biện pháp ở **vùng B** (khách ký), không xuống A. **Bán EU từ 20/01/2027** cần hồ sơ an toàn máy chứng minh chống cháy (bộ đốt EN 298 có sẵn + đánh giá chốt chặn firmware) — **phải hỏi chuyên gia CE trước khi bán EU** (Q14).
 - **Phát hành 7 gói, gói nào xong bán được ngay:** R0 Bảo mật cơ bản + web rang theo người (tuần 45/2026) → **VH Master / Công nhân — ẩn công thức rang** (yêu cầu khách, tuần 51/2026) → R1 Chốt chặn board + chế độ dịch vụ + an toàn điều khiển từ xa (tuần 5/2027) → R2 Cổng web an toàn (tuần 7) → R3 Tài khoản (tuần 13) → R4 Thao tác thông minh (tuần 15) → R5 Truy vết và tuân thủ EU (tuần 22, trước hạn CRA 11/12/2027). **≈ 77 người-ngày**, một người làm 50 % thời gian, **không vật tư bắt buộc**.
-- **Cần quyết ngay:** Q1 (bộ đốt loại gì, EN 298?), Q12 (tạo một tài khoản thử trong DIAScreen), Q14 (hỏi chuyên gia CE về bán EU không lớp cứng).
+- **Đã chốt hết câu hỏi (08/10)** trừ việc chủ máy tạo tài khoản thử trong DIAScreen (Q12) và duyệt tên gói (Q8). Máy **đã có CE** → không thuê chuyên gia, chỉ **cập nhật hồ sơ kỹ thuật CE** cho phần điều khiển từ xa.
 
-Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối "kỹ sư châu Âu khó tính"). **Rev 10:** giữ rang qua web cho chủ và thợ (§5.14). **Rev 11:** chủ máy chốt *"đã có mật khẩu thì web toàn quyền"* → bỏ cổng "Cho phép từ xa" bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. **Rev 14:** chủ máy trả lời: **VH làm trước R1**; công nhân nhập kg **trong dải Master đặt**, được chỉnh **số mẻ cả ca** và **nạp tay ↔ tự động**; **Q15 chốt: rớt mạng > 60 s → rang tiếp + chuông**. **Rev 13:** yêu cầu khách **Master / Công nhân** — thêm §5.15 + gói VH (PIN công nhân, web chỉ tiến độ, 30 hồ sơ, dựng trên v28). **Rev 12:** chủ máy chốt **nút Khoá web tại máy** (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. **Rev 9:** áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.
+Lịch sử: Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81 · Rev 6–8 ≈ 83 (chấm theo lối "kỹ sư châu Âu khó tính"). **Rev 10:** giữ rang qua web cho chủ và thợ (§5.14). **Rev 11:** chủ máy chốt *"đã có mật khẩu thì web toàn quyền"* → bỏ cổng "Cho phép từ xa" bắt buộc (thành tuỳ chọn theo máy), web mở được chế độ dịch vụ; ghi rõ cái giá ở R-18 và Q14. **Rev 15:** chủ máy trả lời Q1–Q14, Q17 — bộ đốt có EN 298; biên cứng = cài đặt hiện tại; máy đã có CE; 3 cấp người dùng; PIN không mua gì; khách giữ Quản trị, OTL giữ bảo trì; 10 người / máy; PC có sẵn Windows; không thuê kiểm xâm nhập; còi 5 s chỉ lệnh khởi động. **Rev 14:** chủ máy trả lời: **VH làm trước R1**; công nhân nhập kg **trong dải Master đặt**, được chỉnh **số mẻ cả ca** và **nạp tay ↔ tự động**; **Q15 chốt: rớt mạng > 60 s → rang tiếp + chuông**. **Rev 13:** yêu cầu khách **Master / Công nhân** — thêm §5.15 + gói VH (PIN công nhân, web chỉ tiến độ, 30 hồ sơ, dựng trên v28). **Rev 12:** chủ máy chốt **nút Khoá web tại máy** (nút Lock có sẵn): khoá → web chỉ xem, chỉ khoá web, chỉ mở tại máy, giữ trạng thái khi mất điện → R-18 về B. **Rev 9:** áp ràng buộc không phần cứng / không EPLAN / không Codex; thêm phát hiện H26 (vùng Modbus trùng) và thiết kế lại trụ cột an toàn: thu hẹp vùng TCP + chế độ dịch vụ tại panel + chốt chặn firmware; tách mạng bằng cáp thẳng; soát mã bằng công cụ + chủ máy.
 
 ---
 
@@ -235,7 +235,7 @@ Không thêm phần cứng nên **board là lớp bảo vệ cuối**. Chốt ch
 
 | Mục | Thợ rang | Cấp 3 trở lên |
 |---|---|---|
-| Đăng nhập | tên + PIN 6 số, hoặc thẻ RFID (Q3 — đầu đọc USB là tuỳ chọn, không bắt buộc) | tên + mật khẩu ≥ 10 ký tự |
+| Đăng nhập | tên + PIN 6 số (Q3 chốt: **chỉ PIN, không mua đầu đọc**) | tên + mật khẩu ≥ 10 ký tự |
 | Lần đầu | bắt đổi | bắt đổi |
 | Đổi định kỳ | không ép (BSI ORP.4) | không ép; cấm dùng lại 5 gần nhất |
 | Sai liên tiếp | 5 lần → khoá 5 phút | 5 lần → khoá, Quản trị mở |
@@ -538,7 +538,7 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 |---|---|---|
 | VN, châu Á, ngoài EU — ngay | **R0** | **R0 + R1** (rang từ văn phòng an toàn cần R1: cho phép từ xa + còi báo trước) |
 | EU, giao trước 20/01/2027 | R0 + R1 | R0 + R1 + R2 |
-| EU, giao từ 20/01/2027 | R0 + R1 **+ ý kiến chuyên gia CE về chống cháy không lớp cứng (Q14)** | R0 + R1 + R2 + Q14 |
+| EU, giao từ 20/01/2027 | R0 + R1 **+ cập nhật hồ sơ kỹ thuật CE có sẵn** (đánh giá rủi ro bổ sung cho điều khiển từ xa) | R0 + R1 + R2 + hồ sơ CE cập nhật |
 | EU, giao từ 11/12/2027 (CRA) | + R3 + R5 | + R3 + R5 |
 | R4, VH | gói bán thêm theo nhu cầu khách (VH: khách muốn giữ bí mật công thức rang), không bắt buộc pháp lý | |
 
@@ -555,8 +555,8 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 | Bản quyền Windows 11 / IoT (nếu chọn Windows và máy chưa có) | tuỳ | Linux thì không tốn |
 | Đầu đọc RFID + thẻ | tuỳ chọn (R4) | Q3 |
 | Mua bản gốc các chuẩn (EN ISO 12100, EN 60204-1, EN ISO 13849-1, IEC 62443, EN 298, EN 746-2) | nên có trước khi bán EU | đối chiếu điều khoản |
-| Ý kiến chuyên gia CE về chống cháy không lớp cứng | **bắt buộc trước khi bán EU từ 20/01/2027** | Q14 |
-| Kiểm xâm nhập bên ngoài một lần | tuỳ (khuyên trước lô EU đầu tiên) | Q11 |
+| Cập nhật hồ sơ kỹ thuật CE có sẵn (thêm R-18…R-21, chốt firmware, điều khiển từ xa) | **bắt buộc trước khi bán EU từ 20/01/2027**; tự làm, không thuê ngoài | Q14 chốt |
+| Kiểm xâm nhập bên ngoài một lần | **không làm** (Q11 chốt) — tự thử theo danh sách ACC; xét lại trước hạn CRA 12/2027 | Q11 |
 
 ### 8.3 Phân công (R làm · A chịu trách nhiệm · C hỏi ý · I báo)
 
@@ -680,21 +680,33 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 
 | Mã | Câu hỏi | Ảnh hưởng |
 |---|---|---|
-| **Q1** | Bộ đốt đang dùng loại gì, có EN 298 không? | G1, hồ sơ EU |
-| Q2 | 5 vai trò hay gọn 3? | §5.1, R3 |
-| Q3 | Thợ rang: PIN hay RFID (đầu đọc tuỳ chọn)? | §5.13, R4 |
-| Q4 | Biên cứng G-1: giới hạn gas tối đa X %, ngưỡng báo cháy tối đa Y °C, làm nguội tối thiểu Z s? | §3.6, R1 |
-| Q5 | Khách giữ Quản trị, OTL giữ cấp 10? | §5.10 |
-| Q6 | PC cổng: dùng PC có sẵn (nâng HĐH) hay mua mini PC; Windows hay Linux? | §5.6, R2 |
-| Q8 | Tên thương mại các gói | §8.1 |
-| Q10 | Ma trận §3.1 làm mặc định OTL đề xuất cho khách? | §3 |
-| Q11 | Thuê kiểm xâm nhập bên ngoài một lần trước lô EU đầu tiên? | §5.11, §7.2 |
-| **Q12** | Tạo **một tài khoản thử** trong DIAScreen trên bản sao AP4I? | R3 |
-| Q13 | Danh sách thợ tối đa bao nhiêu người / máy? | §5.13 |
-| **Q14** | Hỏi chuyên gia CE: chống cháy hạt / khay **chỉ bằng chốt chặn firmware** (không STB) có đủ cho Quy định Máy không? Kèm câu: **điều khiển từ văn phòng (không nhìn thấy máy)** với cảnh báo 5 s + cho phép tại máy có đủ không? | bán EU từ 20/01/2027 |
+| ~~Q1~~ | **Chốt:** bộ đốt **có EN 298** của hãng → chủ máy gửi bản giấy chứng nhận + mã bộ điều khiển đốt để đưa vào hồ sơ | G1, hồ sơ EU |
+| ~~Q2~~ | **Chốt: 3 cấp** — Công nhân · Master (thợ rang) · Quản trị (khách); OTL có tài khoản bảo trì riêng cùng cấp Quản trị (Q5). Bỏ cấp "Xem" (web chưa đăng nhập = chỉ xem) | §5.1, R3 |
+| ~~Q3~~ | **Chốt: chỉ PIN**, không mua đầu đọc | §5.13, R4 |
+| ~~Q4~~ | **Chốt:** biên cứng = **cài đặt hiện tại của từng máy** (gas tối đa `maxGasSet`, ngưỡng báo cháy 414 / 417, `coolTimer`); chỉ chế độ dịch vụ đổi được | §3.6, R1 |
+| ~~Q5~~ | **Chốt:** khách giữ Quản trị (tạo / xoá thợ), OTL giữ tài khoản bảo trì riêng, mỗi lần vào ghi nhật ký | §5.10 |
+| ~~Q6~~ | **Chốt:** dùng **PC có sẵn, Windows** (khoá lại cấu hình); mini PC chỉ là tuỳ chọn có phí | §5.6, R2 |
+| Q8 | Tên thương mại các gói — **OTL đề xuất bảng dưới, chờ chủ máy duyệt** | §8.1 |
+| ~~Q10~~ | **Chốt:** ma trận §3.1 là mặc định OTL, khách đổi được | §3 |
+| ~~Q11~~ | **Chốt: không thuê** kiểm xâm nhập ngoài; tự thử theo danh sách ACC | §5.11, §7.2 |
+| **Q12** | **Chủ máy tạo** 1 tài khoản Master + 1 Công nhân trong DIAScreen trên bản sao AP4I, gửi file → Claude thử trên HMIApp | R3 |
+| ~~Q13~~ | **Chốt: 10 người / máy** (danh sách chọn tên vừa một màn) | §5.13 |
+| ~~Q14~~ | **Chốt:** máy **đã có CE** → không thuê chuyên gia; OTL cập nhật hồ sơ kỹ thuật CE (đánh giá rủi ro bổ sung cho chốt firmware + điều khiển từ văn phòng) trước khi bán EU từ 20/01/2027 | bán EU từ 20/01/2027 |
 | ~~Q15~~ | **Đã chốt 08/10:** rớt mạng > 60 s giữa mẻ → **rang tiếp**, khoá tăng gas, chuông + chữ trên panel | W-7, R1 |
 | ~~Q16~~ | **Đã chốt 08/10:** web đã đăng nhập = toàn quyền; **nút Khoá web tại máy** (chỉ khoá web, giữ trạng thái khi mất điện) | W-4 |
-| Q17 | Cảnh báo trước khởi động: 5 s đủ chưa, áp cho những lệnh nào? | W-6, R1 |
+| ~~Q17~~ | **Chốt: 5 s, chỉ lệnh khởi động** (Start batch, bật lửa, Charge, mixer / xả khay); tăng giảm gas / gió / trống không kêu | W-6, R1 |
+
+**Tên gói đề xuất (Q8 — chờ chủ máy duyệt):**
+
+| Mã | Tên tiếng Việt | Tên tiếng Anh |
+|---|---|---|
+| R0 | Khoá Cơ Bản | Secure Basic |
+| VH | Giữ Bí Mật Công Thức | Recipe Guard |
+| R1 | Điều Khiển Từ Xa An Toàn | Safe Remote |
+| R2 | Cổng Văn Phòng | Office Gateway |
+| R3 | Tài Khoản Theo Người | Team Access |
+| R4 | Đăng Nhập Nhanh | Quick Login |
+| R5 | Hồ Sơ Châu Âu | EU Compliance |
 
 ## Phụ lục A — Điều khoản cần đối chiếu nguyên văn
 
@@ -703,7 +715,7 @@ Mỗi ca chưa đạt có đường lui: T-ACC-11 → thợ đăng nhập lại;
 | QĐ (EU) 2023/1230 Phụ lục III §1.1.9, §1.2.1 | M5, 5.7 | "bằng chứng can thiệp", 5 năm | OTL kỹ thuật | R1 |
 | CRA Đ.13, Đ.14, Phụ lục I | 5.8, 5.11 | thời gian hỗ trợ; 24 h / 72 h / 14 ngày | OTL kỹ thuật | R5 |
 | EN ISO 12100 §6.2.11.10; EN 60204-1 | 5.2 | chọn chế độ khoá được bằng **mã truy cập** (đăng nhập) thay chìa | OTL kỹ thuật | R1 |
-| EN ISO 13849-1 | 3.6 | chốt chặn firmware không có PL — hệ quả cho hồ sơ an toàn | chuyên gia CE (Q14) | R1 |
+| EN ISO 13849-1 | 3.6 | chốt chặn firmware không có PL — hệ quả cho hồ sơ an toàn | OTL kỹ thuật, ghi vào hồ sơ CE có sẵn (Q14) | R1 |
 | IEC 62443-4-2 CR 1.1, 1.3, 1.5, 1.7, 1.11, 2.1, 2.5, 2.8, 2.11, 5.1, 7.6, 7.7 | §6 | yêu cầu mở rộng cho SL 2 | OTL kỹ thuật | R3 |
 | IEC 62443-4-1 | 5.11 | độc lập của người soát / kiểm | OTL kỹ thuật | R0 |
 | EN 298, EN 746-2 | 3.6 | chứng từ bộ đốt có sẵn | chủ máy | R1 |
