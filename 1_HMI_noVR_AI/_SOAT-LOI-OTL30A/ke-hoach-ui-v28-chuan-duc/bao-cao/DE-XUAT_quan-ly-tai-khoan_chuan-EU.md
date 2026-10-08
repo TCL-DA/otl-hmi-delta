@@ -2,7 +2,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| Bản | **Rev 7 — 08/10/2026** (Rev 1–6 cùng ngày ở `luu-tru/tai-khoan-rev1…6/`) |
+| Bản | **Rev 8 — 08/10/2026** (Rev 1–7 cùng ngày ở `luu-tru/tai-khoan-rev1…7/`) |
 | Trạng thái | Đề xuất chờ duyệt — **chưa sửa file .dpa, firmware, web hay mạng nào** |
 | Phạm vi | Máy OTL-30A: board STM32, HMI Delta DOP-110WS (v28, đo trên bản AP4I và panel thật tại xưởng 08/10), cổng web 6081 / noVNC, mọi đường nối ra ngoài |
 | Khung | IEC 62443-3-2 (rủi ro) → 62443-3-3 / 4-2 (yêu cầu) / 4-1 (phát triển) → Quy định Máy (EU) 2023/1230 + CRA (EU) 2024/2847 |
@@ -17,7 +17,7 @@
 - **Phát hành theo 6 gói, gói nào xong là bán được ngay** (§8.1) — không chờ đủ 100 %: **R0** Bảo mật cơ bản (bán từ tuần 43/2026, vá miễn phí máy đã giao) → **R1** An toàn cứng + chìa dịch vụ (tuần 50, đủ bán EU sau 20/01/2027 cho máy không nối mạng) → **R2** Cổng từ xa an toàn (tuần 1/2027) → **R3** Tài khoản (tuần 8) → **R4** Thao tác thông minh (gói bán thêm, tuần 10) → **R5** Truy vết và tuân thủ EU (tuần 17, trước hạn CRA 11/12/2027). 65 người-ngày, một người làm 50 % thời gian. Chi phí vật tư / dịch vụ: khung dự toán §8.2.
 - **Cần quyết ngay:** Q1 (bộ đốt có EN 298?), Q9 (lớp bảo vệ cứng §3.6), Q12 (tạo một tài khoản thử trong DIAScreen để đo nốt).
 
-Lịch sử phản biện ("kỹ sư châu Âu khó tính"): Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81. Rev 5 sửa: khả năng "sau biện pháp" đúng theo chính thang §3.1 (đổi kết luận: lớp cứng bắt buộc), liệt kê mọi chỗ có thể cháy, khung dự toán chi phí, trừ Tết, làm rõ GDPR ↔ 5 năm; thêm §5.13 tối ưu thao tác. **Rev 6:** đo đạt lớp chạm phủ (T-ACC-09) trên HMIApp; sửa "nâng quyền tạm" cho khớp giới hạn **một phiên** của Delta (tách "người vận hành" khỏi "phiên quyền", nút việc của thợ khoá bằng lớp chạm thay cho `Level`); thêm 3 ca đo T-ACC-11…13, mỗi ca có đường lui. **Rev 7 (theo yêu cầu chủ máy):** bỏ "Đợt A / B", chia thành **6 gói R0…R5, gói nào xong là bán được** — luật "bán được" 7 điểm, mỗi yêu cầu ACC gắn vào đúng một gói, bảng gói tối thiểu theo thị trường và thời điểm, đường nâng cấp cho máy đã giao.
+Lịch sử phản biện ("kỹ sư châu Âu khó tính"): Rev 1 = 52 · Rev 2 ≈ 67 · Rev 3 ≈ 73 · Rev 4 ≈ 77 · Rev 5 ≈ 81. Rev 5 sửa: khả năng "sau biện pháp" đúng theo chính thang §3.1 (đổi kết luận: lớp cứng bắt buộc), liệt kê mọi chỗ có thể cháy, khung dự toán chi phí, trừ Tết, làm rõ GDPR ↔ 5 năm; thêm §5.13 tối ưu thao tác. **Rev 6:** đo đạt lớp chạm phủ (T-ACC-09) trên HMIApp; sửa "nâng quyền tạm" cho khớp giới hạn **một phiên** của Delta (tách "người vận hành" khỏi "phiên quyền", nút việc của thợ khoá bằng lớp chạm thay cho `Level`); thêm 3 ca đo T-ACC-11…13, mỗi ca có đường lui. **Rev 7 (theo yêu cầu chủ máy):** bỏ "Đợt A / B", chia thành **6 gói R0…R5, gói nào xong là bán được** — luật "bán được" 7 điểm, mỗi yêu cầu ACC gắn vào đúng một gói, bảng gói tối thiểu theo thị trường và thời điểm, đường nâng cấp cho máy đã giao. **Rev 8:** thêm §8.4 đặc tả chi tiết từng gói (việc cụ thể + file, không gồm, cần có trước, giao gì, nâng cấp máy đã giao + thời gian dừng + quay lui, kiểm để được bán, rủi ro còn lại, công, câu bán hàng).
 
 ---
 
@@ -523,6 +523,165 @@ Chia gói tốn thêm khoảng **4 người-ngày** so với làm một lượt 
 | Lỗ hổng, báo cáo CRA | R | **A** | I | C (PSIRT) |
 | DPIA, thông báo người lao động | C (mẫu) | I | **R / A** | — |
 | Kiểm độc lập | — | A | — | — (Codex soát; bên ngoài nếu thuê) |
+
+### 8.4 Đặc tả chi tiết từng gói
+
+Mỗi gói ghi theo cùng một khung: **mục tiêu · việc cụ thể · không gồm · cần có trước · giao gì · nâng cấp máy đã giao · kiểm để được bán · rủi ro còn lại khi dừng ở gói này · công · bán hàng.** Số phiên bản đề xuất: HMI `v28.R<n>` (rồi v29), firmware tăng số phụ (`v3.14.x` = R1…), web ghi gói trong trang "Giới thiệu".
+
+---
+
+#### R0 — Bảo mật cơ bản
+
+**Mục tiêu:** đóng các lỗ **đang mở thật** trên máy (đo 08/10), không đổi phần cứng, không đổi cách thợ thao tác.
+
+| Việc | Ở đâu | Ai / công |
+|---|---|---|
+| Đổi mật khẩu VNC, eRemote, web panel, CODESYS thành mật khẩu **riêng từng máy** (sinh ngẫu nhiên, ghi phiếu bàn giao niêm phong, không vào git) | DIAScreen — bảng mã hoá NETAPP, làm tay | chủ máy / OTL kỹ thuật · 0,5 |
+| Tắt eRemote 12348, VNC web 5800, FTP, CODESYS gateway; VNC đặt **chỉ xem** nếu panel hỗ trợ (đo T-ACC-06) | DIAScreen — cấu hình project | 0,25 |
+| Bật `CyberSecurity=1` làm **cổng chặn**: bản giao khách phải biên dịch không lỗi | DIAScreen + script kiểm biên dịch | 0,25 |
+| Bật "Check password when downloading", "Screen upload prohibited"; siêu mật khẩu cấp 10 riêng từng máy | DIAScreen | 0,25 |
+| Tắt "Remember Account" trên hộp Login (nếu tìm được khoá — T-ACC-05) | DIAScreen | 0,25 |
+| Web 6081: **kiểm Origin / Referer** mọi POST + mã chống CSRF; **bật đăng nhập** (`bao_ve.py dat`) chế độ `tu-xa`; lệnh điều khiển chỉ từ máy cạnh máy | `112_Quanly\noVNC\panel_web.py` (`do_POST`, `duoc_bam`), `bao_ve.py` | OTL kỹ thuật · 2 |
+| noVNC chỉ nghe **127.0.0.1** (bỏ `0.0.0.0:6080`); xem màn panel qua web sau đăng nhập | `112_Quanly\noVNC\giu_web_song.pyw` dòng khởi động websockify | 0,25 |
+| pytest thêm ca ATK-04, 10, 11 | `noVNC\kiem\` | 0,5 |
+| Bản tin bảo mật cho khách đã giao (VI / EN) + phiếu nâng cấp tại chỗ | `122_Manual_AI` | 1 |
+| Ghi chú phát hành + mục "Mật khẩu và mạng" trong manual | manual | 0,5 |
+
+- **Không gồm:** tài khoản theo người, chìa khoá, lớp cứng, máy cổng mới.
+- **Cần có trước:** không. (Lượt xưởng có DIAScreen để đổi mật khẩu.)
+- **Giao:** project HMI `v28.R0` (mã băm), web bản R0, phiếu mật khẩu niêm phong, bản tin, ghi chú phát hành.
+- **Nâng cấp máy đã giao:** ≈ **1 giờ dừng máy** — nạp project qua DIAScreen, cập nhật web, đổi mật khẩu cùng khách, chạy ATK-01/03 tại chỗ. Quay lui: nạp lại project cũ (giữ mã băm), dữ liệu mẻ không đụng.
+- **Kiểm để được bán:** ACC-01, 02, 16, 18, 21; ATK-03, 04, 10, 11; pytest xanh; bộ gác HMI 0/0/0.
+- **Rủi ro còn lại khi dừng ở R0:** máy **không nối mạng xưởng** → R-01…R-03 còn 1,4 = **B** (khách ký). Máy **nối mạng xưởng** → còn 2,4 = **C** → phải có R1 (đây là lý do bảng thị trường ghi R0 + R1).
+- **Công:** 6 người-ngày · **tuần 42–43/2026**.
+- **Bán hàng:** *"Máy của anh/chị không còn mật khẩu mặc định của hãng, web có đăng nhập, không ai trong mạng mở được màn máy."* — tặng kèm cho máy đã giao (giữ uy tín, giảm rủi ro OTL), mặc định trong máy mới.
+
+---
+
+#### R1 — An toàn cứng + chìa dịch vụ
+
+**Mục tiêu:** dù phần mềm bị điều khiển sai hay bị tấn công, máy **không thể dẫn tới cháy**; thông số kỹ thuật / bảo vệ chỉ đổi được bằng chìa khoá tại máy.
+
+| Việc | Ở đâu | Ai / công |
+|---|---|---|
+| Chọn và đấu **lớp cứng §3.6**: STB lồng / khí thải (cắt gas, reset tay), mạch giữ quạt + mixer làm nguội tối thiểu sau xả, STB afterburner (máy có), chứng từ EN 298 bộ đốt | bản vẽ EPLAN OTL-30A + tủ điện | OTL kỹ thuật + thợ điện · 3 |
+| Công tắc chìa **VẬN HÀNH / DỊCH VỤ** vào CH2 (thường mở); rơ le cấp nguồn **cổng switch bảo trì** theo chìa | EPLAN + tủ | 1 |
+| Firmware: đọc CH2 (lọc 200 ms) → thanh ghi chỉ đọc; **từ chối** ghi nhóm kỹ thuật / bảo vệ khi VẬN HÀNH; nhóm bảo vệ thêm điều kiện gas tắt, không có mẻ, BT dưới ngưỡng; **không cho bắt đầu mẻ** khi chìa ở DỊCH VỤ; cảnh báo chìa ở DỊCH VỤ > 30 phút; mã sự kiện mới cho chìa / lệnh bị từ chối | `include/IOConfig.h`, `Define.h` (CH2), lớp xử lý lệnh ghi thông số + `Program.h` (bắt đầu mẻ) — ghép lát 2 kế hoạch chế độ vận hành W40126–129 | OTL kỹ thuật · 4 |
+| HMI: hiện trạng thái chìa ở dải tiêu đề; chữ cho mã từ chối mới (VI / EN) | project v28 | 0,5 |
+| STM32 **RDP mức 1 + khoá ghi**; cập nhật quy trình nạp trong skill `flash-stm32` (đặt lại RDP sau nạp) — thử trên board dự phòng trước | ST-Link / option bytes | 0,5 |
+| Tách mạng máy: switch riêng (cổng web + HMI), cổng bảo trì theo chìa; hướng dẫn lắp đặt mạng cho khách | tủ + tài liệu | 1 |
+| Thử ATK-05, 06, 13 trên board ảo `fw_sim`, rồi **ATK-14 trên máy thật có giám sát** (board ra lệnh sai có chủ đích, bình chữa cháy sẵn) | xưởng | 2 |
+| Hồ sơ rủi ro §3 (bản giao khách) + hướng dẫn lắp đặt + ghi chú phát hành + chương manual "Chìa khoá dịch vụ và bảo vệ cứng" | `122_Manual_AI` | 3 |
+| Kiểm độc lập (Codex soát firmware, thợ điện khác thử ATK-14) | — | 2 |
+| Cập nhật bản vẽ EPLAN (đã tính trong dòng đấu) | — | — |
+
+- **Không gồm:** tài khoản theo người (R3), máy cổng web mới (R2).
+- **Cần có trước:** R0; **Q1** (bộ đốt EN 298), **Q4** (danh sách nhóm bảo vệ), **Q7** (đồng ý chìa khoá), **Q9** (chọn thiết bị lớp cứng); vật tư về xưởng.
+- **Giao:** firmware `v3.14.x` (mã băm), project HMI `v28.R1`, bản vẽ EPLAN bản mới, hồ sơ rủi ro, hướng dẫn lắp đặt mạng, biên bản ATK-14.
+- **Nâng cấp máy đã giao:** ≈ **1 ngày** tại xưởng khách (thợ điện + kỹ thuật): lắp STB / công tắc / rơ le / switch, đấu dây, nạp firmware + HMI, thử ATK-14, đào tạo 30 phút về chìa khoá. Quay lui: firmware cũ nạp lại được (sau khi gỡ RDP — xoá flash), phần cứng giữ nguyên vẫn an toàn.
+- **Kiểm để được bán:** ACC-03, 09, 10, 11, 19, 20, 25; ATK-05, 06, 13, 14; release-check firmware; RAM < 88 %.
+- **Rủi ro còn lại khi dừng ở R1:** không còn vùng C. R-01, R-02, R-03, R-06, R-13 ở **B** (2,3), R-08 ở A (1,3 nhờ lớp cứng); R-05 (dùng chung mật khẩu) vẫn **B** — chưa biết ai làm gì → khách ký.
+- **Công:** 17 người-ngày + vật tư · **tuần 44–50/2026**.
+- **Bán hàng:** *"Phần mềm có hỏng hay bị can thiệp, máy cũng không thể tự gây cháy; muốn đổi thông số kỹ thuật phải có chìa tại máy."* — gói bắt buộc cho máy EU, khuyên mạnh cho máy nối mạng mọi nơi; lắp thêm cho máy đã giao (có phí).
+
+---
+
+#### R2 — Cổng điều khiển từ xa an toàn
+
+**Mục tiêu:** khách xem / xuất dữ liệu từ văn phòng mà **không mở đường vào máy**; lệnh điều khiển chỉ từ màn cạnh máy.
+
+| Việc | Ở đâu | Ai / công |
+|---|---|---|
+| Mini PC công nghiệp + màn cảm ứng cạnh máy; cài HĐH còn hỗ trợ (Q6), tài khoản dịch vụ không quản trị | thiết bị mới | 1,5 |
+| 2 card mạng: mạng máy / mạng xưởng, không chuyển gói; tường lửa chỉ mở 6081 phía xưởng; tắt SMB, RDP | cấu hình | 1 |
+| HTTPS chứng chỉ riêng từng máy; cổng là nguồn giờ cho panel | web + panel | 0,5 |
+| Ảnh cài đặt chuẩn (sao được cho máy sau) + quy trình cập nhật HĐH hằng tháng + sao lưu hằng ngày | tài liệu | 1 |
+| Kiểm ATK-01, 02, 12 (OWASP ZAP) | — | 1 |
+
+- **Không gồm:** nhật ký chuỗi băm (R5), vai trò theo người trên web (R3).
+- **Cần có trước:** R0, R1 (tách mạng); **Q6**; mua máy (giao 1–2 tuần).
+- **Giao:** ảnh cài đặt cổng `R2`, hướng dẫn lắp đặt, biên bản quét cổng / ZAP.
+- **Nâng cấp máy đã giao:** ≈ **2–3 giờ**: lắp máy cổng, chuyển dữ liệu mẻ từ PC cũ, đổi dây mạng, thử. PC cũ của khách trả về dùng việc khác.
+- **Kiểm để được bán:** ACC-15; ATK-01, 02, 12.
+- **Rủi ro còn lại khi dừng ở R2:** như R1 + R-06 hết nguồn gốc (PC hết hỗ trợ đã thay); R-05 vẫn B.
+- **Công:** 5 người-ngày + thiết bị · **tuần 51/2026 – 1/2027**.
+- **Bán hàng:** *"Theo dõi mẻ rang và tải báo cáo từ văn phòng, nhưng không ai từ mạng văn phòng điều khiển được máy."* — tuỳ chọn có phí; bắt buộc cho máy EU có web.
+
+---
+
+#### R3 — Tài khoản và phân quyền
+
+**Mục tiêu:** mỗi người một tài khoản; thợ không sửa được thông số kỹ thuật; biết ai làm gì.
+
+| Việc | Ở đâu | Ai / công |
+|---|---|---|
+| GĐ0 còn lại (T-ACC-01, 03, 04, 05, 10, 11, 12, 13 trên HMIApp; 06, 07, 08 trên panel) → **chốt §5.3 hay phương án B §5.4** | HMIApp + panel | 3 (làm sớm tuần 41–42 khi có Q12) |
+| Ma trận quyền từ `phan-tu.csv`: mỗi phần tử một cấp; việc của thợ khoá bằng **lớp chạm phủ** (đã đo đạt), việc cấp ≥ 3 dùng `Level` | script dựng v29 + bộ gác | 3 |
+| Màn đăng nhập v28 (màn 15) dạng tài khoản + mật khẩu (bản cơ bản; chọn tên + PIN để R4) | project | 2 |
+| Khoá sai 5 lần, `FirstLogin`, chính sách mật khẩu, hết phiên cơ bản (theo thời gian) | DIAScreen + macro | 1 |
+| Lớp chạm "Cần cấp N → đăng nhập" trên mọi nút có cấp | script | 1,5 |
+| Báo cáo "hành vi thợ" tắt mặc định / ẩn danh; break-glass (phong bì cấp 8) | web + phiếu bàn giao | 1 |
+| Phụ lục manual "Tài khoản" + phiếu tạo tài khoản lúc bàn giao | manual | 1 |
+| Chấm UI/UX lại (≥ 84) + kiểm độc lập | — | 1,5 |
+
+- **Không gồm:** chọn tên + PIN 70 px, nâng quyền tạm, đổi người, hết phiên theo trạng thái (R4); nhật ký chuỗi băm (R5).
+- **Cần có trước:** R0 (R1 khuyên có, không bắt buộc về kỹ thuật); **Q2, Q12**.
+- **Giao:** project `v29.R3`, ma trận quyền (CSV), phụ lục manual, phiếu tạo tài khoản.
+- **Nâng cấp máy đã giao:** ≈ **1–2 giờ**: nạp project, tạo tài khoản cùng Quản trị khách, phát PIN / mật khẩu, hướng dẫn 30 phút.
+- **Kiểm để được bán:** ACC-04, 05, 06, 07, 08, 17, 22; bộ gác 0/0/0; UI/UX ≥ 84.
+- **Rủi ro còn lại khi dừng ở R3:** R-05 về **A** (2,2); nhật ký có tên nhưng **chưa chống sửa** (R-09 ở B) → R5.
+- **Công:** 14 người-ngày · **tuần 2–8/2027** (nghỉ Tết tuần 5–6).
+- **Bán hàng:** *"Mỗi thợ một tài khoản; thợ chỉ rang được, không đổi được cài đặt máy; xem được ai đã làm gì."* — tuỳ chọn, cập nhật phần mềm; cần cho CRA.
+
+---
+
+#### R4 — Thao tác thông minh
+
+**Mục tiêu:** có tài khoản mà **nhanh hơn** không có: đăng nhập ≤ 5–8 s, không thêm chạm vào luồng rang (§5.13).
+
+| Việc | Ở đâu | Ai / công |
+|---|---|---|
+| Màn chọn tên (nút 70 px, nguồn tên theo T-ACC-12) + bàn phím PIN 70 px / khe 14 px; đầu đọc RFID nếu Q3 chọn thẻ | project + thiết bị | 1,5 |
+| Hết phiên theo trạng thái máy (macro + `Logout`) | macro | 0,5 |
+| Nâng quyền tạm: tách "người vận hành" / "phiên quyền" (T-ACC-11) + nút "Đổi người" | macro + project | 1 |
+| Chặn có giải thích (ai / vì sao, kể cả lý do board từ chối); hỏi lại theo rủi ro + "Trả lại giá trị trước" + "Khôi phục bộ đã duyệt" | project + firmware (lưu giá trị trước) | 1 |
+| Ngôn ngữ theo người; cảnh báo 401–430 mở đường | macro | 0,5 |
+| Đo UX-01…08 trên HMIApp + **thử với 3 thợ đeo găng** | xưởng | 0,5 |
+
+- **Không gồm:** chuỗi băm, hồ sơ CRA (R5).
+- **Cần có trước:** R3; **Q3, Q13**.
+- **Giao:** project `v29.R4`, đầu đọc + thẻ (nếu chọn), biên bản đo UX.
+- **Nâng cấp máy đã giao:** ≈ **1 giờ** (+ cắm đầu đọc, phát thẻ).
+- **Kiểm để được bán:** ACC-26…32 (UX-01…08 đạt ở cả 3 thợ).
+- **Rủi ro còn lại khi dừng ở R4:** như R3 (R4 không đổi rủi ro an ninh, chỉ đổi tốc độ và độ dễ dùng).
+- **Công:** 5 người-ngày · **tuần 8–10/2027**.
+- **Bán hàng:** *"Thợ quẹt thẻ là làm việc; trưởng ca sửa hồ sơ ngay trên máy thợ không phải đăng xuất; máy tự nói vì sao bị chặn."* — gói bán thêm, không bắt buộc; dễ bán cùng R3.
+
+---
+
+#### R5 — Truy vết và tuân thủ EU
+
+**Mục tiêu:** đủ hồ sơ cho thanh tra / kiểm toán EU; bằng chứng can thiệp không sửa được; quy trình lỗ hổng CRA chạy thật.
+
+| Việc | Ở đâu | Ai / công |
+|---|---|---|
+| Nhật ký **chuỗi băm** + neo hằng ngày ra ngoài; tách nhật ký vận hành (1 năm) và bằng chứng can thiệp (5 năm) | web (cổng R2) | 3 |
+| Board + HMI báo phiên bản → web so danh sách phát hành, cảnh báo phiên bản lạ | firmware + web | 2 |
+| Báo cáo Excel "Nhật ký thao tác theo người" (theo mẫu công ty) | web | 1 |
+| SBOM CycloneDX mỗi bản; công bố thời gian hỗ trợ 5 năm; địa chỉ nhận báo lỗi; thủ tục 24 h / 72 h / 14 ngày; theo dõi PSIRT Delta | tài liệu + quy trình | 3 |
+| DPIA rút gọn + thông báo người lao động (VI / EN / DE) | tài liệu | 2 |
+| Manual "Tài khoản, quyền và an ninh" VI / EN / DE (skill `manual-otl`, PDF có bookmark) | `122_Manual_AI` | 4 |
+| Kiểm xâm nhập bên ngoài một lần (nếu Q11 duyệt) + kiểm độc lập | — | 2 |
+| Đối chiếu nguyên văn các điều khoản Phụ lục A | — | 1 |
+
+- **Không gồm:** gì mới về giao diện.
+- **Cần có trước:** R2 (nơi chạy nhật ký), R3 (tên người trong nhật ký); **Q11**.
+- **Giao:** web `R5`, SBOM, hồ sơ CRA (đánh giá rủi ro, thời gian hỗ trợ, quy trình lỗ hổng), DPIA, manual 3 thứ tiếng, báo cáo kiểm xâm nhập.
+- **Nâng cấp máy đã giao:** ≈ **1 giờ** (cập nhật web + firmware báo phiên bản) + giao tài liệu.
+- **Kiểm để được bán:** ACC-12, 13, 14, 23, 24; ATK-08; ATK-12 lại.
+- **Rủi ro còn lại khi dừng ở R5:** R-09 về **A**; tổng thể chỉ còn các rủi ro **B** đã ghi ở §3.4 (cột có lớp cứng) để khách ký.
+- **Công:** 18 người-ngày · **tuần 10–17/2027**.
+- **Bán hàng:** *"Đủ hồ sơ an ninh mạng theo luật EU (CRA) và Quy định Máy; mọi can thiệp vào máy có bằng chứng 5 năm."* — bắt buộc cho máy EU giao từ 11/12/2027; gói có phí cho khách đã có máy cần qua kiểm toán.
 
 ## 9. FMEA rút gọn
 
