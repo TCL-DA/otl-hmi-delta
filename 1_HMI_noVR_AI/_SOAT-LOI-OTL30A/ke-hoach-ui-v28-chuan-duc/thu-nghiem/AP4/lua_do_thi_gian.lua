@@ -8,7 +8,9 @@
 -- $1722.0/.1/.2 = o phong / thu / ve goc cua do thi: Lua chi bam VE GOC (giu 4 s, do panel that can >= 3 s) luc dau me.
 -- O theo doi (trong dai Modbus TCP $0..$1023): $700 cap khung 1..6, $701 so diem da ghi, $702 1 = dang ghi lai,
 -- $703 so lan ghi lai, $704 giay tu luc bat ghi do thi. Chinh tay: $705 so diem ghi lai / nhip (0 = 6), $706 ms xung (0 = 15).
-local KHUNG = {5, 10, 15, 20, 30, 35}
+-- 09/10 chu may (xem panel that: gian 5 cap "qua xau"): khung dau 18 phut (do thi bat ~1,5 phut truoc nap + me 14-15 phut nam gon),
+-- qua 90 % (16,2 phut) moi gian MOT lan len 25 phut
+local KHUNG = {18, 25}
 local NDIEM = 168
 local KENH = {1, 2, 3, 5, 6, 7, 12}       -- word cua khoi $600..$612 giu goc: BT, ET, RoR, gio, trong, gas, BT moc
 local MOC = 12
@@ -28,8 +30,13 @@ local function msTu(t0)
 end
 
 
-local function dtLo() local n = rd(705) if n == 0 then n = 6 end return n end
-local function dtMs() local n = rd(706) if n == 0 then n = 15 end return n end
+-- 09/10 DO panel that: xung 15 ms -> History bo sot phan lon diem (duong cong bop con 1/4 khung); 60 ms -> du 78 %; 120 ms -> du 102 %.
+-- Chot 2 diem/nhip, xung 120 ms (~4 diem/s, ve lai 168 diem ~45 s).
+local function dtLo() local n = rd(705) if n == 0 then n = 2 end return n end
+-- 09/10 chu may "do thi xau": RoR chi ve tu TP (nhu Artisan) - truoc TP RoR cua doan len nap (~30) roi am sau nap ve thanh cot dung
+local ROR = 3
+local tpGiay = nil
+local function dtMs() local n = rd(706) if n == 0 then n = 120 end return n end
 
 local function dtLuuGiay(s)                 -- so lieu goc cua giay s (chi can toi lan gian cuoi)
     if dtCap >= #KHUNG then return end
@@ -56,6 +63,8 @@ local function dtGhiDiem(i)                 -- ghi diem thu i tu so lieu goc vao
             local m = 0
             for s = s0, s1 do local v = dtLay(MOC, s) if v > m then m = v end end
             wr(1700 + k, m)
+        elseif k == ROR and (tpGiay == nil or s1 < tpGiay) then
+            wr(1700 + k, 0)
         else
             wr(1700 + k, dtLay(k, s1))
         end
@@ -69,6 +78,7 @@ local function dtBatDau()
     dtP = KHUNG[1] * 60 / NDIEM
     dtI, dtVeLai, dtJ = 0, false, 0
     mocGiay, mocMau = 0, 0
+    tpGiay = nil
     wr(1720, 0); dtXung = 0
     wr(1721, 1); dtXoa = 2                  -- xoa bo ghi 1 (History tu ha bit sau khi xoa)
     wr(1722, 4); dtGiuGoc = 16              -- bam ve goc (zoom 1) giu 4 s
@@ -86,7 +96,26 @@ local function dtDongHo()                   -- giay tu luc bat ghi do thi
     end
 end
 
+-- 09/10 chu may: bam Start batch ma do thi me truoc van con (firmware chi bat ghi khi BT dang tang gan charge).
+-- $628 = W40001 (START, macro dong ho chep): suon 0 -> 1 thi xoa bo ghi 1 ngay + bam ve goc; ve van cho co ghi $615.
+-- 09/10 (panel that 14:17): bo ghi 2 (USB, 1 mau/giay, nhieu tep) giu du lieu qua cac lan nap, chi xoa khi luu tep xong ($617) -> cac me
+-- bi cat giua chung khong luu tep, so mau don len 10000 -> hop thoai "Reach the maximum numbers of records" hien lai MOI GIAY chan man hinh.
+-- $1723.0 = bit xoa bo ghi 2 (DataClearVar02): xung 2 nhip o suon Start 0 -> 1 -> moi me bat dau bo dem rong.
+local stCu, stXoa, stXoa2 = -1, 0, 0
+local function xoaKhiStart()
+    local st = rd(628)
+    if st == 1 and stCu == 0 then
+        wr(1721, 1); stXoa = 2
+        wr(1723, 1); stXoa2 = 2
+        wr(1722, 4); dtGiuGoc = 16
+    end
+    stCu = st
+    if stXoa > 0 then stXoa = stXoa - 1; if stXoa == 0 then wr(1721, 0) end end
+    if stXoa2 > 0 then stXoa2 = stXoa2 - 1; if stXoa2 == 0 then wr(1723, 0) end end
+end
+
 local function doThi()
+    xoaKhiStart()
     local m = rd(MOC + 600)
     if m > mocGiay then mocGiay = m end
     if m > mocMau then mocMau = m end
@@ -94,11 +123,16 @@ local function doThi()
     if co == 1 and dtCo == 0 then dtBatDau() end
     dtCo = co
     if dtGiuGoc > 0 then dtGiuGoc = dtGiuGoc - 1; if dtGiuGoc == 0 then wr(1722, 0) end end
-    if co ~= 1 then
+    -- 09/10 panel that 15:36: bam Xa luc dang ve lai khung -> co ghi tat -> bo do ve lai, chi con 1/4 duong cong.
+    -- Dang ve lai thi VE CHO XONG du co da tat (khong them diem song).
+    if co ~= 1 and not dtVeLai then
         if dtXung == 1 then wr(1720, 0); dtXung = 0 end
         return
     end
-    dtDongHo()
+    if co == 1 then
+        dtDongHo()
+        if tpGiay == nil and rd(614) == 2 then tpGiay = dtGiay end
+    end
     local t = dtGiay + dtPhan
     if dtXoa > 0 then                                        -- giu bit xoa 2 nhip roi ha, nhip sau moi ghi
         dtXoa = dtXoa - 1
@@ -116,6 +150,8 @@ local function doThi()
             dtJ = dtJ + 1
         end
         if dtJ > n then dtVeLai = false; dtI = dtJ; mocMau = 0 end
+    elseif co ~= 1 then                                      -- me da xa: ve lai xong roi thi thoi, khong them diem
+        dtVeLai = false
     elseif dtCap < #KHUNG and t >= 0.9 * KHUNG[dtCap] * 60 then
         dtCap = dtCap + 1
         dtP = KHUNG[dtCap] * 60 / NDIEM
@@ -124,7 +160,11 @@ local function doThi()
         wr(1721, 1); dtXoa = 2
     elseif dtI * dtP <= t then                               -- diem song: so hien tai, BT moc = lon nhat tu diem truoc
         for k = 0, 12 do wr(1700 + k, 0) end
-        for _, k in ipairs(KENH) do wr(1700 + k, (k == MOC) and mocMau or rd(600 + k)) end
+        for _, k in ipairs(KENH) do
+            local v = (k == MOC) and mocMau or rd(600 + k)
+            if k == ROR and tpGiay == nil then v = 0 end
+            wr(1700 + k, v)
+        end
         mocMau = 0
         wr(1720, 1); dtXung = 1
         dtI = dtI + 1

@@ -1,0 +1,75 @@
+{
+ "ban": "R0-1009-ZOOM11.dpa",
+ "sha256_16": "b373da987d49e8aa",
+ "nguon": "OTL-30A-AI-1009-v28-R0.dpa",
+ "so_thao_tac": 49,
+ "chu_tinh": "chay",
+ "so_vai": {
+  "1:1": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "5:1": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "9:1": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "10:3": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "14:3": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "19:1": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "21:22": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "24:1": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "25:1": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "30:1": {
+   "vai": "nen-man-phu",
+   "nen": "page",
+   "vien": null
+  },
+  "14:6": {
+   "chu": "nhan-dam",
+   "mau": "state-fault",
+   "can": "l",
+   "hep": false,
+   "dong": [
+    4,
+    4
+   ],
+   "hop": [
+    22,
+    360,
+    322,
+    490
+   ]
+  }
+ }
+}

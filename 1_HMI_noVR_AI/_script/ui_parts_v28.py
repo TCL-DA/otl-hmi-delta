@@ -374,7 +374,9 @@ def o_lenh(k, sid, idx, hop, icon, en, vi, hep=False, le_nhan=LE):
     dùng Arial Narrow — chỉ khi chữ tĩnh vẽ lúc chạy (PH-41)."""
     # Noto Sans (08/10): 2 dòng cỡ 16 cần 44 px (bước 22 — panel thật T-FONT5 cắt chân dòng 2 trong ô 38 px) -> icon + chấm lên
     # 1 px, ô nhãn y+26 … đáy nút (44 px), lề nhãn 4 (= lề ô nhãn tới viền nút; ngoại lệ ghi ở ui_guard2.NGOAI_LE)
-    y_icon, y_nhan, d_nhan = (5, 29, 3) if K.FONT_UI == 'Arial' else (4, 26, 0)
+    # 09/10 panel thật R0: ô nhãn y+26…đáy -> chân chữ dòng 2 ('drop') chạm viền dưới (mực tới y 591 = viền). Ô nhãn 44 px
+    # dời lên 4 (y+22 … đáy − 4), icon + chấm lên thêm 1 -> dòng 1 cách icon 3 px, chân dòng 2 cách viền 3 px
+    y_icon, y_nhan, d_nhan = (5, 29, 3) if K.FONT_UI == 'Arial' else (3, 22, 4)
     if K.FONT_UI != 'Arial':
         le_nhan = 4
         en, vi = K.nhan(en, vi)

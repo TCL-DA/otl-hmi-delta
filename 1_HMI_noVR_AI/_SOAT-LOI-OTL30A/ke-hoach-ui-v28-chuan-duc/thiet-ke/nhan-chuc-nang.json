@@ -60,7 +60,8 @@
   ],
   "{Link2}1@W40002": [
    "Gas command",
-   "Lệnh gas"
+   "Lệnh gas",
+   "Gas valve"
   ],
   "{Link2}1@W40008": [
    "Drum drop",
@@ -68,7 +69,8 @@
   ],
   "{Link2}1@W40009": [
    "Tray discharge",
-   "Mở cửa xả khay"
+   "Mở cửa xả khay",
+   "Tray door"
   ],
   "{Link2}1@W40005": [
    "Cooling fan",
@@ -315,5 +317,6 @@
  "ghi_chu_L38": "AP4 dot B (L38, 06/10/2026): man ho so 6/12/13 + so sanh 19 theo mockup 04 / B1 — lat trang Truoc / Sau (6, 12, 13), Xoa + \"ho so\" / \"toan bo\" (8, 11), Lam moi (W40039), So sanh (19)",
  "ghi_chu_L40": "AP4 dot C (L40, 06/10/2026): nut xac nhan canh bao nghiem trong ghi $990 = 0 (R-ALM-05, ALM-05b)",
  "ghi_chu_L41": "AP4 dot C (L41): tab man 10/21 (Bang so / Do thi), man 23/22 (Canh bao / So lieu me / Thao tac), Truoc ve man 9",
- "ghi_chu_L42": "AP4 dot D, E (L42): hop 8/11/16/17/18/20, man 14, 15; man 1 chuc nang may"
+ "ghi_chu_L42": "AP4 dot D, E (L42): hop 8/11/16/17/18/20, man 14, 15; man 1 chuc nang may",
+ "ghi_chu_0910": "09/10/2026 chu may chon nhan ngan (Noto, dock sat vien 2 px): Gas valve = W40002, Tray door = W40009"
 }

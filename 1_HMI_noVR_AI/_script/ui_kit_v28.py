@@ -138,6 +138,9 @@ NHAN_NOTO = {'Profile invalid': ('Bad profile', 'Hồ sơ lỗi'),       # 'Prof
              'Gas stays ON': ('Gas stays ON', 'Gas vẫn bật'),
              'Settings · Charge, smoke, destoner': ('Settings · Charge, destoner', 'Cài đặt · Nạp, khói, tách đá'),
              'Afterburner': ('After-' + CRLF + 'burner', 'Buồng' + CRLF + 'đốt khói'),    # dock 2 dòng, mỗi dòng ≤ 80 px
+             # 09/10 panel thật: 'command' / 'discharge' sát viền nút 2 px — chủ máy chọn chữ ngắn
+             'Gas' + CRLF + 'command': ('Gas' + CRLF + 'valve', 'Lệnh gas'),
+             'Tray' + CRLF + 'discharge': ('Tray' + CRLF + 'door', 'Mở cửa' + CRLF + 'xả khay'),
              'Cooling' + CRLF + 'fan': ('Cooling' + CRLF + 'fan', 'Quạt làm' + CRLF + 'nguội'),
              # thẻ công tắc màn 25 (chữ mô tả 174 × 52 px = 2 dòng): 'Không chờ tín hiệu lửa;' 175 px -> 3 dòng
              'No flame signal wait;' + CRLF + 'gas limit max. 50 %': ('No flame signal wait;' + CRLF + 'gas limit max. 50 %',

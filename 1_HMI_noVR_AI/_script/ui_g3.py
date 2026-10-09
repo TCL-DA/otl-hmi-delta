@@ -269,6 +269,7 @@ def do_thi(d):
     d.nen += P.the_con_tro(k, S, L['con-tro'], [d.so(a, 'nhan-dam', so_nguyen=3, so_le=1 if a != '$961' else 0, co_dau=(a == '$964'),
                                                      he_so='0.1' if a == '$964' else None) for a in ('$966', '$965', '$964', '$961')],
                            **(dict(le=6, khe_toi_thieu=4, vai_nhan='nhan', g1=1) if K.FONT_UI != 'Arial' else {}))
+    # (09/10 chủ máy chọn bỏ cặp Gas khi Noto — làm ở bước cuối ui_zoom.Z11 để không lệch nPartsID các đợt sau)
     # 08/10: số đậm Noto đo rộng hơn PIL (thi_nghiem_noto_ngat) -> ô số rộng ra; khe nhãn–số 2 -> 1 px (chữ thường Noto lúc chạy
     # hẹp hơn PIL ~10 % nên khe thật ≈ 3 px), lề thẻ giữ 6 (ĐNTĐ-73)
     # Noto Sans (08/10): 4 cặp cỡ 16 cần ~260 px trong thẻ 284 px -> nhãn chữ thường xám (số đậm đen tách bằng độ đậm + màu),

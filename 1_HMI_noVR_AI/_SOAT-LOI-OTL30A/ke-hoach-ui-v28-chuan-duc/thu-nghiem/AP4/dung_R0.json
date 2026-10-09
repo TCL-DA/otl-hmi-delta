@@ -1,6 +1,6 @@
 {
- "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1008-v28-R0.dpa",
- "sha256_16": "4aa60a0561655de9",
+ "ban": "F:/Project/113_HMI/1_HMI_noVR_AI/OTL-30A-AI-1009-v28-R0.dpa",
+ "sha256_16": "3cba3cff839d1f78",
  "nguon_sha256_16": "7351ef51786ad029",
  "thao_tac": 10550,
  "viec": [
@@ -20,7 +20,7 @@
   "xoá 11 phần tử có mục + 75 phần tử trang trí thuần của màn 2",
   "macro nền: giữ nguyên 68 bản ghi của v26, dịch mới 118 dòng",
   "macro đồng hồ: nối cuối 33 dòng (ngưỡng 2 s)",
-  "ra OTL-30A-AI-1008-v28-R0.dpa 4aa60a0561655de9 (10550 thao tác)"
+  "ra OTL-30A-AI-1009-v28-R0.dpa 3cba3cff839d1f78 (10550 thao tác)"
  ],
  "xoa_co_muc": [
   [
