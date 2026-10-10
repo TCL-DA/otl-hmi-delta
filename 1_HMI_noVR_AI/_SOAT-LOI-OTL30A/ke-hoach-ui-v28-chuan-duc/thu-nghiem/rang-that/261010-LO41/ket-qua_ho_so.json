@@ -1,0 +1,39 @@
+{
+ "kq": [
+  {
+   "muc": "chọn được ô 4 (board thử tải hồ sơ, mã 101)",
+   "dat": true,
+   "ct": ""
+  },
+  {
+   "muc": "tên hồ sơ ô 4 = 'mau1406'",
+   "dat": true,
+   "ct": "mau1406"
+  },
+  {
+   "muc": "nhiệt nạp $M23 = 200",
+   "dat": true,
+   "ct": "2000"
+  },
+  {
+   "muc": "ngưỡng DE $M20 = 155",
+   "dat": true,
+   "ct": "155"
+  },
+  {
+   "muc": "ngưỡng FCs $M21 = 194",
+   "dat": true,
+   "ct": "194"
+  },
+  {
+   "muc": "gió $M35 = 43 %",
+   "dat": true,
+   "ct": "43"
+  }
+ ],
+ "su_kien": [
+  "15:22:14  phiên 261010-LO41, bước ho_so · $M29 bếp 1 · $M1 12 · $M8 35 · $M9 10 · $M10 1 · $M28 50",
+  "15:22:19  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.08, ET 204.3, gas lệnh 0.0, gió 60.0)",
+  "15:22:20  mã 101 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 207.66, ET 203.7, gas lệnh 0.0, gió 60.0)"
+ ]
+}

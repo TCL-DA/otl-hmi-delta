@@ -27,7 +27,8 @@ DO_THI = (('2', '77'), ('21', '11'))
 BANG = ('10', '1')
 ZOOM = {'XZoomInVar': '$1722.0', 'XZoomOutVar': '$1722.1', 'XZoomResetVar': '$1722.2'}
 BG1 = {'ReadVar01': '$1700', 'Trigger01': '1', 'DataSamplingVar01': '$1720.0', 'DataClearVar01': '$1721.0'}
-BG2 = {'SampleCycle02': '1000', 'DataClearVar02': '$1723.0'}      # 09/10: xoá bộ đệm USB mỗi lần Start (xem lua_do_thi_gian.lua)
+BG2 = {'SampleCycle02': '1000', 'DataClearVar02': '$1723.0',     # 09/10: xoá bộ đệm USB mỗi lần Start (xem lua_do_thi_gian.lua)
+       'MultiFileName02': 'OTL_'}                                    # 10/10: bỏ model 'OTL30A_' khỏi tên file USB (web đọc cả hai)
 
 
 def _dat(lines, khoa, gia_tri):
@@ -91,8 +92,15 @@ def lua_moi(cu):
                 '        elseif nhip >= 4 then giayMoi = true end\n'
                 '        if giayMoi then\n'
                 '            nhip = 0\n')
-    for cu_, moi_ in ((nhip_cu, nhip_moi), ('        phucVu()\n', '        phucVu()\n        doThi()\n'),
-                      ('\nwhile true do\n', '\n' + them + '\nlocal sCu = coTick and sys.GetTick() or 0\nwhile true do\n')):
+    import ui_tai_khoan as TK                                   # Z16: Lua tài khoản PIN (khoá 5 phút, mã gọi OTL)
+    them_tk = TK.lua(os.environ.get('OTL_MAY', 'BAN-THU-0910'))
+    import ui_tho as TH                                         # Z19: Lua màn thợ (giai đoạn rang + mức 0..5)
+    them_tk += '\n' + open(TH.LUA_THO, encoding='utf-8').read()
+    import ui_pha as PA                  # Z38: thanh giai đoạn Sấy / Maillard / Phát triển (Lua tính, macro chép 5 word board)
+    them_tk += '\n' + open(PA.LUA_PHA, encoding='utf-8').read()
+    for cu_, moi_ in ((nhip_cu, nhip_moi), ('        phucVu()\n', '        phucVu()\n        doThi()\n        taiKhoan()\n        thoView()\n'
+                                           '        phaView()\n'),
+                      ('\nwhile true do\n', '\n' + them + '\n' + them_tk + '\nlocal sCu = coTick and sys.GetTick() or 0\nwhile true do\n')):
         if s.count(cu_) != 1:
             raise SystemExit('Lua nguồn không khớp đoạn: %r' % cu_[:60])
         s = s.replace(cu_, moi_)
@@ -102,17 +110,52 @@ def lua_moi(cu):
 MAN_PHU_DAY = ('1', '5', '9', '10', '14', '15', '19', '21', '24', '25', '30')
 
 
-def nen_day_man_phu(kit):
+def _co_man(kit, sid):
+    from ui_kit_v28 import W
+    a_, e_, bnd, i, j = W.screen_range(kit.ini, sid)
+    blk = kit.ini[bnd[i][0]:bnd[i][1]]
+    return W.getk(blk, 'IsSubScreen') == '1', int(W.getk(blk, 'Width') or 0), int(W.getk(blk, 'Height') or 0)
+
+
+def _co_tam_nen(kit, sid, w, h):
+    """Lớp dưới cùng của màn là hình 10.2 phủ kín (0, 0, w, h)?"""
+    from ui_kit_v28 import W
+    els = W.elements_of(kit.ini, sid)
+    if not els:
+        return False
+    el = bytes(els[0][0])
+    x, y, ww, hh = [int(W.getk(el, k) or 0) for k in ('X', 'Y', 'Width', 'Height')]
+    return (W.getk(el, 'Type'), W.getk(el, 'SubType')) == ('10', '2') and x <= 0 and y <= 0 and x + ww >= w and y + hh >= h
+
+
+def kiem_nen_man_phu(kit):
+    """Z29: MỌI màn phụ phải có tấm nền phủ kín ở lớp dưới cùng — panel thật không tô BgColor của màn phụ (HMIApp có tô nên bài
+    thử máy mô phỏng không bắt được)."""
+    from ui_kit_v28 import W
+    kit.flush()
+    thieu = []
+    for sid in map(str, W.screen_ids(kit.ini)):
+        phu, w, h = _co_man(kit, sid)
+        if phu and not _co_tam_nen(kit, sid, w, h):
+            thieu.append('%s (%dx%d)' % (sid, w, h))
+    if thieu:
+        raise SystemExit('màn phụ thiếu tấm nền đáy: %s' % ', '.join(thieu))
+
+
+def nen_day_man_phu(kit, moi_co=False):
     """Z9 (09/10 panel thật, Settings · Preheat 08:54 + Machine functions 14:35): màn phụ 1024 × 514 khai BgColor nhưng runtime KHÔNG
-    tô nền -> khe giữa các thẻ lộ góc nút ± của màn vận hành bên dưới. Thêm tấm nền màu trang phủ kín, không viền, ở LỚP DƯỚI CÙNG."""
+    tô nền -> khe giữa các thẻ lộ góc nút ± của màn vận hành bên dưới. Thêm tấm nền màu trang phủ kín, không viền, ở LỚP DƯỚI CÙNG.
+    Z29 (10/10 panel thật LO31): màn đăng nhập 15 cỡ 1024 × 600 bị bỏ qua vì chỉ xét 1024 × 514 -> lộ dock + viên chế độ của màn
+    dưới quanh thẻ PIN. moi_co=True: phủ đúng cỡ của MỌI màn phụ còn thiếu (gọi ở cuối bước dựng, chỉ số phần tử không còn ai dùng)."""
     from ui_kit_v28 import W
     n = 0
-    for sid in MAN_PHU_DAY:
+    kit.flush()
+    for sid in (map(str, W.screen_ids(kit.ini)) if moi_co else MAN_PHU_DAY):
         kit.flush()
-        a_, e_, bnd, i, j = W.screen_range(kit.ini, sid)
-        w = int(W.getk(kit.ini[bnd[i][0]:bnd[i][1]], 'Width') or 0)
-        h = int(W.getk(kit.ini[bnd[i][0]:bnd[i][1]], 'Height') or 0)
-        if (w, h) != (1024, 514):
+        phu, w, h = _co_man(kit, sid)
+        if not phu or w <= 0 or h <= 0 or _co_tam_nen(kit, sid, w, h):
+            continue
+        if not moi_co and (w, h) != (1024, 514):
             continue
         mau10_2 = [W.getk(bytes(el), 'nPartsID') for el, _ in W.elements_of(kit.ini, sid)
                    if (W.getk(bytes(el), 'Type'), W.getk(bytes(el), 'SubType')) == ('10', '2')]
@@ -121,7 +164,7 @@ def nen_day_man_phu(kit):
         cu = K.MAU_THE.get('khoi')
         K.MAU_THE['khoi'] = (sid, mau10_2[0])                  # mẫu v26 2:20 không còn ở bản R0 -> chép hình 10.2 của chính màn này
         try:
-            moi = kit.khoi(sid, (0, 0, 1024, 514), 'page', None, 0, vai='nen-man-phu')
+            moi = kit.khoi(sid, (0, 0, w, h), 'page', None, 0, vai='nen-man-phu')
         finally:
             K.MAU_THE['khoi'] = cu
         kit.flush()
@@ -147,7 +190,7 @@ def bao_moi_hong(kit):
     vì sao. Chữ đỏ mặt trắng phủ vùng 'Note' của thẻ trái (14: 22..322 × 360..490), chỉ hiện khi $629.0 = 1."""
     import ui_g3 as G3
     G3.noi_cuoi_macro(kit, 'ClockMacro', MACRO_MOI_HONG)
-    kit.them_chu('14', (22, 360, 322, 490),
+    kit.them_chu('14', (18, 350, 326, 500),                 # Z35 soi: (22, 360) hở mép chữ 'Note' (20, 352) -> sót nét
                  'Ignition failed (code 25).\r\nCheck gas supply and\r\nflame sensor, then\r\nstart preheat again.',
                  'Mồi lửa thất bại (mã 25).\r\nKiểm tra nguồn gas và\r\ncảm biến lửa, rồi\r\nbật làm nóng lại.',
                  'nhan-dam', 'state-fault', 'l', mat='card', hien=('$629.0', 1))
@@ -198,9 +241,166 @@ def the_con_tro_3_cap(kit):
     return khe
 
 
+MACRO_KHOA_B2 = '''#v28 Z14 (09/10): $922 = guong B2 (khoa chon ho so / xoa / che do khi dang rang) tinh tu START W40001
+IF {Link2}1@W40001 == 1
+	$922 = 1
+ELSE
+	$922 = 0
+ENDIF
+'''
+
+
+def khoa_b2_noi_bo(kit):
+    """Z14 (09/10 panel thật, kịch bản chủ xưởng 18:50 — chủ máy: 'sao tôi bấm vào mấy chỗ này ko dc'): 54 phần tử khoá theo
+    coil {Link2}1@B2 (30 nút chọn hồ sơ, xoá, Switch to AUTO…). Board ghi B2 = 1 lúc Start và 0 lúc xả / huỷ bằng MỘT lệnh
+    writeSingleCoil không gửi lại -> hụt một lần là máy rảnh vẫn khoá: cả ngày không chọn được ô hồ sơ nào ('Profile 0',
+    mẻ Manual lưu vào ô 0). Khoá theo bit nội bộ $922.0 (quy ước L46 $920+n) do macro đồng hồ tính từ START W40001 (word
+    board ghi lại mỗi vòng). Trả số khoá đã đổi."""
+    from ui_kit_v28 import W
+    import ui_g3 as G3
+    kit.flush()
+    n = 0
+    for sid in [str(s) for s in W.screen_ids(kit.ini)]:
+        items, doi = [], False
+        for el, sts in W.elements_of(kit.ini, sid):
+            el = bytes(el)
+            for key in ('InterLockVar', 'ReadVar', 'VisibleVar'):      # đèn biển cấm đọc cùng cờ (panel thật đọc coil Link2 sai)
+                if W.getk(el, key) == '{Link2}1@B2':
+                    el = W.setk(el, key, '$922.0')
+                    n += 1
+                    doi = True
+            items.append((el, [bytes(s) for s in sts]))
+        if doi:
+            kit.ini = W._rebuild_screen(kit.ini, sid, items)
+    G3.noi_cuoi_macro(kit, 'ClockMacro', MACRO_KHOA_B2)
+    return n
+
+
+CO_CN = '$926.0'                     # 1 = công nhân đang đăng nhập (dải cờ L46 $920..$939)
+CHE = ('Recipe data hidden' + K.CRLF + '(master only)', 'Thông số đã ẩn' + K.CRLF + '(chỉ chủ xưởng)')
+CHE_1 = ('Hidden (master only)', 'Đã ẩn (chỉ chủ xưởng)')
+CHE_MAN2 = ((128, 8, 718, 86), (8, 88, 718, 510), (733, 56, 1016, 142), (733, 150, 1016, 396), (733, 480, 1016, 510))
+CHE_HO_SO = ((733, 146, 1016, 408),)
+# Z20: khoá cũ -> cờ gộp (khoá cũ HOẶC thợ). $920 + n là quy ước ảnh coil Bn (L46): B0 không dùng, B1 đã chép sang $942 (L48)
+KHOA_GOP = {'$922.0': '$920.0',          # PC control: đang có mẻ (Z14) hoặc thợ
+            '$933.0': '$921.0'}          # nhóm Gas ($M36 ô + hai nút ±): gas tự động hoặc thợ
+MACRO_GOP = '''#v28 Z20 co khoa gop: khoa cu HOAC tho ($926)
+$920 = $926
+IF $922 == 1
+	$920 = 1
+ENDIF
+$921 = $926
+IF $933 == 1
+	$921 = 1
+ENDIF
+'''
+HOP_TIEU_DE_1 = (106, 8, 430, 50)
+HOP_USER_1 = (108, 52, 430, 74)
+HOP_DANG_XUAT = (442, 8, 512, 78)
+
+
+
+def tai_khoan(kit):
+    """Z15 (09/10, chủ máy: 'fix phần tài khoản cho xong'; kịch bản chủ xưởng / công nhân; chốt 'Admin cấp 6 và 7, thấp hơn là
+    công nhân'). Đăng nhập = hộp Login của Delta (chạm phần tử có Level > cấp hiện tại — đo panel thật 19:42); cấp đọc bằng biến
+    macro CurrentUserLevel (T-USER3 04/10, bản ghi khớp từng byte HMI_AThanh). Trả bảng đếm việc đã làm."""
+    from ui_kit_v28 import W
+    import ui_g3 as G3
+    import ui_r0 as R0
+    dem = {}
+    # 2. phần tử: khoá theo công nhân / nâng cấp bảo mật
+    kit.flush()
+    n_khoa, n_cap = 0, 0
+    for sid in ('1', '2', '6', '12', '13'):
+        for i in range(kit.n(sid)):
+            el = kit.el(sid, i)[0]
+            ty = (W.getk(el, 'Type'), W.getk(el, 'SubType'))
+            wv, go, il = W.getk(el, 'WriteVar') or '', W.getk(el, 'GoToScreenID') or '', W.getk(el, 'InterLockVar') or ''
+            x, y = int(float(W.getk(el, 'X') or 0)), int(float(W.getk(el, 'Y') or 0))
+            if sid == '2' and wv == '{Link2}1@W40023':                       # nút Manual / AUTO
+                kit.op('set_prop', sid=sid, index=i, props={'InterLockVar': '$927.0'})
+                n_khoa += 1
+                continue
+            muc = (
+                (sid == '2' and wv in ('$M20', '$M21', '$M34', '$M35', '$M36', '$M48'))  # ngưỡng DE / FCs, trống, gió, GAS
+                or (sid in ('6', '12', '13') and ty == ('6', '2'))                      # tên hồ sơ
+                or (sid in ('6', '12', '13') and ty == ('6', '1') and y == 246)        # ngưỡng DE / FCs của hồ sơ
+                # Z20: PC control là W40014 (firmware PC_CONTROL_BTN_W 14). Bản Z15 ghi W40010 = DESTONER_BTN_W -> khoá NHẦM nút
+                # tách đá của thợ, còn PC control thì thợ bật được khi máy rảnh (chỉ khoá lúc có mẻ, $922)
+                or (sid == '1' and wv in ('{Link2}1@W40014', '$M22'))                   # PC control, thời gian làm nguội
+            )
+            if muc:
+                # Z20: phần tử ĐÃ có khoá khác -> cờ gộp 'khoá cũ HOẶC thợ' (Z15 bỏ qua âm thầm: nhóm Gas khoá theo gas tự động $933
+                # nằm ngay dưới thanh mức của thợ, đèn / chữ phủ lên không chặn chạm -> thợ đổi được lửa mà không thấy số)
+                if il in ('', 'None'):
+                    # Z20: ô TÊN hồ sơ khoá không vẽ biển cấm — biển 38 px đè giữa ô che mất tên, mà thợ phải đọc tên để chọn hồ
+                    # sơ chạy AUTO (soi ảnh HMIApp: 10 biển đỏ một màn); các phần tử khác giữ biển cấm làm dấu 'không được bấm'
+                    kit.khoa(sid, i, CO_CN, 0, 0 if ty == ('6', '2') else 1)
+                elif il in KHOA_GOP:
+                    kit.khoa(sid, i, KHOA_GOP[il], 0, 1)
+                elif il not in (CO_CN,) + tuple(KHOA_GOP.values()):
+                    raise K.LoiKit('màn %s phần tử %d (%s): khoá sẵn %s chưa có cờ gộp với thợ — thêm vào KHOA_GOP' % (sid, i, wv, il))
+                n_khoa += 1
+            if (sid in ('6', '12', '13') and go in ('8', '11', '19')) or (sid == '1' and (go == '5' or W.getk(el, 'nPartsID') == '399')):
+                # xoá hồ sơ / xoá hết / so sánh hồ sơ (xem đường cong — Z20: trước khoá + biển cấm, biển đè lên chữ 'Compare')
+                # / Parameters + chữ 'Parameters' (1:399)
+                kit.chen_khoa(sid, i, 'VisibleLink', 1)           # PIN (Z16): ẩn với công nhân (Level Delta không đọc được)
+                kit.chen_khoa(sid, i, 'VisibleVar', CO_CN)
+                kit.chen_khoa(sid, i, 'VisibleCondition', 1)      # hiện khi $926.0 = 0
+                n_cap += 1
+    # Z20: nút Xoá hồ sơ / Xoá hết đã ẩn với thợ nhưng NHÃN của chúng là phần tử riêng (chữ 'Delete' / 'profile' / 'all', đèn ổ
+    # khoá đọc $924 / $922, dòng 'Delete needs level 2 access') -> còn trơ trên màn thợ. Ẩn theo vị trí + chữ (nPartsID khác nhau
+    # giữa các màn hồ sơ). Dòng chú thích: 'level 2' là biệt ngữ của bảo mật Delta -> nói thẳng việc sẽ xảy ra.
+    for sid in ('6', '12', '13'):
+        for i in range(kit.n(sid)):
+            el, sts = kit.el(sid, i)
+            ty = (W.getk(el, 'Type'), W.getk(el, 'SubType'))
+            x, y = int(float(W.getk(el, 'X') or 0)), int(float(W.getk(el, 'Y') or 0))
+            chu = (W.getstr(sts[0], 'wTextLen0') or '') if sts else ''
+            nhan_xoa = (ty == ('10', '6') and x >= 820 and 400 <= y <= 486 and chu in ('Delete', 'profile', 'all')) or \
+                (ty == ('10', '6') and x >= 720 and 400 <= y <= 486 and chu == 'Compare')
+            den_xoa = ty == ('2', '1') and x >= 820 and 420 <= y <= 460 and W.getk(el, 'ReadVar') in ('$924.0', '$922.0')
+            chu_thich = ty == ('10', '6') and chu.startswith('Delete needs level 2')
+            if chu_thich:
+                en, vi = 'Delete asks for admin password', 'Xoá sẽ hỏi mật khẩu admin'
+                if max(K.rong_chu(en, 16, 0, 0, 'chay', True), K.rong_chu(vi, 16, 0, 0, 'chay', True)) > int(W.getk(el, 'Width')) - 4:
+                    raise K.LoiKit('màn %s: chú thích nút xoá không vừa %s px' % (sid, W.getk(el, 'Width')))
+                kit.text(sid, i, en=en, vi=vi)
+            if nhan_xoa or den_xoa or chu_thich:
+                kit.chen_khoa(sid, i, 'VisibleLink', 1)
+                kit.chen_khoa(sid, i, 'VisibleVar', CO_CN)
+                kit.chen_khoa(sid, i, 'VisibleCondition', 1)
+                n_cap += 1
+    dem['khoa_cong_nhan'], dem['an_voi_cong_nhan'] = n_khoa, n_cap
+    # 3. tấm che thông số (chỉ hiện khi công nhân) — chữ mặt đặc nằm trên cùng
+    # Z19 (chủ máy: 'không phải che hết 100 %'): màn 2 không còn tấm trắng — ui_tho.py dựng MÀN THỢ (giai đoạn + mức 0..5)
+    import ui_tho as TH
+    dem.update(TH.dung(kit))
+    G3.noi_cuoi_macro(kit, 'ClockMacro', TH.MACRO + MACRO_GOP)
+    n_che = 0
+    for sid in ('6', '12', '13'):
+        for hop in CHE_HO_SO:
+            # Z20: cùng câu + ổ khoá như màn thợ (consistency); chữ ink-2 thay muted (tương phản 7,5 : 1)
+            kit.them_chu(sid, hop, 'Recipe values are hidden for operators.', 'Thông số công thức được ẩn với thợ vận hành.',
+                         'nhan', 'ink-2', 'c', hien=(CO_CN, 1), mat='card')
+            cx, cy = (hop[0] + hop[2]) // 2, (hop[1] + hop[3]) // 2
+            j = kit.them_den(sid, CO_CN)                  # ổ khoá: đèn đọc cờ thợ, trạng thái 1 mang icon (mẫu ảnh 2:52 không còn ở R0)
+            kit.hop(sid, j, (cx - 12, cy - 56, cx + 12, cy - 32))
+            kit.dat_anh(sid, j, kit.icon('khoa', 24, 'muc', 'card'), states=[1])
+            n_che += 1
+    dem['tam_che'] = n_che
+    # 4. Z16 tài khoản PIN: macro, màn Login PIN, màn Accounts 31, nút Account trên Settings
+    import ui_tai_khoan as TK
+    dem.update(TK.dung(kit))
+    return dem
+
+
 def lam(src, out):
+    K.dung_font('Noto Sans')          # Z18: chữ thêm ở bước ZOOM từng ra Arial (mặc định của kit) trong khi cả máy là Noto Sans
     kit = K.Kit28(src=src, kiem_nguon=False)
     kit.flush()
+    import theme_otl as TH                # Z25: đổi màu CẢ APP (khoá màu + kho ảnh) theo bảng đỏ · đen nhám · xám · nâu · xanh dương
+    print('Z25 doi mau toan app: %s' % TH.doi_mau_toan_bo(kit))
     a, b = G4H._khoi(kit.ini, 'History')
     kit.ini = kit.ini[:a] + bo_ghi(bytes(kit.ini[a:b])) + kit.ini[b:]
     a, b = G4H._khoi(kit.ini, 'LuaData')
@@ -220,6 +420,23 @@ def lam(src, out):
     bao_moi_hong(kit)
     print('Z10 báo mồi lửa thất bại màn 14')
     print('Z11 thẻ con trỏ 3 cặp, khe giữa cặp %.1f px' % the_con_tro_3_cap(kit))
+    print('Z14 khoá B2 -> $922.0: %d phần tử' % khoa_b2_noi_bo(kit))
+    print('Z15 tài khoản: %s' % tai_khoan(kit))
+    import ui_dock as DK                 # Z21: thanh dưới bộ áo OTL xanh đen + xám + đỏ (6 màn có dock)
+    import ui_g3 as G3
+    print('Z21 dock: %s' % DK.dung(kit))
+    G3.noi_cuoi_macro(kit, 'ClockMacro', DK.MACRO)
+    import ui_ngon_ngu as NN             # Z26: công tắc Tiếng Việt / English (màn 15 + màn 1), nhớ qua mất điện ($M1535 -> W40057)
+    print('Z26 %s' % NN.dung(kit))
+    import ui_otl_style as OS           # Z28: phong cách OTL cho Cài đặt / Tài khoản / Preheat / Vận hành
+    print('Z28 phong cach OTL: %s' % OS.dung(kit))
+    import ui_preheat as PR              # Z35: màn làm nóng sinh động (thanh nhiệt 10 ô + thẻ tiến trình 3 bước)
+    print('Z35 lam nong: %s' % PR.dung(kit))
+    import ui_pha as PA                  # Z38: thanh giai đoạn Sấy / Maillard / Phát triển (màn 2, chủ xưởng)
+    print('Z38 thanh giai doan: %s' % PA.dung(kit))
+    import ui_khoa as KH                 # Z39: dấu KHOÁ nút ± gas khi nguồn gas AUTO (rang thật 10/10)
+    print('Z39 khoa gas: %s' % KH.dung(kit))
+    G3.noi_cuoi_macro(kit, 'ClockMacro', NN.MACRO)
     # Z8 (09/10 panel thật 14:17, chủ máy: "fix ko cho nó lặp lại"): Nhật ký thao tác lưu trong HMI, tối đa 10 000 dòng, ĐẦY THÌ DỪNG
     # -> mỗi lần chạm sau đó bật hộp "Reach the maximum numbers of records. Operation stopped" che màn rang. Thợ chỉnh gas/gió/trống
     # vài trăm lần/ngày -> vài tuần là đầy. Chuyển sang USB (2, như bộ ghi 2 HoldPlace02=2) + đầy thì GHI ĐÈ (1; 0 = dừng như đo).
@@ -237,6 +454,10 @@ def lam(src, out):
                       # -> lớp "BOARD CONNECTION LOST" hiện giả. Trong lúc vẽ lại không tính mất nhịp, đặt lại bộ đếm (nối SAU khối AP3).
                       '#v28 Z7 (09/10): Lua dang ve lai do thi -> khong tinh mat nhip (bao gia BOARD CONNECTION LOST)\n'
                       'IF $702 == 1\n\t$970 = 0\n\t$973 = 0\n\t$977 = 0\n\t$975 = $986\n\t$971 = {Link2}1@W40069\nENDIF\n')
+    import ui_phong as PH                # Z33: Cài đặt mở trên màn nền 'phông' 26 (panel thật vẽ màn thợ đè lên Cài đặt)
+    print('Z33 phông Cài đặt: %s' % PH.dung(kit))
+    print('Z29 nền đáy màn phụ mọi cỡ: %d màn' % nen_day_man_phu(kit, moi_co=True))
+    kiem_nen_man_phu(kit)
     return kit.save(out)
 
 

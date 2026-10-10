@@ -27,11 +27,17 @@ O, TEN, NAP, DE, FCS, GIO = 4, 'mau1406', 200, 155, 194, 43
 PH_DICH, PH_PHUT = 210, 15
 LICH = [(0, 50), (60, 60), (120, 70), (180, 80), (300, 70), (360, 60), (420, 50)]
 MAU = r'F:/Artisan/Thanh/0 14_06 Roaster Scope 2024-12-07.alog'
+XA = 216                                           # BT xả khi phát triển >= 24 %
+# 09/10 kịch bản chủ xưởng: OTL_KB = JSON {"O","TEN","NAP","DE","FCS","GIO","MAU","XA"} đè mặc định (ô 1..30, ô > 10 bấm Next)
+_kb = json.loads(os.environ.get('OTL_KB', '{}'))
+O, TEN, NAP, DE, FCS, GIO = (_kb.get(k, v) for k, v in zip(('O', 'TEN', 'NAP', 'DE', 'FCS', 'GIO'), (O, TEN, NAP, DE, FCS, GIO)))
+MAU, XA = _kb.get('MAU', MAU), _kb.get('XA', XA)
+HS_NEXT = (650, 8, 716, 78)
 # bố cục bản Noto (ui_kit_v28.dung_font('Noto Sans'))
 NAV = [(8, 522, 94, 592), (108, 522, 194, 592), (208, 522, 294, 592)]
 VE, START, HOP_DONG_Y = (8, 8, 94, 78), (858, 406, 1016, 476), (382, 336, 542, 406)
 HS_COT, HS_DONG = [8, 370], [92, 176, 260, 344, 428]
-HS_NAP, DE_GIENG, FCS_GIENG = (900, 330, 1016, 400), (278, 8, 348, 78), (421, 8, 491, 78)
+HS_NAP, DE_GIENG, FCS_GIENG = (900, 330, 1016, 400), (314, 8, 384, 78), (469, 8, 539, 78)   # LO48: bỏ ô DEV, cột dàn đều
 DOCK_XA = (512, 522, 600, 592)
 GAS_TRU, GAS_CONG = (733, 155, 801, 223), (947, 155, 1015, 223)
 PHIM = {'1': (312, 252), '2': (412, 252), '3': (512, 252), '4': (312, 322), '5': (412, 322), '6': (512, 322), '7': (312, 390),
@@ -231,8 +237,13 @@ def lam_nong():
 def ho_so():
     cham(*tam(VE), cho=2.0)
     cham(*tam(NAV[1]), cho=2.5)
-    X, Y = HS_COT[(O - 1) // 5], HS_DONG[(O - 1) % 5]
-    cham(X + 35, Y + 35, cho=1.0)
+    for _ in range((O - 1) // 10):
+        cham(*tam(HS_NEXT), cho=2.5)
+    X, Y = HS_COT[((O - 1) % 10) // 5], HS_DONG[(O - 1) % 5]
+    cham(X + 35, Y + 35, cho=0.2)
+    # 09/10 18:50: cả chiều nút chọn ô bị khoá (B2) mà kịch bản không biết -> mẻ lưu vào ô 0. Chọn được thì board thử tải ngay.
+    r = cho(lambda v, r: v and v[26] in (101, 102, 103, 120, 381, 382, 383, 384, 385), 8, 'board nhận chọn ô', nhip=0.3)
+    kiem('chọn được ô %d (board thử tải hồ sơ, mã %s)' % (O, r and r[0][26]), r is not None)
     chup('h1_chon-o-%d' % O)
     n_ten = 100 + 30 * (O - 1)
     for lan in range(2):
@@ -344,7 +355,7 @@ def rang():
                 chup('r_%02dphut' % (int(t) // 60))
             if t_fc is not None:
                 pt = (t - t_fc) / t
-                if (pt >= 0.24 and bt >= 216) or pt >= 0.27 or bt >= 222:
+                if (pt >= 0.20 and bt >= XA) or pt >= 0.30 or bt >= XA + 6:
                     chup('7_truoc-xa')
                     cham(*tam(DOCK_XA), cho=1.0)
                     su_kien('THỢ BẤM XẢ ở %d:%02d, BT %.1f °C, phát triển %.1f %% (mẫu 14:06, 218,1 °C, 25 %%)' % (
@@ -361,9 +372,48 @@ def rang():
     chup('9_cuoi')
 
 
+MODE, HOP_OK = (733, 406, 843, 476), (282, 336, 442, 406)
+
+
+def auto():
+    """Công nhân: chọn ô O (máy tải hồ sơ từ SD) -> đổi AUTO -> Start -> KHÔNG chạm gas, máy tự rang + tự xả."""
+    cham(*tam(VE), cho=2.0)
+    cham(*tam(NAV[1]), cho=2.5)
+    for _ in range((O - 1) // 10):
+        cham(*tam(HS_NEXT), cho=2.5)
+    X, Y = HS_COT[((O - 1) % 10) // 5], HS_DONG[(O - 1) % 5]
+    cham(X + 35, Y + 35, cho=1.0)
+    chup('a1_chon-o-%d' % O)
+    r = cho(lambda v, r: v and v[26] in (102, 103, 120, 381, 382, 383, 384, 385), 40, 'tải hồ sơ từ SD', nhip=0.3)
+    kiem('tải hồ sơ ô %d từ SD (mã 102)' % O, r is not None and r[0][26] == 102, r and r[0][26])
+    chup('a2_sau-tai')
+    cham(*tam(VE), cho=2.0)
+    cham(*tam(MODE), cho=1.5)
+    chup('a3_doi-auto')
+    cham(*tam(HOP_OK), cho=1.5)
+    chup('a4_man-auto')
+    start()
+    r = cho(lambda v, r: r.get('co_hat') == 1, 1500, 'máy tự gia nhiệt + nạp (AUTO)', nhip=1.0, anh_moi=90)
+    kiem('AUTO: máy tự nạp (BT lúc nạp %s)' % (r and r[1].get('bt')), r is not None)
+    if r is None:
+        return
+    t_nap = time.time()
+    r = cho(lambda v, r: r.get('co_hat') == 0, 1500, 'AUTO: máy tự xả', nhip=2.0, anh_moi=60)
+    t = time.time() - t_nap
+    kiem('AUTO: máy tự xả sau %d:%02d (BT %s)' % (int(t) // 60, int(t) % 60, r and r[1].get('bt')), r is not None)
+    chup('a5_sau-xa')
+    cho(lambda v, r: False, 120, 'làm nguội', anh_moi=60)
+    chup('a6_cuoi')
+
+
 def main():
     os.makedirs(PHIEN, exist_ok=True)
     buoc = sys.argv[2] if len(sys.argv) > 2 else 'het'
+    # 09/10 19:25 chủ máy: "bỏ ô 22" — ô ghi trong bo_o.txt (cạnh file này) thì không chạm panel, thoát ngay
+    bo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bo_o.txt')
+    if os.path.exists(bo) and str(O) in open(bo, encoding='utf-8').read().split():
+        print('BO QUA o %d (bo_o.txt)' % O, flush=True)
+        return
     try:
         su_kien('phiên %s, bước %s · $M29 bếp %s · $M1 %s · $M8 %s · $M9 %s · $M10 %s · $M28 %s' % (
             os.path.basename(PHIEN), buoc, M(29), M(1), M(8), M(9), M(10), M(28)))
@@ -375,6 +425,8 @@ def main():
             start()
         if buoc in ('het', 'start', 'rang'):
             rang()
+        if buoc == 'auto':
+            auto()
     finally:
         chup('ket-thuc')
         json.dump({'kq': KQ, 'su_kien': SK}, open(PHIEN + '/ket-qua_%s.json' % buoc, 'w', encoding='utf-8'), ensure_ascii=False,

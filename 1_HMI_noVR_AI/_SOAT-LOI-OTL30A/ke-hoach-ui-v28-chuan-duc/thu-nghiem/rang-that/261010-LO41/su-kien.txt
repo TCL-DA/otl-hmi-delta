@@ -1,0 +1,96 @@
+13:24:08  phiên 261010-LO41, bước het · $M29 bếp 1 · $M1 12 · $M8 35 · $M9 10 · $M10 1 · $M28 50
+13:24:19  mã 0 · relay gas 0 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 30.0, ET 30.0, gas lệnh 0.0, gió 60.0)
+13:24:19  mã 0 · relay gas 0 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 30.0, ET 30.0, gas lệnh 0.0, gió 60.0)
+13:24:28  mã 26 · relay gas 1 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 30.0, ET 30.0, gas lệnh 30.0, gió 30.0)
+13:25:07  mã 26 · relay gas 1 · START 0 · làm nóng 1 · lửa 1 · hạt 0 (BT 30.36, ET 32.6, gas lệnh 40.0, gió 20.0)
+13:32:24  mã 28 · relay gas 1 · START 0 · làm nóng 1 · lửa 1 · hạt 0 (BT 207.17, ET 210.4, gas lệnh 27.0, gió 20.0)
+13:39:28  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 210.23, ET 209.1, gas lệnh 0.0, gió 60.0)
+13:39:28  làm nóng KẾT THÚC sau 15.1 phút (mã 30): BT 210.23, ET mô hình 209.1, thành trống 208.2
+13:39:33  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.82, ET 205.5, gas lệnh 0.0, gió 60.0)
+13:39:34  mã 101 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.82, ET 205.5, gas lệnh 0.0, gió 60.0)
+13:39:55  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 198.89, ET 194.3, gas lệnh 0.0, gió 43.0)
+13:39:55  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 198.46, ET 193.9, gas lệnh 0.0, gió 43.0)
+13:40:12  mã 164 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 192.47, ET 188.7, gas lệnh 0.0, gió 43.0)
+13:40:13  mã 163 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 192.14, ET 188.4, gas lệnh 0.0, gió 43.0)
+13:40:20  mã 55 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 189.96, ET 186.4, gas lệnh 0.0, gió 43.0)
+13:40:21  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 189.66, ET 186.1, gas lệnh 35.0, gió 43.0)
+13:41:00  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 0 (BT 180.33, ET 178.5, gas lệnh 35.0, gió 43.0)
+13:41:36  mã 86 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 1 (BT 194.14, ET 202.8, gas lệnh 0.0, gió 43.0)
+13:41:36  đồ thị: khung cấp 1 (3 điểm, đang ghi lại 0, lần ghi lại 0)
+13:42:47  đặt gas 50 nhưng $M36 = 60
+13:45:45  đặt gas 85 nhưng $M36 = 75
+13:47:23  đặt gas 80 nhưng $M36 = 75
+13:48:31  đặt gas 65 nhưng $M36 = 75
+13:49:38  đặt gas 50 nhưng $M36 = 45
+13:50:46  đặt gas 35 nhưng $M36 = 45
+13:51:15  FCs (BT 194) ở 9:39 — mẫu 10:33
+13:53:14  đặt gas 25 nhưng $M36 = 30
+13:54:22  đặt gas 20 nhưng $M36 = 30
+13:54:55  THỢ BẤM XẢ ở 13:17, BT 216.4 °C, phát triển 27.4 % (mẫu 14:06, 218,1 °C, 25 %)
+13:54:55  mã 95 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 219.09, ET 242.9, gas lệnh 30.0, gió 43.0)
+13:54:55  mã 95 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 219.09, ET 242.9, gas lệnh 30.0, gió 43.0)
+13:54:57  mã 85 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 223.34, ET 241.3, gas lệnh 30.0, gió 43.0)
+13:54:59  mã 62 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 226.5, ET 239.8, gas lệnh 30.0, gió 43.0)
+13:55:01  mã 210 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 228.81, ET 238.3, gas lệnh 30.0, gió 43.0)
+13:55:25  mã 214 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 228.11, ET 223.9, gas lệnh 30.0, gió 43.0)
+13:55:31  mã 89 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 225.57, ET 221.1, gas lệnh 30.0, gió 43.0)
+13:56:55  HẾT GIỜ chờ: làm nguội
+15:22:14  phiên 261010-LO41, bước ho_so · $M29 bếp 1 · $M1 12 · $M8 35 · $M9 10 · $M10 1 · $M28 50
+15:22:19  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.08, ET 204.3, gas lệnh 0.0, gió 60.0)
+15:22:20  mã 101 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 207.66, ET 203.7, gas lệnh 0.0, gió 60.0)
+15:22:32  phiên 261010-LO41, bước start · $M29 bếp 1 · $M1 12 · $M8 35 · $M9 10 · $M10 1 · $M28 50
+15:22:40  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 197.98, ET 193.5, gas lệnh 0.0, gió 43.0)
+15:22:40  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 197.98, ET 193.5, gas lệnh 0.0, gió 43.0)
+15:23:04  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 189.68, ET 186.1, gas lệnh 35.0, gió 43.0)
+15:23:43  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 0 (BT 180.39, ET 178.6, gas lệnh 35.0, gió 43.0)
+15:24:20  mã 86 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 1 (BT 194.19, ET 202.9, gas lệnh 0.0, gió 43.0)
+15:24:20  đồ thị: khung cấp 1 (3 điểm, đang ghi lại 0, lần ghi lại 0)
+15:25:31  đặt gas 50 nhưng $M36 = 60
+15:28:29  đặt gas 85 nhưng $M36 = 75
+15:30:07  đặt gas 80 nhưng $M36 = 75
+15:31:15  đặt gas 65 nhưng $M36 = 75
+15:32:22  đặt gas 50 nhưng $M36 = 45
+15:33:29  đặt gas 35 nhưng $M36 = 45
+15:33:58  FCs (BT 194) ở 9:38 — mẫu 10:33
+15:35:58  đặt gas 25 nhưng $M36 = 30
+15:37:06  đặt gas 20 nhưng $M36 = 30
+15:37:38  THỢ BẤM XẢ ở 13:17, BT 216.6 °C, phát triển 27.5 % (mẫu 14:06, 218,1 °C, 25 %)
+15:37:38  mã 95 · relay gas 1 · START 0 · làm nóng 0 · lửa 1 · hạt 1 (BT 216.66, ET 244.0, gas lệnh 30.0, gió 43.0)
+15:37:40  mã 95 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 221.56, ET 242.4, gas lệnh 30.0, gió 43.0)
+15:37:41  mã 85 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 221.56, ET 242.4, gas lệnh 30.0, gió 43.0)
+15:37:43  mã 88 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 225.24, ET 240.8, gas lệnh 30.0, gió 43.0)
+15:37:45  mã 210 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 227.95, ET 239.3, gas lệnh 30.0, gió 43.0)
+15:38:09  mã 214 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 228.75, ET 224.7, gas lệnh 30.0, gió 43.0)
+15:38:17  mã 89 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 225.37, ET 220.9, gas lệnh 30.0, gió 43.0)
+15:39:41  HẾT GIỜ chờ: làm nguội
+16:02:47  phiên 261010-LO41, bước het · $M29 bếp 1 · $M1 12 · $M8 35 · $M9 10 · $M10 1 · $M28 50
+16:02:59  mã 403 · relay gas 0 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 76.11, ET 75.3, gas lệnh 0.0, gió 60.0)
+16:02:59  mã 403 · relay gas 0 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 76.11, ET 75.3, gas lệnh 0.0, gió 60.0)
+16:03:08  mã 26 · relay gas 1 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 75.61, ET 74.7, gas lệnh 30.0, gió 30.0)
+16:03:47  mã 26 · relay gas 1 · START 0 · làm nóng 1 · lửa 1 · hạt 0 (BT 75.28, ET 77.1, gas lệnh 40.0, gió 20.0)
+16:09:12  mã 28 · relay gas 1 · START 0 · làm nóng 1 · lửa 1 · hạt 0 (BT 207.1, ET 209.5, gas lệnh 19.0, gió 20.0)
+16:18:07  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 209.96, ET 209.3, gas lệnh 0.0, gió 63.0)
+16:18:07  làm nóng KẾT THÚC sau 15.1 phút (mã 30): BT 209.96, ET mô hình 209.3, thành trống 209.4
+16:18:12  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.76, ET 205.7, gas lệnh 0.0, gió 63.0)
+16:18:13  mã 101 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.76, ET 205.7, gas lệnh 0.0, gió 63.0)
+16:18:32  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 199.96, ET 195.4, gas lệnh 0.0, gió 43.0)
+16:18:33  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 199.54, ET 195.1, gas lệnh 0.0, gió 43.0)
+16:19:02  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 189.59, ET 186.1, gas lệnh 35.0, gió 43.0)
+16:19:41  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 0 (BT 180.53, ET 178.7, gas lệnh 35.0, gió 43.0)
+16:20:17  mã 86 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 1 (BT 194.42, ET 203.1, gas lệnh 0.0, gió 43.0)
+16:20:17  đồ thị: khung cấp 1 (3 điểm, đang ghi lại 0, lần ghi lại 0)
+16:21:28  đặt gas 50 nhưng $M36 = 60
+16:24:27  đặt gas 85 nhưng $M36 = 75
+16:27:32  đặt gas 55 nhưng $M36 = 60
+16:28:39  đặt gas 40 nhưng $M36 = 30
+16:30:10  FCs (BT 194) ở 9:52 — mẫu 10:33
+16:32:07  đặt gas 30 nhưng $M36 = 40
+16:33:51  THỢ BẤM XẢ ở 13:32, BT 216.2 °C, phát triển 27.0 % (mẫu 14:06, 218,1 °C, 25 %)
+16:33:51  mã 95 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 1 (BT 216.33, ET 243.2, gas lệnh 25.0, gió 43.0)
+16:33:53  mã 95 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 221.17, ET 241.7, gas lệnh 25.0, gió 43.0)
+16:33:53  mã 85 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 223.12, ET 240.9, gas lệnh 25.0, gió 43.0)
+16:33:55  mã 88 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 226.27, ET 239.4, gas lệnh 25.0, gió 43.0)
+16:33:57  mã 210 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 228.54, ET 238.0, gas lệnh 25.0, gió 43.0)
+16:34:21  mã 214 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 227.98, ET 223.8, gas lệnh 25.0, gió 43.0)
+16:34:29  mã 89 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 225.06, ET 220.6, gas lệnh 25.0, gió 43.0)
+16:35:54  HẾT GIỜ chờ: làm nguội

@@ -1,0 +1,102 @@
+{
+ "kq": [
+  {
+   "muc": "nhiệt làm nóng $M52 = 210",
+   "dat": true,
+   "ct": "210"
+  },
+  {
+   "muc": "thời gian làm nóng (phút) $M51 = 15",
+   "dat": true,
+   "ct": "15"
+  },
+  {
+   "muc": "bấm Start làm nóng -> W40040 = 1",
+   "dat": true,
+   "ct": "1"
+  },
+  {
+   "muc": "làm nóng chạy đủ 15 phút (± 1)",
+   "dat": true,
+   "ct": "15.1 phút"
+  },
+  {
+   "muc": "chọn được ô 4 (board thử tải hồ sơ, mã 101)",
+   "dat": true,
+   "ct": ""
+  },
+  {
+   "muc": "tên hồ sơ ô 4 = 'mau1406'",
+   "dat": true,
+   "ct": "mau1406"
+  },
+  {
+   "muc": "nhiệt nạp $M23 = 200",
+   "dat": true,
+   "ct": "2000"
+  },
+  {
+   "muc": "ngưỡng DE $M20 = 155",
+   "dat": true,
+   "ct": "155"
+  },
+  {
+   "muc": "ngưỡng FCs $M21 = 194",
+   "dat": true,
+   "ct": "194"
+  },
+  {
+   "muc": "gió $M35 = 43 %",
+   "dat": true,
+   "ct": "43"
+  },
+  {
+   "muc": "Start batch -> W40001 = 1",
+   "dat": true,
+   "ct": "1"
+  },
+  {
+   "muc": "máy tự nạp (BT lúc nạp 194.42)",
+   "dat": true,
+   "ct": ""
+  },
+  {
+   "muc": "board xả hạt sau khi bấm Xả",
+   "dat": true,
+   "ct": ""
+  }
+ ],
+ "su_kien": [
+  "16:02:47  phiên 261010-LO41, bước het · $M29 bếp 1 · $M1 12 · $M8 35 · $M9 10 · $M10 1 · $M28 50",
+  "16:02:59  mã 403 · relay gas 0 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 76.11, ET 75.3, gas lệnh 0.0, gió 60.0)",
+  "16:02:59  mã 403 · relay gas 0 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 76.11, ET 75.3, gas lệnh 0.0, gió 60.0)",
+  "16:03:08  mã 26 · relay gas 1 · START 0 · làm nóng 1 · lửa 0 · hạt 0 (BT 75.61, ET 74.7, gas lệnh 30.0, gió 30.0)",
+  "16:03:47  mã 26 · relay gas 1 · START 0 · làm nóng 1 · lửa 1 · hạt 0 (BT 75.28, ET 77.1, gas lệnh 40.0, gió 20.0)",
+  "16:09:12  mã 28 · relay gas 1 · START 0 · làm nóng 1 · lửa 1 · hạt 0 (BT 207.1, ET 209.5, gas lệnh 19.0, gió 20.0)",
+  "16:18:07  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 209.96, ET 209.3, gas lệnh 0.0, gió 63.0)",
+  "16:18:07  làm nóng KẾT THÚC sau 15.1 phút (mã 30): BT 209.96, ET mô hình 209.3, thành trống 209.4",
+  "16:18:12  mã 30 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.76, ET 205.7, gas lệnh 0.0, gió 63.0)",
+  "16:18:13  mã 101 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 208.76, ET 205.7, gas lệnh 0.0, gió 63.0)",
+  "16:18:32  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 199.96, ET 195.4, gas lệnh 0.0, gió 43.0)",
+  "16:18:33  mã 106 · relay gas 0 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 199.54, ET 195.1, gas lệnh 0.0, gió 43.0)",
+  "16:19:02  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 0 · hạt 0 (BT 189.59, ET 186.1, gas lệnh 35.0, gió 43.0)",
+  "16:19:41  mã 55 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 0 (BT 180.53, ET 178.7, gas lệnh 35.0, gió 43.0)",
+  "16:20:17  mã 86 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 1 (BT 194.42, ET 203.1, gas lệnh 0.0, gió 43.0)",
+  "16:20:17  đồ thị: khung cấp 1 (3 điểm, đang ghi lại 0, lần ghi lại 0)",
+  "16:21:28  đặt gas 50 nhưng $M36 = 60",
+  "16:24:27  đặt gas 85 nhưng $M36 = 75",
+  "16:27:32  đặt gas 55 nhưng $M36 = 60",
+  "16:28:39  đặt gas 40 nhưng $M36 = 30",
+  "16:30:10  FCs (BT 194) ở 9:52 — mẫu 10:33",
+  "16:32:07  đặt gas 30 nhưng $M36 = 40",
+  "16:33:51  THỢ BẤM XẢ ở 13:32, BT 216.2 °C, phát triển 27.0 % (mẫu 14:06, 218,1 °C, 25 %)",
+  "16:33:51  mã 95 · relay gas 1 · START 1 · làm nóng 0 · lửa 1 · hạt 1 (BT 216.33, ET 243.2, gas lệnh 25.0, gió 43.0)",
+  "16:33:53  mã 95 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 221.17, ET 241.7, gas lệnh 25.0, gió 43.0)",
+  "16:33:53  mã 85 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 223.12, ET 240.9, gas lệnh 25.0, gió 43.0)",
+  "16:33:55  mã 88 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 226.27, ET 239.4, gas lệnh 25.0, gió 43.0)",
+  "16:33:57  mã 210 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 228.54, ET 238.0, gas lệnh 25.0, gió 43.0)",
+  "16:34:21  mã 214 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 227.98, ET 223.8, gas lệnh 25.0, gió 43.0)",
+  "16:34:29  mã 89 · relay gas 0 · START 0 · làm nóng 0 · lửa 0 · hạt 0 (BT 225.06, ET 220.6, gas lệnh 25.0, gió 43.0)",
+  "16:35:54  HẾT GIỜ chờ: làm nguội"
+ ]
+}

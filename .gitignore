@@ -5,3 +5,10 @@ __pycache__/
 # Video thuoc F:\Kho-anh (quy tac media lon), nen goi rieng
 *.mp4
 *.zip
+# Ban dung co tai khoan PIN (tu 10/10/2026): Lua da thay so bi mat cua may vao -> KHONG dua vao git.
+# Nguon de dung lai: OTL-30A-AI-*-v28-R0.dpa + _script/ui_zoom.py (so bi mat nam ngoai repo).
+NAP-CAI-NAY_*.dpa
+**/R0-*-ZOOM*.dpa
+**/R0-*-ZOOM*.dpa.v28.json
+**/nap/T-R0-*.dpa
+**/nap/T-R0-*.dpa.v28.json

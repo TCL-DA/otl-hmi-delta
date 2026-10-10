@@ -1,0 +1,87 @@
+NAP-CAI-NAY_BAN-THU_v28-LO50_1010.dpa — BẢN THỬ TRÊN BÀN (board + panel DOP-110WS + lò ảo PC), dựng 10/10/2026
+=============================================================================================================
+
+DÙNG CHO: bàn thử board + panel thật + lò ảo (lo_nhiet.py). Có bảng Modbus TCP rộng ($650..$652 relay gas / START / làm nóng)
+cho lò ảo đọc. KHÔNG phải bản giao máy khách (bản phát hành: _SOAT-LOI-OTL30A\...\AP4\R0-1010-ZOOM50.dpa).
+Nguồn dựng: OTL-30A-AI-1009-v28-R0.dpa -> _script\ui_zoom.py (ZOOM50) -> ban_thu_lo.py (LO50). Chưa commit.
+
+LO50 (10/10 chiều, sau 3 lượt rang thật trên bàn + yêu cầu "gộp 2 cái cho gọn đẹp mà đủ thông tin" + "có trùng lặp gì ko"):
+  - MỘT thẻ "tiến trình mẻ" trên màn vận hành của chủ xưởng, không số nào hiện hai lần:
+      hàng trên  = MỐC (lúc nào, bao nhiêu độ):  Hồ sơ + đồng hồ · Nạp · TP · DE · FCs · Xả
+      thanh màu  = tỉ lệ ba giai đoạn (xanh Sấy · nâu Maillard · đỏ Phát triển)
+      dòng dưới  = GIAI ĐOẠN (bao lâu, bao nhiêu %):  ■ Sấy % · ■ Maillard mm:ss · % · ■ Phát triển mm:ss · %
+    Đã bỏ vì trùng: ô DEV (= Phát triển), chữ chế độ dưới đồng hồ (= viên RANG THƯỜNG / AUTO góc phải), giờ Sấy (= giờ DE),
+    3 vạch giai đoạn mảnh cũ. Các cột mốc dàn đều lại; đồ thị rộng thêm.
+  - Sau khi xả, thẻ GIỮ kết quả mẻ vừa rang tới khi bấm Bắt đầu mẻ mới. Rang thật LO47 + LO49: lúc cửa xả đóng (chế độ rang
+    thường) Sấy / Maillard về 0. NGUYÊN NHÂN: panel là RTU Slave nên word board W400nn = ô nội bộ $(nn-1); board ghi bảng ngày
+    giờ 30 hồ sơ vào 40601..40810 = $600..$809, đè lên ô $680..$690 của thanh. Đã dời ô của thanh sang $900..$919 (vùng board
+    không ghi). Kiểm trên panel + board thật: bấm 'Làm mới' màn Hồ sơ -> ô cũ $683 về 0, ô mới giữ nguyên.
+  ⚠ CÒN TỒN (chưa sửa, chờ chủ máy quyết): các ô nội bộ khác của v28 vẫn nằm trong $600..$699 (khối chép số liệu $600..$627,
+    tài khoản $628..$653, màn thợ $660..$673, làm nóng $674..$678) -> ngày giờ ở màn Hồ sơ hiện số rác (vd '01/88/57 86:86').
+    Sửa gốc = dời cả khối sang $820..$919; đụng web 6081 + công cụ đọc TCP nên cần làm thành một gói riêng.
+  - Thanh giai đoạn chỉ chạy khi ĐANG CÓ MẺ (lúc làm nóng board ghi thời gian làm nóng vào ô thời gian rang).
+  - Nút ± gas khi nguồn gas là AUTO: bỏ biển cấm ⊘ đỏ của Delta (che mất số gas), chỉ còn dấu khoá viền đứt xám + ổ khoá.
+  - Màn công nhân: hết 2 đoạn viền đậm của ô nhập DE / FCs lòi ra mép dải 5 giai đoạn.
+  - Làm nóng: % tính trên panel theo BT (trước đứng 0 %), sửa tràn số (70 % hiện thành 34 %).
+  LƯU Ý KHI NẠP: panel khởi động lại -> board mất Modbus vài chục giây -> có thể hiện cảnh báo 403 (board tự cắt gas khi mất
+  kết nối — chốt an toàn của firmware, tự nhả khi kết nối lại). Không phải lỗi của bản HMI.
+
+LO41: màn đăng nhập theo bản vẽ "Lock screen 1024×600" (đồng hồ góc trên, nút PIN đen, ● ĐANG KHOÁ, nút Mã OTL có chìa khoá);
+màn vận hành của chủ xưởng có THANH GIAI ĐOẠN Sấy / Maillard / Phát triển (giờ + %) trên đồ thị; ô Cài đặt ở thanh dưới sáng ở
+mọi màn Cài đặt (cả Làm nóng); bỏ chữ "24 kg" riêng máy 30 kg.
+
+LO38: màn Làm nóng lồng mới — thanh nhiệt 10 ô + thẻ "Tiến trình làm nóng" (Mồi lửa -> Làm nóng -> Sẵn sàng, hình lồng + lửa,
+chữ trạng thái; mồi lửa hỏng báo đỏ). File nhật ký USB đổi tên đầu 'OTL_' (không còn 'OTL30A_'); web đọc cả file cũ.
+
+LO38: màn Làm nóng lồng mới — thanh nhiệt 10 ô + thẻ "Tiến trình làm nóng" (Mồi lửa -> Làm nóng -> Sẵn sàng, hình lồng + lửa,
+chữ trạng thái; mồi lửa hỏng báo đỏ). File nhật ký USB đổi tên đầu 'OTL_' (không còn 'OTL30A_'); web đọc cả file cũ.
+
+LO37: sai PIN 5 lần chỉ khoá 30 giây (trước 5 phút); đang có mẻ / đang làm nóng thì KHÔNG khoá — PIN đúng vào ngay.
+
+LO36 SỬA THÊM 2 LỖI THẤY KHI THỬ TÀI KHOẢN TRÊN PANEL THẬT (10/10)
+  - Công nhân mở Cài đặt -> màn thợ (ô kính, mức, dải giai đoạn) bị vẽ đè lên Cài đặt. Nay Cài đặt và các màn con mở trên một
+    màn nền "phông" chỉ có thanh dưới (màn 26) -> không còn gì phía dưới để vẽ đè.
+  - Đăng xuất xong, người sau bấm Cài đặt lần đầu không mở (phải bấm 2 lần) -> đã sửa.
+
+LO34 SỬA 2 LỖI THẤY KHI THỬ TÀI KHOẢN TRÊN PANEL THẬT (10/10)
+  - Màn đăng nhập nay là MÀN NỀN riêng (trước là màn phụ đè lên màn vận hành): hết vẽ lẫn màn vận hành sau khi đăng xuất /
+    khi bàn phím số đóng, và người vào sau không còn rơi vào màn Tài khoản của phiên trước — vào xong luôn về màn vận hành.
+  - Mã OTL đúng: ô Mã OTL tự đóng, ô PIN hiện lại kèm dòng "PIN tạm" để gõ ngay (trước phải tự biết bấm Quay lại).
+
+LO32 SỬA 2 LỖI THẤY KHI NẠP LO31 LÊN PANEL THẬT (10/10 sáng)
+  - Màn đăng nhập thiếu tấm nền: panel thật không tô nền màn phụ -> lộ viên chế độ + ô dock của màn dưới quanh thẻ PIN và
+    đồng hồ (máy mô phỏng có tô nên bài thử không thấy). Nay mọi màn phụ có tấm nền đáy, bước dựng tự dừng nếu thiếu.
+  - Dòng "Sai mã." của Mã OTL đọng lại trên thẻ PIN sau khi bấm Quay lại -> nay tự xoá.
+
+CÓ GÌ MỚI SO VỚI BẢN R0-1009-ZOOM
+  - Đăng nhập bằng PIN theo người (chủ xưởng / công nhân), màn đăng nhập đen nhám + logo, tên "OTL Roast Lab", không ghi model.
+  - Công tắc Ngôn ngữ Tiếng Việt / English ở màn đăng nhập và Cài đặt, nhớ qua mất điện ($M1535).
+  - Công nhân: màn rang hiện giai đoạn rang + mức 0..5 (độ nóng, gas, gió, trống) thay số công thức; ô chỉnh công thức, gas / gió / trống, PC control bị khoá với công nhân.
+  - Bộ màu toàn app: đỏ · đen nhám · xám · nâu · xanh dương; thanh nút dưới icon khối đặc.
+  - Cài đặt / Tài khoản / Preheat / Vận hành: vạch đỏ tiêu đề thẻ, công tắc I/O (bật = đỏ), nút ± ô đen,
+    nút chính đen nhám -> đang chạy đỏ.
+  - Bỏ mật khẩu Level 2 của Delta ở Xoá hồ sơ / Xoá hết / Parameters (đã có PIN chủ xưởng).
+
+TRƯỚC KHI NẠP
+  1. Tắt web 6081, VNC, lò ảo, mọi chương trình đọc Modbus TCP của panel (đang đọc lúc nạp -> lỗi "Abnormal SIZE information").
+  2. Mở file bằng DIAScreen 1.8 -> Download xuống panel như mọi lần.
+  3. Nạp xong CHỜ ~2 phút rồi mới mở lại web / VNC / lò ảo.
+
+SAU KHI NẠP — KIỂM NHANH
+  1. Màn đăng nhập: bảng thương hiệu đen nhám, tên "OTL Roast Lab", công tắc Ngôn ngữ (Tiếng Việt / English) góc trên phải;
+     quanh thẻ PIN và thẻ đồng hồ chỉ có nền xám, không lộ gì của màn vận hành.
+  2. Đăng nhập chủ xưởng bằng PIN mặc định (như bản thử máy mô phỏng) -> ĐỔI PIN NGAY sau khi thử (Cài đặt -> Account).
+  3. Chạm Tiếng Việt -> tắt / bật panel -> phải còn tiếng Việt.
+  4. Cài đặt: công tắc I/O (bật = đỏ), nút Open preheat đen; Preheat: Start (đen) / Stop (đỏ); màn vận hành: Start batch đen,
+     đang chạy -> đỏ.
+  5. Công nhân: màn rang hiện giai đoạn + mức 0..5, không có số công thức; chạm vào thanh Gas KHÔNG đổi được lửa.
+  6. Khôi phục PIN chủ xưởng: mã gọi OTL của máy BAN-THU-0910 (bí mật để ở 112_Quanly\tai-khoan-hmi, không ở repo).
+  7. Web 6081: khởi động lại 112_Quanly\noVNC\panel_web.py để nhận tên "OTL Roast Lab" + nhật ký đăng nhập theo người.
+
+NẾU CẦN QUAY VỀ BẢN CŨ
+  Nạp lại _SOAT-LOI-OTL30A\ke-hoach-ui-v28-chuan-duc\thu-nghiem\AP4\R0-1009-ZOOM.dpa (cùng các bước "Trước khi nạp").
+
+LƯU Ý
+  - Máy mô phỏng HMIApp vẽ chữ đậm bằng Tahoma; panel thật vẽ đúng Noto Sans (đã đo) — chữ trên panel thật gọn hơn ảnh thử.
+  - Chưa chạy trên panel thật: soi kỹ màn đăng nhập, Cài đặt, Preheat, vận hành, màn thợ khi nạp lần đầu.
+  - Lần đầu nạp, ô $M1535 trên panel có thể còn số rác từ project cũ -> macro tự đưa về English (0); chọn lại ngôn ngữ một lần.
