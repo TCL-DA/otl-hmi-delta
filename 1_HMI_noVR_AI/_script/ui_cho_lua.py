@@ -1,0 +1,77 @@
+# -*- coding: utf-8 -*-
+"""Z53 (12/10/2026) — ĐẾM NGƯỢC CHỜ LỬA trong viên lửa của ô 'Lệnh gas' (chủ máy: "bật lửa lên có đếm ngược chờ gas đánh lửa nha").
+
+Board không gửi số giây còn lại -> Lua đếm theo đúng mốc firmware (Program.h STP_GAS, Preheat_PID.h WU_IGNITE, Config.h):
+  - LÀM NÓNG TRỐNG (W40040 = $39 bật): board mở gas mồi, chờ tín hiệu lửa tối đa PH_IGNITE_TMO = 60 s (đầu đốt premix
+    PH_IGNITE_TMO_PREMIX = 65 s); hụt -> tắt / mở lại gas (thử lại, đếm lại), 3 lần hụt -> mã 25.
+  - RANG (START W40001 = $0 bật, đầu đốt THƯỜNG $M29 = 0): bước STP_GAS chờ lửa tối đa 60 s, quá -> cắt gas, mã 414.
+    Đầu đốt premix khi rang: board KHÔNG chờ lửa -> không đếm.
+  Bắt đầu đếm: sườn lên relay gas (W40002 = $1) lúc chưa có lửa (W40060 = $59), hoặc mã trạng thái (W40041 = $40) vừa chuyển sang
+  54 'chờ tín hiệu lửa' khi relay đã bật sẵn. Dừng: có lửa / relay tắt. Bật gas tay lúc máy rảnh: board không đếm giờ -> không hiện.
+Hiện: tấm 'Chờ lửa' (EN 'Igniting') + số giây đè lên viên lửa (313..391 × 567..589), ẩn / hiện theo $999.0, số ở $998.
+Ô $998 / $999 trống (quét bản dựng 12/10)."""
+import ui_kit_v28 as K
+
+O_SO, O_CO = 998, 999
+VIEN = (313, 567, 391, 589)
+TMO, TMO_PREMIX = 60, 65            # Config.h PH_IGNITE_TMO / PH_IGNITE_TMO_PREMIX
+
+LUA_CHO_LUA = '''-- 12/10 (Z53): dem nguoc cho lua (lam nong 60 / premix 65 s; rang dau dot thuong 60 s) -> $998 giay, $999 co
+local clT0, clDai, clRelayCu, clSttCu, clDem, clLan = 0, 0, 0, 0, false, 1
+local function choLua()
+    local relay, coLua, stt = rd(1) % 2, rd(59) % 2, rd(40)
+    local premix = (mem.static ~= nil) and (mem.static.Read(29) % 65536) or 0
+    local dai = 0
+    if rd(39) % 2 == 1 then dai = (premix == 1) and 65 or 60
+    elseif rd(0) % 2 == 1 and premix ~= 1 then dai = 60 end
+    local len = (relay == 1 and clRelayCu == 0) or (stt == 54 and clSttCu ~= 54 and relay == 1)
+    if len and coLua == 0 and dai > 0 and coTick then clDem = true; clT0 = sys.GetTick(); clDai = dai end
+    clRelayCu, clSttCu = relay, stt
+    if relay == 0 or coLua == 1 then clDem = false end
+    if relay == 0 or rd(39) % 2 == 0 then clLan = 1 end
+    local con = 0
+    if clDem then
+        con = clDai - math.floor(msTu(clT0) / 1000)
+        if con <= 0 then
+            -- lam nong: board tat / mo lai gas trong CUNG mot nhip (HMI khong thay relay nhay) -> tu dem lai, toi da 3 lan nhu board
+            if rd(39) % 2 == 1 and clLan < 3 then clLan = clLan + 1; clT0 = sys.GetTick(); con = clDai
+            else con = 0; clDem = false end
+        end
+    end
+    wr(998, con)
+    wr(999, (con > 0) and 1 or 0)
+end
+'''
+
+
+def dung(kit):
+    """Tấm chờ lửa trên 7 màn có thanh dưới (như viên lửa Z48)."""
+    import theme_otl as TO
+    import ui_dock as DK
+    kit.flush()
+    n = 0
+    x0, y0, x1, y1 = VIEN
+    for sid in DK.MAN_DOCK + ('26',):
+        j = kit.op('copy_element', sid='2', index=kit.idx('2', '9'), to_screen=sid, x=x0, y=y0,
+                   props={'Width': x1 - x0, 'Height': y1 - y0})['to']['index']
+        kit.op('set_prop', sid=sid, index=j, props={'RoundRadius': 6, 'RoundRadiusLTVar': 6, 'RoundRadiusRTVar': 6,
+                                                    'RoundRadiusLBVar': 6, 'RoundRadiusRBVar': 6, 'antialiasing': 1})
+        mat = DK.so(TO.DA_400)
+        kit.op('set_state', sid=sid, index=j, props=dict({k_: mat for k_ in K.FILLK}, FontColor=mat))
+        kit.chen_khoa(sid, j, 'VisibleLink', 1)
+        kit.chen_khoa(sid, j, 'VisibleVar', '$%d.0' % O_CO)
+        kit.chen_khoa(sid, j, 'VisibleCondition', 0)
+        chu = kit.them_den(sid, '$%d.0' % O_CO, chu0=('', ''), chu1=('Igniting', 'Chờ lửa'))
+        kit.hop(sid, chu, (x0 + 3, y0, x0 + 52, y1))
+        so = kit.them_so(sid, (x0 + 50, y0, x0 + 68, y1), '$%d' % O_SO, so_nguyen=2, so_le=0)
+        s = kit.them_den(sid, '$%d.0' % O_CO, chu0=('', ''), chu1=('s', 's'))
+        kit.hop(sid, s, (x0 + 67, y0, x1, y1))
+        for i in (chu, so, s):
+            for st in range(len(kit.el(sid, i)[1])):
+                kit.op('set_state', sid=sid, index=i, state=st, props={'FontColor': DK.so(TO.CHU), 'FontBold': 1, 'FontSize0': 13,
+                                                                       'FontSize1': 13, 'FontAlign': 33 if i == chu else 34})
+        kit.chen_khoa(sid, so, 'VisibleLink', 1)
+        kit.chen_khoa(sid, so, 'VisibleVar', '$%d.0' % O_CO)
+        kit.chen_khoa(sid, so, 'VisibleCondition', 0)
+        n += 1
+    return n

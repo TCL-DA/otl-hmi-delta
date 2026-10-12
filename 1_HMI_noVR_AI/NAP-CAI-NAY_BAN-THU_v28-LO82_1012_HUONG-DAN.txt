@@ -1,13 +1,13 @@
-NAP-CAI-NAY_BAN-THU_v28-LO80_1012.dpa — BẢN THỬ TRÊN BÀN (board + panel DOP-110WS + lò ảo PC), dựng 12/10/2026 sáng
+NAP-CAI-NAY_BAN-THU_v28-LO82_1012.dpa — BẢN THỬ TRÊN BÀN (board + panel DOP-110WS + lò ảo PC), dựng 12/10/2026 sáng
 =============================================================================================================
 
 ĐANG CHẠY TRÊN PANEL THẬT từ sáng 12/10/2026 (nạp qua USB bằng AP4\nap_panel.py mo / tai, ~2 phút). KHÔNG phải bản giao máy khách.
-Nguồn: OTL-30A-AI-1009-v28-R0.dpa -> _script\ui_zoom.py (bước Z48..Z51 mới) -> R0-1012-ZOOM80.dpa -> ban_thu_lo.py -> LO80.
+Nguồn: OTL-30A-AI-1009-v28-R0.dpa -> _script\ui_zoom.py (bước Z48..Z51 mới) -> R0-1012-ZOOM82.dpa -> ban_thu_lo.py -> LO82.
 Nguồn đã commit (113_HMI nhánh v28-lo50-1010). Firmware board: bản working tree 12/10 (FW-01 + nút lệnh nhanh), nạp 12/10 sáng;
      bản cũ sao lưu ở 112_Quanly\_backup\261012_board-ban-thu_truoc-nap\board_truoc_nap.bin.
 Bản trước: LO68 (rạng sáng 12/10; tệp hướng dẫn LO68 còn đúng về trình tự nạp và lưu ý bàn thử).
 
-LO80 CÓ GÌ MỚI SO VỚI LO68
+LO82 CÓ GÌ MỚI SO VỚI LO68
 ---------------------------
 Z48  BÁO LỬA RÕ (chủ máy: "báo có lửa rất quan trọng… thợ rang dễ dàng nhận biết có lửa hoặc không có lửa"):
      ô "Lệnh gas" của thanh dưới (cả 7 màn có thanh dưới, kể cả nhóm Cài đặt) có VIÊN TRẠNG THÁI có chữ:
@@ -35,11 +35,16 @@ Z52  ĐỊA CHỈ WEB (chủ máy: một bản cho cả 110WS có web và 110CS 
      thứ 5 do bước Z52 thêm); không có web mà panel có mạng -> 'IP <IP panel>'; 110CS không mạng -> dòng ẨN. Đã soi trên 110WS.
      CHƯA thử trên 110CS thật (theo thiết kế: không ai ghi $1100, NET1_IP1 = 0 -> ẩn).
 
-KIỂM: bộ 9 bài mô phỏng trên LO78: 159 mục đạt (bài tài khoản chạy lại 1 lần). Bản dựng trọn từ nguồn = bản nạp (SHA1 trùng).
+Z53  ĐẾM NGƯỢC CHỜ LỬA (chủ máy: "bật lửa lên có đếm ngược chờ gas đánh lửa"): viên trong ô Lệnh gas ghi 'Chờ lửa 45 s' khi board
+     đang chờ tín hiệu lửa — làm nóng trống 60 s (premix 65 s, tự đếm lại ở lần mồi 2, 3), rang với đầu đốt thường 60 s (quá -> 414).
+     Premix khi rang và bật gas tay lúc rảnh: board không đếm giờ -> không hiện. Đã soi trên panel thật lúc làm nóng (65 -> 0).
+     Ô $998 giây, $999 cờ. Bài thử Lua AP4\thu_lua_cho_lua.py 14/14.
+
+KIỂM (LO80): bộ 9 bài mô phỏng 159 mục đạt. KIỂM cũ: bộ 9 bài mô phỏng trên LO78: 159 mục đạt (bài tài khoản chạy lại 1 lần). Bản dựng trọn từ nguồn = bản nạp (SHA1 trùng).
 
 CẦN SOI TIẾP TRÊN PANEL THẬT
    f) ĐÃ RANG 12/10 11:18 (LO77): đếm ngược nạp 12->1 (board đóng sau ~1 s), cửa trống 35->2, làm nguội 300, xả khay 20->0 khớp board.
-      Video F:\Kho-anh\10_Video\HMI-v28-panel\261009\me1_261012-1118_1fps.mp4. Còn xem: buồng đốt khói / tách đá / tay đảo trong mẻ (LO80).
+      Video F:\Kho-anh\10_Video\HMI-v28-panel\261009\me1_261012-1118_1fps.mp4. Còn xem: buồng đốt khói / tách đá / tay đảo trong mẻ (LO82).
    f0) (cũ) Một mẻ rang trọn vẹn có quay phim (lò ảo lo_nhiet.py) — cũng là lúc xem ĐẾM NGƯỢC chạy thật: nạp, xả, làm nguội, xả khay.
       Đếm ngược mới thử bằng 16 tình huống trên PC (AP4\thu_lua_dem_nguoc.py) và bấm tay trên panel; CHƯA xem trong mẻ thật.
    l) Thẻ con trỏ: chạm đồ thị khi đã có đường cong -> 3 số đổi theo con trỏ.

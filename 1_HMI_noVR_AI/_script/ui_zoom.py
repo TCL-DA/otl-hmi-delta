@@ -526,10 +526,11 @@ def lua_moi(cu):
     import ui_pha as PA                  # Z38: thanh giai đoạn Sấy / Maillard / Phát triển (Lua tính, macro chép 5 word board)
     them_tk += '\n' + open(PA.LUA_PHA, encoding='utf-8').read()
     import ui_ip_web as IPW              # Z52: địa chỉ web / IP panel trên màn Cài đặt
-    them_tk += '\n' + LUA_NHAY_CB + '\n' + LUA_DEM_NGUOC + '\n' + IPW.LUA_IP
+    import ui_cho_lua as CLU             # Z53: đếm ngược chờ lửa trong viên lửa ô Lệnh gas
+    them_tk += '\n' + LUA_NHAY_CB + '\n' + LUA_DEM_NGUOC + '\n' + IPW.LUA_IP + '\n' + CLU.LUA_CHO_LUA
     for cu_, moi_ in VONG_TOM_TAT + (
             (nhip_cu, nhip_moi), ('        phucVu()\n', '        phucVu()\n        doThi()\n        taiKhoan()\n        thoView()\n'
-                                  '        phaView()\n        nhayCanhBao()\n        demNguoc()\n        ipWeb()\n'),
+                                  '        phaView()\n        nhayCanhBao()\n        demNguoc()\n        ipWeb()\n        choLua()\n'),
             ('\nwhile true do\n', '\n' + them + '\n' + them_tk + '\nlocal sCu = coTick and sys.GetTick() or 0\nwhile true do\n')):
         if s.count(cu_) != 1:
             raise SystemExit('Lua nguồn không khớp đoạn: %r' % cu_[:60])
@@ -912,6 +913,8 @@ def lam(src, out):
     import ui_ip_web as IPW
     print('Z52 dia chi web tren man Cai dat: %s' % IPW.dung(kit))
     print('Z51 o dem nguoc tren 4 o lenh tu dong: %d' % dem_nguoc(kit))
+    import ui_cho_lua as CLU
+    print('Z53 dem nguoc cho lua: %d man' % CLU.dung(kit))       # SAU Z48: đè lên viên lửa
     print('Z49 chu "Tu dong" tren the Gas khong de chu "Gas": %d' % chu_tu_dong_the_gas(kit))
     import ui_cau_chu as CC             # Z50 (12/10): câu chữ chuẩn kỹ thuật + vai Chuyên gia / Tiêu chuẩn — CUỐI, sau mọi bước đặt chữ
     print('Z50 chuan hoa cau chu: %s, canh bao %s' % (CC.dung(kit), CC.canh_bao(kit)))

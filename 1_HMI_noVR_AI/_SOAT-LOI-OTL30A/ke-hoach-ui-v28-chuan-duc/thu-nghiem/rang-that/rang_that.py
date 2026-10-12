@@ -388,9 +388,12 @@ def auto():
     kiem('tải hồ sơ ô %d từ SD (mã 102)' % O, r is not None and r[0][26] == 102, r and r[0][26])
     chup('a2_sau-tai')
     cham(*tam(VE), cho=2.0)
-    cham(*tam(MODE), cho=1.5)
-    chup('a3_doi-auto')
-    cham(*tam(HOP_OK), cho=1.5)
+    # 12/10: nút chế độ là nút ĐẢO — mẻ AUTO liền nhau mà bấm lại là về rang thường. $925.0 = gương coil B5 (1 = AUTO).
+    if (doc_tu(925) or [0])[0] % 2 != 1:
+        cham(*tam(MODE), cho=1.5)
+        chup('a3_doi-auto')
+        cham(*tam(HOP_OK), cho=1.5)
+    kiem('đang ở RANG TỰ ĐỘNG ($925.0 = 1)', (doc_tu(925) or [0])[0] % 2 == 1, doc_tu(925))
     chup('a4_man-auto')
     start()
     r = cho(lambda v, r: r.get('co_hat') == 1, 1500, 'máy tự gia nhiệt + nạp (AUTO)', nhip=1.0, anh_moi=90)
