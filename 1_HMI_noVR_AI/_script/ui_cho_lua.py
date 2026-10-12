@@ -7,7 +7,8 @@ Board không gửi số giây còn lại -> Lua đếm theo đúng mốc firmwar
   - RANG (START W40001 = $0 bật, đầu đốt THƯỜNG $M29 = 0): bước STP_GAS chờ lửa tối đa 60 s, quá -> cắt gas, mã 414.
     Đầu đốt premix khi rang: board KHÔNG chờ lửa -> không đếm.
   Bắt đầu đếm: sườn lên relay gas (W40002 = $1) lúc chưa có lửa (W40060 = $59), hoặc mã trạng thái (W40041 = $40) vừa chuyển sang
-  54 'chờ tín hiệu lửa' khi relay đã bật sẵn. Dừng: có lửa / relay tắt. Bật gas tay lúc máy rảnh: board không đếm giờ -> không hiện.
+  54 'chờ tín hiệu lửa' khi relay đã bật sẵn. Dừng: có lửa / relay tắt. Mọi trường hợp còn lại (bấm gas tay lúc rảnh, rang với premix): chốt chung của firmware — gas mở mà 75 s không có lửa thì board
+  TỰ ĐÓNG GAS (PC_Link.h pclSafety, PCL_FLAME_TMO_S = 75; đo bàn thử 12/10: hai mẻ treo vì công tắc lửa tắt) -> đếm 75.
 Hiện: tấm 'Chờ lửa' (EN 'Igniting') + số giây đè lên viên lửa (313..391 × 567..589), ẩn / hiện theo $999.0, số ở $998.
 Ô $998 / $999 trống (quét bản dựng 12/10)."""
 import ui_kit_v28 as K
@@ -21,7 +22,8 @@ local clT0, clDai, clRelayCu, clSttCu, clDem, clLan = 0, 0, 0, 0, false, 1
 local function choLua()
     local relay, coLua, stt = rd(1) % 2, rd(59) % 2, rd(40)
     local premix = (mem.static ~= nil) and (mem.static.Read(29) % 65536) or 0
-    local dai = 0
+    -- moi luc gas mo ma khong co lua: chot chung cua firmware dong gas sau 75 s (PC_Link_Map.h PCL_FLAME_TMO_S)
+    local dai = 75
     if rd(39) % 2 == 1 then dai = (premix == 1) and 65 or 60
     elseif rd(0) % 2 == 1 and premix ~= 1 then dai = 60 end
     local len = (relay == 1 and clRelayCu == 0) or (stt == 54 and clSttCu ~= 54 and relay == 1)
