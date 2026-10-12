@@ -23,6 +23,8 @@ $872 = {Link2}1@W40040
 
 def lam(src, out):
     kit = TR.tcp_rong(K.Kit28(src=src, kiem_nguon=False))
+    import ui_ip_web as IPW              # Z52 (12/10): bảng TCP rộng của AP4I không phủ $1100 -> thêm lại dòng địa chỉ web
+    IPW.them_dong_tcp(kit)
     n = G3.noi_cuoi_macro(kit, 'ClockMacro', MACRO_LO)
     o, h = kit.save(out)
     return o, h, n

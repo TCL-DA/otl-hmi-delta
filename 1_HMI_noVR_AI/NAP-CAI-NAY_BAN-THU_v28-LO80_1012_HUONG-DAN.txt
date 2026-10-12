@@ -1,13 +1,13 @@
-NAP-CAI-NAY_BAN-THU_v28-LO78_1012.dpa — BẢN THỬ TRÊN BÀN (board + panel DOP-110WS + lò ảo PC), dựng 12/10/2026 sáng
+NAP-CAI-NAY_BAN-THU_v28-LO80_1012.dpa — BẢN THỬ TRÊN BÀN (board + panel DOP-110WS + lò ảo PC), dựng 12/10/2026 sáng
 =============================================================================================================
 
 ĐANG CHẠY TRÊN PANEL THẬT từ sáng 12/10/2026 (nạp qua USB bằng AP4\nap_panel.py mo / tai, ~2 phút). KHÔNG phải bản giao máy khách.
-Nguồn: OTL-30A-AI-1009-v28-R0.dpa -> _script\ui_zoom.py (bước Z48..Z51 mới) -> R0-1012-ZOOM78.dpa -> ban_thu_lo.py -> LO78.
+Nguồn: OTL-30A-AI-1009-v28-R0.dpa -> _script\ui_zoom.py (bước Z48..Z51 mới) -> R0-1012-ZOOM80.dpa -> ban_thu_lo.py -> LO80.
 Nguồn đã commit (113_HMI nhánh v28-lo50-1010). Firmware board: bản working tree 12/10 (FW-01 + nút lệnh nhanh), nạp 12/10 sáng;
      bản cũ sao lưu ở 112_Quanly\_backup\261012_board-ban-thu_truoc-nap\board_truoc_nap.bin.
 Bản trước: LO68 (rạng sáng 12/10; tệp hướng dẫn LO68 còn đúng về trình tự nạp và lưu ý bàn thử).
 
-LO78 CÓ GÌ MỚI SO VỚI LO68
+LO80 CÓ GÌ MỚI SO VỚI LO68
 ---------------------------
 Z48  BÁO LỬA RÕ (chủ máy: "báo có lửa rất quan trọng… thợ rang dễ dàng nhận biết có lửa hoặc không có lửa"):
      ô "Lệnh gas" của thanh dưới (cả 7 màn có thanh dưới, kể cả nhóm Cài đặt) có VIÊN TRẠNG THÁI có chữ:
@@ -30,9 +30,16 @@ Z51  ĐẾM NGƯỢC khi board TỰ ĐÓNG (chủ máy: "khi charge cà phê và
      Bấm tay lúc máy rảnh: board không tự đóng -> không hiện số. Thời gian cài = 0 -> không hiện số.
      Lua trên panel tự đếm (board không gửi số giây còn lại); ô $962 $967 $968 $969, cờ $963.
 
+Z52  ĐỊA CHỈ WEB (chủ máy: một bản cho cả 110WS có web và 110CS không có web): dưới tiêu đề màn Cài đặt hiện
+     'Web 192.168.1.44:6081' khi web 6081 đang chạy (máy tính chạy web ghi IP + cổng vào $1100..$1105 mỗi 5 s, dòng bảng TCP
+     thứ 5 do bước Z52 thêm); không có web mà panel có mạng -> 'IP <IP panel>'; 110CS không mạng -> dòng ẨN. Đã soi trên 110WS.
+     CHƯA thử trên 110CS thật (theo thiết kế: không ai ghi $1100, NET1_IP1 = 0 -> ẩn).
+
+KIỂM: bộ 9 bài mô phỏng trên LO78: 159 mục đạt (bài tài khoản chạy lại 1 lần). Bản dựng trọn từ nguồn = bản nạp (SHA1 trùng).
+
 CẦN SOI TIẾP TRÊN PANEL THẬT
    f) ĐÃ RANG 12/10 11:18 (LO77): đếm ngược nạp 12->1 (board đóng sau ~1 s), cửa trống 35->2, làm nguội 300, xả khay 20->0 khớp board.
-      Video F:\Kho-anh\10_Video\HMI-v28-panel\261009\me1_261012-1118_1fps.mp4. Còn xem: buồng đốt khói / tách đá / tay đảo trong mẻ (LO78).
+      Video F:\Kho-anh\10_Video\HMI-v28-panel\261009\me1_261012-1118_1fps.mp4. Còn xem: buồng đốt khói / tách đá / tay đảo trong mẻ (LO80).
    f0) (cũ) Một mẻ rang trọn vẹn có quay phim (lò ảo lo_nhiet.py) — cũng là lúc xem ĐẾM NGƯỢC chạy thật: nạp, xả, làm nguội, xả khay.
       Đếm ngược mới thử bằng 16 tình huống trên PC (AP4\thu_lua_dem_nguoc.py) và bấm tay trên panel; CHƯA xem trong mẻ thật.
    l) Thẻ con trỏ: chạm đồ thị khi đã có đường cong -> 3 số đổi theo con trỏ.
