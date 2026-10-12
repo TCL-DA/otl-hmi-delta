@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """09/10/2026 — đầu-cuối: bộ mô phỏng HMI (tài khoản PIN) + web thử cổng 6092 trỏ vào nó -> web tự ghi đăng nhập / đăng xuất
-theo $619, hiện ở /api/su-kien và trong Excel /bao-cao/tai-khoan.xlsx.
+theo $839, hiện ở /api/su-kien và trong Excel /bao-cao/tai-khoan.xlsx.
     python thu_web_nhat_ky_emu.py <build> <thư mục ra>"""
 import http.client
 import io
@@ -63,7 +63,7 @@ try:
     st, b = goi('/api/su-kien?loai=thao_tac&n=50')
     ds = json.loads(b) if st == 200 else []
     ma = [e['ma'] for e in ds][::-1]
-    kiem('W1 web ghi đủ 4 sự kiện theo $619: vào 2, ra 2, vào 1, ra 1', ma == [9018, 9034, 9017, 9033], ma)
+    kiem('W1 web ghi đủ 4 sự kiện theo $839: vào 2, ra 2, vào 1, ra 1', ma == [9018, 9034, 9017, 9033], ma)
     kiem('W2 câu chữ rõ người', [e['noi_dung'] for e in ds][::-1][:2] == ['Người 2: đăng nhập', 'Người 2: đăng xuất'],
          [e['noi_dung'] for e in ds][::-1])
     st, b = goi('/bao-cao/tai-khoan.xlsx')

@@ -58,7 +58,7 @@ try:
     cham(51, 557, cho=2.2)                       # Settings
     cham(475, 43, cho=2.2)                       # Account
     chup('L3_accounts-mo-ra')
-    kiem('L3 mở Accounts: PIN đang CHE ($640 = 1)', rd(640) == 1, rd(640))
+    kiem('L3 mở Accounts: PIN đang CHE ($860 = 1)', rd(860) == 1, rd(860))
     cham(243, 326, cho=1.5)                      # ô PIN người 2 (đang che)
     chup('L4_ban-phim-o-pin-nguoi-2')
     go('3333')                                   # chủ xưởng đổi PIN người 2 -> 3333
@@ -66,10 +66,10 @@ try:
     # ($M1511 nằm ngoài bảng Modbus TCP của bản thử — kết quả sửa kiểm gián tiếp ở L6: PIN cũ bị từ chối, PIN mới vào được)
     cham(780, 476, cho=2.0)                      # Show PINs
     chup('L5_show-pins-bat')
-    kiem('L5 bấm Show PINs -> hiện số ($640 = 2)', rd(640) == 2, rd(640))
+    kiem('L5 bấm Show PINs -> hiện số ($860 = 2)', rd(860) == 2, rd(860))
     time.sleep(12)
     chup('L5_sau-12s-tu-che')
-    kiem('L5 sau 12 s tự che lại ($653 = 0, $640 = 1)', rd(653) == 0 and rd(640) == 1, (rd(653), rd(640)))
+    kiem('L5 sau 12 s tự che lại ($873 = 0, $860 = 1)', rd(873) == 0 and rd(860) == 1, (rd(873), rd(860)))
     cham(640, 43, cho=5.0)                       # Log out
     chup('L6_sau-log-out')
     kiem('L6 Log out -> về màn khoá', rd(950) == 0, rd(950))
@@ -79,9 +79,9 @@ try:
     E.emu_write('$955', [3333])
     time.sleep(5)
     kiem('L6 người 2 vào bằng PIN mới (công nhân)', rd(952) == 2 and rd(951) == 0, (rd(952), rd(951)))
-    E.emu_write('$653', [1])                     # công nhân cố bật Show PINs (ghi thẳng ô nhớ)
+    E.emu_write('$873', [1])                     # công nhân cố bật Show PINs (ghi thẳng ô nhớ)
     time.sleep(3)
-    kiem('L6 công nhân bật $653 -> bị xoá, bảng vẫn đóng ($640 = 0)', rd(653) == 0 and rd(640) == 0, (rd(653), rd(640)))
+    kiem('L6 công nhân bật $873 -> bị xoá, bảng vẫn đóng ($860 = 0)', rd(873) == 0 and rd(860) == 0, (rd(873), rd(860)))
     chup('L6_cong-nhan-man-rang')
     cham(51, 557, cho=2.2)
     cham(475, 43, cho=2.2)
@@ -98,7 +98,7 @@ try:
         time.sleep(2.5)
     time.sleep(3)
     chup('L7_khoa-dem-lui')
-    kiem('L7 khoá: đồng hồ đếm lùi chạy (khoá 30 s, Z34)', 1 <= rd(639) <= 30, rd(639))
+    kiem('L7 khoá: đồng hồ đếm lùi chạy (khoá 30 s, Z34)', 1 <= rd(859) <= 30, rd(859))
     cham(940, 562, cho=3.0)                      # OTL code
     chup('L7_ma-otl')
 finally:

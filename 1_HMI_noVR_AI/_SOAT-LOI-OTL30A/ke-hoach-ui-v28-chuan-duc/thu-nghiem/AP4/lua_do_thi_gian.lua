@@ -1,6 +1,6 @@
 
 -- ===== DO THI TU GIAN KHUNG KHONG MEO (08/10/2026 toi, chu may: "5 phut -> 10 -> 15 -> 20 -> 30 -> 35, muot, khong dau to duoi nho") =====
--- Bo ghi 1 (do thi 2:77 + 21:11) lay mau THEO BIT $1720.0 (moi suon len = 1 dong), doc $1700..$1712 (cung bo cuc $600..$612).
+-- Bo ghi 1 (do thi 2:77 + 21:11) lay mau THEO BIT $1720.0 (moi suon len = 1 dong), doc $1700..$1712 (cung bo cuc $820..$832).
 -- Do thi 9.1 xep diem CACH DEU theo thu tu, 168 diem / khung (do panel that: 9 s -> 25,2 phut, 12,5 s -> 35 phut).
 -- Khung 5/10/15/20/30/35 phut <=> chu ky P = khung*60/168 (1,79 / 3,57 / 5,36 / 7,14 / 10,71 / 12,5 s).
 -- Lua giu so lieu goc moi giay; diem thu i = gia tri tai giay i*P. Toi 90 % khung: xoa bo ghi 1 ($1721.0) roi GHI LAI ca duong
@@ -12,7 +12,7 @@
 -- qua 90 % (16,2 phut) moi gian MOT lan len 25 phut
 local KHUNG = {18, 25}
 local NDIEM = 168
-local KENH = {1, 2, 3, 5, 6, 7, 12}       -- word cua khoi $600..$612 giu goc: BT, ET, RoR, gio, trong, gas, BT moc
+local KENH = {1, 2, 3, 5, 6, 7, 12}       -- word cua khoi $820..$832 giu goc: BT, ET, RoR, gio, trong, gas, BT moc
 local MOC = 12
 local goc = {}
 local dtCo, dtGiay, dtPhan, dtSecCu = 0, 0, 0, -1
@@ -21,7 +21,7 @@ local dtVeLai, dtJ, dtLan = false, 0, 0
 local dtXung, dtGiuGoc, dtXoa = 0, 0, 0
 local mocGiay, mocMau = 0, 0
 
--- Dong ho: sys.GetTick() (ms). Do 08/10 tren HMIApp: gio board chep sang $620..$622 chi doi theo PHUT (giay luon 0) -> khong dung.
+-- Dong ho: sys.GetTick() (ms). Do 08/10 tren HMIApp: gio board chep sang $840..$842 chi doi theo PHUT (giay luon 0) -> khong dung.
 local coTick = (sys.GetTick ~= nil)
 local function msTu(t0)
     local d = sys.GetTick() - t0
@@ -42,7 +42,7 @@ local function dtLuuGiay(s)                 -- so lieu goc cua giay s (chi can t
     if dtCap >= #KHUNG then return end
     for _, k in ipairs(KENH) do
         if goc[k] == nil then goc[k] = {} end
-        goc[k][s] = (k == MOC) and mocGiay or rd(600 + k)
+        goc[k][s] = (k == MOC) and mocGiay or rd(820 + k)
     end
     mocGiay = 0
 end
@@ -97,17 +97,22 @@ local function dtDongHo()                   -- giay tu luc bat ghi do thi
 end
 
 -- 09/10 chu may: bam Start batch ma do thi me truoc van con (firmware chi bat ghi khi BT dang tang gan charge).
--- $628 = W40001 (START, macro dong ho chep): suon 0 -> 1 thi xoa bo ghi 1 ngay + bam ve goc; ve van cho co ghi $615.
--- 09/10 (panel that 14:17): bo ghi 2 (USB, 1 mau/giay, nhieu tep) giu du lieu qua cac lan nap, chi xoa khi luu tep xong ($617) -> cac me
+-- $848 = W40001 (START, macro dong ho chep): suon 0 -> 1 thi xoa bo ghi 1 ngay + bam ve goc; ve van cho co ghi $835.
+-- 09/10 (panel that 14:17): bo ghi 2 (USB, 1 mau/giay, nhieu tep) giu du lieu qua cac lan nap, chi xoa khi luu tep xong ($837) -> cac me
 -- bi cat giua chung khong luu tep, so mau don len 10000 -> hop thoai "Reach the maximum numbers of records" hien lai MOI GIAY chan man hinh.
 -- $1723.0 = bit xoa bo ghi 2 (DataClearVar02): xung 2 nhip o suon Start 0 -> 1 -> moi me bat dau bo dem rong.
+-- 12/10 (Z44): $816 = 1 tu luc xoa do thi khi Start toi diem dau tien -> man 2 / 21 hien dong goi y "duong cong tu ve ngay truoc
+-- khi nap hat" (lam nong co khi 20-30 phut voi do thi trong). $816 nam trong $811..$819 board khong ghi.
+local DT_TRONG = 816
+wr(DT_TRONG, 0)
 local stCu, stXoa, stXoa2 = -1, 0, 0
 local function xoaKhiStart()
-    local st = rd(628)
+    local st = rd(848)
     if st == 1 and stCu == 0 then
         wr(1721, 1); stXoa = 2
         wr(1723, 1); stXoa2 = 2
         wr(1722, 4); dtGiuGoc = 16
+        if rd(835) ~= 1 then wr(DT_TRONG, 1) end       -- dang ghi roi (Start khi do thi da bat) thi diem toi ngay, khong goi y
     end
     stCu = st
     if stXoa > 0 then stXoa = stXoa - 1; if stXoa == 0 then wr(1721, 0) end end
@@ -116,10 +121,10 @@ end
 
 local function doThi()
     xoaKhiStart()
-    local m = rd(MOC + 600)
+    local m = rd(MOC + 820)
     if m > mocGiay then mocGiay = m end
     if m > mocMau then mocMau = m end
-    local co = rd(615)
+    local co = rd(835)
     if co == 1 and dtCo == 0 then dtBatDau() end
     dtCo = co
     if dtGiuGoc > 0 then dtGiuGoc = dtGiuGoc - 1; if dtGiuGoc == 0 then wr(1722, 0) end end
@@ -131,7 +136,7 @@ local function doThi()
     end
     if co == 1 then
         dtDongHo()
-        if tpGiay == nil and rd(614) == 2 then tpGiay = dtGiay end
+        if tpGiay == nil and rd(834) == 2 then tpGiay = dtGiay end
     end
     local t = dtGiay + dtPhan
     if dtXoa > 0 then                                        -- giu bit xoa 2 nhip roi ha, nhip sau moi ghi
@@ -161,13 +166,14 @@ local function doThi()
     elseif dtI * dtP <= t then                               -- diem song: so hien tai, BT moc = lon nhat tu diem truoc
         for k = 0, 12 do wr(1700 + k, 0) end
         for _, k in ipairs(KENH) do
-            local v = (k == MOC) and mocMau or rd(600 + k)
+            local v = (k == MOC) and mocMau or rd(820 + k)
             if k == ROR and tpGiay == nil then v = 0 end
             wr(1700 + k, v)
         end
         mocMau = 0
         wr(1720, 1); dtXung = 1
         dtI = dtI + 1
+        wr(DT_TRONG, 0)
     end
     wr(700, dtCap); wr(701, dtVeLai and dtJ or dtI); wr(702, dtVeLai and 1 or 0); wr(703, dtLan); wr(704, dtGiay)
 end

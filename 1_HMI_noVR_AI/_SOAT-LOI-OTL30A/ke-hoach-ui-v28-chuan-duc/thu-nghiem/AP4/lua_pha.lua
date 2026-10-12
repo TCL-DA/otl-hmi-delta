@@ -15,10 +15,10 @@ local PHA_MOI = 8                                     -- START = 1 lien tuc 8 nh
 local phaDem = 0
 local function phaGhi(a, v) if rd(a) ~= v then wr(a, v) end end
 local function phaView()
-    -- 10/10 rang that: luc LAM NONG board ghi thoi gian lam nong vao W40068 / W40069 -> chi tinh khi dang co me ($628 = START).
+    -- 10/10 rang that: luc LAM NONG board ghi thoi gian lam nong vao W40068 / W40069 -> chi tinh khi dang co me ($848 = START).
     -- Rang that LO47: 36 s sau xa, dung luc DONG CUA XA (ma 89), so me vua rang bi xoa -> ban nay KHONG xoa theo co lam nong /
     -- thoi gian bat thuong nua: moi nhip deu tinh lai tu T / Y / F, ngoai me thi GIU nguyen; chi xoa khi sang me moi that.
-    if rd(628) ~= 1 then
+    if rd(848) ~= 1 then
         phaDem = 0
         return
     end

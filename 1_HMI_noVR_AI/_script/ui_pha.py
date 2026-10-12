@@ -173,16 +173,16 @@ def dung(kit):
         kit.hop(SID, j, (x0, y0 - 2, x1, y1 - 2))
     _gop_the(kit)
     _bo_trung(kit)
-    # rãnh xám nhạt rồi 3 đèn đoạn: đỏ dưới, nâu, xanh trên — ngay dưới hàng mốc, trong thẻ tiến trình
+    # rãnh xám nhạt rồi 3 đèn đoạn: nâu đậm (Z43, trước: đỏ) dưới, nâu, xanh trên — ngay dưới hàng mốc, trong thẻ tiến trình
     _chep_hinh(kit, '9', (X0, Y0, X1, Y1), T.XAM_NHAT, 3)
-    _den_doan(kit, '$900', T.DO, 'do')
+    _den_doan(kit, '$900', T.NAU_DAM, 'do')          # Z43 V7: Phát triển NÂU ĐẬM (hạt sẫm dần) — đỏ để dành cho báo động / nút chính
     _den_doan(kit, '$901', T.NAU, 'nau')
     _den_doan(kit, '$902', T.XANH, 'xanh')
     # Phát triển đọc thẳng board (W40080 / 81 phút / giây DEV + W40079 % DEV) như ô DEV: panel thật 10/10 sau khởi động Lua
-    # xoá $689 / $690 nhưng % còn -> '00:00 · 27.5 %' lệch ô DEV 03:40
+    # xoá $909 / $910 nhưng % còn -> '00:00 · 27.5 %' lệch ô DEV 03:40
     # ba nhóm thẳng cột mốc kết thúc giai đoạn: Sấy dưới Nạp..DE, Maillard dưới DE..FCs, Phát triển dưới FCs..Xả
     _nhom(kit, X0, 'Drying', 'Sấy', None, None, '$905', mau_o=T.XANH)          # giờ Sấy = giờ DE ở hàng mốc
     _nhom(kit, 268, 'Maillard', 'Maillard', '$906', '$907', '$908', mau_o=T.NAU)
-    _nhom(kit, 478, 'Development', 'Phát triển', '{Link2}1@W40080', '{Link2}1@W40081', '{Link2}1@W40079', mau_so='state-fault', mau_o=T.DO, pct_le=1)
+    _nhom(kit, 478, 'Development', 'Phát triển', '{Link2}1@W40080', '{Link2}1@W40081', '{Link2}1@W40079', mau_so='ink', mau_o=T.NAU_DAM, pct_le=1)
     G3.noi_cuoi_macro(kit, 'ClockMacro', MACRO)
     return {'thanh': '3 den x %d buoc' % BUOC, 'do_thi': '(11, 154, 715, 505)', 'the': 'gop 8..118 + 126..508'}

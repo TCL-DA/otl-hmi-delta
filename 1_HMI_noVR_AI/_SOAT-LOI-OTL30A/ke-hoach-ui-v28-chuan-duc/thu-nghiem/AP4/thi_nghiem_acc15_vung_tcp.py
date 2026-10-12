@@ -84,6 +84,18 @@ class Mb:
         r = self._hoi(struct.pack('>BHHB', 16, dau, n, 2 * n) + struct.pack('>%dH' % n, *vals))
         return r if r is None or isinstance(r, tuple) else True
 
+    def goc(self):
+        """Z40 (10/10/2026): địa chỉ đầu KHỐI số liệu nội bộ của bản HMI đang chạy. Bản từ ZOOM51 dời khối $600..$699 sang
+        $820..$919 (board ghi đè $600..$809) và ghi ô đánh dấu $819 = 820; bản cũ: $819 = 0 hoặc ngoại lệ Modbus -> 600."""
+        if getattr(self, '_goc', None) is None:
+            r = self.doc(3, 819, 1)
+            self._goc = 820 if (isinstance(r, list) and r[0] == 820) else 600
+        return self._goc
+
+    def o(self, n):
+        """Địa chỉ THẬT của ô gốc n (viết theo khối cũ 600..699) trên bản HMI đang chạy; ô ngoài khối trả nguyên."""
+        return n + self.goc() - 600 if 600 <= n <= 699 else n
+
     def ghi_coil(self, dau, on):
         r = self._hoi(struct.pack('>BHH', 5, dau, 0xFF00 if on else 0))
         return r if r is None or isinstance(r, tuple) else True

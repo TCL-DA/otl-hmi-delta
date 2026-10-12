@@ -43,7 +43,7 @@ def chup(ten):
 
 
 def trang_thai():
-    return dict(gd=rd(664), kinh=rd(665), cham=rd(666), cau=rd(667), muc=rd(670, 4))
+    return dict(gd=rd(884), kinh=rd(885), cham=rd(886), cau=rd(887), muc=rd(890, 4))
 
 
 E.emu_start(build=BUILD, state='_thu_tai_khoan', fresh_state=True, m_profile=True)
@@ -62,11 +62,11 @@ try:
     board(START=0, dry=0, mail=0, dev=0, quat=0, xa=0, bt=320, gas=0, gio=0, trong=0, hoso=0)
     wr(955, 1111)
     time.sleep(5)
-    kiem('T0 thợ đăng nhập, chưa có hồ sơ -> câu 7, giai đoạn 0', rd(926) == 1 and rd(664) == 0 and rd(667) == 7, trang_thai())
+    kiem('T0 thợ đăng nhập, chưa có hồ sơ -> câu 7, giai đoạn 0', rd(926) == 1 and rd(884) == 0 and rd(887) == 7, trang_thai())
     chup('t0_chua-co-ho-so')
     board(hoso=1)
     time.sleep(3)
-    kiem('T1 có hồ sơ -> câu 0 (Ready), mức nhiệt 1', rd(667) == 0 and rd(670) == 1, trang_thai())
+    kiem('T1 có hồ sơ -> câu 0 (Ready), mức nhiệt 1', rd(887) == 0 and rd(890) == 1, trang_thai())
     chup('t1_san-sang')
     board(START=1, bt=1480, gas=600, gio=400, trong=600)
     time.sleep(3)
@@ -84,12 +84,12 @@ try:
     s = trang_thai()
     kiem('T4 cờ Maillard -> giai đoạn 3; BT 176 °C = mức 4', s['gd'] == 3 and 7 <= s['kinh'] <= 9 and s['muc'][0] == 4, s)
     chup('t4_chuyen-nau_a')
-    k1 = rd(665)
+    k1 = rd(885)
     time.sleep(0.6)
     chup('t4_chuyen-nau_b')
-    k2 = rd(665)
+    k2 = rd(885)
     time.sleep(0.6)
-    k3 = rd(665)
+    k3 = rd(885)
     kiem('T4b ô kính đổi khung (hạt xoay)', len({k1, k2, k3}) >= 2, (k1, k2, k3))
     board(dev=1, bt=2030, gas=300, gio=900)
     time.sleep(3)

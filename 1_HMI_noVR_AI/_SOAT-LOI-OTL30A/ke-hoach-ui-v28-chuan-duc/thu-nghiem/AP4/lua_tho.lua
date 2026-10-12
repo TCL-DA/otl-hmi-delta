@@ -1,14 +1,14 @@
 -- ===== Z19 (09/10/2026) MAN THO: giai doan rang + muc 0..5 thay cho con so (chu may: "thay % gas thanh muc gas 5 muc",
 -- "gian do thi giau di, thay bang giai doan rang") =====
 -- Vao (macro dong ho chep tu board, Lua chi doc $):
---   $628 START (W40001) . $660 / $661 / $662 co Dry / Maillard / DEV (W40094..96, firmware updateRoastPhaseFlags)
---   $663 quat lam nguoi (W40005) . $939 da xa (BT luc Drop != 0, xoa khi me moi) . $935 chua co ho so
---   $601 BT x10 . $605 gio % x10 . $606 trong % x10 . $607 gas % x10
+--   $848 START (W40001) . $880 / $881 / $882 co Dry / Maillard / DEV (W40094..96, firmware updateRoastPhaseFlags)
+--   $883 quat lam nguoi (W40005) . $939 da xa (BT luc Drop != 0, xoa khi me moi) . $935 chua co ho so
+--   $821 BT x10 . $825 gio % x10 . $826 trong % x10 . $827 gas % x10
 -- Ra (den nhieu trang thai tren man 2, chi hien voi tho - ui_tho.py):
---   $664 giai doan 0 cho . 1 lam nong . 2 lam kho . 3 chuyen nau . 4 phat trien . 5 lam nguoi . 6 xong me
---   $665 anh o kinh 0 trong . 1 + (gd - 1) * 3 + khung (khung 0..2 doi moi ~0,5 s) . 16 xong me (dung yen)
---   $666 cham hoat dong 0 dung . 1..3   $667 cau huong dan = giai doan, 7 = chua co ho so
---   $670 muc nhiet trong 1..5 . $671 gas . $672 gio . $673 trong (0..5; 0 = tat)
+--   $884 giai doan 0 cho . 1 lam nong . 2 lam kho . 3 chuyen nau . 4 phat trien . 5 lam nguoi . 6 xong me
+--   $885 anh o kinh 0 trong . 1 + (gd - 1) * 3 + khung (khung 0..2 doi moi ~0,5 s) . 16 xong me (dung yen)
+--   $886 cham hoat dong 0 dung . 1..3   $887 cau huong dan = giai doan, 7 = chua co ho so
+--   $890 muc nhiet trong 1..5 . $891 gas . $892 gio . $893 trong (0..5; 0 = tat)
 local thoN = 0
 local function thoMucPct(x10)
     if x10 == 0 or x10 > 60000 then return 0 end
@@ -26,11 +26,11 @@ local function thoMucNhiet(bt10)
 end
 local function thoView()
     local gd, cau
-    if rd(628) == 1 then
-        if rd(662) ~= 0 then gd = 4 elseif rd(661) ~= 0 then gd = 3 elseif rd(660) ~= 0 then gd = 2 else gd = 1 end
+    if rd(848) == 1 then
+        if rd(882) ~= 0 then gd = 4 elseif rd(881) ~= 0 then gd = 3 elseif rd(880) ~= 0 then gd = 2 else gd = 1 end
         cau = gd
     elseif rd(939) ~= 0 then
-        if rd(663) ~= 0 then gd = 5 else gd = 6 end
+        if rd(883) ~= 0 then gd = 5 else gd = 6 end
         cau = gd
     else
         gd = 0
@@ -45,6 +45,6 @@ local function thoView()
     elseif gd == 6 then
         kinh = 16
     end
-    wr(664, gd); wr(665, kinh); wr(666, cham); wr(667, cau)
-    wr(670, thoMucNhiet(rd(601))); wr(671, thoMucPct(rd(607))); wr(672, thoMucPct(rd(605))); wr(673, thoMucPct(rd(606)))
+    wr(884, gd); wr(885, kinh); wr(886, cham); wr(887, cau)
+    wr(890, thoMucNhiet(rd(821))); wr(891, thoMucPct(rd(827))); wr(892, thoMucPct(rd(825))); wr(893, thoMucPct(rd(826)))
 end

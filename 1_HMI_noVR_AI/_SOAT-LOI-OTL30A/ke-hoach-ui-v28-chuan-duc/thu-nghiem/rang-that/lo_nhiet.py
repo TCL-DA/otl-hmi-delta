@@ -140,8 +140,8 @@ def main():
         loi = ''
         try:
             mb = mb or Mb(IP)
-            v = mb.doc(3, 600, 28)
-            o3 = mb.doc(3, 650, 3)                 # $650 relay gas · $651 START · $652 làm nóng (bản thử LO)
+            v = mb.doc(3, mb.o(600), 28)            # Z40: mb.o() tự chọn khối $600 (bản HMI cũ) hay $820 (từ ZOOM51) theo ô $819
+            o3 = mb.doc(3, mb.o(650), 3)           # $650 relay gas · $651 START · $652 làm nóng (bản thử LO; bản mới $870..$872)
         except Exception as ex:  # noqa: BLE001
             mb, v, o3, loi = None, None, None, 'doc: %s' % ex
         if not (isinstance(o3, list) and len(o3) == 3):

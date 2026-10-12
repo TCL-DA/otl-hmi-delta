@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Z35 — chụp màn Làm nóng (14) ở 5 trạng thái trên HMIApp: ghi giả W40040 (đang làm nóng), W40060 (có lửa), W40125 (%),
-$629 (mồi lửa hỏng) rồi đọc lại $674 / $675 do macro tính.
+$849 (mồi lửa hỏng) rồi đọc lại $894 / $895 do macro tính.
     python chup_lam_nong_emu.py <build> <thư mục ảnh>"""
 import os
 import sys
@@ -12,7 +12,7 @@ import t_emu as E  # noqa: E402
 
 BUILD, RA = sys.argv[1], sys.argv[2]
 os.makedirs(RA, exist_ok=True)
-# (W40040 làm nóng, W40060 lửa, W40061 BT ×10, $629 hỏng, ảnh, $675 mong, $674 mong) — đích $M52 = 210: % = (BT-30)/(180)
+# (W40040 làm nóng, W40060 lửa, W40061 BT ×10, $849 hỏng, ảnh, $895 mong, $894 mong) — đích $M52 = 210: % = (BT-30)/(180)
 CA = ((0, 0, 300, 0, 'b0_dung', 0, 0), (1, 0, 400, 0, 'b1_moi-lua', 1, 0), (1, 1, 1560, 0, 'b2_lam-nong', 2, 7),
       (1, 1, 2100, 0, 'b3_dat', 3, 10), (0, 0, 300, 1, 'b4_moi-hong', 4, 0))
 
@@ -33,13 +33,13 @@ def main():
             E.emu_write('W40060', [lua])
             E.emu_write('W40061', [pt])
             E.emu_write('$M52', [210])
-            E.emu_write('$629', [hong])
+            E.emu_write('$849', [hong])
             time.sleep(2.5)
-            b, o = E.emu_read('$675', 1)['values'][0], E.emu_read('$674', 1)['values'][0]
+            b, o = E.emu_read('$895', 1)['values'][0], E.emu_read('$894', 1)['values'][0]
             E.emu_shot('%s/%s.png' % (RA, ten))
             ok = (b, o) == (b_mong, o_mong)
             dat += ok
-            print('%s %s: $675=%d $674=%d (mong %d / %d)' % ('DAT' if ok else 'LOI', ten, b, o, b_mong, o_mong), flush=True)
+            print('%s %s: $895=%d $894=%d (mong %d / %d)' % ('DAT' if ok else 'LOI', ten, b, o, b_mong, o_mong), flush=True)
     finally:
         E.emu_stop()
         print('KET QUA lam nong: %d/%d dat' % (dat, len(CA)), flush=True)

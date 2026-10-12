@@ -3,8 +3,8 @@
 Chủ máy: "dùng UX UI pro max cải tiến mấy cái nút này xịn xò hơn nữa, có chất riêng với OTL hơn, tone màu đỏ, xanh đen xám …
 phối cho đẹp". Soát bằng skill ui-ux-pro-max:
   · bảng màu 'Premium dark + action red': #0F172A / #1E293B / #334155 / #CBD5E1 + đỏ #DC2626 (đỏ thương hiệu OTL)
-  · active-state: mục đang mở = ô sáng hơn + GẠCH CHÂN ĐỎ + chữ trắng đậm (không chỉ đổi màu nền)
-  · color-not-only: ô lệnh BẬT = vạch đỏ trên đỉnh + đèn ĐẶC có quầng + icon trắng; TẮT = đèn VÒNG RỖNG xám
+  · (LỊCH SỬ Z21 — đã bỏ) gạch chân đỏ mục đang mở, vạch đỏ trên đỉnh ô bật. ⛔ Z43 11/10/2026 chủ máy CẤM TUYỆT ĐỐI vạch /
+    dải màu ở mép nút hay thẻ; nay: mục đang mở = đảo màu CẢ Ô, ô lệnh bật = đổi màu CẢ Ô (xem bảng C bên dưới)
   · touch-target / touch-spacing: giữ nguyên ô 86–88 × 70 và khe 14 (không dời nút -> bài thử chạm giữ nguyên toạ độ)
   · bỏ kiểu 'Liquid Glass' skill gợi ý: Delta không vẽ mờ / trong suốt, màn xưởng cần nét (chuẩn máy thắng chuẩn web)
 Chỉ VẼ LẠI mặt ảnh + màu chữ của các phần tử dock sẵn có (không thêm nút, không đổi địa chỉ / khoá), cộng MỘT dải nền xanh đen
@@ -27,23 +27,32 @@ OTL_NAV = ('SETTING', 'list open', 'BURNER ERROR')
 OTL_LENH = ('BURNER OFF', 'CHARGE OFF', 'DROP OFF', 'ESCAPE OFF', 'COOLING OFF', 'MIXER OFF', 'AFTERBURNER_OFF')
 ICON_LENH_CAO, ICON_LENH_RONG = 20, 44           # icon ô lệnh CĂN GIỮA trên: cao 20 (nhãn 2 dòng bắt đầu ở +22) · rộng tối đa 44
 # Z25 (chủ máy 10/10: 'phối lại màu toàn bộ app theo màu đỏ, đen nhám, xám, nâu, xanh dương'): bảng màu chung theme_otl
-C = {'nen': T.DEN,                # dải dock — ĐEN NHÁM
-     'o': T.O,                    # ô
-     'o-vien': T.O_VIEN,          # viền ô
-     'o-mo': '#FFFFFF',           # Z23: mục đang mở = ô TRẮNG đảo màu, icon + chữ xanh đen (đỏ để riêng cho 'đang bật')
-     'o-mo-vien': '#FFFFFF',
-     'chu-o-mo': T.DEN,
-     'icon': T.XAM_SANG,          # icon ô tắt
-     'chu': '#FFFFFF',            # Z23: nhãn TRẮNG ở mọi ô — đọc được trên cả ô xanh đen (14,7 : 1) lẫn ô đỏ bật (4,8 : 1)
-     'chu-mo': T.DEN,             # nhãn mục đang mở (trên ô trắng)
+# Z43 (11/10/2026) BỘ ÁO V7 — chủ máy bỏ màu đen; xám + đỏ chủ đạo; CẤM vạch màu ở mép nút. Tách nhóm bằng NỀN CẢ Ô:
+# điều hướng = ô xám đá, lệnh máy = ô trắng icon đỏ; mục đang mở = đảo màu cả ô (than đá, chữ trắng); lệnh ĐANG BẬT = cả ô đỏ nhạt
+# viền đỏ + icon đỏ đậm (nhãn dock là chữ tĩnh MỘT màu cho cả hai trạng thái nên nhãn than đá đọc được trên cả ô trắng lẫn đỏ nhạt).
+C = {'nen': T.DA_DAI,             # dải dock — xám đá
+     'o': T.DA,                   # ô điều hướng
+     'o-vien': T.DA_VIEN,         # viền ô (3,2 : 1 trên dải)
+     'o-mo': T.CHU_2,             # mục đang mở = đảo màu cả ô
+     'o-mo-vien': T.CHU_2,
+     'chu-o-mo': '#FFFFFF',       # icon trên ô đang mở
+     'icon': T.CHU,               # icon ô điều hướng
+     'chu': T.CHU,                # nhãn ở mọi ô (9,3 : 1 trên trắng · 7,9 : 1 trên xám đá · 7 : 1 trên đỏ nhạt)
+     'chu-mo': '#FFFFFF',         # nhãn mục đang mở (trên ô than đá 7,6 : 1)
+     'lenh': '#FFFFFF',           # ô lệnh máy (tắt)
+     'lenh-icon': T.DO,           # icon ô lệnh (tắt)
+     'bat': T.DO_BAT,             # ô lệnh ĐANG BẬT
+     'bat-icon': T.DO_DAM,
      'do': T.DO,                  # đỏ nhấn OTL
-     'vach': T.O_VIEN}            # vạch chia nav | lệnh
+     'tren': T.DA_NHAT,           # dải trạng thái góc trên phải
+     'vach': T.DA_400}            # vạch chia nav | lệnh
 DAI = (0, 512, 1024, 600)
 # mục 'Cài đặt' của dock sáng cả khi đang ở màn 31 Tài khoản (con của Cài đặt; ui_g4g.MAN_CAI_DAT chưa có 31) — nối SAU khối
 # L47 ($940 = $941) của macro đồng hồ
 MACRO = '#v28 Z21 dock: muc Cai dat dang mo ca o man 31 (Tai khoan)\nIF {Link2}1@W40022 == 31\n\t$940 = 1\nENDIF\n'
 BO = 6
 Y_ICON = 3                        # = ui_parts_v28.o_lenh với Noto Sans
+FONT_DAM = 'C:/Windows/Fonts/NotoSans-Bold.ttf'      # như ui_tai_khoan (font của HMI, chữ vẽ thẳng vào ảnh)
 
 
 def so(hexm):
@@ -82,19 +91,30 @@ def hop_icon_lenh(j, S=4):
 
 
 def ve_lenh(j, bat, w=88, h=70):
-    """TẮT: ô xanh đen + icon OTL xám sáng. BẬT: CẢ Ô ĐỎ OTL + icon trắng (quy ước 'ON đỏ, OFF đen' chủ máy chốt 02/10)."""
+    """Z43 V7 — TẮT: ô trắng viền xám đá + icon ĐỎ. BẬT: CẢ Ô đỏ nhạt + viền đỏ 2 px quanh ô + icon đỏ đậm
+    (đổi màu cả ô, không vạch mép — chủ máy cấm vạch màu ở mép nút 11/10)."""
     def ve(d, S):
-        _o(d, S, w, h, C['do'] if bat else C['o'], C['do'] if bat else C['o-vien'])
-        ic = ID.anh(ICON_LENH[j], '#FFFFFF' if bat else C['icon'], ICON_LENH_CAO, S)
+        if bat:
+            d.rounded_rectangle([0, 0, w * S - 1, h * S - 1], radius=BO * S, fill=C['do'])
+            d.rounded_rectangle([2 * S, 2 * S, w * S - 1 - 2 * S, h * S - 1 - 2 * S], radius=(BO - 2) * S, fill=C['bat'])
+        else:
+            _o(d, S, w, h, C['lenh'], C['o-vien'])
+        ic = ID.anh(ICON_LENH[j], C['bat-icon'] if bat else C['lenh-icon'], ICON_LENH_CAO, S)
         d._image.paste(ic, (int((w * S - ic.width) / 2), 4 * S), ic)
+        if bat:
+            # Z44 (11/10/2026) luật sách 'run-state-brightness' (Hollifield HPHMI): đang chạy = cả ô sáng lên + CHỮ trạng thái,
+            # không chỉ đổi màu. Chữ 'ON' bên trái icon (icon 20 px nằm giữa, hai bên trống 30 px; đèn 'có lửa' W40060 đè đúng
+            # chỗ icon nên không đụng chữ). Đỏ đậm trên đỏ nhạt 7,6 : 1. 'ON' dùng chung cho hai ngôn ngữ.
+            from PIL import ImageFont
+            d.text((7 * S, (4 + ICON_LENH_CAO / 2.0) * S), 'ON', font=ImageFont.truetype(FONT_DAM, 13 * S), fill=C['bat-icon'], anchor='lm')
     return ve
 
 
 def ve_lua(w, h):
-    """Đèn 'có lửa' (W40060) đè đúng chỗ icon Lệnh gas: ngọn lửa ĐẶC (FLAME) trắng trên ô đỏ — lửa viền = chưa cháy."""
+    """Đèn 'có lửa' (W40060) đè đúng chỗ icon Lệnh gas: ngọn lửa ĐẶC đỏ trên nền ô đang bật (đỏ nhạt) — lửa viền = chưa cháy."""
     def ve(d, S):
-        d.rectangle([0, 0, w * S, h * S], fill=C['do'])
-        ic = ID.anh('lua-dac', '#FFFFFF', int(round(h)), S)
+        d.rectangle([0, 0, w * S, h * S], fill=C['bat'])
+        ic = ID.anh('lua-dac', C['do'], int(round(h)), S)
         d._image.paste(ic, (int((w * S - ic.width) / 2), int((h * S - ic.height) / 2)), ic)
     return ve
 
@@ -134,17 +154,19 @@ def dai_tren(kit):
         o = day * S / 2.0
         d.rounded_rectangle([o, o, ww * S - o - 1, hh * S - o - 1], radius=r * S, fill=nen,
                             outline=vien, width=int(round(day * S)) if vien else 0)
-    p0 = kit.mat_anh('dai-chip_0', w, h, lambda d, S: khung(d, S, w, h, C['nen'], '#FFFFFF', 1.5), nen=C['nen'])
-    p1 = kit.mat_anh('dai-chip_1', w, h, lambda d, S: khung(d, S, w, h, '#FFFFFF', None, 0), nen=C['nen'])
+    # Z43 V7: dải SÁNG (xám đá nhạt); chip chế độ viền + chữ ĐỎ, trạng thái 1 = cả chip đỏ chữ trắng; huy hiệu cảnh báo viền xám,
+    # icon than đá, có cảnh báo = cả huy hiệu đỏ icon trắng
+    p0 = kit.mat_anh('dai-chip-v7_0', w, h, lambda d, S: khung(d, S, w, h, C['tren'], C['do'], 1.5), nen=C['tren'])
+    p1 = kit.mat_anh('dai-chip-v7_1', w, h, lambda d, S: khung(d, S, w, h, C['do'], None, 0), nen=C['tren'])
 
     def hh_(dac):
         def ve(d, S):
-            khung(d, S, w2, h2, C['do'] if dac else C['nen'], None if dac else '#CBD5E1', 1)
-            ic = ID.anh('canh-bao', '#FFFFFF', 20, S)                              # tam giác cảnh báo — bộ icon dock
+            khung(d, S, w2, h2, C['do'] if dac else C['tren'], None if dac else T.DA_VIEN, 1)
+            ic = ID.anh('canh-bao', '#FFFFFF' if dac else T.CHU, 20, S)          # tam giác cảnh báo — bộ icon dock
             d._image.paste(ic, (int((12 + (24 - ic.width / S) / 2) * S), 5 * S), ic)
         return ve
-    b0 = kit.mat_anh('dai-huy-hieu_0', w2, h2, hh_(False), nen=C['nen'])
-    b1 = kit.mat_anh('dai-huy-hieu_1', w2, h2, hh_(True), nen=C['nen'])
+    b0 = kit.mat_anh('dai-huy-hieu-v7_0', w2, h2, hh_(False), nen=C['tren'])
+    b1 = kit.mat_anh('dai-huy-hieu-v7_1', w2, h2, hh_(True), nen=C['tren'])
     dem = {'nen': 0, 'chip': 0, 'huy-hieu': 0}
     kit.flush()
     for s in range(0, 200):
@@ -154,16 +176,19 @@ def dai_tren(kit):
         except Exception:
             continue
         for i in _tim(kit, sid, lambda g, hop, sts: g('Type') == '10' and g('SubType') == '2' and hop == (732, 8, 284, 40)):
-            kit.op('set_state', sid=sid, index=i, props=dict({k_: so(C['nen']) for k_ in K.FILLK}, FontColor=so(C['nen'])))
+            kit.op('set_state', sid=sid, index=i, props=dict({k_: so(C['tren']) for k_ in K.FILLK}, FontColor=so(T.DA_400)))
             dem['nen'] += 1
         for i in _tim(kit, sid, lambda g, hop, sts: g('Type') == '2' and hop == (738, 13, 164, 30)):
             kit.dat_anh(sid, i, p0, states=[0])
             kit.dat_anh(sid, i, p1, states=[1])
-            kit.op('set_state', sid=sid, index=i, state=1, props={'FontColor': so(C['nen'])})
+            kit.op('set_state', sid=sid, index=i, state=0, props={'FontColor': so(C['do'])})
+            kit.op('set_state', sid=sid, index=i, state=1, props={'FontColor': so('#FFFFFF')})
             dem['chip'] += 1
         for i in _tim(kit, sid, lambda g, hop, sts: g('Type') == '2' and hop == (912, 13, 98, 30)):
             kit.dat_anh(sid, i, b0, states=[0])
             kit.dat_anh(sid, i, b1, states=[1])
+            kit.op('set_state', sid=sid, index=i, state=0, props={'FontColor': so(T.CHU)})
+            kit.op('set_state', sid=sid, index=i, state=1, props={'FontColor': so('#FFFFFF')})
             dem['huy-hieu'] += 1
     if not dem['nen'] or dem['chip'] < dem['nen']:
         raise K.LoiKit('dải trạng thái: %r' % dem)
@@ -178,7 +203,7 @@ def dung(kit):
                 for j, ic in enumerate(ICON_LENH) for b in (0, 1)}
     lw, lh = hop_icon_lenh(0)
     lw, lh = int(round(lw)), int(round(lh))
-    anh_lua = kit.mat_anh('dock2-lua_%dx%d' % (lw, lh), lw, lh, ve_lua(lw, lh), nen=C['do'])
+    anh_lua = kit.mat_anh('dock2-lua_%dx%d' % (lw, lh), lw, lh, ve_lua(lw, lh), nen=C['bat'])
     dem = {'nav': 0, 'lenh': 0, 'nhan': 0, 'den': 0}
     for sid in MAN_DOCK:
         # dải nền xanh đen — thêm rồi đẩy xuống DƯỚI CÙNG thứ tự vẽ (mọi phần tử khác nằm trên)
@@ -209,8 +234,8 @@ def dung(kit):
             dem['den'] += 1
         for i in _tim(kit, sid, lambda g, hop, sts: g('Type') == '2' and g('ReadVar') == '$940.0' and hop[1] == 565):
             kit.hop(sid, i, (12, 544, 90, 588))
-            for st in (0, 1):
-                kit.op('set_state', sid=sid, index=i, state=st, props={'FontColor': so(C['chu-mo'])})   # chữ xanh đen trên ô trắng
+            for st in (0, 1):                                              # Z43 V7: tắt = chữ than đá, mở = chữ trắng trên ô than đá
+                kit.op('set_state', sid=sid, index=i, state=st, props={'FontColor': so(C['chu-mo'] if st else C['chu'])})
             dem['den'] += 1
         for j in range(7):
             x = 308 + 102 * j

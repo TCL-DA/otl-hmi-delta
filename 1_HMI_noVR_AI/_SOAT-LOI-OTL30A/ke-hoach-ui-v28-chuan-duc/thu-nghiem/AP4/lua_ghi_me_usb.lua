@@ -8,6 +8,8 @@
 --   1000 + b*32 : tom tat me b  [0 so me, 1 nam%100, 2 thang, 3 ngay, 4 gio, 5 phut, 6 giay, 7/8 ban ghi dau (lo/hi),
 --                 9 so ban ghi, 10 BT charge, 11 BT TP, 12 giay TP, 13 BT DE, 14 giay DE, 15 BT FCs, 16 giay FCs,
 --                 17 BT drop, 18 giay drop, 19 max RoR, 20 giay TP->max, 21 xong(1), 22 giay tu Start toi Charge]
+--   12/10 (ban HMI tu LO65): o tom tat ghi VONG, me b nam o (b-1) % 3092 + 1 (o 3093 cham vung su kien 100000) — doan
+--                 thay the nam o ui_zoom.VONG_TOM_TAT, web doc bang panel_web.o_tom_tat
 --   6/7 = tong so su kien (lo/hi); 100000 + k*4 : su kien k [ma trang thai board, nam%100*100+thang,
 --                 ngay*100+gio, phut*100+giay]  (ma lay tu $626 = W40041, ghi moi lan doi)
 --   400000 + i*10 : ban ghi i [0 so me, 1 giay tu Start, 2 BT, 3 ET, 4 RoR BT, 5 gas, 6 gio, 7 trong, 8 ma moc, 9 max RoR]

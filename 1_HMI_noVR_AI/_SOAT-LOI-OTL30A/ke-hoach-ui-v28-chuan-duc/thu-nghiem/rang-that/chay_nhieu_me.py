@@ -25,7 +25,8 @@ ENV = dict(os.environ, PYTHONIOENCODING='utf-8', OTL_LO_ET='1', OTL_LO_F_RONG='1
 def doc():
     for _ in range(40):
         try:
-            return Mb('169.254.116.153').doc(3, 600, 28), Mb('169.254.116.153').doc(3, 650, 3)
+            m = Mb('169.254.116.153')              # Z40: m.o() chọn khối $600 (bản cũ) / $820 (bản mới)
+            return m.doc(3, m.o(600), 28), m.doc(3, m.o(650), 3)
         except Exception:  # noqa: BLE001
             time.sleep(3)
     return None, None

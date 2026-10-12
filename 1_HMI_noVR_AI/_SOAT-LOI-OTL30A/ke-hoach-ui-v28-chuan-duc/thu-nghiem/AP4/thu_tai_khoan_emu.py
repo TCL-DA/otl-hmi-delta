@@ -96,8 +96,8 @@ def co():
 
 
 def sk():
-    """(mã sự kiện tài khoản gần nhất, tổng số) — Lua ghi $641 / $642 song song với thẻ nhớ USB."""
-    return rd(641), rd(642)
+    """(mã sự kiện tài khoản gần nhất, tổng số) — Lua ghi $861 / $862 song song với thẻ nhớ USB."""
+    return rd(861), rd(862)
 
 
 def nk(ten, ma_mong):
@@ -141,7 +141,7 @@ def t3():
     kiem('T3 gõ PIN 1111 bằng bàn phím: người 2, vai công nhân', (c['dn'], c['chu'], c['nguoi'], c['cn']) == (1, 0, 2, 1), c)
     kiem('T3b công nhân: máy tự chuyển AUTO (W40023 = 1), khoá đổi chế độ', W(40023) == 1 and c['khoa_cd'] == 1, W(40023))
     kiem('T3c đếm sai về 0 sau khi vào đúng', c['sai'] == 0 and c['tb'] == 0, c)
-    kiem('T3d web đọc được người đang đăng nhập ($619 = 2)', rd(619) == 2, rd(619))
+    kiem('T3d web đọc được người đang đăng nhập ($839 = 2)', rd(839) == 2, rd(839))
     nk('đăng nhập người 2', 9000 + 1 * 16 + 2)
 
 
@@ -169,12 +169,12 @@ def t5():
 
 
 def doi_pin(cu, moi, lai):
-    wr(630, cu)
-    wr(631, moi)
-    wr(632, lai)
-    wr(633, 1)
+    wr(850, cu)
+    wr(851, moi)
+    wr(852, lai)
+    wr(853, 1)
     time.sleep(4.0)
-    return rd(634)
+    return rd(854)
 
 
 def t6():
@@ -217,7 +217,7 @@ def t8():
     time.sleep(1)
     chup('t8_chu-xuong-man-rang')
     kiem('T8 PIN 2026: người 1, vai chủ xưởng, không che', (c['dn'], c['chu'], c['nguoi'], c['cn']) == (1, 1, 1, 0), c)
-    kiem('T8c thông báo đổi PIN của người trước đã xoá ($634 = 0)', rd(634) == 0, rd(634))
+    kiem('T8c thông báo đổi PIN của người trước đã xoá ($854 = 0)', rd(854) == 0, rd(854))
     E.emu_write('W40023', [0])
     time.sleep(3.0)
     kiem('T8b chủ xưởng: Manual giữ nguyên (không ép AUTO)', W(40023) == 0, W(40023))
@@ -249,23 +249,23 @@ def t13():
     go(o_pin(3), 500)
     time.sleep(1.5)
     chup('t13_pin-ngan')
-    kiem('T13a chủ xưởng đặt PIN người 3 = 500 -> từ chối (bit 0)', rd(635) == 1, rd(635))
+    kiem('T13a chủ xưởng đặt PIN người 3 = 500 -> từ chối (bit 0)', rd(855) == 1, rd(855))
     nk('bảng bị từ chối (người 3)', 9000 + 11 * 16 + 3)
     time.sleep(6.5)
-    kiem('T13b dòng báo tự tắt sau 6 s', rd(635) == 0, rd(635))
+    kiem('T13b dòng báo tự tắt sau 6 s', rd(855) == 0, rd(855))
     go(o_pin(3), 3333)
     time.sleep(1.5)
     chup('t13_pin-trung')
-    kiem('T13c PIN người 3 = 3333 (trùng người 2) -> từ chối (bit 1)', rd(635) == 2, rd(635))
+    kiem('T13c PIN người 3 = 3333 (trùng người 2) -> từ chối (bit 1)', rd(855) == 2, rd(855))
     go(o_vai(1), 1)
     time.sleep(1.5)
     chup('t13_ha-chu-xuong-cuoi')
     c = co()
-    kiem('T13d hạ vai chủ xưởng CUỐI CÙNG (người 1) -> từ chối (bit 2), vẫn là chủ xưởng', rd(635) == 4 and c['chu'] == 1, (rd(635), c))
+    kiem('T13d hạ vai chủ xưởng CUỐI CÙNG (người 1) -> từ chối (bit 2), vẫn là chủ xưởng', rd(855) == 4 and c['chu'] == 1, (rd(855), c))
     time.sleep(6.5)
     go(o_pin(3), 4444)
     time.sleep(1.5)
-    kiem('T13e PIN người 3 = 4444 hợp lệ -> nhận, không báo', rd(635) == 0, rd(635))
+    kiem('T13e PIN người 3 = 4444 hợp lệ -> nhận, không báo', rd(855) == 0, rd(855))
     nk('chủ xưởng đổi PIN người 3', 9000 + 8 * 16 + 3)
     go(o_pin(4), 5555)
     go(o_vai(4), 2)
@@ -286,7 +286,7 @@ def t13():
     mo_accounts()
     go(o_vai(1), 1)
     time.sleep(1.5)
-    kiem('T13i có 2 chủ xưởng -> hạ người 1 xuống công nhân ĐƯỢC', rd(635) == 0, rd(635))
+    kiem('T13i có 2 chủ xưởng -> hạ người 1 xuống công nhân ĐƯỢC', rd(855) == 0, rd(855))
     go(o_vai(3), 0)
     time.sleep(1.5)
     chup('t13_sau-sua')
@@ -311,7 +311,7 @@ def t10():
     nk('bị khoá 5 phút', 9000 + 4 * 16)
     nhap(2026)
     kiem('T10b đang khoá: PIN đúng cũng không vào', co()['dn'] == 0, co())
-    kiem('T10c Lua đếm giây khoá ($639 trong 1..300)', 0 < rd(639) <= 300, rd(639))
+    kiem('T10c Lua đếm giây khoá ($859 trong 1..300)', 0 < rd(859) <= 300, rd(859))
 
 
 def t14():
@@ -325,9 +325,9 @@ def t14():
     kiem('T14 tắt / bật máy khi đang khoá: vẫn khoá (bộ đếm ở $M)', c['sai'] >= 5 and c['tb'] & 2 == 2, c)
     nhap(2026)
     kiem('T14b sau bật lại PIN đúng vẫn bị chặn', co()['dn'] == 0, co())
-    kiem('T14c bật lại vẫn đếm giây khoá ($639 trong 1..30, Z34)', 1 <= rd(639) <= 30, rd(639))
+    kiem('T14c bật lại vẫn đếm giây khoá ($859 trong 1..30, Z34)', 1 <= rd(859) <= 30, rd(859))
     t0 = time.time()
-    while rd(639) > 0 and time.time() - t0 < 45:   # Z34: khoá 30 s -> chờ thật
+    while rd(859) > 0 and time.time() - t0 < 45:   # Z34: khoá 30 s -> chờ thật
         time.sleep(2)
     time.sleep(3.0)
     c = co()
@@ -349,25 +349,25 @@ def t11():
         nhap(7777, cho=2.5)
     cham(956, 562, cho=2.5)
     time.sleep(2.0)
-    hi, lo = rd(644), rd(645)
+    hi, lo = rd(864), rd(865)
     chup('t11_ma-thu')
-    kiem('T11 Forgot PIN: hiện mã thử 6 số', rd(643) == 1 and 100 <= hi <= 999, (hi, lo))
+    kiem('T11 Forgot PIN: hiện mã thử 6 số', rd(863) == 1 and 100 <= hi <= 999, (hi, lo))
     thu = hi * 1000 + lo
     mo = MM.ma_mo(MM.bi_mat(MAY), thu)
-    wr(646, (mo // 1000 + 1) % 1000)
-    wr(647, mo % 1000)
-    wr(648, 1)
+    wr(866, (mo // 1000 + 1) % 1000)
+    wr(867, mo % 1000)
+    wr(868, 1)
     time.sleep(3.0)
     chup('t11_ma-sai')
-    kiem('T11b mã mở SAI -> báo sai, PIN không đổi', rd(649) == 2, rd(649))
+    kiem('T11b mã mở SAI -> báo sai, PIN không đổi', rd(869) == 2, rd(869))
     nk('sai mã OTL', 9000 + 7 * 16)
-    wr(646, mo // 1000)
-    wr(647, mo % 1000)
-    wr(648, 1)
+    wr(866, mo // 1000)
+    wr(867, mo % 1000)
+    wr(868, 1)
     time.sleep(4.0)
-    tam = rd(638)
+    tam = rd(858)
     chup('t11_ma-dung')
-    kiem('T11c mã mở ĐÚNG (tool OTL tính) -> PIN tạm 4 số, xoá khoá', rd(649) == 4 and 1000 <= tam <= 9999 and rd(957) == 0, (rd(649), tam))
+    kiem('T11c mã mở ĐÚNG (tool OTL tính) -> PIN tạm 4 số, xoá khoá', rd(869) == 4 and 1000 <= tam <= 9999 and rd(957) == 0, (rd(869), tam))
     nk('khôi phục bằng mã OTL', 9000 + 6 * 16 + 1)
     return tam
 
@@ -376,12 +376,12 @@ def t15(tam):
     """PIN tạm phải đổi ngay."""
     time.sleep(2.0)
     chup('t15_sau-ma-dung')
-    kiem('T15a mã đúng: ô Mã OTL tự đóng ($643 = 0), dòng PIN tạm hiện ($649 = 4)', (rd(643), rd(649)) == (0, 4), (rd(643), rd(649)))
+    kiem('T15a mã đúng: ô Mã OTL tự đóng ($863 = 0), dòng PIN tạm hiện ($869 = 4)', (rd(863), rd(869)) == (0, 4), (rd(863), rd(869)))
     go(O_PIN, tam, cho=6.0)                      # Z31: gõ THẬT trên bàn phím (panel thật 10/10: ô PIN bị ẩn khi ô Mã OTL còn mở)
     c = co()
     chup('t15_vao-bang-pin-tam')
     kiem('T15 đăng nhập bằng PIN tạm: người 1, chủ xưởng', (c['dn'], c['chu'], c['nguoi']) == (1, 1, 1), c)
-    kiem('T15b cờ phải đổi PIN bật ($929 = 1), màn Accounts tự mở', rd(929) == 1 and rd(636) == 1, (rd(929), rd(636)))
+    kiem('T15b cờ phải đổi PIN bật ($929 = 1), màn Accounts tự mở', rd(929) == 1 and rd(856) == 1, (rd(929), rd(856)))
     ve()                                         # bấm Operate: bị khoá
     cham(51, 557, cho=2.0)                       # bấm Settings thanh dưới: bị khoá
     chup('t15_bam-roi-di')

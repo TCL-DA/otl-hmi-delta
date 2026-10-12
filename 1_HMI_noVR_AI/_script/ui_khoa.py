@@ -3,19 +3,19 @@
 khoá cũ của nhóm Gas). Đo: sau FCs thợ ảo bấm '−' gas 2 lần, $M36 đứng yên mà màn không báo gì ("đặt gas 25 nhưng $M36 = 30").
 ui-ux-pro-max: state-clarity / disabled-states (khoá phải NHÌN thấy được), color-not-only (ổ khoá + viền đứt, không chỉ màu) —
 kiểu 'KHÓA' của bộ thành phần chủ máy gửi 10/10 (viền đứt nét, mờ, biểu tượng khoá). Đèn ảnh không chặn chạm: nút vẫn khoá bằng
-InterLock cũ. Cờ hiện $693 = $933 VÀ không phải công nhân ($926 = 0) — tính qua ô tạm $679 rồi chép một lần (tránh nhấp nháy)."""
+InterLock cũ. Cờ hiện $913 = $933 VÀ không phải công nhân ($926 = 0) — tính qua ô tạm $899 rồi chép một lần (tránh nhấp nháy)."""
 import theme_otl as T
 import ui_kit_v28 as K
 
 SID = '2'
 MACRO = '''#v28 Z39 dau khoa nut +/- gas khi nguon gas AUTO ($933) - chi chu xuong ($926 = 0)
-$679 = 0
+$899 = 0
 IF $933 == 1
 	IF $926 == 0
-		$679 = 1
+		$899 = 1
 	ENDIF
 ENDIF
-$693 = $679
+$913 = $899
 '''
 NUT = ((732, 154, 802, 224), (946, 154, 802 + 214, 224))
 
@@ -47,8 +47,8 @@ def dung(kit):
         kit.hop(SID, i, hop)
         kit.dat_anh(SID, i, pic)
         kit.chen_khoa(SID, i, 'VisibleLink', 1)
-        kit.chen_khoa(SID, i, 'VisibleVar', '$693.0')
-        kit.chen_khoa(SID, i, 'VisibleCondition', 0)      # hiện khi $693.0 = 1
+        kit.chen_khoa(SID, i, 'VisibleVar', '$913.0')
+        kit.chen_khoa(SID, i, 'VisibleCondition', 0)      # hiện khi $913.0 = 1
     # Biển cấm ⊘ đỏ 38 px có sẵn của Delta (InterLockViewMode = 1) trên nút ± và ô số gas ($921.0) chồng lên dấu khoá trên
     # và che mất số gas (khung 13:40:59 clip LO41) -> tắt biển cấm, vẫn khoá như cũ: một kiểu khoá duy nhất (consistency)
     tat = 0

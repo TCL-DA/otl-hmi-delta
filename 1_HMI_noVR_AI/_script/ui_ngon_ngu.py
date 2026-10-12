@@ -23,7 +23,7 @@ MACRO = ('#v28 Z26 ngon ngu nho qua mat dien: $M1535 (giu khi tat may) -> W40057
          'IF $M1535 >= 2\n\t$M1535 = 0\nENDIF\n'
          'IF {Link2}1@W40057 != $M1535\n\t{Link2}1@W40057 = $M1535\nENDIF\n')
 FONT = {0: 'C:/Windows/Fonts/NotoSans-Regular.ttf', 1: 'C:/Windows/Fonts/NotoSans-Bold.ttf'}
-VIEN, NEN_TRANG = '#C9C9CF', '#FFFFFF'
+VIEN, NEN_TRANG = T.DA_VIEN, '#FFFFFF'          # Z43 V7: viền xám đá (>= 3 : 1)
 
 
 def _co_vn(w, h, S):
@@ -65,17 +65,17 @@ def ve_cong_tac(w, h, chon_vi, gon=False):
         d.rounded_rectangle([S, S, w * S - 1 - S, h * S - 1 - S], radius=bo - S, fill=NEN_TRANG)
         nua = w * S / 2.0
         x_chon = 0 if chon_vi else nua
-        # nửa đang chọn: tô đen nhám (bo góc phía ngoài)
+        # nửa đang chọn: ĐẢO MÀU cả nửa — than đá, chữ trắng (Z43 V7: bỏ đen nhám; 'mục đang chọn = đảo màu cả ô')
         mat = Image.new('L', im.size, 0)
         ImageDraw.Draw(mat).rounded_rectangle([S, S, w * S - 1 - S, h * S - 1 - S], radius=bo - S, fill=255)
         chon = Image.new('L', im.size, 0)
         ImageDraw.Draw(chon).rectangle([x_chon, 0, x_chon + nua, h * S], fill=255)
         from PIL import ImageChops
-        im.paste(T.DEN, (0, 0), ImageChops.multiply(mat, chon))
+        im.paste(T.CHU_2, (0, 0), ImageChops.multiply(mat, chon))
         d.line([(nua, 2 * S), (nua, h * S - 2 * S)], fill=VIEN, width=S)
         for k, (co, ten, ma) in enumerate(((_co_vn, 'Tiếng Việt', 'VI'), (_co_uk, 'English', 'EN'))):
             dang = (k == 0) == chon_vi
-            mau_chu = '#FFFFFF' if dang else T.MOI['ink']
+            mau_chu = '#FFFFFF' if dang else T.CHU
             x0 = k * nua
             if gon:
                 cw, ch = 30, 20

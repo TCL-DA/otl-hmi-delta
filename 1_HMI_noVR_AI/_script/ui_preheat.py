@@ -6,8 +6,8 @@ cấp giao diện này lên cho sinh động". Soát ui-ux-pro-max:
   · Performance vs Target (chart): số BT lớn giữ nguyên làm KPI; thanh ô so với đích
   · color-not-only: mỗi trạng thái có hình + chữ (không chỉ đổi màu) · empty space: góc dưới phải trống -> thẻ "Tiến trình"
   · icon cùng bộ khối đặc của dock (icon_dock 'lua-dac'), bảng màu theme_otl: đỏ = đang chạy, nâu = đã qua, xanh = đạt
-Ô nhớ (macro đồng hồ tính qua ô tạm $677 / $676 rồi chép một lần — gán tạm 0 làm panel thật nhấp nháy):
-  $678 % làm nóng (BT - 30 °C)/(đích - 30 °C) · $674 số ô thanh nhiệt 0..10 (= $678 / 10) · $675 bước 0 dừng · 1 mồi lửa · 2 làm nóng · 3 đạt nhiệt · 4 mồi lửa hỏng ($629)"""
+Ô nhớ (macro đồng hồ tính qua ô tạm $897 / $896 rồi chép một lần — gán tạm 0 làm panel thật nhấp nháy):
+  $898 % làm nóng (BT - 30 °C)/(đích - 30 °C) · $894 số ô thanh nhiệt 0..10 (= $898 / 10) · $895 bước 0 dừng · 1 mồi lửa · 2 làm nóng · 3 đạt nhiệt · 4 mồi lửa hỏng ($849)"""
 import theme_otl as T
 import ui_kit_v28 as K
 from ui_kit_v28 import W, mau
@@ -16,35 +16,35 @@ import ui_tho as TH
 SID = '14'
 MACRO = '''#v28 Z35 lam nong: % = (BT - 30 C) * 10 / ((dich - 30 C) / 10) - nhan 100 truoc thi tran 16 bit - HMI tu tinh (W40125 la o % DUNG CHUNG tu do PID / lam nong, dau lam nong chua ghi -> 0 %; do panel that 10/10)
 IF {Link2}1@W40061 <= 300
-	$691 = 0
+	$911 = 0
 ELSE
-	$691 = {Link2}1@W40061 - 300
-	$692 = $M52 * 10
-	$692 = $692 - 300
-	$692 = $692 / 10
-	$691 = $691 * 10
-	$691 = $691 / $692
+	$911 = {Link2}1@W40061 - 300
+	$912 = $M52 * 10
+	$912 = $912 - 300
+	$912 = $912 / 10
+	$911 = $911 * 10
+	$911 = $911 / $912
 ENDIF
-IF $691 >= 100
-	$691 = 100
+IF $911 >= 100
+	$911 = 100
 ENDIF
-$678 = $691
-$677 = $691 / 10
-$674 = $677
-$676 = 0
+$898 = $911
+$897 = $911 / 10
+$894 = $897
+$896 = 0
 IF {Link2}1@W40040 == 1
-	$676 = 1
+	$896 = 1
 	IF {Link2}1@W40060 == 1
-		$676 = 2
+		$896 = 2
 	ENDIF
 ENDIF
-IF $691 >= 100
-	$676 = 3
+IF $911 >= 100
+	$896 = 3
 ENDIF
-IF $629 == 1
-	$676 = 4
+IF $849 == 1
+	$896 = 4
 ENDIF
-$675 = $676
+$895 = $896
 '''
 BUOC = (('Ignite', 'Mồi lửa'), ('Heat up', 'Làm nóng'), ('Ready', 'Sẵn sàng'))
 TRANG_THAI = (('Stopped', 'Đang dừng'), ('Igniting the burner…', 'Đang mồi lửa…'), ('Heating the drum', 'Đang làm nóng lồng'),
@@ -71,7 +71,7 @@ def ve_o(k, w=230, h=28):
 
 
 def ve_buoc(b, w=302, h=40):
-    """3 bước. b = $675: 0 dừng (xám) · 1 mồi lửa · 2 làm nóng · 3 đạt (cả 3 xong, bước cuối xanh) · 4 hỏng (bước 1 đỏ '!')."""
+    """3 bước. b = $895: 0 dừng (xám) · 1 mồi lửa · 2 làm nóng · 3 đạt (cả 3 xong, bước cuối xanh) · 4 hỏng (bước 1 đỏ '!')."""
     cx = (50, 151, 252)
 
     def ve(d, S):
@@ -161,30 +161,31 @@ def dung(kit):
     if len(bar) != 1:
         raise K.LoiKit('màn 14: thanh tiến trình 3.1 — thấy %d' % len(bar))
     kit.op('delete_element', sid=SID, index=bar[0])
-    i = _den_n(kit, (20, 256, 250, 284), '$674', 11)
+    i = _den_n(kit, (20, 256, 250, 284), '$894', 11)
     for k_ in range(11):
         kit.dat_anh(SID, i, kit.mat_anh('lam-nong-o_%d' % k_, 230, 28, ve_o(k_), nen='card'), states=[k_])
     dem['thanh_o'] = 11
     for j in _tim(kit, lambda e: W.getk(e, 'Type') == '5' and W.getk(e, 'ReadVar') == '{Link2}1@W40125'):
-        kit.dat_doc(SID, j, '$678')                      # 10/10 panel thật: W40125 = % tự dò PID -> làm nóng luôn 0 %
+        kit.dat_doc(SID, j, '$898')                      # 10/10 panel thật: W40125 = % tự dò PID -> làm nóng luôn 0 %
         dem['o_pct'] = dem.get('o_pct', 0) + 1
-    # 2. thẻ 'Tiến trình làm nóng' ở ô trống dưới phải: chép cặp viền + lòng của thẻ 'Làm nóng lồng' và vạch đỏ tiêu đề
-    for hop_cu in ((690, 86, 326, 194), (691, 87, 324, 192), (702, 96, 4, 18)):
+    # 2. thẻ 'Tiến trình làm nóng' ở ô trống dưới phải: chép cặp viền + lòng của thẻ 'Làm nóng lồng'
+    # (Z43 11/10: KHÔNG chép vạch đỏ tiêu đề 4 × 18 nữa — chủ máy cấm vạch màu trang trí; chữ tiêu đề về lề thẻ 12)
+    for hop_cu in ((690, 86, 326, 194), (691, 87, 324, 192)):
         j = _tim(kit, lambda e, h=hop_cu: W.getk(e, 'Type') == '10' and W.getk(e, 'SubType') == '2' and _hop(e) == h)
         if len(j) != 1:
             raise K.LoiKit('màn 14: không thấy đúng 1 hình %r (thấy %d)' % (hop_cu, len(j)))
         kit.op('copy_element', sid=SID, index=j[0], to_screen=SID, x=hop_cu[0], y=hop_cu[1] + 208)
-    kit.them_chu(SID, (712, 298, 1004, 328), 'Heat-up progress', 'Tiến trình làm nóng', 'nhan-dam', 'ink', 'l', hien=('$954.0', 1))
-    i = _den_n(kit, (702, 334, 1004, 374), '$675', 5)
+    kit.them_chu(SID, (702, 298, 1004, 328), 'Heat-up progress', 'Tiến trình làm nóng', 'nhan-dam', 'ink', 'l', hien=('$954.0', 1))
+    i = _den_n(kit, (702, 334, 1004, 374), '$895', 5)
     for b in range(5):
         kit.dat_anh(SID, i, kit.mat_anh('lam-nong-buoc_%d' % b, 302, 40, ve_buoc(b), nen='card'), states=[b])
     for (en, vi), x in zip(BUOC, (702, 803, 904)):
         kit.them_chu(SID, (x, 374, x + 100, 398), en, vi, 'nhan', 'ink-2', 'c', hien=('$954.0', 1))
-    i = _den_n(kit, (702, 400, 806, 484), '$675', 5)
+    i = _den_n(kit, (702, 400, 806, 484), '$895', 5)
     for b in range(5):
         kit.dat_anh(SID, i, kit.mat_anh('lam-nong-lo_%d' % b, 104, 84, ve_lo(b), nen='card'), states=[b])
     hop = (816, 404, 1006, 482)
-    i = _den_n(kit, hop, '$675', 5)
+    i = _den_n(kit, hop, '$895', 5)
     co, dam = K.VAI['nhan-dam']
     for b, (en, vi) in enumerate(TRANG_THAI):
         d_en, d_vi = (K.ngat_dong(s, co, dam, hop[2] - hop[0], 'chay', False, None) for s in (en, vi))

@@ -7,11 +7,11 @@ Soát bằng skill ui-ux-pro-max (progress-indicators · empty-states · color-n
     (hạt đổi màu theo giai đoạn, xoay khi máy chạy) + tên giai đoạn + một câu việc cần làm · BT/ET -> mức nhiệt trống
     · Gas / Gió / Trống ± -> ba thanh mức 0..5 · dòng con trỏ -> 'máy tự chỉnh'
   · KHÔNG có con số công thức nào (°C, %, giây mốc): chỉ mức 0..5 và tên giai đoạn — firmware đã có cờ giai đoạn W40094..96.
-Ô nhớ (Lua tính mỗi nhịp 250 ms — lua_tho.lua; macro đồng hồ chép 4 word board sang $660..$663 vì Lua chỉ đọc $):
-  $660 / $661 / $662 cờ Dry / Maillard / DEV · $663 quạt làm nguội
-  $664 giai đoạn 0..6 (0 chờ · 1 làm nóng · 2 làm khô · 3 chuyển nâu · 4 phát triển · 5 làm nguội · 6 xong mẻ)
-  $665 ảnh ô kính 0..16 · $666 chấm hoạt động 0..3 · $667 câu hướng dẫn 0..7 (7 = chưa có hồ sơ)
-  $670 mức nhiệt · $671 mức gas · $672 mức gió · $673 mức trống (0..5)"""
+Ô nhớ (Lua tính mỗi nhịp 250 ms — lua_tho.lua; macro đồng hồ chép 4 word board sang $880..$883 vì Lua chỉ đọc $):
+  $880 / $881 / $882 cờ Dry / Maillard / DEV · $883 quạt làm nguội
+  $884 giai đoạn 0..6 (0 chờ · 1 làm nóng · 2 làm khô · 3 chuyển nâu · 4 phát triển · 5 làm nguội · 6 xong mẻ)
+  $885 ảnh ô kính 0..16 · $886 chấm hoạt động 0..3 · $887 câu hướng dẫn 0..7 (7 = chưa có hồ sơ)
+  $890 mức nhiệt · $891 mức gas · $892 mức gió · $893 mức trống (0..5)"""
 import math
 
 from PIL import Image, ImageChops, ImageDraw, ImageFont
@@ -36,16 +36,16 @@ K.VAI.setdefault('giai-doan', (40, 1))                   # tên giai đoạn: 40
 K.VAI.setdefault('huong-dan', (20, 0))                   # câu việc cần làm: 20 thường
 
 MACRO = '''#v28 Z19 man tho: co giai doan Dry / Maillard / DEV + quat lam nguoi sang $ (Lua chi doc $)
-$660 = {Link2}1@W40094
-$661 = {Link2}1@W40095
-$662 = {Link2}1@W40096
-$663 = {Link2}1@W40005
+$880 = {Link2}1@W40094
+$881 = {Link2}1@W40095
+$882 = {Link2}1@W40096
+$883 = {Link2}1@W40005
 '''
 # Khoá nhóm Gas / PC control với thợ (cờ gộp $921 / $920): ui_zoom.KHOA_GOP + MACRO_GOP (Z20).
 
 GIAI_DOAN = (('Heating', 'Làm nóng'), ('Drying', 'Làm khô'), ('Browning', 'Chuyển nâu'), ('Development', 'Phát triển'),
              ('Cooling', 'Làm nguội'))
-# chỉ số = $667
+# chỉ số = $887
 TEN = (('Ready', 'Sẵn sàng'), ('Heating up', 'Làm nóng'), ('Drying', 'Làm khô'), ('Browning', 'Chuyển nâu'),
        ('Development', 'Phát triển'), ('Cooling', 'Làm nguội'), ('Batch done', 'Xong mẻ'), ('No profile', 'Chưa có hồ sơ'))
 # Z20: '\n' = ngắt dòng theo câu (soi HMIApp: ngắt tự động để lại một chữ mồ côi 'signal.' / 'coming.' / 'batch.' ở dòng 2)
@@ -57,9 +57,9 @@ VIEC = (('Press Start batch to begin.', 'Bấm Start batch để bắt đầu.')
         ('Beans are cooling in the tray.', 'Hạt đang nguội trên khay.'),
         ('Empty the cooling tray,\nthen start the next batch.', 'Lấy hạt khỏi khay,\nrồi chạy mẻ tiếp.'),
         ('Open Profiles and load a profile first.', 'Mở Hồ sơ và nạp một hồ sơ trước.'))
-MUC_LOAI = (('nhiet', '$670', ('Heat', 'Độ nóng')),               # Z20: 'Drum heat' dễ lẫn với hàng 'Drum' (tốc độ trống)
-             ('gas', '$671', ('Gas', 'Gas')), ('gio', '$672', ('Air', 'Gió')),
-            ('trong', '$673', ('Drum', 'Trống')))
+MUC_LOAI = (('nhiet', '$890', ('Heat', 'Độ nóng')),               # Z20: 'Drum heat' dễ lẫn với hàng 'Drum' (tốc độ trống)
+             ('gas', '$891', ('Gas', 'Gas')), ('gio', '$892', ('Air', 'Gió')),
+            ('trong', '$893', ('Drum', 'Trống')))
 MAU_MUC = {'gas': mau('ch-gas'), 'gio': mau('state-act'), 'trong': mau('header')}
 ICON_MUC = {'gas': 'lua', 'gio': 'gio', 'trong': 'trong'}
 # màu hạt theo giai đoạn (thân, rãnh): xanh -> vàng nâu -> nâu -> nâu sẫm
@@ -293,14 +293,14 @@ def dung(kit):
                 W.getk(e, 'InterLockVar') not in ('$926.0', '$921.0'):
             raise K.LoiKit('màn 2 phần tử %d ghi %s nằm dưới màn thợ nhưng khoá %r' % (i, W.getk(e, 'WriteVar'), W.getk(e, 'InterLockVar')))
     # 2. dải giai đoạn (chỗ hàng mốc Charge / TP / DE / FCs / Drop)
-    i = den_n(kit, (131, 10, 713, 76), '$664', 7)
+    i = den_n(kit, (131, 10, 713, 76), '$884', 7)
     for gd in range(7):
         kit.dat_anh(SID, i, kit.mat_anh('tho-buoc_%d' % gd, 582, 66, ve_buoc(gd), nen='card'), states=[gd])
     bw = 582 / 5.0
     for k_, (en, vi) in enumerate(GIAI_DOAN):
         _chu(kit, (int(131 + bw * k_ + 3), 41, int(131 + bw * (k_ + 1) - 3), 65), en, vi, 'nhan', 'ink', 'c')
     # 3. chỗ đồ thị: ô kính + tên giai đoạn + câu việc cần làm
-    i = den_n(kit, (44, 152, 264, 372), '$665', 17)
+    i = den_n(kit, (44, 152, 264, 372), '$885', 17)
     anh = {0: kit.mat_anh('tho-kinh_0_0', 220, 220, ve_o_kinh(0, 0), nen='card')}
     for gd in range(1, 6):
         for f in range(3):
@@ -309,11 +309,11 @@ def dung(kit):
     for st, pic in anh.items():
         kit.dat_anh(SID, i, pic, states=[st])
     _chu(kit, (300, 152, 700, 176), 'Roast stage', 'Giai đoạn rang', 'nhan-dam', 'ink-2')
-    _den_chu(kit, (298, 180, 706, 240), '$667', TEN, 'giai-doan')
-    i = den_n(kit, (302, 250, 362, 264), '$666', 4)
+    _den_chu(kit, (298, 180, 706, 240), '$887', TEN, 'giai-doan')
+    i = den_n(kit, (302, 250, 362, 264), '$886', 4)
     for k_ in range(4):
         kit.dat_anh(SID, i, kit.mat_anh('tho-cham_%d' % k_, 60, 14, ve_cham(k_), nen='card'), states=[k_])
-    _den_chu(kit, (300, 280, 700, 340), '$667', VIEC, 'huong-dan')
+    _den_chu(kit, (300, 280, 700, 340), '$887', VIEC, 'huong-dan')
     i = kit.them_den(SID, CO_CN)                                            # ổ khoá nhỏ: đèn bit $926.0 (State 0 trong suốt)
     kit.hop(SID, i, (28, 462, 52, 486))
     kit.dat_anh(SID, i, kit.icon('khoa', 24, 'muc', 'card'), states=[1])

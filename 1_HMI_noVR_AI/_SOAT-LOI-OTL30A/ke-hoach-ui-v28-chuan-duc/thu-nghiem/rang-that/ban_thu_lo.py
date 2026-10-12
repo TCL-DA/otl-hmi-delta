@@ -2,7 +2,7 @@
 """09/10/2026 — bản THỬ cho bàn thử board + panel thật có lò ảo (lo_nhiet.py): = bản phát hành + bảng Modbus TCP rộng (AP4I)
 + 3 dòng cuối macro đồng hồ chép word board sang ô nội bộ để lò ảo biết relay gas / mẻ / làm nóng (mã trạng thái W40041 chỉ
 mang mã 'thợ cần thấy' -> mã làm nóng không lên, không suy được relay):
-  $650 = W40002 (relay gas, START_GAS_BTN) · $651 = W40001 (START) · $652 = W40040 (làm nóng)
+  $870 = W40002 (relay gas, START_GAS_BTN) · $871 = W40001 (START) · $872 = W40040 (làm nóng)   [Z40 10/10: trước là $650..$652]
 KHÔNG dùng làm bản phát hành.
     python ban_thu_lo.py <bản phát hành.dpa> <bản thử.dpa>"""
 import os
@@ -15,9 +15,9 @@ import ui_g3 as G3  # noqa: E402
 import ban_thu_tcp_rong as TR  # noqa: E402
 
 MACRO_LO = '''#ban thu lo ao (09/10): chep relay gas / START / lam nong cho may tinh doc qua TCP
-$650 = {Link2}1@W40002
-$651 = {Link2}1@W40001
-$652 = {Link2}1@W40040
+$870 = {Link2}1@W40002
+$871 = {Link2}1@W40001
+$872 = {Link2}1@W40040
 '''
 
 

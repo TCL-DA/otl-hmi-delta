@@ -4,14 +4,16 @@ bộ ghi USB "nhuyễn lên 1 s/lần".
 Delta 9.1 chỉ phóng theo bội số nguyên của khung gốc (T-B13) và xếp điểm CÁCH ĐỀU theo thứ tự — đổi chu kỳ giữa chừng thì méo.
 Cách làm: bộ ghi 1 (đồ thị) lấy mẫu THEO BIT, Lua giữ số liệu gốc mỗi giây và tới 90 % khung thì xoá + ghi lại cả đường theo
 chu kỳ mới (khung × 60 / 168) — xem thu-nghiem/AP4/lua_do_thi_gian.lua.
-  Z1 [History] bộ ghi 1: ReadVar $600 -> $1700 (cùng bố cục 13 word), Trigger01=1, DataSamplingVar01=$1720.0,
+  Z1 [History] bộ ghi 1: ReadVar $820 -> $1700 (cùng bố cục 13 word), Trigger01=1, DataSamplingVar01=$1720.0,
      DataClearVar01 $945.0 -> $1721.0 (Lua giữ)
   Z2 bộ ghi 2 (USB): SampleCycle02 9000 -> 1000 ms
-  Z3 bộ ghi 3 MỚI = bộ ghi 1 cũ (12,5 s, $600 × 13, khoá $942.0, xoá $945.0) cho bảng lịch sử 10:1 (ReadBuffer 1 -> 3):
+  Z3 bộ ghi 3 MỚI = bộ ghi 1 cũ (12,5 s, $820 × 13, khoá $942.0, xoá $945.0) cho bảng lịch sử 10:1 (ReadBuffer 1 -> 3):
      bảng không bị dòng ghi lại của đồ thị làm loạn giờ
   Z4 đồ thị 2:77 + 21:11: XZoomInVar/OutVar/ResetVar $944.x -> $1722.x (Lua chỉ bấm về gốc lúc đầu mẻ); đoạn macro đồng hồ
      tự phóng $944…$949 (đợt I4) còn chạy nhưng không còn nối vào đâu — bản phát hành xoá bằng công cụ macro
   Z5 Lua = Lua của nguồn + phần đồ thị + nhịp 1 giây của bản ghi EM theo giờ HMI (vòng Lua chậm lại khi đồ thị ghi lại)
+  Z40 (10/10 tối) DỜI CẢ KHỐI $600..$699 -> $820..$919 (ui_doi_khoi.py): bước đầu dời nội dung có sẵn của R0, mọi địa chỉ
+     trong file này và các bước sau viết THẲNG địa chỉ mới; cuối cùng gác kiem_sach() — còn trỏ $6dd là dừng dựng
     python ui_zoom.py <nguồn.dpa> <ra.dpa>"""
 import os
 import re
@@ -62,8 +64,8 @@ def bo_ghi(blk):
     vt = {ln.split('=')[0]: i for i, ln in enumerate(lines) if '=' in ln}
     if 'ReadLink03' in vt or lines[vt['HistoryCount']] != 'HistoryCount=2':
         raise SystemExit('[History] không phải 2 bộ ghi như R0')
-    if lines[vt['ReadVar01']] != 'ReadVar01=$600' or lines[vt['SampleCycle01']] != 'SampleCycle01=12500':
-        raise SystemExit('bộ ghi 1 không còn là $600 / 12,5 s — xét lại')
+    if lines[vt['ReadVar01']] != 'ReadVar01=$820' or lines[vt['SampleCycle01']] != 'SampleCycle01=12500':
+        raise SystemExit('bộ ghi 1 không còn là $820 / 12,5 s — xét lại')
     bg3 = [_doi_hau_to(ln) for ln in lines[vt['ReadLink01']:vt['CSVTitleRow01'] + 1]]
     for k, v in BG1.items():
         _dat(lines, k, v)
@@ -75,14 +77,382 @@ def bo_ghi(blk):
     return '\r\n'.join(lines).encode('latin-1')
 
 
+# Z44 (12/10/2026): bảng tóm tắt mẻ trên thẻ nhớ 1000 + b*32 chạm vùng sự kiện (EM 100000) sau 3 092 mẻ và moMe() không chặn
+# -> đè sự kiện (30 mẻ / ngày = ~3,4 tháng). Ghi VÒNG: mẻ b dùng ô (b-1) % 3092 + 1; dùng lại ô thì xoá ô 9..22 của mẻ cũ (mốc
+# thiếu ở mẻ mới không mang số mẻ cũ, 'xong' về 0 cho noiTiep). Web đọc cùng công thức: panel_web.o_tom_tat.
+VONG_TOM_TAT = (
+    ('local SUM0, SUMW = 1000, 32\n',
+     'local SUM0, SUMW = 1000, 32\n'
+     'local SUC_CHUA = 3092                  -- 12/10: o tom tat 1..3092 (o 3093 cham vung su kien EM 100000) -> ghi VONG\n'
+     'local function oTomTat(b) return (b - 1) % SUC_CHUA + 1 end\n'),
+    ('    base = SUM0 + nb * SUMW\n    local y, mo, d, h, mi, se = gio()\n',
+     '    base = SUM0 + oTomTat(nb) * SUMW\n'
+     '    if nb > SUC_CHUA then                  -- dung lai o cua me nb - 3092: xoa so cu (moc, so ban ghi, co xong)\n'
+     '        for i = 9, 22 do emW(base + i, 0) end\n'
+     '    end\n'
+     '    local y, mo, d, h, mi, se = gio()\n'),
+    ('        base = SUM0 + nb * SUMW\n        if emR(base + 21) == 0 then\n',
+     '        base = SUM0 + oTomTat(nb) * SUMW\n        if emR(base + 21) == 0 then\n'),
+)
+
+
+# Z44 (12/10): đồ thị trống lúc làm nóng (Start -> gần Charge, có khi 20–30 phút) không nói gì với thợ (ui-ux-pro-max
+# empty-states / seven-questions: "chuyện gì đang xảy ra?"). Lua lua_do_thi_gian.lua ghi $816 = 1 khi xoá đồ thị lúc Start,
+# = 0 khi có điểm đầu tiên. $816 nằm trong $811..$819 board không ghi.
+CO_DO_THI_TRONG = '$816.0'
+GOI_Y_DO_THI = ('The curve starts by itself shortly before charge.', 'Đường cong tự vẽ ngay trước khi nạp hạt.')
+
+
+def goi_y_do_thi(kit):
+    """Dòng gợi ý giữa vùng đồ thị (màn 2 + màn 21), mặt đặc màu thẻ để không lẫn vào lưới; chỉ hiện khi $816.0 = 1."""
+    from ui_kit_v28 import W
+    kit.flush()
+    n = 0
+    for sid, pid in DO_THI:
+        el = kit.el(sid, kit.idx(sid, pid))[0]
+        x, y, w, h = [int(float(W.getk(el, k) or 0)) for k in ('X', 'Y', 'Width', 'Height')]
+        cx, cy = x + w // 2, y + h // 2
+        kit.them_chu(sid, (cx - 220, cy - 24, cx + 220, cy + 24), GOI_Y_DO_THI[0], GOI_Y_DO_THI[1], 'nhan', 'ink-2', 'c',
+                     hien=(CO_DO_THI_TRONG, 1), mat='card')
+        n += 1
+    return n
+
+
+# Z45 (12/10): ô ⚠ trên dải trạng thái đã đỏ + mã khi có cảnh báo nghiêm trọng chờ xác nhận ($991.0, ui_g4e.o_canh_bao) nhưng
+# đứng yên. Luật P1 (ui-ux-pro-max book alarm-priority-symbols, Hollifield): nhấp nháy tới khi xác nhận. KHÔNG dùng Twinkles
+# (Delta đảo màu XOR — R-COL-07). Lua đảo $817 mỗi 0,5 s; một ô đặc màu đỏ 24 × 24 đè ĐÚNG chỗ icon ⚠ hiện khi $817 = 1
+# -> icon chớp tắt trên nền đỏ. Lua chết thì nền đỏ + mã VẪN còn (chỉ icon đứng yên / mất) — không bao giờ giấu cảnh báo.
+CO_NHAY_CB = '$817'
+LUA_NHAY_CB = '''-- 12/10 (Z45): canh bao nghiem trong cho xac nhan ($991 bit 0) -> $817 dao 0/1 moi 0,5 s (icon o canh bao nhap nhay)
+local nhayDem = 0
+local function nhayCanhBao()
+    if rd(991) % 2 == 1 then
+        nhayDem = (nhayDem + 1) % 4
+        wr(817, (nhayDem >= 2) and 1 or 0)
+    else
+        nhayDem = 0
+        wr(817, 0)
+    end
+end
+'''
+
+
+def nhay_canh_bao(kit):
+    """Ô đặc đỏ đè icon ⚠ của ô cảnh báo trên mọi màn có ô đó; hiện khi $817.0 = 1 VÀ chỉ khi $991.0 = 1."""
+    from ui_kit_v28 import W
+    import theme_otl as TO
+    kit.flush()
+    n = 0
+    for sid in ('2', '6', '12', '13', '22', '23'):
+        o = [i for i in range(kit.n(sid)) if W.getk(kit.el(sid, i)[0], 'ReadVar') == '$991.0'
+             and (W.getk(kit.el(sid, i)[0], 'Type'), W.getk(kit.el(sid, i)[0], 'SubType')) == ('2', '1')]
+        if len(o) != 1:
+            raise K.LoiKit('màn %s: cần đúng 1 ô ⚠ đọc $991.0, thấy %d' % (sid, len(o)))
+        el = kit.el(sid, o[0])[0]
+        x, y = int(float(W.getk(el, 'X'))), int(float(W.getk(el, 'Y')))
+        j = kit.them_den(sid, CO_NHAY_CB + '.0')
+        kit.hop(sid, j, (x + 12, y + 3, x + 36, y + 27))              # chỗ icon: ui_g4e.o_canh_bao _dan_icon(…, 24, …, 12, 3)
+        # màu ĐỎ V7 thẳng (theme_otl.DO #B91C1C = nền ô ⚠ sau Z43); 'state-fault' #C62828 lộ thành mảng vuông nhạt (soi LO66)
+        kit.dat_anh(sid, j, kit.mat_anh('nhay-cb-v7_24', 24, 24, lambda d, S: d.rectangle([0, 0, 24 * S, 24 * S], fill=TO.DO),
+                                        nen='state-fault'), states=[1])
+        kit.chen_khoa(sid, j, 'VisibleLink', 1)
+        kit.chen_khoa(sid, j, 'VisibleVar', '$991.0')
+        kit.chen_khoa(sid, j, 'VisibleCondition', 0)                   # hiện khi $991.0 = 1
+        n += 1
+    return n
+
+
+def chu_tren_nut_start(kit):
+    """Z46 (12/10 soi LO65 lúc đang có mẻ): bộ áo V7 đổi mặt nút Start / Stop sang ĐỎ nhưng dòng hậu quả 'Gas shuts off' ($M37) và hai
+    dòng lý do khoá Start ('No profile loaded' / 'Drop door open') vẫn chữ mực #3C3F44 -> tối trên đỏ, gần như không đọc được (câu an
+    toàn: bấm Stop thì gas tắt hay không); chấm 'đang chạy' 14 px ($932.0) thành vòng trắng dính mép trái nút. -> chữ trắng, dòng hậu
+    quả căn giữa cùng hộp với tấm che; bỏ chấm (chữ 'Stop program' + mặt đỏ sẫm đã nói đang chạy; chủ máy cấm kiểu đèn LED)."""
+    from ui_kit_v28 import W
+    kit.flush()
+    S = '2'
+    els = [kit.el(S, i)[0] for i in range(kit.n(S))]
+    ty = lambda e: (W.getk(e, 'Type'), W.getk(e, 'SubType'))              # noqa: E731
+    che = [e for e in els if ty(e) == ('10', '6') and W.getk(e, 'VisibleVar') == '$932.0']
+    if len(che) != 1:
+        raise K.LoiKit('màn 2: cần đúng 1 tấm che dòng hậu quả (hiện theo $932.0), thấy %d' % len(che))
+    x0, w0 = int(W.getk(che[0], 'X')), int(W.getk(che[0], 'Width'))
+    hq = [i for i, e in enumerate(els) if ty(e) == ('2', '1') and W.getk(e, 'ReadVar') == '$M37']
+    ly_do = [i for i, e in enumerate(els) if ty(e) == ('10', '6') and W.getk(e, 'VisibleVar') in ('$935.0', '$936.0')
+             and int(W.getk(e, 'X')) == x0]
+    cham = [i for i, e in enumerate(els) if ty(e) == ('2', '1') and W.getk(e, 'ReadVar') == '$932.0' and W.getk(e, 'Width') == '14']
+    if (len(hq), len(ly_do), len(cham)) != (1, 2, 1):
+        raise K.LoiKit('màn 2 nút Start: hậu quả %d / lý do khoá %d / chấm %d (cần 1 / 2 / 1)' % (len(hq), len(ly_do), len(cham)))
+    kit.op('set_prop', sid=S, index=hq[0], props={'X': x0, 'Width': w0})
+    for st in (0, 1):
+        kit.op('set_state', sid=S, index=hq[0], state=st, props={'FontColor': '16777215', 'FontAlign': str(CAN_GIUA)})
+    for i in ly_do:
+        kit.op('set_state', sid=S, index=i, state=0, props={'FontColor': '16777215'})
+    kit.op('delete_element', sid=S, index=cham[0])
+    return {'hau_qua': 1, 'ly_do_khoa': len(ly_do), 'bo_cham': 1}
+
+
+CAN_GIUA = 34                         # FontAlign căn giữa (ui_kit_v28.CAN['c'])
+
+
+def _ve_cong_tac_v7(icon, bat, w, h):
+    """Thẻ công tắc Phụ trợ vẽ THẲNG màu V7 (không qua đổi màu Z43): nền DA_NHAT (= màu Z43 đổi từ ô #2A2A2E, nền ô chữ tên),
+    viền 1 px DA_VIEN trung tính cả hai trạng thái (KHÔNG viền đỏ khi bật — chủ máy cấm vạch màu ở mép); bật = rãnh đỏ + 'I' trắng +
+    icon đỏ; tắt = rãnh xám nhạt + núm trắng viền + 'O' than đá + icon than đá."""
+    import icon_dock as ID
+    import theme_otl as TO
+
+    def ve(d, S):
+        d.rounded_rectangle([0, 0, w * S - 1, h * S - 1], radius=6 * S, fill=TO.DA_VIEN)
+        d.rounded_rectangle([S, S, w * S - 1 - S, h * S - 1 - S], radius=5 * S, fill=TO.DA_NHAT)
+        ic = ID.anh(icon, TO.DO if bat else TO.CHU_2, 24, S)
+        d._image.paste(ic, (12 * S, 37 * S), ic)
+        x0, y0, x1, y1 = w - 12 - 72, 35, w - 12, 63                        # công tắc 72 × 28 (cùng chỗ bản Z41)
+        r = (y1 - y0) / 2.0
+        if bat:
+            d.rounded_rectangle([x0 * S, y0 * S, x1 * S, y1 * S], radius=r * S, fill=TO.DO)
+        else:
+            d.rounded_rectangle([x0 * S, y0 * S, x1 * S, y1 * S], radius=r * S, fill=TO.DA_400)
+            d.rounded_rectangle([(x0 + 1.5) * S, (y0 + 1.5) * S, (x1 - 1.5) * S, (y1 - 1.5) * S], radius=(r - 1.5) * S, fill=TO.DA)
+        cy, kr = (y0 + y1) / 2.0, r - 3.5
+        kx = (x1 - 3.5 - kr) if bat else (x0 + 3.5 + kr)
+        if not bat:
+            d.ellipse([(kx - kr - 1.2) * S, (cy - kr - 1.2) * S, (kx + kr + 1.2) * S, (cy + kr + 1.2) * S], fill=TO.DA_400)
+        d.ellipse([(kx - kr) * S, (cy - kr) * S, (kx + kr) * S, (cy + kr) * S], fill='#FFFFFF')
+        if bat:
+            mx = x0 + 3.5 + kr
+            d.rounded_rectangle([(mx - 1.5) * S, (cy - 6.5) * S, (mx + 1.5) * S, (cy + 6.5) * S], radius=1.5 * S, fill='#FFFFFF')
+        else:
+            mx = x1 - 3.5 - kr
+            d.ellipse([(mx - 6.5) * S, (cy - 6.5) * S, (mx + 6.5) * S, (cy + 6.5) * S], outline=TO.DA_VIEN, width=int(2.4 * S))
+    return ve
+
+
+def cong_tac_v7(kit):
+    """Z47 (12/10 chủ máy, ảnh bảng Phụ trợ: "mấy cái nút gạt nó mờ mờ ko đẹp v"): thẻ công tắc Z41 vẽ cho nền TỐI rồi Z43 đổi màu
+    từng điểm ảnh sang V7 -> điểm khử răng cưa ở mép rãnh / núm / chữ 'O' lệch màu, trông nhoè. Vẽ lại thẳng màu V7 SAU Z43 cho 3
+    thẻ trên mọi màn có bảng; nền bảng vẽ lại DA trơn + viền 1 px trung tính (bỏ dải sáng 2 px ở mép trên / trái — vạch ở mép)."""
+    from ui_kit_v28 import W
+    import theme_otl as TO
+    import ui_dock as DK
+    import ui_phu_tro as PT
+    kit.flush()
+    bw, bh = PT.BANG[2] - PT.BANG[0], PT.BANG[3] - PT.BANG[1]
+
+    def ve_bang(d, S):
+        d.rectangle([0, 0, bw * S, bh * S], fill=TO.DA_VIEN)
+        d.rectangle([S, S, bw * S, bh * S], fill=TO.DA)
+
+    anh = {'bang': kit.mat_anh('phu-tro-v7_bang_%dx%d' % (bw, bh), bw, bh, ve_bang, nen=TO.DA)}
+    for icon, _dc, _ten, _mt in PT.THIET_BI:
+        for b in (0, 1):
+            anh[(icon, b)] = kit.mat_anh('phu-tro-v7_the_%s_%d' % (icon, b), PT.THE_W, PT.THE_H,
+                                         _ve_cong_tac_v7(icon, b, PT.THE_W, PT.THE_H), nen=TO.DA)
+    dia = {dc: icon for icon, dc, _t, _m in PT.THIET_BI}
+    n_the, n_bang = 0, 0
+    for sid in DK.MAN_DOCK:
+        for i in range(kit.n(sid)):
+            el = kit.el(sid, i)[0]
+            if W.getk(el, 'Type') != '1':
+                continue
+            hop = PT._hop(el)
+            wv = W.getk(el, 'WriteVar')
+            if wv in dia and hop[2:] == (PT.THE_W, PT.THE_H) and hop[1] == PT.Y_THE:
+                kit.dat_anh(sid, i, anh[(dia[wv], 0)], states=[0])
+                kit.dat_anh(sid, i, anh[(dia[wv], 1)], states=[1])
+                n_the += 1
+            elif wv == PT.O_GIA and hop == (PT.BANG[0], PT.BANG[1], bw, bh):
+                kit.dat_anh(sid, i, anh['bang'])
+                n_bang += 1
+    if n_the != 3 * len(DK.MAN_DOCK) or n_bang != len(DK.MAN_DOCK):
+        raise K.LoiKit('Z47: thẻ công tắc %d (cần %d), nền bảng %d (cần %d)' % (n_the, 3 * len(DK.MAN_DOCK), n_bang, len(DK.MAN_DOCK)))
+    return {'the': n_the, 'bang': n_bang}
+
+
+def bao_lua(kit):
+    """Z48 (12/10 chủ máy, panel thật: "khi có lửa, báo có lửa rất quan trọng… người thợ rang dễ dàng nhận biết có lửa hoặc không có
+    lửa"). Trước: chỉ icon 20 px đổi rỗng -> đặc, và trên panel thật icon đặc mang nền đỏ nhạt nằm lạc trên ô trắng khi có lửa mà
+    lệnh gas tắt. Nay: VIÊN TRẠNG THÁI có chữ ngay trong ô 'Lệnh gas' của thanh dưới (có trên cả 6 màn dock):
+        có lửa  = viên ĐỎ đặc, chữ trắng đậm 'Có lửa' / 'Flame on'      không lửa = viên xám nhạt viền, chữ than 'Không lửa' / 'No flame'
+    Luật ui-ux-pro-max (book): color-not-sole (màu + CHỮ + đặc / rỗng), run-state-brightness (trạng thái = mặt đổi + từ),
+    natural-mapping (nằm ngay trên nút lệnh gas), active-state-fill (đổi màu cả viên, không vạch mép).
+    Hai hình bo góc gốc Delta (không phụ thuộc nền ô trắng / đỏ nhạt) + đèn chữ trong suốt; đọc ô gương $820 = W40060."""
+    from ui_kit_v28 import W
+    import theme_otl as TO
+    import ui_dock as DK
+    kit.flush()
+    LUA = '$820.0'
+    VIEN = (313, 567, 391, 589)
+    n = 0
+    for sid in DK.MAN_DOCK + ('26',):                  # 26 = màn phông của nhóm Cài đặt, mang thanh dưới riêng (soi panel thật 12/10)
+        nhan = DK._tim(kit, sid, lambda g, hop, sts: g('Type') == '10' and g('SubType') == '6' and hop == (312, 544, 80, 44))
+        if len(nhan) != 1:
+            raise K.LoiKit('Z48 màn %s: cần đúng 1 nhãn ô Lệnh gas (312, 544, 80, 44), thấy %d' % (sid, len(nhan)))
+        kit.hop(sid, nhan[0], (312, 545, 392, 567))
+        kit.text(sid, nhan[0], 'Gas valve', 'Lệnh gas')
+        for i in DK._tim(kit, sid, lambda g, hop, sts: g('Type') == '2' and g('ReadVar') == '{Link2}1@W40060' and hop[1] == 526):
+            kit.bo_anh(sid, i)                                            # icon đặc nền đỏ nhạt: bỏ (viên có chữ thay)
+        for mat, vien, hien in ((TO.DA_NHAT, TO.DA_400, None), (TO.DO, TO.DO, LUA)):
+            j = kit.op('copy_element', sid='2', index=kit.idx('2', '9'), to_screen=sid, x=VIEN[0], y=VIEN[1],
+                       props={'Width': VIEN[2] - VIEN[0], 'Height': VIEN[3] - VIEN[1]})['to']['index']
+            kit.op('set_prop', sid=sid, index=j, props={'RoundRadius': 6, 'RoundRadiusLTVar': 6, 'RoundRadiusRTVar': 6,
+                                                        'RoundRadiusLBVar': 6, 'RoundRadiusRBVar': 6, 'antialiasing': 1,
+                                                        'BorderColor': DK.so(vien)})
+            kit.op('set_state', sid=sid, index=j, props=dict({k_: DK.so(mat) for k_ in K.FILLK}, FontColor=DK.so(mat)))
+            if hien:
+                kit.chen_khoa(sid, j, 'VisibleLink', 1)
+                kit.chen_khoa(sid, j, 'VisibleVar', hien)
+                kit.chen_khoa(sid, j, 'VisibleCondition', 0)               # hiện khi có lửa
+        d = kit.them_den(sid, LUA, chu0=('No flame', 'Không lửa'), chu1=('Flame on', 'Có lửa'))
+        kit.hop(sid, d, VIEN)
+        for st, mau_chu, dam in ((0, TO.CHU, 0), (1, '#FFFFFF', 1)):
+            kit.op('set_state', sid=sid, index=d, state=st, props={'FontColor': DK.so(mau_chu), 'FontBold': dam,
+                                                                   'FontSize0': 14, 'FontSize1': 14, 'FontAlign': 34})
+        n += 1
+    return n
+
+
+# Z51 (12/10 chủ máy: "còn thêm thời gian đếm ngược cho các chức năng tự đóng"; sửa cùng ngày: "khi charge cà phê vào, xi lanh
+# charge sẽ tự đóng, thì lúc đó mới có đếm ngược chứ"). Board KHÔNG gửi số giây còn lại lên HMI -> Lua tự đếm, nhưng CHỈ khi board
+# thật sự bật timer tự đóng (Program.h):
+#   cửa nạp  ($6 = W40007, $M1)  — nạp trong mẻ: chargeTimerEn = 1 ở bước chờ nạp           -> lệnh bật lúc START ($0) đang 1
+#   cửa trống ($7 = W40008, $M2) — xả trong mẻ: dropTimerEn = 1 (board hạ START ngay khi xả) -> START đang 1 hoặc vừa tắt <= 5 s
+#   làm nguội ($4 = W40005, $M22) — coolStep bật lúc xả / bật sớm trước xả (coolTimer_R > 0)  -> lệnh bật lúc START đang 1 hoặc vừa tắt <= 5 s
+#   cửa xả khay ($8 = W40009, $M3) — chuỗi làm nguội tự mở xả khay ĐÚNG lúc hết giờ làm nguội -> lệnh bật khi bộ đếm làm nguội đang
+#       chạy và còn <= 3 s (quạt vẫn bật trong lúc xả khay). LO75 đặt lỏng ('quạt đang chạy' / 'cửa trống đang mở') -> bấm tay ba
+#       nút lần lượt lúc rảnh vẫn ra số; chủ máy bắt được trên panel.
+# Bấm tay lúc máy rảnh: board không tự đóng -> KHÔNG hiện số (đo trên bàn thử 12/10: cửa nạp bấm tay mở mãi tới khi bấm lại).
+# Xả khay bằng tay ở chế độ 'chỉ làm mát' có timer riêng ($M3 + phần cộng thêm trong firmware) — HMI không biết phần cộng -> không hiện.
+# Giây còn lại ghi vào $962 / $967 / $968 / $969, bit k của $963 = đang đếm (ẩn / hiện ô số). Lệnh tắt -> về 0.
+# ⛔ KHÔNG dùng $980..$986: macro đồng hồ '$980 = GETSYSTEMTIME' ghi đè cả 7 ô (vấp trên panel thật LO73 — phép quét '$98x'
+# trong file không thấy vì chỉ ô đầu được viết ra).
+O_DEM_CO = 963
+O_DEM = (962, 967, 968, 969)
+DEM_KENH = ((1, 6, 1), (2, 7, 2), (3, 8, 3), (4, 4, 22))        # (ô lệnh thứ j trên thanh dưới, $ lệnh, $M thời gian)
+LUA_DEM_NGUOC = '''-- 12/10 (Z51): dem nguoc CHI KHI board tu dong (nap / xa / lam nguoi / xa khay trong chuoi me) -> $962 $967 $968 $969, co $963
+local DN_LENH = {6, 7, 8, 4}
+local DN_M = {1, 2, 3, 22}
+local DN_BIT = {1, 2, 4, 8}
+local DN_O = {962, 967, 968, 969}
+local dnT0 = {0, 0, 0, 0}
+local dnDai = {0, 0, 0, 0}
+local dnCu = {0, 0, 0, 0}
+local dnDem = {false, false, false, false}
+local dnCon = {0, 0, 0, 0}
+local dnTS, dnCoS = 0, false
+local function demNguoc()
+    local co = 0
+    if not coTick then wr(963, 0); return end
+    local st = rd(0) % 2
+    if st == 1 then dnTS = sys.GetTick(); dnCoS = true end
+    local ganMe = (st == 1) or (dnCoS and msTu(dnTS) <= 5000)
+    for k = 1, 4 do
+        local bat = rd(DN_LENH[k]) % 2
+        local len = (bat == 1 and dnCu[k] == 0)
+        local kich
+        if k == 3 then kich = len and dnDem[4] and dnCon[4] <= 3
+        else kich = len and ganMe end
+        if bat == 0 then dnDem[k] = false end
+        if kich then
+            dnDem[k] = true
+            dnT0[k] = sys.GetTick()
+            dnDai[k] = (mem.static ~= nil) and (mem.static.Read(DN_M[k]) % 65536) or 0
+        end
+        dnCu[k] = bat
+        local con = 0
+        if dnDem[k] and dnDai[k] > 0 and dnDai[k] < 3600 then
+            con = dnDai[k] - math.floor(msTu(dnT0[k]) / 1000)
+            if con < 0 then con = 0 end
+        end
+        dnCon[k] = con
+        wr(DN_O[k], con)
+        if con > 0 then co = co + DN_BIT[k] end
+    end
+    wr(963, co)
+end
+'''
+
+
+def dem_nguoc(kit):
+    """Ô số giây còn lại + chữ 's' bên phải icon của 4 ô lệnh tự đóng, trên mọi màn có thanh dưới; chỉ hiện khi đang đếm."""
+    import theme_otl as TO
+    import ui_dock as DK
+    kit.flush()
+    n = 0
+    mau = DK.so(DK.C['bat-icon'])
+    for sid in DK.MAN_DOCK + ('26',):
+        for k, (j, _lenh, _m) in enumerate(DEM_KENH):
+            x = 308 + 102 * j
+            so = kit.them_so(sid, (x + 55, 525, x + 79, 547), '$%d' % O_DEM[k], so_nguyen=3, so_le=0)
+            chu = kit.them_den(sid, '$%d.%d' % (O_DEM_CO, k), chu0=('', ''), chu1=('s', 's'))
+            kit.hop(sid, chu, (x + 78, 525, x + 87, 547))
+            for i in (so, chu):
+                for st in range(len(kit.el(sid, i)[1])):
+                    kit.op('set_state', sid=sid, index=i, state=st, props={'FontColor': mau, 'FontBold': 1, 'FontSize0': 13,
+                                                                           'FontSize1': 13, 'FontAlign': 34})
+            kit.chen_khoa(sid, so, 'VisibleLink', 1)
+            kit.chen_khoa(sid, so, 'VisibleVar', '$%d.%d' % (O_DEM_CO, k))
+            kit.chen_khoa(sid, so, 'VisibleCondition', 0)
+            n += 1
+    return n
+
+
+def chu_tu_dong_the_gas(kit):
+    """Z49 (12/10 soi LO69 trên PANEL THẬT lúc đang có mẻ): thẻ Gas hiện 'GasTự động' dính liền — chữ 'Tự động' (hiện theo $933.0,
+    hộp 852..923) bắt đầu ngay trong hộp chữ 'Gas' (824..856). Máy mô phỏng chạy tiếng Anh ('Auto') nên không thấy.
+    -> hộp dời sang 860..925, chữ tiếng Việt 14 px (≈ 55 px, cách 'Gas' ≥ 8 px)."""
+    kit.flush()
+    import ui_dock as DK
+    o = DK._tim(kit, '2', lambda g, hop, sts: g('Type') == '10' and g('SubType') == '6' and g('VisibleVar') == '$933.0'
+                and hop == (852, 156, 71, 22))
+    if len(o) != 1:
+        raise K.LoiKit('Z49: cần đúng 1 chữ "Tự động" trên thẻ Gas (852, 156, 71, 22), thấy %d' % len(o))
+    kit.hop('2', o[0], (860, 156, 925, 178))
+    kit.op('set_state', sid='2', index=o[0], props={'FontSize1': 14})
+    # cùng loại lỗi (chữ tiếng Việt dài hơn hộp, mô phỏng chạy tiếng Anh không thấy): màn Cài đặt 1, thẻ "Khối lượng trên cân" — đèn
+    # mức cân (W40124) 'Thấp - …' 18 px đậm bị cắt ở mép hộp 152 px -> chữ tiếng Việt 15 px cho cả hai trạng thái.
+    # (12/10 lần đầu sửa nhầm chữ dải '100 … 500 °C' / '1 … 99' ở màn 24 / 25 vì cùng toạ độ — soi panel mới thấy; đã bỏ.)
+    den = DK._tim(kit, '1', lambda g, hop, sts: g('Type') == '2' and g('ReadVar') == '{Link2}1@W40124' and hop == (170, 298, 152, 24))
+    if len(den) != 1:
+        raise K.LoiKit('Z49: cần đúng 1 đèn mức cân trên màn 1 (170, 298, 152, 24), thấy %d' % len(den))
+    for st in range(len(kit.el('1', den[0])[1])):
+        kit.op('set_state', sid='1', index=den[0], state=st, props={'FontSize1': 15})
+    n = 2
+    return n
+
+
+def so_canh_bao_trang(kit):
+    """Z46b (12/10 soi LO65): số mã trên ô ⚠ (ui_g4e.o_canh_bao, đọc $990) chữ mực #3C3F44 — đúng trên ô xám, nhưng khi có cảnh báo
+    nghiêm trọng ô ĐỎ -> mã '414' tối trên đỏ. Ô hiện số chỉ một màu -> chép thêm bản chữ trắng hiện khi $991.0 = 1, bản gốc chỉ hiện
+    khi $991.0 = 0. SAU Z43 (Z43 đổi chữ trắng trên mặt sáng thành mực theo FgColor)."""
+    from ui_kit_v28 import W
+    kit.flush()
+    n = 0
+    for sid in ('2', '6', '12', '13', '22', '23'):
+        o = [i for i in range(kit.n(sid)) if W.getk(kit.el(sid, i)[0], 'ReadVar') == '$990'
+             and (W.getk(kit.el(sid, i)[0], 'Type'), W.getk(kit.el(sid, i)[0], 'Y')) == ('5', '13')]
+        if len(o) != 1:
+            raise K.LoiKit('màn %s: cần đúng 1 số mã ô ⚠ (đọc $990, y 13), thấy %d' % (sid, len(o)))
+        el = kit.el(sid, o[0])[0]
+        x, y = int(W.getk(el, 'X')), int(W.getk(el, 'Y'))
+        j = kit.op('copy_element', sid=sid, index=o[0], to_screen=sid, x=x, y=y)['to']['index']
+        kit.op('set_state', sid=sid, index=j, state=0, props={'FontColor': '16777215'})
+        for i, dk in ((o[0], 1), (j, 0)):                                 # gốc: hiện khi bit = 0 · bản trắng: hiện khi bit = 1
+            kit.chen_khoa(sid, i, 'VisibleLink', 1)
+            kit.chen_khoa(sid, i, 'VisibleVar', '$991.0')
+            kit.chen_khoa(sid, i, 'VisibleCondition', dk)
+        n += 1
+    return n
+
+
 def lua_moi(cu):
-    s = cu.decode('utf-8')
+    import ui_doi_khoi as DK0            # Z40: Lua của nguồn R0 còn đọc $600..$626 -> dời +220 (rd / wr) trước khi ghép
+    s, _n = DK0.doi_lua(cu.decode('utf-8'))
     them = open(LUA_DO_THI, encoding='utf-8').read()
     nhip_cu = ('        nhip = nhip + 1\n'
                '        if nhip >= 4 then                    -- 4 x 250 ms = 1 giay\n'
                '            nhip = 0\n')
     nhip_moi = ('        nhip = nhip + 1\n'
-                '        -- 08/10: 1 giay theo sys.GetTick (vong Lua cham lai khi do thi ghi lai; gio board $622 chi doi theo phut)\n'
+                '        -- 08/10: 1 giay theo sys.GetTick (vong Lua cham lai khi do thi ghi lai; gio board $842 chi doi theo phut)\n'
                 '        local giayMoi = false\n'
                 '        if coTick then\n'
                 '            if msTu(sCu) >= 1000 then\n'
@@ -98,9 +468,11 @@ def lua_moi(cu):
     them_tk += '\n' + open(TH.LUA_THO, encoding='utf-8').read()
     import ui_pha as PA                  # Z38: thanh giai đoạn Sấy / Maillard / Phát triển (Lua tính, macro chép 5 word board)
     them_tk += '\n' + open(PA.LUA_PHA, encoding='utf-8').read()
-    for cu_, moi_ in ((nhip_cu, nhip_moi), ('        phucVu()\n', '        phucVu()\n        doThi()\n        taiKhoan()\n        thoView()\n'
-                                           '        phaView()\n'),
-                      ('\nwhile true do\n', '\n' + them + '\n' + them_tk + '\nlocal sCu = coTick and sys.GetTick() or 0\nwhile true do\n')):
+    them_tk += '\n' + LUA_NHAY_CB + '\n' + LUA_DEM_NGUOC
+    for cu_, moi_ in VONG_TOM_TAT + (
+            (nhip_cu, nhip_moi), ('        phucVu()\n', '        phucVu()\n        doThi()\n        taiKhoan()\n        thoView()\n'
+                                  '        phaView()\n        nhayCanhBao()\n        demNguoc()\n'),
+            ('\nwhile true do\n', '\n' + them + '\n' + them_tk + '\nlocal sCu = coTick and sys.GetTick() or 0\nwhile true do\n')):
         if s.count(cu_) != 1:
             raise SystemExit('Lua nguồn không khớp đoạn: %r' % cu_[:60])
         s = s.replace(cu_, moi_)
@@ -175,25 +547,25 @@ def nen_day_man_phu(kit, moi_co=False):
     return n
 
 
-MACRO_MOI_HONG = '''#v28 Z10 (09/10): bao moi lua that bai tren man Preheat - $629 = 1 khi board bao ma 25, xoa khi bat lam nong lai
+MACRO_MOI_HONG = '''#v28 Z10 (09/10): bao moi lua that bai tren man Preheat - $849 = 1 khi board bao ma 25, xoa khi bat lam nong lai
 IF {Link2}1@W40041 == 25
-	$629 = 1
+	$849 = 1
 ENDIF
 IF {Link2}1@W40040 == 1
-	$629 = 0
+	$849 = 0
 ENDIF
 '''
 
 
 def bao_moi_hong(kit):
     """Z10 (09/10 panel thật 09:29, chủ máy chọn): mồi lửa thất bại 3 lần (mã 25) màn Preheat chỉ còn 'Stopped' — thợ không biết
-    vì sao. Chữ đỏ mặt trắng phủ vùng 'Note' của thẻ trái (14: 22..322 × 360..490), chỉ hiện khi $629.0 = 1."""
+    vì sao. Chữ đỏ mặt trắng phủ vùng 'Note' của thẻ trái (14: 22..322 × 360..490), chỉ hiện khi $849.0 = 1."""
     import ui_g3 as G3
     G3.noi_cuoi_macro(kit, 'ClockMacro', MACRO_MOI_HONG)
     kit.them_chu('14', (18, 350, 326, 500),                 # Z35 soi: (22, 360) hở mép chữ 'Note' (20, 352) -> sót nét
                  'Ignition failed (code 25).\r\nCheck gas supply and\r\nflame sensor, then\r\nstart preheat again.',
                  'Mồi lửa thất bại (mã 25).\r\nKiểm tra nguồn gas và\r\ncảm biến lửa, rồi\r\nbật làm nóng lại.',
-                 'nhan-dam', 'state-fault', 'l', mat='card', hien=('$629.0', 1))
+                 'nhan-dam', 'state-fault', 'l', mat='card', hien=('$849.0', 1))
 
 
 def the_con_tro_3_cap(kit):
@@ -224,12 +596,19 @@ def the_con_tro_3_cap(kit):
         raise SystemExit('Z11: thẻ con trỏ không đủ 4 cặp (nhãn %s, số %s)' % (sorted(nhan), sorted(so)))
     cap = [('BT', '$966', '399.9'), ('ET', '$965', '399.9'), ('RoR', '$964', '-50.0')]
     le, g1 = 6, 7
+    # 12/10 chủ máy (ảnh màn rang): "trên và dưới nó khác gì nhau v" — thẻ này là SỐ TẠI CON TRỎ đồ thị (chạm đồ thị để đọc lại
+    # một điểm), nhưng không có dấu gì nên trông y như số đang đo ở trên (luật description-similarity). Đặt lại icon con trỏ
+    # 24 px ở đầu thẻ như bản vẽ ĐNTĐ-09 (v28_layout 'con-tro'), ba cặp số dàn sau icon (khe đo 12,5 px).
+    trai = le + 24 + 6
+    j = kit.them_den(sid, '$816.0')            # icon tĩnh: đèn mang CÙNG ảnh ở hai trạng thái (mẫu ảnh 2:52 không còn ở R0)
+    kit.hop(sid, j, (x0 + le, y0 + 1, x0 + le + 24, y0 + 25))
+    kit.dat_anh(sid, j, kit.icon('con-tro', 24, 'muc', 'card'), states=[0, 1])
     wl = [int(math.ceil(K.rong_chu(n, 16, 0, 0, 'chay', True))) for n, _, _ in cap]
     wn = [int(math.ceil(K.rong_chu(m, 16, 1, 1, 'chay', True))) for _, _, m in cap]
-    khe = (x1 - x0 - 2 * le - sum(wl) - sum(wn) - g1 * 3) / 2.0
+    khe = (x1 - x0 - trai - le - sum(wl) - sum(wn) - g1 * 3) / 2.0
     if khe < 8:
         raise SystemExit('Z11: 3 cặp vẫn chật (khe %.1f)' % khe)
-    x = float(x0 + le)
+    x = float(x0 + trai)
     for (n, a, _), l_, s_ in zip(cap, wl, wn):
         xi = int(round(x))
         kit.hop(sid, nhan[n], (xi, y0 + 2, xi + l_ + 1, y1 - 2))
@@ -279,8 +658,9 @@ def khoa_b2_noi_bo(kit):
 CO_CN = '$926.0'                     # 1 = công nhân đang đăng nhập (dải cờ L46 $920..$939)
 CHE = ('Recipe data hidden' + K.CRLF + '(master only)', 'Thông số đã ẩn' + K.CRLF + '(chỉ chủ xưởng)')
 CHE_1 = ('Hidden (master only)', 'Đã ẩn (chỉ chủ xưởng)')
-CHE_MAN2 = ((128, 8, 718, 86), (8, 88, 718, 510), (733, 56, 1016, 142), (733, 150, 1016, 396), (733, 480, 1016, 510))
-CHE_HO_SO = ((733, 146, 1016, 408),)
+CHE_MAN2 = ((128, 8, 718, 86), (8, 88, 718, 510), (732, 56, 1016, 142), (732, 150, 1016, 396), (732, 480, 1016, 510))
+# Z44 (12/10 soi màn thợ): thẻ cột phải viền ở x = 732..1015 -> tấm che từ 733 để lộ viền 1 px + nét chữ ở mép trái
+CHE_HO_SO = ((732, 146, 1016, 408),)
 # Z20: khoá cũ -> cờ gộp (khoá cũ HOẶC thợ). $920 + n là quy ước ảnh coil Bn (L46): B0 không dùng, B1 đã chép sang $942 (L48)
 KHOA_GOP = {'$922.0': '$920.0',          # PC control: đang có mẻ (Z14) hoặc thợ
             '$933.0': '$921.0'}          # nhóm Gas ($M36 ô + hai nút ±): gas tự động hoặc thợ
@@ -399,6 +779,8 @@ def lam(src, out):
     K.dung_font('Noto Sans')          # Z18: chữ thêm ở bước ZOOM từng ra Arial (mặc định của kit) trong khi cả máy là Noto Sans
     kit = K.Kit28(src=src, kiem_nguon=False)
     kit.flush()
+    import ui_doi_khoi as DK0            # Z40: dời CẢ KHỐI $600..$699 -> $820..$919 (board ghi đè $600..$809) — TRƯỚC mọi bước
+    print('Z40 doi khoi $600 -> $820: %s' % DK0.doi(kit))
     import theme_otl as TH                # Z25: đổi màu CẢ APP (khoá màu + kho ảnh) theo bảng đỏ · đen nhám · xám · nâu · xanh dương
     print('Z25 doi mau toan app: %s' % TH.doi_mau_toan_bo(kit))
     a, b = G4H._khoi(kit.ini, 'History')
@@ -449,15 +831,32 @@ def lam(src, out):
     kit.ini = kit.ini[:a] + log + kit.ini[b:]
     # 09/10: Lua xoá đồ thị khi bấm Start batch — cần cờ START ở vùng $ (Lua chỉ đọc $)
     import ui_g3 as G3
-    G3.noi_cuoi_macro(kit, 'ClockMacro', '#v28 Z6 (09/10): chep START cho Lua xoa do thi khi bam Start batch\n$628 = {Link2}1@W40001\n'
+    G3.noi_cuoi_macro(kit, 'ClockMacro', '#v28 Z6 (09/10): chep START cho Lua xoa do thi khi bam Start batch\n$848 = {Link2}1@W40001\n'
                       # Z7 (09/10 panel thật 13:19:55): Lua vẽ lại đồ thị ($702 = 1) làm panel chậm nhận giây rang W40069 > 2 s
                       # -> lớp "BOARD CONNECTION LOST" hiện giả. Trong lúc vẽ lại không tính mất nhịp, đặt lại bộ đếm (nối SAU khối AP3).
                       '#v28 Z7 (09/10): Lua dang ve lai do thi -> khong tinh mat nhip (bao gia BOARD CONNECTION LOST)\n'
                       'IF $702 == 1\n\t$970 = 0\n\t$973 = 0\n\t$977 = 0\n\t$975 = $986\n\t$971 = {Link2}1@W40069\nENDIF\n')
     import ui_phong as PH                # Z33: Cài đặt mở trên màn nền 'phông' 26 (panel thật vẽ màn thợ đè lên Cài đặt)
     print('Z33 phông Cài đặt: %s' % PH.dung(kit))
+    import ui_giai_thich as GT           # Z42: 4 màn GIẢI THÍCH thông số cài đặt (32..35) + nút 'Giải thích' trên 4 trang thông số
+    print('Z42 giai thich thong so: %s' % GT.dung(kit))
+    import ui_phu_tro as PT              # Z41: ô cuối thanh dưới -> ô nhóm 'Phụ trợ' + bảng 3 công tắc (SAU Z33 và Z42: màn phông
+    print('Z41 o nhom Phu tro: %s' % PT.dung(kit))   # 26 đã có; ô nhóm màn phông chép Before Execute đã thêm màn giải thích)
     print('Z29 nền đáy màn phụ mọi cỡ: %d màn' % nen_day_man_phu(kit, moi_co=True))
+    print('Z44 goi y do thi trong: %d man' % goi_y_do_thi(kit))     # TRƯỚC Z43: bộ áo V7 đổi màu cả chữ mới thêm
+    print('Z45 nhay icon canh bao nghiem trong: %d man' % nhay_canh_bao(kit))
+    import ui_ao_v7 as AO               # Z43 (11/10): bộ áo V7 — KHÔNG đen, xám đá + đỏ nhấn; gỡ vạch đỏ trang trí (chủ máy cấm)
+    print('Z43 bo ao V7: %s' % AO.dung(kit))
+    print('Z46 chu tren nut Start do: %s' % chu_tren_nut_start(kit))     # SAU Z43: mặt nút đã đỏ
+    print('Z46b so ma tren o canh bao do: %d man' % so_canh_bao_trang(kit))
+    print('Z47 cong tac Phu tro ve thang mau V7: %s' % cong_tac_v7(kit))     # SAU Z43: không qua đổi màu từng điểm ảnh
+    print('Z48 vien bao co lua / khong lua trong o Lenh gas: %d man' % bao_lua(kit))
+    print('Z51 o dem nguoc tren 4 o lenh tu dong: %d' % dem_nguoc(kit))
+    print('Z49 chu "Tu dong" tren the Gas khong de chu "Gas": %d' % chu_tu_dong_the_gas(kit))
+    import ui_cau_chu as CC             # Z50 (12/10): câu chữ chuẩn kỹ thuật + vai Chuyên gia / Tiêu chuẩn — CUỐI, sau mọi bước đặt chữ
+    print('Z50 chuan hoa cau chu: %s, canh bao %s' % (CC.dung(kit), CC.canh_bao(kit)))
     kiem_nen_man_phu(kit)
+    print('Z40 gac: khong con tro $600..$699; %d o dang dung trong $820..$919' % DK0.kiem_sach(kit))
     return kit.save(out)
 
 

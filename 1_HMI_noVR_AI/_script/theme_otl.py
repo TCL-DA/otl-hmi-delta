@@ -32,7 +32,7 @@ CU_THEM = {'#D7DADE': '#D4D4D8', '#6E7378': '#66666E', '#14161A': '#18181B', '#E
 DEN = '#1C1C1F'          # đen nhám — dải dock / dải trạng thái / bảng thương hiệu
 O = '#2A2A2E'            # ô trên nền đen nhám
 O_VIEN = '#3B3B40'
-DO = '#DC2626'           # đỏ OTL
+DO = '#B91C1C'           # đỏ OTL (Z43 11/10: #DC2626 -> #B91C1C như bản thử V7 — chữ trắng trên đỏ 6,5 : 1)
 DO_NHAT = '#FDE4E4'
 NAU = '#8D5524'          # nâu cà phê
 NAU_DAM = '#6B3E1C'
@@ -41,6 +41,20 @@ XANH = '#1565C0'         # xanh dương
 XAM_SANG = '#E4E4E7'
 XAM = '#A1A1AA'
 XAM_NHAT = '#E4E4E7'
+
+# Z43 (11/10/2026) BỘ ÁO V7 — chủ máy: "tôi không thích màu đen nữa, loại bỏ màu đen ra" · "xám và đỏ là chủ đạo nhé, xanh dương
+# ít ít thôi nhưng vẫn phải có" · CẤM vạch / dải màu ở mép nút hay thẻ. Xám ẤM tông đá (hợp cà phê) thay xám lạnh + đen nhám;
+# chữ than đá thay đen. Bản thử chấm 89/100 bằng ui-ux-pro-max (scratchpad V7.png). Áp ở bước cuối ui_ao_v7.dung.
+CHU = '#44403C'          # chữ chính — than đá (10,3 : 1 trên trắng), KHÔNG đen tuyền
+CHU_2 = '#57534E'        # chữ phụ đậm
+CHU_PHU = '#6E6762'      # chữ phụ nhạt (≥ 5 : 1 trên #F5F5F4)
+DA_DAI = '#D6D3D1'       # dải dock / khung
+DA = '#E7E5E4'           # mặt nút phụ, đầu trang, ô ± (thay đen nhám)
+DA_NHAT = '#F5F5F4'      # ô trên dải, dải trạng thái
+DA_VIEN = '#78716C'      # viền nút (≥ 3 : 1 trên trắng / xám đá)
+DA_400 = '#A8A29E'       # vạch ngăn, viền nhạt
+DO_DAM = '#7F1D1D'       # nút chính đang chạy / icon trên ô bật
+DO_BAT = '#FECACA'       # ô lệnh ĐANG BẬT (cả ô đỏ nhạt + viền đỏ) — chữ than vẫn 7 : 1 (nhãn dock một màu cho cả hai trạng thái)
 
 
 def so(hexm):

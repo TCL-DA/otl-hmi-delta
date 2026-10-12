@@ -2,16 +2,16 @@
 -- ===== TAI KHOAN PIN (09/10/2026, chu may: "ma PIN rieng tung nguoi", "khoi phuc bang ma goi OTL") =====
 -- Macro nen kiem PIN / vai / dang xuat (ui_tai_khoan.py). Lua lam nhung viec macro khong lam duoc (tran 512 dong / macro):
 --  1) Khoa 30 s sau 5 lan sai (Z34; dang co me / lam nong thi macro KHONG khoa). Bo dem nam o $M1533 (GIU khi mat dien), macro chep
---     sang $957. Lua dem TK_KHOA_S (sys.GetTick) roi xin macro xoa: $637 = 1. $639 = so giay con lai. Bat may lai dang khoa -> dem lai.
---  2) Khoi phuc PIN chu xuong: 'Reset' ($643 = 1) -> MA THU 6 so ($644 / $645). OTL tinh MA MO bang ma_mo_otl.py + bi mat RIENG TUNG
---     MAY. Nhap $646 / $647 + OK ($648 = 1): dung -> $638 = PIN tam, $649 = 1 (macro ghi nguoi 1, vai chu xuong, bat co phai doi PIN).
+--     sang $957. Lua dem TK_KHOA_S (sys.GetTick) roi xin macro xoa: $857 = 1. $859 = so giay con lai. Bat may lai dang khoa -> dem lai.
+--  2) Khoi phuc PIN chu xuong: 'Reset' ($863 = 1) -> MA THU 6 so ($864 / $865). OTL tinh MA MO bang ma_mo_otl.py + bi mat RIENG TUNG
+--     MAY. Nhap $866 / $867 + OK ($868 = 1): dung -> $858 = PIN tam, $869 = 1 (macro ghi nguoi 1, vai chu xuong, bat co phai doi PIN).
 --  3) KIEM BANG NGUOI DUNG (chu xuong sua truc tiep $M1510.. PIN, $M1520.. vai tren man Accounts): PIN phai 0 hoac 1000..65535 va
---     KHONG TRUNG nguoi khac; vai 0..2; khong duoc bo chu xuong CUOI CUNG. Sai -> tra ve gia tri cu + $635 (bit0 PIN ngan,
+--     KHONG TRUNG nguoi khac; vai 0..2; khong duoc bo chu xuong CUOI CUNG. Sai -> tra ve gia tri cu + $855 (bit0 PIN ngan,
 --     bit1 PIN trung, bit2 phai con 1 chu xuong), tu xoa sau 6 s.
 --  4) NHAT KY THEO NGUOI vao the nho USB (cung vung su kien cua ghiSuKien): ma = 9000 + loai * 16 + so nguoi (0 = khong ro)
 --       loai 1 dang nhap · 2 dang xuat · 3 sai PIN · 4 bi khoa 5 phut · 5 tu doi PIN · 6 khoi phuc bang ma OTL · 7 sai ma OTL
 --            8 chu xuong doi PIN cua nguoi n · 9 chu xuong doi vai nguoi n · 10 bam Start me · 11 nhap bang nguoi dung bi tu choi
---     $641 = ma su kien tai khoan gan nhat, $642 = so su kien tai khoan tu luc bat may (de kiem tren may ao khong co USB).
+--     $861 = ma su kien tai khoan gan nhat, $862 = so su kien tai khoan tu luc bat may (de kiem tren may ao khong co USB).
 local TK_BI_MAT = __BI_MAT_MAY__
 local TK_N, TK_PIN0, TK_VAI0 = 10, 1509, 1519
 local TK_KHOA_S = 30                -- giay khoa sau 5 lan sai (truoc 300 s); dang co me / lam nong macro khong khoa
@@ -28,7 +28,7 @@ local function wrM(n, v) mem.static.Write(n, v % 65536) end
 local function tkSuKien(loai, nguoi)
     local ma = 9000 + loai * 16 + (nguoi or 0)
     tkDem = tkDem + 1
-    wr(641, ma); wr(642, tkDem)
+    wr(861, ma); wr(862, tkDem)
     thu(function() ghiSuKien(ma) end)
 end
 
@@ -44,7 +44,7 @@ local function tkMaMo(thu_)
 end
 
 local function tkBao(bit)
-    wr(635, bit); tkBaoT = sys.GetTick()
+    wr(855, bit); tkBaoT = sys.GetTick()
 end
 
 local function tkNapBang()
@@ -89,7 +89,7 @@ local function tkKiemBang()
             end
         end
     end
-    if tkBaoT ~= nil and msTu(tkBaoT) > 6000 then wr(635, 0); tkBaoT = nil end
+    if tkBaoT ~= nil and msTu(tkBaoT) > 6000 then wr(855, 0); tkBaoT = nil end
 end
 
 local function tkNhatKy()
@@ -104,15 +104,15 @@ local function tkNhatKy()
         if sai >= 5 and tkSaiCu < 5 then tkSuKien(4, 0) end
     end
     tkSaiCu = sai
-    local doi = rd(634)
+    local doi = rd(854)
     if doi == 1 and tkDoiCu ~= 1 then tkSuKien(5, nguoi) end
     tkDoiCu = doi
-    local mo = rd(649)
+    local mo = rd(869)
     if mo ~= tkMoCu then
         if mo == 4 then tkSuKien(6, 1) elseif mo == 2 then tkSuKien(7, 0) end
         tkMoCu = mo
     end
-    local st = rd(628)
+    local st = rd(848)
     if st == 1 and tkStartCu == 0 then tkSuKien(10, nguoi) end
     tkStartCu = st
 end
@@ -122,13 +122,13 @@ tkSaiCu = rd(957)
 
 local tkHienT
 local function taiKhoan()
-    -- 0) Z18 'Show PINs' ($653): chi chu xuong, tu che lai sau 10 s
-    if rd(653) == 1 then
+    -- 0) Z18 'Show PINs' ($873): chi chu xuong, tu che lai sau 10 s
+    if rd(873) == 1 then
         if rd(951) ~= 1 then
-            wr(653, 0); tkHienT = nil
+            wr(873, 0); tkHienT = nil
         else
             if tkHienT == nil then tkHienT = sys.GetTick() end
-            if msTu(tkHienT) >= 10000 then wr(653, 0); tkHienT = nil end
+            if msTu(tkHienT) >= 10000 then wr(873, 0); tkHienT = nil end
         end
     else
         tkHienT = nil
@@ -138,40 +138,40 @@ local function taiKhoan()
         if tkKhoaT == nil then tkKhoaT = sys.GetTick() end
         local con = TK_KHOA_S - math.floor(msTu(tkKhoaT) / 1000)
         if con <= 0 then
-            wr(637, 1); wr(639, 0); tkKhoaT = nil               -- macro xoa $M1533 + $959
+            wr(857, 1); wr(859, 0); tkKhoaT = nil               -- macro xoa $M1533 + $959
         else
-            wr(639, con)
+            wr(859, con)
         end
     elseif tkKhoaT ~= nil then
-        tkKhoaT = nil; wr(639, 0)
+        tkKhoaT = nil; wr(859, 0)
     end
     -- 2) ma goi OTL
-    if rd(643) == 1 then
+    if rd(863) == 1 then
         if tkThu == nil then
             math.randomseed(sys.GetTick() % 2147483647)
             tkThu = math.random(100000, 999999)
             tkMo = tkMaMo(tkThu)
-            wr(644, math.floor(tkThu / 1000)); wr(645, tkThu % 1000)
-            wr(646, 0); wr(647, 0)
+            wr(864, math.floor(tkThu / 1000)); wr(865, tkThu % 1000)
+            wr(866, 0); wr(867, 0)
         end
-        if rd(648) == 1 then
-            wr(648, 0)
-            if rd(646) * 1000 + rd(647) == tkMo then
+        if rd(868) == 1 then
+            wr(868, 0)
+            if rd(866) * 1000 + rd(867) == tkMo then
                 local tam, trung = 0, true
                 while trung do                                -- PIN tam khong duoc trung PIN nguoi khac (bang kiem se tra lai)
                     tam = math.random(1000, 9999)
                     trung = false
                     for m = 2, TK_N do if tkPin[m] == tam then trung = true end end
                 end
-                wr(638, tam); wr(649, 1)
+                wr(858, tam); wr(869, 1)
                 tkThu = nil                                   -- ma da dung, lan sau ma moi
             else
-                wr(649, 2)
+                wr(869, 2)
             end
         end
     elseif tkThu ~= nil then
         tkThu, tkMo = nil, nil
-        wr(644, 0); wr(645, 0)
+        wr(864, 0); wr(865, 0)
     end
     -- 3) bang nguoi dung + 4) nhat ky
     if tkCoM then tkKiemBang() end

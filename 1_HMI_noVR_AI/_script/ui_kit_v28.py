@@ -793,8 +793,18 @@ class Kit28:
         return i
 
     def them_icon(self, sid, x, y, ten, co=24, mau_icon='muc', nen='card'):
-        """Icon AP1 tĩnh (chỉ hiển thị): chép hình 10.2 mang ảnh của v26 (2:52), gắn icon đã làm phẳng lên màu ô nen."""
-        sid0, i0 = self._mau('anh')
+        """Icon AP1 tĩnh (chỉ hiển thị): chép hình 10.2 mang ảnh của v26 (2:52), gắn icon đã làm phẳng lên màu ô nen.
+        12/10/2026: bản nguồn R0 KHÔNG còn mẫu 2:52 (vấp 09/10 màn thợ và 12/10 thẻ con trỏ: LoiKit 'màn 2 không có nPartsID 52'
+        sau 1 phút dựng) -> tự chuyển sang đèn 2.1 mang CÙNG ảnh ở hai trạng thái (đọc bit đánh dấu $819.0 — giá trị không quan trọng)."""
+        try:
+            sid0, i0 = self._mau('anh')
+        except LoiKit:
+            i = self.them_den(sid, '$819.0')
+            xi, yi = int(round(x)), int(round(y))
+            self.hop(sid, i, (xi, yi, xi + co, yi + co))
+            self.dat_anh(sid, i, self.icon(ten, co, mau_icon, nen), states=[0, 1])
+            self.ghi_vai(sid, i, 'icon')
+            return i
         i = self.op('copy_element', sid=sid0, index=i0, to_screen=str(sid), x=int(round(x)), y=int(round(y)),
                     props={'Width': co, 'Height': co})['to']['index']
         self.dat_anh(sid, i, self.icon(ten, co, mau_icon, nen))

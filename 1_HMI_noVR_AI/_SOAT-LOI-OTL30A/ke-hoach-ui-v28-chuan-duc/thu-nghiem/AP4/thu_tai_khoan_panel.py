@@ -58,7 +58,7 @@ def rd(a, n=1):
     global MB
     for _ in range(3):
         try:
-            v = MB.doc(3, a, n)
+            v = MB.doc(3, MB.o(a), n)                 # Z40: ô gốc 600..699 -> $820.. trên bản HMI mới
         except (ConnectionError, OSError):            # 10/10: panel đóng kết nối TCP sau phiên dài -> nối lại
             time.sleep(1.0)
             MB = Mb(IP)

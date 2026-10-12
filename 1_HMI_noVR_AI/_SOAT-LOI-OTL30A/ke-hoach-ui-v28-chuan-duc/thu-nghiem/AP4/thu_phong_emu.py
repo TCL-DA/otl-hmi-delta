@@ -37,16 +37,16 @@ def cham(x, y, cho=2.2):
 
 
 def man(ten):
-    """('van-hanh' | 'xam' | 'khac', ô Cài đặt dock sáng?). 'xam' = Cài đặt / Tài khoản: vạch đỏ tiêu đề thẻ đầu (24, 110) — màn
-    Hồ sơ / Cảnh báo cũng nền xám nhưng không có vạch đỏ ở đó. Nền ô Cài đặt của dock lấy ở góc dưới trái (14, 586), tránh icon."""
+    """('van-hanh' | 'xam' | 'khac', ô Cài đặt dock đang mở?). Z43 V7 (11/10): đã BỎ vạch đỏ tiêu đề thẻ (chủ máy cấm) và mục dock
+    đang mở = ĐẢO MÀU than đá -> 'xam' (Cài đặt / Tài khoản) = ô Cài đặt dock đang mở; nền ô lấy ở góc dưới trái (14, 586), tránh icon."""
     p = '%s/%s.png' % (RA, ten)
     E.emu_shot(p)
     im = Image.open(p).convert('RGB')
     a = im.getpixel((150, 15))
-    r, g, b_ = im.getpixel((24, 110))
     o = im.getpixel((14, 586))
-    loai = 'van-hanh' if min(a) >= 245 else ('xam' if r > 180 and g < 90 and b_ < 90 else 'khac')
-    return loai, min(o) >= 200
+    mo = max(o) < 120
+    loai = 'xam' if mo else ('van-hanh' if min(a) >= 245 else 'khac')
+    return loai, mo
 
 
 def dang_nhap(pin):
@@ -61,7 +61,7 @@ def main():
         dang_nhap(2026)
         kiem('N0 chủ xưởng vào -> màn vận hành', man('n0_van-hanh') == ('van-hanh', False), man('n0b'))
         cham(51, 557)
-        kiem('N1 bấm Cài đặt -> mở Cài đặt ($10 = 1), ô Cài đặt dock sáng', rd(10) == 1 and man('n1_cai-dat') == ('xam', True),
+        kiem('N1 bấm Cài đặt -> mở Cài đặt ($10 = 1), ô Cài đặt dock đảo màu (đang mở)', rd(10) == 1 and man('n1_cai-dat') == ('xam', True),
              (rd(10), man('n1b')))
         cham(475, 43)
         kiem('N2 bấm Tài khoản -> màn Tài khoản (vẫn trên phông)', man('n2_tai-khoan')[0] == 'xam', man('n2b'))

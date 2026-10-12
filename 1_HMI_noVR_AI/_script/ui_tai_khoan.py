@@ -8,8 +8,8 @@ Bảng 10 người: $M1510..$M1519 PIN (1000..65535), $M1520..$M1529 vai (2 ch�
 Ô làm việc ($, mất khi tắt máy = tắt máy là đăng xuất):
   $950 đã đăng nhập · $951 chủ xưởng · $926 công nhân (cờ L46) · $927 khoá đổi chế độ · $952 số người · $953 / $954 sườn, khởi động
   $955 ô nhập PIN · $956 vai · $957 số lần sai · $958 nút Đăng xuất · $959 thông báo (bit0 sai, bit1 khoá, bit2 PIN tạm)
-  $630 PIN cũ · $631 PIN mới · $632 nhập lại · $633 nút Lưu · $634 kết quả (bit0 OK, bit1 sai PIN cũ, bit2 không khớp / ngắn, bit3 trùng)
-  $638 PIN tạm · $639 giây khoá còn lại · $643 Forgot PIN · $644/$645 mã thử · $646/$647 mã mở · $648 nút Unlock · $649 kết quả mở"""
+  $850 PIN cũ · $851 PIN mới · $852 nhập lại · $853 nút Lưu · $854 kết quả (bit0 OK, bit1 sai PIN cũ, bit2 không khớp / ngắn, bit3 trùng)
+  $858 PIN tạm · $859 giây khoá còn lại · $863 Forgot PIN · $864/$865 mã thử · $866/$867 mã mở · $868 nút Unlock · $869 kết quả mở"""
 import json
 import os
 import re
@@ -35,7 +35,7 @@ if os.environ.get('OTL_HANG'):
     HANG.update(json.load(open(os.environ['OTL_HANG'], encoding='utf-8')))
 # Z21: cùng bảng màu với thanh dưới mới (ui_dock.C): xanh đen #0F172A + đỏ OTL #DC2626 (trước: đen #1A1A1A / đỏ #D32F2F)
 import theme_otl as T  # noqa: E402
-DEN_HANG, DO_HANG = T.DEN, T.DO                        # Z25: đen nhám + đỏ OTL (bảng màu chung theme_otl)
+DEN_HANG, DO_HANG = T.DA, T.DO                         # Z43 V7 (11/10): bảng thương hiệu XÁM ĐÁ (chủ máy bỏ màu đen) + đỏ OTL
 RONG_HANG, DX = 352, 180                               # bảng thương hiệu bên trái · thẻ đăng nhập dời sang phải DX px
 LUCIDE = 'F:/Project/112_Quanly/mcp-dpa/assets/lucide'
 
@@ -70,8 +70,8 @@ def macro():
     a('\tELSE')
     a('\t\t$M1533 = 0')
     a('\t\t$959 = 0')
-    a('\t\t$643 = 0')
-    a('\t\t$649 = 0')
+    a('\t\t$863 = 0')
+    a('\t\t$869 = 0')
     a('\tENDIF')
     a('\t$955 = 0')
     a('ENDIF')
@@ -133,57 +133,57 @@ def macro():
     a('ENDIF')
     a('IF $950 == 1')
     a('\tIF $953 == 0')
-    a('\t\t$634 = 0')                                     # người mới vào không thấy thông báo đổi PIN của người trước
-    a('\t\t$636 = 0')                                     # Z30: PIN tạm -> macro đồng hồ mở lại màn Tài khoản SAU khi về màn 2
+    a('\t\t$854 = 0')                                     # người mới vào không thấy thông báo đổi PIN của người trước
+    a('\t\t$856 = 0')                                     # Z30: PIN tạm -> macro đồng hồ mở lại màn Tài khoản SAU khi về màn 2
     a('\t\tOPENSCREEN(2)')                                # Z30: màn đăng nhập là màn NỀN -> vào xong mở màn vận hành
     a('\tENDIF')
     a('ENDIF')
     a('$953 = $950')
     a('$954 = 1')
-    a('IF $633 == 1')
-    a('\t$634 = 4')
-    a('\tIF $631 >= 1000')                                # 09/10: 'IF a < b' biên dịch hỏng (Clock Macro Error) — chỉ dùng ==, !=, >=
-    a('\t\t$634 = 0')
+    a('IF $853 == 1')
+    a('\t$854 = 4')
+    a('\tIF $851 >= 1000')                                # 09/10: 'IF a < b' biên dịch hỏng (Clock Macro Error) — chỉ dùng ==, !=, >=
+    a('\t\t$854 = 0')
     a('\tENDIF')
-    a('\tIF $631 != $632')
-    a('\t\t$634 = 4')
+    a('\tIF $851 != $852')
+    a('\t\t$854 = 4')
     a('\tENDIF')
     for n in range(1, N_NGUOI + 1):
-        a('\tIF $631 == $M%d' % (PIN0 + n - 1))
-        a('\t\t$634 = 8')
+        a('\tIF $851 == $M%d' % (PIN0 + n - 1))
+        a('\t\t$854 = 8')
         a('\tENDIF')
-    a('\tIF $634 == 0')
-    a('\t\t$634 = 2')
+    a('\tIF $854 == 0')
+    a('\t\t$854 = 2')
     for n in range(1, N_NGUOI + 1):
         a('\t\tIF $952 == %d' % n)
-        a('\t\t\tIF $630 == $M%d' % (PIN0 + n - 1))
-        a('\t\t\t\t$M%d = $631' % (PIN0 + n - 1))
-        a('\t\t\t\t$634 = 1')
+        a('\t\t\tIF $850 == $M%d' % (PIN0 + n - 1))
+        a('\t\t\t\t$M%d = $851' % (PIN0 + n - 1))
+        a('\t\t\t\t$854 = 1')
         a('\t\t\tENDIF')
         a('\t\tENDIF')
     a('\tENDIF')
-    a('\tIF $634 == 1')
+    a('\tIF $854 == 1')
     a('\t\tIF $952 == 1')
     a('\t\t\t$M1534 = 0')
     a('\t\tENDIF')
     a('\tENDIF')
-    a('\t$630 = 0')
-    a('\t$631 = 0')
-    a('\t$632 = 0')
-    a('\t$633 = 0')
+    a('\t$850 = 0')
+    a('\t$851 = 0')
+    a('\t$852 = 0')
+    a('\t$853 = 0')
     a('ENDIF')
-    a('IF $649 == 1')
-    a('\t$M%d = $638' % PIN0)
+    a('IF $869 == 1')
+    a('\t$M%d = $858' % PIN0)
     a('\t$M%d = 2' % VAI0)
     a('\t$959 = 4')
     a('\t$M1533 = 0')
     a('\t$M1534 = 1')
-    a('\t$649 = 4')                                       # bit 2 = đã mở (bit 1 = sai mã) -> hai dòng báo không cùng hiện
-    a('\t$643 = 0')                                       # Z31 (10/10 panel thật): mở xong tự đóng ô Mã OTL -> ô PIN hiện lại để gõ PIN tạm
+    a('\t$869 = 4')                                       # bit 2 = đã mở (bit 1 = sai mã) -> hai dòng báo không cùng hiện
+    a('\t$863 = 0')                                       # Z31 (10/10 panel thật): mở xong tự đóng ô Mã OTL -> ô PIN hiện lại để gõ PIN tạm
     a('ENDIF')
-    a('IF $643 == 0')                                     # Z29 (10/10 panel thật): thoát ô Mã OTL mà 'Sai mã.' còn đọng trên thẻ PIN
-    a('\tIF $649 == 2')
-    a('\t\t$649 = 0')
+    a('IF $863 == 0')                                     # Z29 (10/10 panel thật): thoát ô Mã OTL mà 'Sai mã.' còn đọng trên thẻ PIN
+    a('\tIF $869 == 2')
+    a('\t\t$869 = 0')
     a('\tENDIF')
     a('ENDIF')
     return '\n'.join(L) + '\n'
@@ -191,12 +191,12 @@ def macro():
 
 MACRO_DH = '''#v28 Z17 tai khoan (macro dong ho con cho; macro nen sat tran 512 dong)
 $957 = $M1533
-IF $637 == 1
+IF $857 == 1
 	$M1533 = 0
 	$959 = 0
-	$637 = 0
+	$857 = 0
 ENDIF
-$619 = $952
+$839 = $952
 IF $M1534 == 1
 	IF $952 == 1
 		$929 = 1
@@ -207,27 +207,27 @@ ELSE
 	$929 = 0
 ENDIF
 IF $929 == 1
-	IF $636 == 0
-		$636 = 1
+	IF $856 == 0
+		$856 = 1
 		OPENSCREEN(26)
 		OPENSCREEN(31)
 	ENDIF
 ELSE
-	$636 = 0
+	$856 = 0
 ENDIF
 IF $951 == 1
-	IF $653 == 1
-		$640 = 2
+	IF $873 == 1
+		$860 = 2
 	ELSE
-		$640 = 1
+		$860 = 1
 	ENDIF
 ELSE
-	$640 = 0
-	$653 = 0
+	$860 = 0
+	$873 = 0
 ENDIF
 '''
-# $M1533 = so lan sai PIN (giu khi mat dien) -> $957; $637 = Lua xin xoa khoa sau 300 s; $619 = nguoi dang dang nhap (web doc qua TCP)
-# Z18: $640 bit0 = chu xuong + PIN CHE (o nhap hien *), bit1 = chu xuong + bam 'Show PINs' ($653, Lua tu tat sau 10 s)
+# $M1533 = so lan sai PIN (giu khi mat dien) -> $957; $857 = Lua xin xoa khoa sau 300 s; $839 = nguoi dang dang nhap (web doc qua TCP)
+# Z18: $860 bit0 = chu xuong + PIN CHE (o nhap hien *), bit1 = chu xuong + bam 'Show PINs' ($873, Lua tu tat sau 10 s)
 # $M1534 = 1: nguoi 1 dang dung PIN TAM (ma goi OTL) -> $929.0 khoa moi duong di, mo thang man Accounts cho toi khi doi PIN
 
 
@@ -306,12 +306,14 @@ def _mat_nut(kit, sid, i, w, h, chinh=False, nen='card'):
     'Log out', 'Show PINs' soi HMIApp 09/10). chinh = nút chính: nền đen chữ trắng; nen = màu nền dưới nút (góc bo)."""
     import ui_parts_v28 as P
     P._nut_trong(kit, sid, i)
-    mat = T.DEN if chinh else 'card'                     # Z25: nút chính ĐEN NHÁM (bảng màu chung)
+    # Z45 (11/10/2026): nút chính ĐỎ OTL chữ trắng như 'Tap to enter PIN' / 'Open preheat' (bộ áo V7 — trước: đen nhám, bước V7 đổi
+    # thành xám nhạt chữ than nên nút Lưu / OK lẫn với nút thường)
+    mat = T.DO if chinh else 'card'
     ten = 'nut-tk_%d_%dx%d_%s' % (int(chinh), w, h, K.mau(nen).strip('#'))
-    kit.dat_anh(sid, i, kit.mat_anh(ten, w, h, lambda d, S: P._khung(d, S, w, h, mat, T.DEN if chinh else 'line-ctrl', 1,
+    kit.dat_anh(sid, i, kit.mat_anh(ten, w, h, lambda d, S: P._khung(d, S, w, h, mat, T.DO if chinh else 'line-ctrl', 1,
                                                                     K.BO['nut']), nen=nen))
     for st in (0, 1):
-        kit.chu_kieu(sid, i, 'nut', 'on-header' if chinh else 'ink', 'c', state=st)
+        kit.chu_kieu(sid, i, 'nut', 'on-state' if chinh else 'ink', 'c', state=st)
 
 
 def _nut(kit, sid, hop, dia_chi, en0, vi0, en1, vi1, hien=None, chinh=False, nen='card', mo_ta=None):
@@ -368,31 +370,31 @@ def _ve_hang(w, h):
         r, g, b_, al = logo.split()
         toi = ImageChops.lighter(r, ImageChops.lighter(g, b_)).point(lambda v: 255 if v < 110 else 0)
         toi.paste(0, (0, 0, tach, logo.height))             # chỉ đổi phần CHỮ đen -> trắng; biểu tượng giữ nguyên màu hãng
-        trang = Image.new('L', logo.size, 255)
-        logo = Image.merge('RGBA', [Image.composite(trang, c, toi) for c in (r, g, b_)] + [al])
+        chu = [Image.new('L', logo.size, v) for v in (0x44, 0x40, 0x3C)]      # Z43: chữ logo THAN ĐÁ trên nền sáng (trước: trắng)
+        logo = Image.merge('RGBA', [Image.composite(chu[k_], c, toi) for k_, c in enumerate((r, g, b_))] + [al])
         # biểu tượng phóng to, mờ 6 % làm nền (cắt ở mép bảng)
         bt = logo.crop((0, 0, tach, logo.height))
         bt = bt.crop(bt.getbbox())
         rong = 330 * S
         bt = bt.resize((rong, int(bt.height * rong / float(bt.width))), Image.LANCZOS)
-        mo = Image.new('RGBA', bt.size, (255, 255, 255, 0))
+        mo = Image.new('RGBA', bt.size, (0x44, 0x40, 0x3C, 0))
         mo.putalpha(bt.getchannel('A').point(lambda v: int(v * 0.06)))
         im.paste(mo, (int(118 * S), int(236 * S)), mo.getchannel('A'))
         rl = 218 * S                                        # Z37 bản vẽ 'Lock screen 1024×600' (10/10): logo nhỏ lại, cao 41
         lg = logo.resize((rl, int(logo.height * rl / float(logo.width))), Image.LANCZOS)
         im.paste(lg, (36 * S, 41 * S), lg.getchannel('A'))
-        d.rectangle([36 * S, 150 * S, 80 * S - 1, 154 * S - 1], fill=DO_HANG)
+        # Z43: BỎ vạch đỏ dưới logo (chủ máy cấm vạch màu trang trí 11/10)
         from PIL import ImageFont                           # dòng phụ chữ in thưa (tên sản phẩm, không dịch)
         ft = ImageFont.truetype('C:/Windows/Fonts/NotoSans-Bold.ttf', 11 * S)
         x = 36 * S
         for ch in 'ROAST CONTROL SYSTEM':
-            d.text((x, 224 * S), ch, font=ft, fill='#8A8F98')
+            d.text((x, 224 * S), ch, font=ft, fill=T.CHU_PHU)
             x += d.textlength(ch, font=ft) + 2.6 * S
-        d.rectangle([36 * S, 440 * S, 304 * S, 441 * S], fill='#3A3F45')
+        d.rectangle([36 * S, 440 * S, 304 * S, 441 * S], fill=T.DA_DAI)
         for ten, y in (('phone', 520), ('mail', 550)):
-            ic = _icon_lucide(ten, 22, '#C9CED4').resize((22 * S, 22 * S), Image.LANCZOS)
+            ic = _icon_lucide(ten, 22, T.CHU_2).resize((22 * S, 22 * S), Image.LANCZOS)
             im.paste(ic, (36 * S, y * S), ic.getchannel('A'))
-        d.rectangle([(w - 6) * S, 0, w * S, h * S], fill=DO_HANG)
+        # Z43: BỎ vạch đỏ mép phải bảng (chủ máy cấm vạch / dải màu ở mép 11/10)
     return ve
 
 
@@ -435,11 +437,11 @@ def man_login(kit):
     i = kit.them_den(sid, '$954.0')
     kit.hop(sid, i, (0, 0, rw, 600))
     kit.dat_anh(sid, i, kit.mat_anh('hang-dang-nhap_%dx600' % rw, rw, 600, _ve_hang(rw, 600), nen=DEN_HANG))
-    _chu(kit, sid, (36, 170, 340, 214), HANG['tieu_de'][0], HANG['tieu_de'][1], 'so-the', 'on-header', 'l', nen=DEN_HANG)
-    _chu(kit, sid, (36, 456, 340, 480), HANG['ten'], HANG['ten'], 'nhan-dam', 'on-header', 'l', nen=DEN_HANG)
-    _chu(kit, sid, (36, 480, 340, 504), HANG['noi'], HANG['noi'], 'nhan', 'on-header-2', 'l', nen=DEN_HANG)
-    _chu(kit, sid, (68, 519, 340, 543), HANG['dt'], HANG['dt'], 'nhan-dam', 'on-header', 'l', nen=DEN_HANG)
-    _chu(kit, sid, (68, 549, 340, 573), HANG['email'], HANG['email'], 'nhan', 'on-header', 'l', nen=DEN_HANG)
+    _chu(kit, sid, (36, 170, 340, 214), HANG['tieu_de'][0], HANG['tieu_de'][1], 'so-the', 'ink', 'l', nen=DEN_HANG)
+    _chu(kit, sid, (36, 456, 340, 480), HANG['ten'], HANG['ten'], 'nhan-dam', 'ink', 'l', nen=DEN_HANG)
+    _chu(kit, sid, (36, 480, 340, 504), HANG['noi'], HANG['noi'], 'nhan', 'ink-2', 'l', nen=DEN_HANG)
+    _chu(kit, sid, (68, 519, 340, 543), HANG['dt'], HANG['dt'], 'nhan-dam', 'ink', 'l', nen=DEN_HANG)
+    _chu(kit, sid, (68, 549, 340, 573), HANG['email'], HANG['email'], 'nhan', 'ink', 'l', nen=DEN_HANG)
     # ---- thẻ đăng nhập
     i = kit.them_den(sid, '$954.0')
     kit.hop(sid, i, (664, 126, 720, 182))
@@ -448,42 +450,42 @@ def man_login(kit):
     def h(x0, y0, x1, y1):
         return (x0 + DX, y0, x1 + DX, y1)
 
-    i = _o_nhap(kit, sid, h(387, 290, 637, 360), '$955', 65535, 5, an=1, hien=('$643.0', 0), mo_ta=('Login PIN', 'PIN đăng nhập'))
+    i = _o_nhap(kit, sid, h(387, 290, 637, 360), '$955', 65535, 5, an=1, hien=('$863.0', 0), mo_ta=('Login PIN', 'PIN đăng nhập'))
     # Z20: ô trống vẫn hiện '*' (số 0 che thành một dấu sao — như đã gõ một số). Macro xoá $955 ngay sau khi kiểm nên ô LUÔN
     # trống -> ẩn chữ của ô (màu chữ = màu giếng) + gợi ý 'Chạm để nhập PIN' (chữ tĩnh không chặn chạm). Bàn phím vẫn hiện '***'.
     gieng = K.mau('well')
     kit.op('set_state', sid=sid, index=i, props={'FontColor': int(gieng[1:3], 16) + int(gieng[3:5], 16) * 256 + int(gieng[5:7], 16) * 65536})
-    _chu(kit, sid, h(389, 292, 635, 358), 'Tap to enter PIN', 'Chạm để nhập PIN', 'nhan', 'ink-2', 'c', hien=('$643.0', 0))
+    _chu(kit, sid, h(389, 292, 635, 358), 'Tap to enter PIN', 'Chạm để nhập PIN', 'nhan', 'ink-2', 'c', hien=('$863.0', 0))
     _chu(kit, sid, h(274, 368, 750, 404), 'Wrong PIN - try again.', 'Sai mã PIN - nhập lại.', 'nhan-dam', 'state-fault', 'c',
          hien=('$959.0', 1), mat='card')
     _chu(kit, sid, h(274, 368, 750, 404), 'Too many wrong PINs - wait 30 s.', 'Sai quá 5 lần - chờ 30 giây.', 'nhan-dam',
          'state-fault', 'c', hien=('$959.1', 1), mat='card')
     _chu(kit, sid, h(274, 404, 560, 440), 'Try again in (s):', 'Thử lại sau (giây):', 'nhan', 'ink', 'r', hien=('$959.1', 1))
-    _so(kit, sid, h(566, 404, 650, 440), '$639', 3, hien=('$959.1', 1))
+    _so(kit, sid, h(566, 404, 650, 440), '$859', 3, hien=('$959.1', 1))
     _chu(kit, sid, h(274, 404, 560, 440), 'Temporary PIN (user 1):', 'PIN tạm (người 1):', 'nhan-dam', 'ink', 'l',
          hien=('$959.2', 1), mat='card')
-    _so(kit, sid, h(560, 404, 750, 440), '$638', 4, hien=('$959.2', 1))
-    # khôi phục (mã gọi OTL) — thẻ trắng đè lên thẻ đăng nhập khi $643 = 1 (hình 10.2, không phải chữ mặt đặc: chữ căn giữa
+    _so(kit, sid, h(560, 404, 750, 440), '$858', 4, hien=('$959.2', 1))
+    # khôi phục (mã gọi OTL) — thẻ trắng đè lên thẻ đăng nhập khi $863 = 1 (hình 10.2, không phải chữ mặt đặc: chữ căn giữa
     # theo chiều cao hộp sẽ đè lên các dòng bên dưới — soi ảnh HMIApp 21:51)
-    _the(kit, sid, h(264, 112, 762, 468), ('$643.0', 1))
+    _the(kit, sid, h(264, 112, 762, 468), ('$863.0', 1))
     _chu(kit, sid, h(290, 122, 740, 150), 'PIN recovery - call OTL', 'Khôi phục PIN - gọi OTL', 'nhan-dam', 'ink', 'c',
-         hien=('$643.0', 1))
-    _chu(kit, sid, h(290, 156, 740, 182), 'Read this code to OTL:', 'Đọc mã này cho OTL:', 'nhan', 'ink', 'c', hien=('$643.0', 1))
-    _so(kit, sid, h(330, 190, 500, 240), '$644', 3, hien=('$643.0', 1), zero=1)
-    _so(kit, sid, h(526, 190, 696, 240), '$645', 3, hien=('$643.0', 1), zero=1)
+         hien=('$863.0', 1))
+    _chu(kit, sid, h(290, 156, 740, 182), 'Read this code to OTL:', 'Đọc mã này cho OTL:', 'nhan', 'ink', 'c', hien=('$863.0', 1))
+    _so(kit, sid, h(330, 190, 500, 240), '$864', 3, hien=('$863.0', 1), zero=1)
+    _so(kit, sid, h(526, 190, 696, 240), '$865', 3, hien=('$863.0', 1), zero=1)
     _chu(kit, sid, h(290, 250, 740, 276), 'Enter the code OTL gives you:', 'Nhập mã OTL đọc cho bạn:', 'nhan', 'ink', 'c',
-         hien=('$643.0', 1))
-    _o_nhap(kit, sid, h(330, 282, 500, 338), '$646', 999, 3, hien=('$643.0', 1), mo_ta=('OTL code 1', 'Mã OTL 1'))
-    _o_nhap(kit, sid, h(526, 282, 696, 338), '$647', 999, 3, hien=('$643.0', 1), mo_ta=('OTL code 2', 'Mã OTL 2'))
-    _nut(kit, sid, h(455, 348, 571, 404), '$648', 'OK', 'OK', 'Wait', 'Chờ', hien=('$643.0', 1), chinh=True,
+         hien=('$863.0', 1))
+    _o_nhap(kit, sid, h(330, 282, 500, 338), '$866', 999, 3, hien=('$863.0', 1), mo_ta=('OTL code 1', 'Mã OTL 1'))
+    _o_nhap(kit, sid, h(526, 282, 696, 338), '$867', 999, 3, hien=('$863.0', 1), mo_ta=('OTL code 2', 'Mã OTL 2'))
+    _nut(kit, sid, h(455, 348, 571, 404), '$868', 'OK', 'OK', 'Wait', 'Chờ', hien=('$863.0', 1), chinh=True,
          mo_ta=('OTL code OK', 'Xác nhận mã OTL'))
-    _chu(kit, sid, h(290, 414, 740, 458), 'Wrong code.', 'Sai mã.', 'nhan-dam', 'state-fault', 'c', hien=('$649.1', 1), mat='card')
+    _chu(kit, sid, h(290, 414, 740, 458), 'Wrong code.', 'Sai mã.', 'nhan-dam', 'state-fault', 'c', hien=('$869.1', 1), mat='card')
     _chu(kit, sid, h(290, 414, 560, 458), 'Unlocked. Temporary PIN:', 'Đã mở. PIN tạm:', 'nhan-dam', 'state-run', 'r',
-         hien=('$649.2', 1), mat='card')
-    _so(kit, sid, h(566, 410, 740, 460), '$638', 4, hien=('$649.2', 1))
+         hien=('$869.2', 1), mat='card')
+    _so(kit, sid, h(566, 410, 740, 460), '$858', 4, hien=('$869.2', 1))
     # Z18: 'Reset' dễ hiểu lầm + trùng ý với dòng 'Forgot your PIN? Ask the shop master.' -> nói rõ đây là đường của CHỦ XƯỞNG
     _chu(kit, sid, (700, 500, 1014, 530), 'Master PIN lost?', 'Chủ xưởng mất PIN?', 'nhan', 'ink', 'r')
-    _nut(kit, sid, (868, 534, 1014, 590), '$643', 'OTL code', 'Mã OTL', 'Back', 'Quay lại', nen='page',
+    _nut(kit, sid, (868, 534, 1014, 590), '$863', 'OTL code', 'Mã OTL', 'Back', 'Quay lại', nen='page',
          mo_ta=('PIN recovery', 'Khôi phục PIN'))
     _theo_ban_ve(kit, sid)
 
@@ -549,13 +551,13 @@ def _theo_ban_ve(kit, sid):
     hop('16', (405, 430, 965, 454))
     for pid, h in (('12', (524, 352, 845, 414)), ('15', (525, 353, 844, 413))):   # nút chính đen
         hop(pid, h)
-        kit.op('set_prop', sid=sid, index=kit.idx(sid, pid), props={'BorderColor': _so_mau(T.DEN), 'RoundRadius': 10})
-        kit.op('set_state', sid=sid, index=kit.idx(sid, pid), props=dict({k_: _so_mau(T.DEN) for k_ in K.FILLK}))
+        kit.op('set_prop', sid=sid, index=kit.idx(sid, pid), props={'BorderColor': _so_mau(T.DO), 'RoundRadius': 10})   # Z43 V7: nút chính ĐỎ
+        kit.op('set_state', sid=sid, index=kit.idx(sid, pid), props=dict({k_: _so_mau(T.DO) for k_ in K.FILLK}))
     hop('20', (524, 352, 845, 414))
-    kit.op('set_state', sid=sid, index=kit.idx(sid, '20'), props={'FontColor': _so_mau(T.DEN)})
+    kit.op('set_state', sid=sid, index=kit.idx(sid, '20'), props={'FontColor': _so_mau(T.DO)})
     hop('21', (626, 354, 840, 412))
     kit.chu_kieu(sid, kit.idx(sid, '21'), 'nhan-dam', 'on-header', 'l', state=0)
-    _anh_nho(kit, sid, (592, 371, 616, 395), 'cham-phim_24', _ve_cham_phim(), T.DEN, hien=('$643.0', 0))
+    _anh_nho(kit, sid, (592, 371, 616, 395), 'cham-phim_24', _ve_cham_phim(), T.DO, hien=('$863.0', 0))
     for pid in ('22', '23', '24', '25', '26', '27'):         # báo sai / khoá / PIN tạm ngay dưới nút
         doi(pid, 54)
     for pid in [str(p) for p in range(30, 45)]:             # khung Mã OTL dời theo thẻ (vẫn chứa điểm chạm cũ)
@@ -574,7 +576,7 @@ def _theo_ban_ve(kit, sid):
     i = kit.idx(sid, '46')                                   # soi LO40: chìa khoá dính chữ 'OTL code' -> nút rộng 176, icon lề trái
     kit.hop(sid, i, (816, 521, 992, 577))
     _mat_nut(kit, sid, i, 176, 56, False, 'page')
-    _anh_nho(kit, sid, (830, 537, 854, 561), 'chia-khoa_24', _ve_chia_khoa(), 'card', hien=('$643.0', 0))
+    _anh_nho(kit, sid, (830, 537, 854, 561), 'chia-khoa_24', _ve_chia_khoa(), 'card', hien=('$863.0', 0))
 
 
 def man_tai_khoan(kit):
@@ -613,18 +615,18 @@ def man_tai_khoan(kit):
     # thẻ 2 + 3: đổi PIN của mình
     _chu(kit, sid, (361, 96, 663, 122), 'Change my PIN', 'Đổi PIN của tôi', 'nhan-dam')
     # Z18: thứ tự đọc trái -> phải Current, New, Repeat, Save (trước: Save nằm giữa ô cũ và ô mới; nhãn chỗ trên chỗ dưới)
-    _o_nhap(kit, sid, (361, 130, 477, 186), '$630', 65535, 5, an=1, mo_ta=('Current PIN', 'PIN hiện tại'))
+    _o_nhap(kit, sid, (361, 130, 477, 186), '$850', 65535, 5, an=1, mo_ta=('Current PIN', 'PIN hiện tại'))
     _chu(kit, sid, (361, 188, 477, 212), 'Current', 'Hiện tại', 'nhan', 'ink', 'c')
-    _o_nhap(kit, sid, (497, 130, 613, 186), '$631', 65535, 5, an=1, mo_ta=('New PIN', 'PIN mới'))
+    _o_nhap(kit, sid, (497, 130, 613, 186), '$851', 65535, 5, an=1, mo_ta=('New PIN', 'PIN mới'))
     _chu(kit, sid, (497, 188, 613, 212), 'New', 'Mới', 'nhan', 'ink', 'c')
     _chu(kit, sid, (702, 96, 1004, 122), 'PIN: 1000 ... 65535', 'PIN: 1000 ... 65535', 'nhan-dam')
-    _o_nhap(kit, sid, (702, 130, 818, 186), '$632', 65535, 5, an=1, mo_ta=('Repeat new PIN', 'Nhập lại PIN mới'))
+    _o_nhap(kit, sid, (702, 130, 818, 186), '$852', 65535, 5, an=1, mo_ta=('Repeat new PIN', 'Nhập lại PIN mới'))
     _chu(kit, sid, (702, 188, 818, 212), 'Repeat', 'Nhập lại', 'nhan', 'ink', 'c')
-    _nut(kit, sid, (868, 130, 1004, 186), '$633', 'Save', 'Lưu', 'Wait', 'Chờ', chinh=True, mo_ta=('Save my PIN', 'Lưu PIN của tôi'))
+    _nut(kit, sid, (868, 130, 1004, 186), '$853', 'Save', 'Lưu', 'Wait', 'Chờ', chinh=True, mo_ta=('Save my PIN', 'Lưu PIN của tôi'))
     for bit, en, vi, mau in ((0, 'PIN changed.', 'Đã đổi PIN.', 'state-run'), (1, 'Current PIN is wrong.', 'PIN hiện tại sai.', 'state-fault'),
                              (2, 'New PINs differ / too short.', 'PIN mới không khớp / ngắn.', 'state-fault'),
                              (3, 'PIN already used.', 'PIN đã có người dùng.', 'state-fault')):
-        _chu(kit, sid, (702, 96, 1004, 122), en, vi, 'nhan-dam', mau, 'l', hien=('$634.%d' % bit, 1), mat='card')
+        _chu(kit, sid, (702, 96, 1004, 122), en, vi, 'nhan-dam', mau, 'l', hien=('$854.%d' % bit, 1), mat='card')
     # hàng 2–3: bảng người dùng — CHỈ chủ xưởng (hiện PIN số thật)
     the = [(8, 228), (349, 228), (690, 228), (8, 370), (349, 370)]
     for k_, (x0, y0) in enumerate(the):
@@ -634,20 +636,22 @@ def man_tai_khoan(kit):
             _chu(kit, sid, (x0 + 12, y + 14, x0 + 66, y + 42), 'U%d' % n, 'N%d' % n, 'nhan-dam', hien=('$951.0', 1))
             _o_nhap(kit, sid, (x0 + 66, y, x0 + 146, y + 56), '$M%d' % (VAI0 + n - 1), 2, 1, hien=('$951.0', 1),
                     mo_ta=('User %d role' % n, 'Vai người %d' % n))
-            # Z18 (chủ máy 09/10: 'người kế bên đứng xem được thì sao'): PIN trong bảng CHE '*' ($640.0); số thật chỉ hiện khi
-            # chủ xưởng bấm 'Show PINs' ($640.1, tự che lại sau 10 s). Ô che -> bàn phím không hiện PIN cũ, nhật ký ghi '*****'.
+            # Z18 (chủ máy 09/10: 'người kế bên đứng xem được thì sao'): PIN trong bảng CHE '*' ($860.0); số thật chỉ hiện khi
+            # chủ xưởng bấm 'Show PINs' ($860.1, tự che lại sau 10 s). Ô che -> bàn phím không hiện PIN cũ, nhật ký ghi '*****'.
             hp = (x0 + 156, y, x0 + 314, y + 56)
-            _o_nhap(kit, sid, hp, '$M%d' % (PIN0 + n - 1), 65535, 5, an=1, hien=('$640.0', 1), mo_ta=('User %d PIN' % n, 'PIN người %d' % n))
-            _gieng(kit, sid, hp, ('$640.1', 1))
-            _so(kit, sid, hp, '$M%d' % (PIN0 + n - 1), 5, hien=('$640.1', 1))
+            _o_nhap(kit, sid, hp, '$M%d' % (PIN0 + n - 1), 65535, 5, an=1, hien=('$860.0', 1), mo_ta=('User %d PIN' % n, 'PIN người %d' % n))
+            _gieng(kit, sid, hp, ('$860.1', 1))
+            _so(kit, sid, hp, '$M%d' % (PIN0 + n - 1), 5, hien=('$860.1', 1))
     _chu(kit, sid, (702, 374, 1004, 418), 'Role: 2 master · 1 worker · 0 off' + K.CRLF + 'PIN 1000 ... 65535',
          'Vai: 2 chủ · 1 thợ · 0 tắt' + K.CRLF + 'PIN 1000 ... 65535', 'nhan', 'ink', 'l', hien=('$951.0', 1))
-    _nut(kit, sid, (702, 448, 858, 504), '$653', 'Show PINs', 'Hiện PIN', 'Hide PINs', 'Che PIN', hien=('$951.0', 1))
-    # Z17: bảng người dùng bị Lua từ chối (trả về giá trị cũ) -> báo đỏ 6 s ($635: bit0 PIN ngắn, bit1 PIN trùng, bit2 chủ xưởng cuối)
+    # Z45 (11/10/2026, soát trên bộ mô phỏng): nút cũ (702, 448 .. 504) thò 3 px khỏi đáy thẻ (thẻ 371 .. 501) -> nút lên 430 .. 486
+    # (lề dưới 15 px); dòng báo từ chối dời lên ĐÚNG chỗ dòng 'Role …' (mặt thẻ đặc, che dòng đó trong 6 s) thay vì chen giữa
+    _nut(kit, sid, (702, 430, 858, 486), '$873', 'Show PINs', 'Hiện PIN', 'Hide PINs', 'Che PIN', hien=('$951.0', 1))
+    # Z17: bảng người dùng bị Lua từ chối (trả về giá trị cũ) -> báo đỏ 6 s ($855: bit0 PIN ngắn, bit1 PIN trùng, bit2 chủ xưởng cuối)
     for bit, en, vi in ((0, 'Rejected: PIN 1000 ... 65535.', 'Từ chối: PIN 1000 ... 65535.'),
                         (1, 'Rejected: PIN already used.', 'Từ chối: PIN đã có người dùng.'),
                         (2, 'Rejected: keep one master.', 'Từ chối: phải còn 1 chủ xưởng.')):
-        _chu(kit, sid, (702, 420, 1004, 446), en, vi, 'nhan-dam', 'state-fault', 'l', hien=('$635.%d' % bit, 1), mat='card')
+        _chu(kit, sid, (702, 374, 1004, 418), en, vi, 'nhan-dam', 'state-fault', 'l', hien=('$855.%d' % bit, 1), mat='card')
     # Z17: đang dùng PIN TẠM (mã gọi OTL) -> phải đổi ngay; khoá nút Operate của màn này (thanh dưới khoá ở dung())
     _chu(kit, sid, (20, 188, 324, 214), 'Temporary PIN - change it now.', 'PIN tạm - đổi ngay.', 'nhan-dam',
          'state-fault', 'l', hien=('$929.0', 1), mat='card')

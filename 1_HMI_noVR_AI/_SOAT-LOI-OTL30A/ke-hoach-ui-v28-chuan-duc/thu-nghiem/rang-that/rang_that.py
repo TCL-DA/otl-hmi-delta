@@ -115,7 +115,7 @@ def mb():
 def doc_tu(dia_chi, n=1):
     for _ in range(3):
         try:
-            v = mb().doc(3, dia_chi, n)
+            v = mb().doc(3, mb().o(dia_chi), n)       # Z40: ô gốc 600..699 -> $820.. trên bản HMI mới (ô $819 = 820)
             if isinstance(v, list):
                 return v
         except Exception:  # noqa: BLE001

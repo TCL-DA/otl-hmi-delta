@@ -1,0 +1,89 @@
+NAP-CAI-NAY_BAN-THU_v28-LO68_1012.dpa — BẢN THỬ TRÊN BÀN (board + panel DOP-110WS + lò ảo PC), dựng 12/10/2026 rạng sáng
+=============================================================================================================
+
+DÙNG CHO: bàn thử board + panel thật + lò ảo (lo_nhiet.py). Có bảng Modbus TCP rộng + 3 ô cho lò ảo ($870 / $871 / $872).
+KHÔNG phải bản giao máy khách (bản phát hành: _SOAT-LOI-OTL30A\...\AP4\R0-1012-ZOOM68.dpa).
+Nguồn dựng: OTL-30A-AI-1009-v28-R0.dpa -> _script\ui_zoom.py (ZOOM68) -> ban_thu_lo.py (LO68). SHA1 e75823db1efa… = đúng bản
+đã biên dịch và chạy bài thử. CHƯA nạp panel, CHƯA commit.
+Bản trước: LO53 (10/10, CHƯA từng nạp panel) và LO50 (bản panel thật ĐANG chạy, nạp 10/10 16:50). Tệp hướng dẫn của hai bản
+đó giữ nguyên để tra lại.
+
+LÀM Ở NHÀ, CHƯA CHẠY TRÊN PANEL THẬT. Mọi thứ dưới đây đã thử trên máy mô phỏng (HMIApp + board ảo); mục "CẦN SOI TRÊN PANEL
+THẬT" là những chỗ máy mô phỏng không cho biết được.
+
+VIỆC ĐẦU TIÊN KHI GẮN PANEL + BOARD
+-----------------------------------
+   python  _SOAT-LOI-OTL30A\ke-hoach-ui-v28-chuan-duc\thu-nghiem\rang-that\kiem_ban_thu.py
+   (chỉ đọc, ~5 giây) -> bảng: panel nối chưa · bản HMI cũ / mới · Lua + thẻ nhớ USB · ai đang đăng nhập · mã board · BT / ET ·
+   web 6081 · cổng COM của mạch giả lập · VNC — và dòng "VIỆC TIẾP THEO".
+
+TRÌNH TỰ NẠP (đã dùng các lần trước)
+   1. Tắt web: tắt giu_web_song.pyw TRƯỚC (nó bật lại panel_web sau 5 giây), rồi tắt panel_web.py.
+   2. python AP4\nap_panel.py mo <bản SAO của file .dpa này>   rồi   python AP4\nap_panel.py tai
+   3. Nạp xong CHỜ ~2 phút mới chụp VNC / đọc TCP (đụng sớm: "Abnormal SIZE information returned by HMI", nạp đứt).
+   4. Bật lại web: pythonw F:\Project\112_Quanly\noVNC\giu_web_song.pyw   (web tự dò khối $820 qua ô đánh dấu $819).
+   5. Đăng nhập trên panel: chủ xưởng 2026 · công nhân 1111 / 2222 (PIN mặc định của bàn thử).
+   6. Chạy lại kiem_ban_thu.py -> phải thấy "bản v28 khối $820", Lua SỐNG ($515 = 1 trên panel thật), thẻ nhớ ghi được.
+   Panel khởi động lại -> board mất Modbus vài chục giây -> có thể hiện cảnh báo 403 (board tự cắt gas, tự nhả). Không phải lỗi HMI.
+
+LO68 CÓ GÌ MỚI SO VỚI LO53 (LO53 đã gồm: dời khối $600 -> $820, ô nhóm "Phụ trợ", 4 màn Giải thích — xem tệp hướng dẫn LO53)
+--------------------------------------------------------------------------------------------------------------
+1) BỘ ÁO V7 (11/10): xám đá + đỏ, KHÔNG đen, không còn vạch màu ở mép nút / thẻ; mục đang chọn = đảo màu cả ô;
+   ô lệnh đang bật trên thanh dưới có chữ "ON".
+2) Màn Tài khoản: nút "Show PINs" nằm gọn trong thẻ, nút chính (Lưu) màu đỏ; nút Xoá hồ sơ lúc chưa khoá có icon thùng rác.
+3) THẺ NHỚ GHI VÒNG (Lua): bảng tóm tắt mẻ trên USB có 3 092 ô. Bản cũ ghi tới mẻ 3 093 là đè lên vùng sự kiện
+   (~3,4 tháng nếu 30 mẻ / ngày). Nay mẻ 3 093 dùng lại ô 1 (xoá số cũ trước). Web 6081 đã đọc theo cùng cách.
+4) Màn Hồ sơ của THỢ: tấm "Thông số công thức được ẩn" khít viền thẻ (bản cũ hở viền xám 1 px + nét chữ ở mép trái).
+5) ĐỒ THỊ TRỐNG có dòng gợi ý: bấm Bắt đầu mẻ -> giữa đồ thị hiện "Đường cong tự vẽ ngay trước khi nạp hạt." cho tới khi có
+   điểm đầu tiên (lúc làm nóng 20–30 phút không còn khung trống không lời).
+6) CẢNH BÁO NGHIÊM TRỌNG CHỜ XÁC NHẬN: mã trên ô ⚠ chữ TRẮNG trên nền đỏ (bản cũ chữ xám sẫm trên đỏ, khó đọc);
+   icon ⚠ CHỚP 0,5 giây cho tới khi bấm Xác nhận. Nền đỏ + mã không phụ thuộc Lua (Lua đứng thì chỉ icon đứng yên).
+7) NÚT DỪNG lúc đang có mẻ: dòng "Gas sẽ tắt / Gas vẫn bật" chữ TRẮNG, căn giữa (bản cũ chữ sẫm trên đỏ sẫm, gần như không
+   đọc được); hai dòng lý do khoá nút Bắt đầu ("Chưa nạp hồ sơ", "Cửa xả đang mở") cũng chữ trắng; bỏ chấm tròn dính mép nút.
+8) THẺ SỐ DƯỚI NÚT BẮT ĐẦU ("BT · ET · RoR") có icon CON TRỎ ở đầu: đây là số TẠI CON TRỎ đồ thị (chạm đồ thị để đọc lại một
+   điểm), không phải số đang đo (số đang đo là hai ô lớn BT / ET phía trên).
+9) BẢNG PHỤ TRỢ: ba công tắc vẽ lại nét (núm trắng viền rõ, rãnh xám; bật = rãnh đỏ có "I" + icon đỏ), thẻ viền trung tính,
+   nền bảng trơn (bỏ dải sáng ở mép trên / trái).
+
+KIỂM TRÊN MÁY MÔ PHỎNG (HMIApp, bản biên dịch bằng DIAScreen) — bản LO68
+   Bộ thường trực  AP4\chay_bai_thu.py <bản biên dịch> <thư mục>  (9 bài, bài lỗi tự chạy lại một lần):
+      phông Cài đặt 13/13 · Phụ trợ 13/13 · ngôn ngữ 7/7 · thẻ tiến trình 9/9 · Giải thích 5/5 · khối $820 5/5
+      · tài khoản PIN 70/70 · chạm-ẩn thợ 7/7 · SOI ĐIỂM ẢNH 5 trạng thái 30/30 (bài mới soi_ban_dung_emu.py: rảnh, đang có mẻ,
+      cảnh báo chờ xác nhận, bảng Phụ trợ, Hồ sơ của thợ + tương phản chữ >= 3 : 1 ở từng trạng thái).
+   Lua: biên dịch thật đạt (dpa_lua_check); ghi vòng chạy thử trên PC  AP4\thu_lua_vong.py  14/14 (đi qua mẻ 3092 -> 3093 -> 3094;
+      Lua cũ cùng bài thử ghi lấn địa chỉ 100030 và giữ số cũ 999 — bài thử bắt được).
+   Web 6081: pytest 104 đạt · soi bố cục 26/26 (chạy với máy mô phỏng LO67 đã đăng nhập).
+   Ghi chú: bài phông (N4 / N6) và tài khoản (T13) từng lỗi lẻ tẻ khi máy đang bận việc khác; chạy lại lúc máy rảnh đều đạt.
+
+CẦN SOI TRÊN PANEL THẬT (máy mô phỏng không cho biết)
+   Từ LO53, chưa soi lần nào:
+   a) Màn Cảnh báo: mở bảng Phụ trợ -> bảng cảnh báo phía dưới có vẽ đè lên bảng không.
+   b) Bảng Phụ trợ đang mở trên màn rang: số BT / gas… phía dưới đổi liên tục có vẽ lòi lên bảng không.
+   c) Chạm vào hàng chữ "Thiết bị phụ trợ" (nằm đè lên nút Bắt đầu mẻ): KHÔNG được bắt đầu mẻ.
+   d) Màn Hồ sơ: bấm "Làm mới" -> ngày giờ hết số rác.
+   e) Web 6081: nạp xong vẫn có số liệu (trống thì chờ 30 giây, web tự dò lại khối).
+   f) Một mẻ rang trọn vẹn có quay phim.
+   Mới ở LO68:
+   g) Ô ⚠ chớp: nhịp có đều không (Lua 250 ms / nhịp; lúc Lua vẽ lại đồ thị vòng lặp chậm). Thử: ghi $990 = 414 qua TCP
+      (hoặc để board báo mã 4xx thật) -> ô đỏ, mã trắng, icon chớp; vào màn Cảnh báo bấm Xác nhận -> ô về xám.
+   h) Gợi ý đồ thị: bấm Bắt đầu mẻ -> dòng chữ hiện; đồ thị bắt đầu vẽ -> chữ tắt. Xem panel thật có vẽ đường cong ĐÈ lên
+      tấm chữ lúc chuyển không (panel thật ghép lớp khác HMIApp).
+   i) Chữ trên nút Dừng: panel thật vẽ Noto Sans đúng (HMIApp vẽ chữ đậm bằng Tahoma) -> "Gas shuts off" / "Gas sẽ tắt" và
+      "Dừng chương trình" có vừa nút không, có chạm viền không.
+   j) Thẻ nhớ ghi vòng: không thử được tới mẻ 3 093 trên bàn. Chỉ cần: Lua SỐNG sau khi nạp ($515 = 1, $510 tăng — kiem_ban_thu
+      in sẵn), rang 1–2 mẻ, web kéo về đủ (ngăn Thẻ nhớ: "Mẻ đã lấy về web").
+   k) Công tắc Phụ trợ trên màn TFT thật: núm / rãnh có đủ nét, bật có đỏ rõ không.
+   l) Thẻ con trỏ: chạm đồ thị -> 3 số đổi theo con trỏ; icon không đè số (khe đo 12,5 px theo font PC).
+   m) Màn Hồ sơ khi đăng nhập CÔNG NHÂN: tấm che trắng không lộ viền / chữ ở mép trái.
+
+FIRMWARE (việc riêng, KHÔNG nằm trong file .dpa này) — KHÔNG nạp nếu chủ máy chưa bảo
+   Board bàn thử đang chạy bản nạp 09/10 (3 sửa: bật gas theo relay, đồ thị chỉ bật khi BT đang tăng, không thử SD khi đang rang).
+   Còn 2 gói đã build, CHƯA nạp, CHƯA commit: FW-01 (mã 414 / 417 không bị lọc mất) và rwHMI_Fast (nút lệnh -> relay nhanh hơn).
+   Bản HMI này chạy được với cả firmware đang trên board lẫn hai gói đó.
+
+LƯU Ý BÀN THỬ (đã vấp)
+   - Không mở COM3 "thử nhanh" khi board đang chạy: board lỡ nhịp Modbus BT / ET -> tự cắt gas, mã 403. Cần đổi BT / ET thì
+     chạy lo_nhiet.py và nói trước.
+   - rang_that.py <phiên> phải TRÙNG phiên đang chạy của lo_nhiet.py.
+   - Không chạy hai bộ thử HMIApp / hai việc nặng cùng lúc (lỗi giả).
+   - Start phải GIỮ 1,2 giây; nút gas / gió ± bước 5 %.

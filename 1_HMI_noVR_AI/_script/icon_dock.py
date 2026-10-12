@@ -224,7 +224,30 @@ def _dung(V):
     V.rr(5, 5, 19, 19, 2.4)
 
 
-VE = {'nguoi': _nguoi, 'khoa-mo': lambda V: _khoa(V, True), 'khoa-dong': _khoa, 'tham-so': _tham_so, 'cong': _cong, 'tru': _tru,
+def _hut_lieu(V):
+    """Z41 hút liệu (loader): MŨI TÊN LÊN đặc đi vào PHỄU chứa phía trên — hạt được hút từ dưới lên phễu."""
+    V.da([(2.5, 2.5), (21.5, 2.5), (15.2, 9.6), (8.8, 9.6)])       # phễu (hình thang ngược)
+    V.da([(12, 10.4), (18.2, 16.6), (5.8, 16.6)])                   # đầu mũi tên
+    V.rr(10.1, 15.6, 13.9, 21.8, 1.2)                               # thân mũi tên
+
+
+def _tach_da(V):
+    """Z41 tách đá (destoner): VIÊN ĐÁ góc cạnh nằm dưới máng nghiêng, HẠT CÀ PHÊ (elip khoét rãnh như icon Hồ sơ) đi lên trên
+    máng — hai khối khác hẳn dáng nhau nên không lẫn với dấu '%'."""
+    V.net(2.8, 15.2, 21.2, 9.4, 2.8)                                # máng nghiêng
+    V.elip(15.6, 4.9, 4.6, 3.0, -18)                                # hạt cà phê phía trên
+    V.net(11.9, 6.0, 19.3, 3.8, 1.3, 0)                             # rãnh hạt
+    V.da([(4.2, 18.6), (8.6, 16.8), (12.4, 18.8), (11.6, 22.2), (5.4, 22.4)])   # viên đá
+
+
+def _dong(V):
+    """Dấu × đóng: hai nét chéo dày, đầu tròn."""
+    V.net(6, 6, 18, 18, 3.2)
+    V.net(18, 6, 6, 18, 3.2)
+
+
+VE = {'nguoi': _nguoi, 'hut-lieu': _hut_lieu, 'tach-da': _tach_da, 'dong': _dong,
+      'khoa-mo': lambda V: _khoa(V, True), 'khoa-dong': _khoa, 'tham-so': _tham_so, 'cong': _cong, 'tru': _tru,
       'chay': _chay, 'dung': _dung, 'nhiet': _nhiet, 'gio': _gio, 'trong': _trong, 'cai-dat': _cai_dat, 'ho-so': _ho_so, 'canh-bao': _canh_bao, 'lua': _lua, 'lua-dac': lambda V: _lua(V, True),
       'nap-lieu': _nap, 'mo-cua-trong': _xa_trong, 'xa-khay': _khay, 'quat-lam-nguoi': _quat, 'tay-dao': _dao,
       'buong-dot-khoi': _dot_khoi}
