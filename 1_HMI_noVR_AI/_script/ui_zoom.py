@@ -323,10 +323,19 @@ def bao_lua(kit):
 # Bấm tay lúc máy rảnh: board không tự đóng -> KHÔNG hiện số (đo trên bàn thử 12/10: cửa nạp bấm tay mở mãi tới khi bấm lại).
 # Xả khay bằng tay ở chế độ 'chỉ làm mát' có timer riêng ($M3 + phần cộng thêm trong firmware) — HMI không biết phần cộng -> không hiện.
 # Giây còn lại ghi vào $962 / $967 / $968 / $969, bit k của $963 = đang đếm (ẩn / hiện ô số). Lệnh tắt -> về 0.
+# Z51b (12/10 chủ máy: "quạt làm nguội và tay đảo, nó ko có đếm ngược à, hút liệu, buồng đốt khói, và tách đá nữa"):
+#   tay đảo   ($3 = W40004) — firmware bật / tắt cùng chuỗi làm nguội (SOURCE_AI_VR_FROM_HMI) -> hiện số giây làm nguội còn lại
+#   hút liệu  ($5 = W40006, $M14) — board LUÔN tự tắt sau $M14 giây khi bật (cả bấm tay)                 -> đếm từ lúc bật
+#   buồng đốt khói ($11 = W40012, $M27) — chỉ tự tắt khi xả mẻ lúc đang bật (abTimer)                   -> đếm từ lúc xả
+#   tách đá   ($9 = W40010, $M19) — chỉ tự tắt khi chuỗi làm nguội bật nó (destonerTimer)              -> đếm khi bật lúc làm nguội đang đếm
+#   Giây còn lại: $994 / $995 / $996 / $997; cờ: bit 4..7 của $963 (ba thiết bị Phụ trợ chỉ bật cờ khi bảng Phụ trợ đang mở —
+#   số nằm trên thẻ công tắc, bảng đóng thì không được lơ lửng trên màn). Ô $900..$919 KHÔNG dùng: khối thanh giai đoạn (Lua
+#   ghi theo phép tính địa chỉ, quét chữ không thấy) — đo 12/10 thấy sẵn số lạ ở $903 / $909.
 # ⛔ KHÔNG dùng $980..$986: macro đồng hồ '$980 = GETSYSTEMTIME' ghi đè cả 7 ô (vấp trên panel thật LO73 — phép quét '$98x'
 # trong file không thấy vì chỉ ô đầu được viết ra).
 O_DEM_CO = 963
 O_DEM = (962, 967, 968, 969)
+O_DEM2 = (994, 995, 996, 997)             # tay đảo, hút liệu, buồng đốt khói, tách đá
 DEM_KENH = ((1, 6, 1), (2, 7, 2), (3, 8, 3), (4, 4, 22))        # (ô lệnh thứ j trên thanh dưới, $ lệnh, $M thời gian)
 LUA_DEM_NGUOC = '''-- 12/10 (Z51): dem nguoc CHI KHI board tu dong (nap / xa / lam nguoi / xa khay trong chuoi me) -> $962 $967 $968 $969, co $963
 local DN_LENH = {6, 7, 8, 4}
@@ -338,6 +347,14 @@ local dnDai = {0, 0, 0, 0}
 local dnCu = {0, 0, 0, 0}
 local dnDem = {false, false, false, false}
 local dnCon = {0, 0, 0, 0}
+local DN2_LENH = {5, 11, 9}
+local DN2_M = {14, 27, 19}
+local DN2_BIT = {32, 64, 128}
+local dn2Cu = {0, 0, 0}
+local dn2Dem = {false, false, false}
+local dn2T0 = {0, 0, 0}
+local dn2Dai = {0, 0, 0}
+local dnXaTrong = false
 local dnTS, dnCoS = 0, false
 local function demNguoc()
     local co = 0
@@ -352,6 +369,7 @@ local function demNguoc()
         if k == 3 then kich = len and dnDem[4] and dnCon[4] <= 3
         else kich = len and ganMe end
         if bat == 0 then dnDem[k] = false end
+        if k == 2 then dnXaTrong = kich and true or false end
         if kich then
             dnDem[k] = true
             dnT0[k] = sys.GetTick()
@@ -367,6 +385,34 @@ local function demNguoc()
         wr(DN_O[k], con)
         if con > 0 then co = co + DN_BIT[k] end
     end
+    -- Z51b: tay đảo (theo làm nguội), hút liệu, buồng đốt khói, tách đá
+    local mo = rd(811) % 2
+    local tay = rd(3) % 2
+    local c5 = (tay == 1 and dnDem[4]) and dnCon[4] or 0
+    wr(994, c5)
+    if c5 > 0 then co = co + 16 end
+    for j = 1, 3 do
+        local bat = rd(DN2_LENH[j]) % 2
+        local len = (bat == 1 and dn2Cu[j] == 0)
+        local kich
+        if j == 1 then kich = len
+        elseif j == 2 then kich = bat == 1 and dnXaTrong and not dn2Dem[j]
+        else kich = len and dnDem[4] end
+        if bat == 0 then dn2Dem[j] = false end
+        if kich then
+            dn2Dem[j] = true
+            dn2T0[j] = sys.GetTick()
+            dn2Dai[j] = (mem.static ~= nil) and (mem.static.Read(DN2_M[j]) % 65536) or 0
+        end
+        dn2Cu[j] = bat
+        local con = 0
+        if dn2Dem[j] and dn2Dai[j] > 0 and dn2Dai[j] < 3600 then
+            con = dn2Dai[j] - math.floor(msTu(dn2T0[j]) / 1000)
+            if con < 0 then con = 0 end
+        end
+        wr(994 + j, con)
+        if con > 0 and mo == 1 then co = co + DN2_BIT[j] end
+    end
     wr(963, co)
 end
 '''
@@ -379,20 +425,31 @@ def dem_nguoc(kit):
     kit.flush()
     n = 0
     mau = DK.so(DK.C['bat-icon'])
+    import ui_phu_tro as PT
+
+    def o_so(sid, x, y, dia_chi, bit):
+        so = kit.them_so(sid, (x, y, x + 24, y + 22), dia_chi, so_nguyen=3, so_le=0)
+        chu = kit.them_den(sid, '$%d.%d' % (O_DEM_CO, bit), chu0=('', ''), chu1=('s', 's'))
+        kit.hop(sid, chu, (x + 23, y, x + 32, y + 22))
+        for i in (so, chu):
+            for st in range(len(kit.el(sid, i)[1])):
+                kit.op('set_state', sid=sid, index=i, state=st, props={'FontColor': mau, 'FontBold': 1, 'FontSize0': 13,
+                                                                       'FontSize1': 13, 'FontAlign': 34})
+        kit.chen_khoa(sid, so, 'VisibleLink', 1)
+        kit.chen_khoa(sid, so, 'VisibleVar', '$%d.%d' % (O_DEM_CO, bit))
+        kit.chen_khoa(sid, so, 'VisibleCondition', 0)
+
     for sid in DK.MAN_DOCK + ('26',):
         for k, (j, _lenh, _m) in enumerate(DEM_KENH):
-            x = 308 + 102 * j
-            so = kit.them_so(sid, (x + 55, 525, x + 79, 547), '$%d' % O_DEM[k], so_nguyen=3, so_le=0)
-            chu = kit.them_den(sid, '$%d.%d' % (O_DEM_CO, k), chu0=('', ''), chu1=('s', 's'))
-            kit.hop(sid, chu, (x + 78, 525, x + 87, 547))
-            for i in (so, chu):
-                for st in range(len(kit.el(sid, i)[1])):
-                    kit.op('set_state', sid=sid, index=i, state=st, props={'FontColor': mau, 'FontBold': 1, 'FontSize0': 13,
-                                                                           'FontSize1': 13, 'FontAlign': 34})
-            kit.chen_khoa(sid, so, 'VisibleLink', 1)
-            kit.chen_khoa(sid, so, 'VisibleVar', '$%d.%d' % (O_DEM_CO, k))
-            kit.chen_khoa(sid, so, 'VisibleCondition', 0)
+            o_so(sid, 308 + 102 * j + 55, 525, '$%d' % O_DEM[k], k)
             n += 1
+        o_so(sid, 308 + 102 * 5 + 55, 525, '$%d' % O_DEM2[0], 4)                 # Z51b tay đảo (ô lệnh thứ 6)
+        n += 1
+        if sid in DK.MAN_DOCK:                                                      # bảng Phụ trợ: số giữa icon và công tắc
+            for k_ in range(3):
+                x = PT.BANG[0] + PT.LE + k_ * (PT.THE_W + PT.KHE)
+                o_so(sid, x + 38, PT.Y_THE + 41, '$%d' % O_DEM2[1 + k_], 5 + k_)
+                n += 1
     return n
 
 
