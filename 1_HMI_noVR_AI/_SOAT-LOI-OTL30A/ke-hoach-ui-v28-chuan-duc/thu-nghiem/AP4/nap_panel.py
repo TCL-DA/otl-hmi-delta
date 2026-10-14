@@ -102,8 +102,18 @@ if __name__ == '__main__':
     elif lenh == 'mang':
         import dia_download
         a = [x for x in sys.argv[2:] if not x.startswith('--')]
-        print(dia_download.nap_mang(os.path.abspath(a[0]), a[1] if len(a) > 1 else dia_download.IP_MAC_DINH,
-                                    thu='--thu' in sys.argv))
+        ip = a[1] if len(a) > 1 else dia_download.IP_MAC_DINH
+        kq = dia_download.nap_mang(os.path.abspath(a[0]), ip, thu='--thu' in sys.argv)
+        print(kq)
+        # 14/10: nạp xong panel ở MÀN KHOÁ — chủ máy phải nhắc "sao không đăng nhập vô đi kìa". Tự đăng nhập + về màn rang
+        # (chỉ được khi bảng Modbus TCP của bản vừa nạp cho ghi; bản giao khách đóng ghi -> báo để người đăng nhập tay).
+        if kq.get('nap'):
+            sys.path.insert(0, 'F:/Project/100_OTL_06ALS - CMS - Cacao/tools')
+            try:
+                from hong_qua_panel import Panel
+                print('dang nhap -> man', Panel(ip).dang_nhap())
+            except Exception as e:  # noqa: BLE001 — báo rõ, không im lặng
+                print('KHONG tu dang nhap duoc (%s) — dang nhap tay tren panel' % e)
     elif lenh == 'tai':
         main = DC.loaded_window(pid1())
         if not main:
