@@ -36,7 +36,7 @@ VI = {
     'Thông số công thức được ẩn với thợ\nvận hành.': 'Thông số công thức chỉ hiện ở\nchế độ Chuyên gia.',
     'Thợ': 'Tay',
     'Trống đang nóng lên.\nChờ máy báo nạp hạt.': 'Đang gia nhiệt trống.\nChờ lệnh nạp hạt.',
-    'Tự động: máy chỉnh gas, gió, trống': 'Auto: máy điều khiển gas, gió, trống',
+    'Tự động: máy chỉnh gas, gió, trống': 'Auto: máy tự chỉnh gas, gió, trống',   # 14/10: 'điều khiển' 273 px > ô 272 -> gãy 'trốn/g'
     'Đường cong tự vẽ ngay trước khi nạp hạt.': 'Đồ thị tự ghi ngay trước khi nạp hạt.',
     'Độ nóng': 'Mức nhiệt',
     'Đang có mẻ: không đổi được hồ sơ': 'Đang có mẻ: khoá chọn hồ sơ',

@@ -42,6 +42,9 @@ def cho_cong_tac(muon, viec):
 
 
 def dat_cau_hinh(ten, v):
+    if os.environ.get('OTL_DA_CHOT') == str(v) and T.M(62) == v:     # 14/10: board đã chốt v lúc trước (lửa tắt), $M62 không đổi
+        print('== %s: $M62 = %s đã chốt từ trước — không chờ tắt lửa' % (ten, v), flush=True)
+        return True
     if not cho_cong_tac(0, 'để board chốt cấu hình %s' % ten):
         return False
     T.ghi(955, 2026)                                   # Chuyên gia (bàn thử)
@@ -56,7 +59,9 @@ def dat_cau_hinh(ten, v):
 
 def main():
     tong = os.path.abspath(sys.argv[1]).replace('\\', '/')   # 14/10: đường dẫn tương đối -> ffmpeg concat ghép đôi đường dẫn
-    if len(sys.argv) > 2 and sys.argv[2] == 'bu':
+    if len(sys.argv) > 2 and sys.argv[2] in ('bu', 'c1'):
+        if sys.argv[2] == 'c1':                 # 14/10 chiều: C1 thường (lưu lại ô 5 — thẻ bị xoá toàn bộ) + C1 AUTO
+            BU[:] = [(THU_TU[0], ('thuong', 'auto'))]
         return chay_bu(tong)
     tu = int(sys.argv[2]) if len(sys.argv) > 2 else 1
     os.makedirs(tong, exist_ok=True)

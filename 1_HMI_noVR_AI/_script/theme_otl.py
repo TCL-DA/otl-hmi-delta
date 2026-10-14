@@ -56,6 +56,18 @@ DA_400 = '#A8A29E'       # vạch ngăn, viền nhạt
 DO_DAM = '#7F1D1D'       # nút chính đang chạy / icon trên ô bật
 DO_BAT = '#FECACA'       # ô lệnh ĐANG BẬT (cả ô đỏ nhạt + viền đỏ) — chữ than vẫn 7 : 1 (nhãn dock một màu cho cả hai trạng thái)
 
+# Z60 (14/10/2026) BỘ MÀU ĐỒ THỊ CHUNG với web 6081 / ảnh tem (noVNC/xem_me.js MAU_DT, PHA_MAU) — chủ máy chốt "phân màu chuẩn chỉ",
+# chọn "đổi web, ghi việc đổi HMI". Mỗi kênh một màu, không trùng màu pha; NAU (#8D5524) vẫn = tiến trình rang ở chỗ khác.
+DT_BT = '#1565C0'        # BT xanh dương (= XANH)
+DT_ET = '#C62828'        # ET đỏ
+DT_ROR = '#7C3AED'       # RoR tím (trước: xanh thép #2870B0 — gần trùng BT)
+DT_GAS = '#EA580C'       # gas cam (trước: nâu — trùng màu pha Maillard)
+DT_GIO = '#0891B2'       # gió xanh ngọc
+DT_TRONG = '#57534E'     # trống xám đá (trước: đen #000000 — trái V7)
+PHA_SAY = '#65A30D'      # pha Sấy xanh lá (hạt còn xanh) — trước: xanh dương, trùng BT
+PHA_MAILLARD = '#CA8A04'  # pha Maillard vàng nghệ — trước: nâu, trùng gas
+PHA_PHAT_TRIEN = '#7C2D12'  # pha Phát triển nâu cà phê
+
 
 def so(hexm):
     return int(hexm[1:3], 16) + int(hexm[3:5], 16) * 256 + int(hexm[5:7], 16) * 65536

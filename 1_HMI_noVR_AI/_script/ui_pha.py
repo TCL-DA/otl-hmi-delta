@@ -2,7 +2,7 @@
 """Z38 (10/10/2026) — THANH GIAI ĐOẠN Sấy / Maillard / Phát triển trên màn vận hành (2) của chủ xưởng. Chủ máy gửi mẫu (thanh màu
 3 đoạn + 'Sấy 04:10 · 48 % · Maillard 03:55 · 45 % · Phát triển 00:37'): "cái này đẹp nè, thêm vào dc chỗ nào dc không".
 Soát ui-ux-pro-max: progress-indicators (tiến trình mẻ theo giai đoạn), color-not-only (mỗi đoạn có tên + giờ + %), number-tabular
-(mm:ss hai chữ số), consistency (màu theme_otl: Sấy XANH DƯƠNG, Maillard NÂU, Phát triển ĐỎ — trùng dải giai đoạn màn thợ / làm nóng).
+(mm:ss hai chữ số), consistency (màu theme_otl — từ Z60 14/10: Sấy XANH LÁ, Maillard VÀNG NGHỆ, Phát triển NÂU = bộ màu chung web).
 Chỗ đặt: đầu thẻ đồ thị (y 94..124), hàng chú giải lên y 126, đồ thị hạ xuống y 148 (trước 89). Ẩn với công nhân ($926.0 = 0).
 Thanh Delta 3.1 không có nền trong suốt (thử 10/10: thanh trên phủ nền xám) -> 3 ĐÈN ẢNH chồng nhau, mỗi trạng thái k = đoạn
 đặc dài k bước căn trái (PictureAlign 33), không trạng thái 0 = trống: đỏ (tới hiện tại) dưới, nâu (tới FCs), xanh (tới hết Sấy) trên.
@@ -175,14 +175,16 @@ def dung(kit):
     _bo_trung(kit)
     # rãnh xám nhạt rồi 3 đèn đoạn: nâu đậm (Z43, trước: đỏ) dưới, nâu, xanh trên — ngay dưới hàng mốc, trong thẻ tiến trình
     _chep_hinh(kit, '9', (X0, Y0, X1, Y1), T.XAM_NHAT, 3)
-    _den_doan(kit, '$900', T.NAU_DAM, 'do')          # Z43 V7: Phát triển NÂU ĐẬM (hạt sẫm dần) — đỏ để dành cho báo động / nút chính
-    _den_doan(kit, '$901', T.NAU, 'nau')
-    _den_doan(kit, '$902', T.XANH, 'xanh')
+    # Z60 (14/10): màu pha theo bộ màu chung web / ảnh tem — Sấy xanh lá · Maillard vàng nghệ · Phát triển nâu (trước: xanh dương
+    # trùng BT, nâu trùng gas). Tên đèn 'do' / 'nau' / 'xanh' giữ nguyên cho gọn diff.
+    _den_doan(kit, '$900', T.PHA_PHAT_TRIEN, 'do')
+    _den_doan(kit, '$901', T.PHA_MAILLARD, 'nau')
+    _den_doan(kit, '$902', T.PHA_SAY, 'xanh')
     # Phát triển đọc thẳng board (W40080 / 81 phút / giây DEV + W40079 % DEV) như ô DEV: panel thật 10/10 sau khởi động Lua
     # xoá $909 / $910 nhưng % còn -> '00:00 · 27.5 %' lệch ô DEV 03:40
     # ba nhóm thẳng cột mốc kết thúc giai đoạn: Sấy dưới Nạp..DE, Maillard dưới DE..FCs, Phát triển dưới FCs..Xả
-    _nhom(kit, X0, 'Drying', 'Sấy', None, None, '$905', mau_o=T.XANH)          # giờ Sấy = giờ DE ở hàng mốc
-    _nhom(kit, 268, 'Maillard', 'Maillard', '$906', '$907', '$908', mau_o=T.NAU)
-    _nhom(kit, 478, 'Development', 'Phát triển', '{Link2}1@W40080', '{Link2}1@W40081', '{Link2}1@W40079', mau_so='ink', mau_o=T.NAU_DAM, pct_le=1)
+    _nhom(kit, X0, 'Drying', 'Sấy', None, None, '$905', mau_o=T.PHA_SAY)          # giờ Sấy = giờ DE ở hàng mốc
+    _nhom(kit, 268, 'Maillard', 'Maillard', '$906', '$907', '$908', mau_o=T.PHA_MAILLARD)
+    _nhom(kit, 478, 'Development', 'Phát triển', '{Link2}1@W40080', '{Link2}1@W40081', '{Link2}1@W40079', mau_so='ink', mau_o=T.PHA_PHAT_TRIEN, pct_le=1)
     G3.noi_cuoi_macro(kit, 'ClockMacro', MACRO)
     return {'thanh': '3 den x %d buoc' % BUOC, 'do_thi': '(11, 154, 715, 505)', 'the': 'gop 8..118 + 126..508'}

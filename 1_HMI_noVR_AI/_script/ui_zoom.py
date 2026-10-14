@@ -955,6 +955,11 @@ def lam(src, out):
     print('Z58 anh o ho so da chon: %s' % OHS.dung(kit))
     import ui_boot_logo as BL           # Z59 (14/10): ảnh khởi động mới (Illustrator) — thay khối DIB sau CustomerLogoSize
     print('Z59 boot logo: %s' % BL.dung(kit))
+    import ui_mau_do_thi as MDT         # Z60 (14/10): màu đồ thị + chú giải = bộ màu chung web / ảnh tem (pha đổi ở Z38 qua theme)
+    print('Z60 mau do thi chung: %s' % MDT.dung(kit))
+    import ui_cot_phai as CP            # Z61 (14/10): dàn lại cột phải màn 2 (hàng ± 66, khe 14 / 6 / 8, ảnh nút vẽ lại) — SAU Z57
+    print('Z61 cot phai man 2: %s' % CP.dung(kit))
+    print('Z62 lop phu Tu dong len tren the con tro: %s' % T2.lop_phu_len_tren(kit))   # CUỐI: đổi thứ tự phần tử màn 2
     kiem_nen_man_phu(kit)
     print('Z40 gac: khong con tro $600..$699; %d o dang dung trong $820..$919' % DK0.kiem_sach(kit))
     return kit.save(out)

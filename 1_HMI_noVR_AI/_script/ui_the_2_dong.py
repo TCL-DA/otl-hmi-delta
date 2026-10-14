@@ -94,3 +94,27 @@ def _dong_gio(kit):
         for st in range(len(kit.el(SID, i_)[1])):
             kit.chu_kieu(SID, i_, vai, 'ink', can, state=st)
     return x + wmm + 2 - THE_MOI[0]
+
+
+def lop_phu_len_tren(kit):
+    """Z62 (14/10/2026, chủ máy gửi ảnh: chế độ Tự động chữ 'At 00:00' ĐÈ lên 'Auto: machine sets gas, air, drum').
+    Ở chế độ Tự động thẻ con trỏ bị lớp phủ (nền 10.2 + chữ 10.6, VisibleVar $926.0) che kín; dòng 'Tại mm:ss' (Z57) thêm SAU nên vẽ
+    TRÊN lớp phủ. Đưa hai phần tử lớp phủ lên trên cùng (giữ thứ tự nền -> chữ). Chạy CUỐI bản dựng: đổi thứ tự làm lệch số phần tử."""
+    kit.flush()
+    def tim():
+        ra = []
+        for i, (e, _) in enumerate(W.elements_of(kit.ini, SID)):
+            e = bytes(e)
+            b = _hop(e)
+            if b and b[0] >= 730 and b[2] - b[0] > 200 and 440 <= b[1] <= 520 and W.getk(e, 'VisibleVar') == '$926.0' \
+                    and W.getk(e, 'Type') == '10':
+                ra.append((W.getk(e, 'SubType'), i))
+        return ra
+    lp = tim()
+    if sorted(s for s, _ in lp) != ['2', '6']:
+        raise ValueError('Z62: cần đúng 1 nền (10.2) + 1 chữ (10.6) lớp phủ Tự động, thấy %r' % lp)
+    for sub in ('2', '6'):                               # nền trước, chữ sau -> chữ nằm trên nền
+        i = [k for s, k in tim() if s == sub][0]
+        kit.op('el_bring_front', sid=SID, index=i)
+        kit.flush()
+    return [k for _, k in tim()]

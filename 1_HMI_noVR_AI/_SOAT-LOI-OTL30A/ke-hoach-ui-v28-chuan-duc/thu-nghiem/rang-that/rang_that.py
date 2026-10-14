@@ -234,6 +234,9 @@ def lam_nong():
     chup('p3_lam-nong-xong')
 
 
+HOP_GHI_DE = 16                                   # màn hộp 'Ghi đè' hồ sơ khi bắt đầu mẻ thường (đo panel 14/10)
+
+
 def man_hien():
     """$21 = màn panel đang hiện (đo 14/10: màn Hồ sơ = 6, màn rang = 2)."""
     return (doc_tu(21) or [None])[0]
@@ -301,14 +304,15 @@ def start():
     ve_man2()                                    # 14/10: luôn về màn rang trước — xem can_man (sự cố xoá toàn bộ hồ sơ)
     can_man(2, 'Start')
     cham(*tam(START), cho=3.0, giu=1.2)          # 09/10 panel thật: giữ 0,5 s hụt 2 lần, giữ 1,2 s thì ăn (nút giữ-xác-nhận)
-    if lo().get('w_start') != 1 and (doc_tu(0) or [0])[0] != 1:
+    da_chay = lambda: lo().get('w_start') == 1 or (doc_tu(0) or [0])[0] == 1  # noqa: E731
+    if not da_chay() and man_hien() != HOP_GHI_DE:
         can_man(2, 'Start_lan2')
         cham(*tam(START), cho=3.0, giu=2.0)      # 12/10 17:0x: giữ 1,2 s hụt 2 lần liền, giữ 2,0 s thì ăn ngay
-    if lo().get('w_start') != 1 and (doc_tu(0) or [0])[0] != 1:
+    if not da_chay():
         chup('s1_hop-ghi-de')
-        # hộp ghi đè hồ sơ chỉ bật từ màn rang; màn Hồ sơ (6) / Xoá hồ sơ (8) / Xoá toàn bộ (11) thì KHÔNG bấm Đồng ý
-        if man_hien() in (6, 8, 11):
-            can_man(2, 'Dong_y_hop')
+        # 14/10 đo panel: hộp 'Ghi đè' (mẻ thường ghi vào hồ sơ đang chọn) = MÀN 16. CHỈ bấm 'Ghi đè' khi đúng màn 16 — màn khác
+        # (Hồ sơ 6 · Xoá hồ sơ 8 · Xoá toàn bộ 11 …) là DỪNG (sự cố xoá toàn bộ hồ sơ).
+        can_man(HOP_GHI_DE, 'Ghi_de')
         cham(*tam(HOP_DONG_Y), cho=3.0)
     r = cho(lambda v, r: r.get('w_start') == 1, 15, 'START')
     kiem('Start batch -> W40001 = 1', r is not None, r and r[1].get('w_start'))
