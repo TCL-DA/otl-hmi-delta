@@ -106,8 +106,9 @@ try:
     kiem('G1 ảnh: có chữ gợi ý', sum(1 for x in range(200, 520) if max(im.getpixel((x, 330))) < 120) > 10)
     kiem('S0 có mẻ ($932 = 1)', rd('$932') % 2 == 1, rd('$932'))
     # Z57 (14/10/2026): nút Bắt đầu 406..476 -> 400..466, chữ dưới lên 10 px; ô soi cũ (y 455..469) dính mép trên thẻ con trỏ (468)
-    kiem('S1 dòng hậu quả có chữ trắng trên mặt đỏ', trang(im, (866, 442, 1010, 462)) > 30, trang(im, (866, 442, 1010, 462)))
-    kiem('S2 không còn chấm trắng ở mép trái nút', trang(im, (858, 445, 872, 459)) == 0, trang(im, (858, 445, 872, 459)))
+    # Z61 (14/10): nút 858..1016 × 388..454, chữ dưới y 434..446; S2 bỏ 4 px góc bo (nền trắng lọt qua góc là đúng)
+    kiem('S1 dòng hậu quả có chữ trắng trên mặt đỏ', trang(im, (866, 432, 1010, 448)) > 30, trang(im, (866, 432, 1010, 448)))
+    kiem('S2 không còn chấm trắng ở mép trái nút', trang(im, (858, 394, 872, 448)) == 0, trang(im, (858, 394, 872, 448)))
     tuong_phan('b_co_me', 2)
     E.emu_write('W40001', [0])
     time.sleep(2)
@@ -146,6 +147,10 @@ try:
     kiem('P1 nền bảng = xám đá', gan(im.getpixel((522, 404)), DA), im.getpixel((522, 404)))
     kiem('P2 mặt thẻ = DA_NHAT', gan(im.getpixel((534, 496)), DA_NHAT), im.getpixel((534, 496)))
     kiem('P3 tắt: núm TRẮNG tinh', gan(im.getpixel((610, 483)), (255, 255, 255), 1), im.getpixel((610, 483)))
+    # Z62 (14/10): mép trên nút Chế độ / Bắt đầu (y 388) không ló lên trên bảng Phụ trợ (nền ảnh giãn tới y 384)
+    lo = [(x, y) for x in (740, 800, 870, 950, 1010) for y in range(386, 392) if gan(im.getpixel((x, y)), DO, 40)
+          or max(im.getpixel((x, y))) < 190]
+    kiem('P4 mép nút không ló trên bảng Phụ trợ', not lo, lo[:4])
     tuong_phan('d_phu_tro', 2)
     w0 = rd('W40010')
     x3 = 528 + 2 * 166

@@ -99,22 +99,77 @@ def _dong_gio(kit):
 def lop_phu_len_tren(kit):
     """Z62 (14/10/2026, chủ máy gửi ảnh: chế độ Tự động chữ 'At 00:00' ĐÈ lên 'Auto: machine sets gas, air, drum').
     Ở chế độ Tự động thẻ con trỏ bị lớp phủ (nền 10.2 + chữ 10.6, VisibleVar $926.0) che kín; dòng 'Tại mm:ss' (Z57) thêm SAU nên vẽ
-    TRÊN lớp phủ. Đưa hai phần tử lớp phủ lên trên cùng (giữ thứ tự nền -> chữ). Chạy CUỐI bản dựng: đổi thứ tự làm lệch số phần tử."""
+    TRÊN lớp phủ.
+    Lần 2 (bộ soi LO97 + ảnh bảng Phụ trợ): đưa lên TRÊN CÙNG thì lại đè lên bảng Phụ trợ ('At 00:00' trong ô Afterburner).
+    Nay XẾP dòng giờ + lớp phủ Tự động vào NGAY DƯỚI nền bảng Phụ trợ (thứ tự: dòng giờ -> nền lớp phủ -> chữ lớp phủ -> bảng Phụ trợ).
+    Kèm: nút Chế độ / Bắt đầu (Z57 + Z61) bắt đầu y 388 < mép bảng Phụ trợ 398 -> mép nút ló lên khi mở bảng; kéo nền bảng lên
+    che kín (đỉnh nút − 4). Chạy CUỐI bản dựng: đổi thứ tự làm lệch số phần tử."""
     kit.flush()
-    def tim():
-        ra = []
-        for i, (e, _) in enumerate(W.elements_of(kit.ini, SID)):
-            e = bytes(e)
-            b = _hop(e)
-            if b and b[0] >= 730 and b[2] - b[0] > 200 and 440 <= b[1] <= 520 and W.getk(e, 'VisibleVar') == '$926.0' \
-                    and W.getk(e, 'Type') == '10':
-                ra.append((W.getk(e, 'SubType'), i))
-        return ra
-    lp = tim()
-    if sorted(s for s, _ in lp) != ['2', '6']:
-        raise ValueError('Z62: cần đúng 1 nền (10.2) + 1 chữ (10.6) lớp phủ Tự động, thấy %r' % lp)
-    for sub in ('2', '6'):                               # nền trước, chữ sau -> chữ nằm trên nền
-        i = [k for s, k in tim() if s == sub][0]
-        kit.op('el_bring_front', sid=SID, index=i)
-        kit.flush()
-    return [k for _, k in tim()]
+    items = W.elements_of(kit.ini, SID)
+    phu, dong, nen_pt, nut_tren = [], [], None, 999
+    for i, (e, sts) in enumerate(items):
+        e = bytes(e)
+        b = _hop(e)
+        if not b:
+            continue
+        v, rv, ty = W.getk(e, 'VisibleVar') or '', W.getk(e, 'ReadVar') or '', W.getk(e, 'Type')
+        t = (W.getstr(bytes(sts[0]), 'wTextLen1') or '').strip() if sts else ''
+        if b[0] >= 730 and b[2] - b[0] > 200 and 440 <= b[1] <= 520 and v == '$926.0' and ty == '10':
+            phu.append(i)
+        elif rv in ('$1125', '$1126') or (rv == '$816.0' and t in ('Tại', ':') and b[1] >= 440):
+            dong.append(i)
+        elif ty == '1' and v == '$811.0' and b[2] - b[0] > 400:
+            nen_pt = i
+        elif ty == '1' and b[0] in (732, 858) and 370 <= b[1] < 440 and b[3] - b[1] > 50:
+            nut_tren = min(nut_tren, b[1])
+    if len(phu) != 2 or len(dong) != 4 or nen_pt is None:
+        raise ValueError('Z62: lớp phủ %r · dòng giờ %r · nền Phụ trợ %r' % (phu, dong, nen_pt))
+    dich = set(phu + dong)
+    giu = [it for k, it in enumerate(items) if k not in dich]
+    vt = [k for k in range(len(items)) if k not in dich].index(nen_pt)
+    moi = giu[:vt] + [items[k] for k in sorted(dong)] + [items[k] for k in sorted(phu)] + giu[vt:]
+    kq = W._rebuild_screen(bytes(kit.ini), SID, moi)
+    kit.ini = bytearray(kq) if isinstance(kit.ini, bytearray) else bytes(kq)
+    kit.flush()
+    # nền bảng Phụ trợ phủ cả mép trên hai nút (đỉnh nút − 4)
+    items = W.elements_of(kit.ini, SID)
+    k_nen = [k for k, (e, _) in enumerate(items) if W.getk(bytes(e), 'Type') == '1' and W.getk(bytes(e), 'VisibleVar') == '$811.0'
+             and (_hop(bytes(e)) or (0, 0, 0, 0))[2] - (_hop(bytes(e)) or (0, 0, 0, 0))[0] > 400][0]
+    b = _hop(bytes(items[k_nen][0]))
+    tren = min(b[1], nut_tren - 4)
+    if tren < b[1]:
+        kit.hop(SID, k_nen, (b[0], tren, b[2], b[3]))
+        _gian_anh_nen(kit, k_nen, b[3] - tren)
+    kit.flush()
+    return {'dong_gio_lop_phu_duoi_phu_tro': vt, 'nen_phu_tro_tu': tren}
+
+
+def _gian_anh_nen(kit, k_nen, cao):
+    """Nền bảng Phụ trợ là ẢNH (508 × 114, không kéo giãn, căn giữa): kéo khung cao lên thì ảnh vẫn 114 và nằm giữa -> mép trên
+    thật vẫn thấp, mép nút vẫn ló (bộ soi LO98, y 388..390). Vẽ ảnh mới cao đúng khung: giữ 24 hàng trên (bóng + góc bo) và phần
+    dưới, chèn thêm hàng lặp lấy ở giữa ảnh (vùng nền phẳng). Chỉ đổi ảnh của màn 2 — màn khác vẫn dùng ảnh cũ."""
+    import os
+    import tempfile
+    from PIL import Image
+    from ui_kit_v28 import PB
+    kit.flush()
+    s0 = bytes(W.elements_of(kit.ini, SID)[k_nen][1][0])
+    ten = W.getk(s0, 'Picture Name')
+    so = {v[3]: k for k, v in kit._pics().items()}[ten]
+    goc = {i: rec for i, _, _, rec in PB.read(kit.ini)}[so]
+    tmp = tempfile.mkdtemp(prefix='z62_')
+    f0, f1 = os.path.join(tmp, 'goc.png'), os.path.join(tmp, 'nen_phu_tro_%d.png' % cao)
+    PB.to_png(goc, f0)
+    a = Image.open(f0).convert('RGB')
+    w, h = a.size
+    if h >= cao:
+        return
+    giua = h // 2
+    moi = Image.new('RGB', (w, cao))
+    moi.paste(a.crop((0, 0, w, giua)), (0, 0))
+    hang = a.crop((0, giua, w, giua + 1))
+    for y in range(giua, giua + cao - h):
+        moi.paste(hang, (0, y))
+    moi.paste(a.crop((0, giua, w, h)), (0, giua + cao - h))
+    moi.save(f1)
+    kit.dat_anh(SID, k_nen, kit._them_anh(f1, 'card'))
