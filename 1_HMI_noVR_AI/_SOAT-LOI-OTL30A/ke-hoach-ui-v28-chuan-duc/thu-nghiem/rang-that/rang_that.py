@@ -264,7 +264,9 @@ def ho_so():
 
 def start():
     cham(*tam(START), cho=3.0, giu=1.2)          # 09/10 panel thật: giữ 0,5 s hụt 2 lần, giữ 1,2 s thì ăn (nút giữ-xác-nhận)
-    if lo().get('w_start') != 1:
+    if lo().get('w_start') != 1 and (doc_tu(0) or [0])[0] != 1:
+        cham(*tam(START), cho=3.0, giu=2.0)      # 12/10 17:0x: giữ 1,2 s hụt 2 lần liền, giữ 2,0 s thì ăn ngay
+    if lo().get('w_start') != 1 and (doc_tu(0) or [0])[0] != 1:
         chup('s1_hop-ghi-de')
         cham(*tam(HOP_DONG_Y), cho=3.0)
     r = cho(lambda v, r: r.get('w_start') == 1, 15, 'START')
@@ -384,8 +386,16 @@ def auto():
     X, Y = HS_COT[((O - 1) % 10) // 5], HS_DONG[(O - 1) % 5]
     cham(X + 35, Y + 35, cho=1.0)
     chup('a1_chon-o-%d' % O)
-    r = cho(lambda v, r: v and v[26] in (102, 103, 120, 381, 382, 383, 384, 385), 40, 'tải hồ sơ từ SD', nhip=0.3)
-    kiem('tải hồ sơ ô %d từ SD (mã 102)' % O, r is not None and r[0][26] == 102, r and r[0][26])
+    r = cho(lambda v, r: (doc_tu(118) or [0])[0] == 1, 12, 'tải hồ sơ từ SD', nhip=0.5)
+    if r is None:
+        # 12/10 đo panel + board thật: sau mẻ bị huỷ (414) / dừng, bấm lại ĐÚNG ô đang chọn thì board KHÔNG tải lại (ô hiện dấu chọn
+        # nhưng 'Chưa nạp', W40119 = $118 = 0, nút Bắt đầu mẻ khoá) -> chọn ô bên cạnh rồi quay về ô O: board tải ngay.
+        ke = O + 1 if (O - 1) % 5 < 4 else O - 1
+        cham(HS_COT[((ke - 1) % 10) // 5] + 35, HS_DONG[(ke - 1) % 5] + 35, cho=6.0)
+        cham(X + 35, Y + 35, cho=1.0)
+        r = cho(lambda v, r: (doc_tu(118) or [0])[0] == 1, 40, 'tải hồ sơ từ SD (chọn lại)', nhip=0.5)
+    # 12/10: sau mẻ bị dừng board đứng ở mã 164 dù đã tải xong -> cờ đã nạp W40119 = $118 mới là căn cứ
+    kiem('tải hồ sơ ô %d từ SD ($118 = 1)' % O, (doc_tu(118) or [0])[0] == 1, (r and r[0][26], doc_tu(118)))
     chup('a2_sau-tai')
     cham(*tam(VE), cho=2.0)
     # 12/10: nút chế độ là nút ĐẢO — mẻ AUTO liền nhau mà bấm lại là về rang thường. $925.0 = gương coil B5 (1 = AUTO).

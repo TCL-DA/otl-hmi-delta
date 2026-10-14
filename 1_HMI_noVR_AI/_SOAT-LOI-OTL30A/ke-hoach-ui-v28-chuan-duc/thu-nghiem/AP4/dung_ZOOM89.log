@@ -1,0 +1,33 @@
+Z40 doi khoi $600 -> $820: {'o_cu': 27, 'var': 3, 'dong_macro': 34, 'tcp': '$819 x 29'}
+Z25 doi mau toan app: {'khoa_mau': 6672, 'anh_doi': 240, 'anh_tong': 247, 'cap_mau': 22}
+Z9 nền đáy màn phụ: 10 màn
+Z10 báo mồi lửa thất bại màn 14
+Z11 thẻ con trỏ 3 cặp, khe giữa cặp 12.5 px
+Z14 khoá B2 -> $922.0: 100 phần tử
+Z15 tài khoản: {'khoa_cong_nhan': 53, 'an_voi_cong_nhan': 35, 'man_tho': 'dai 5 giai doan + o kinh 17 anh + 4 thanh muc', 'tam_che': 3, 'man_login': 15, 'man_tai_khoan': '31', 'nut_ve_van_hanh_tra_$10': 8, 'khoa_khi_pin_tam': 3}
+Z21 dock: {'nav': 18, 'lenh': 42, 'nhan': 60, 'den': 18, 'dai_tren': {'nen': 17, 'chip': 17, 'huy-hieu': 6}}
+Z26 {'ngon_ngu': 'man 15 + man 1, $M1535 -> W40057'}
+Z28 phong cach OTL: {'vach_tieu_de': 0, 'cong_tac_io': 9, 'nut_cong_tru': 12, 'man_cai_dat': 4, 'man_preheat': 2, 'man_van_hanh': 1, 'bo_level_xoa': 2, 'icon_xoa_khi_mo': 6}
+Z35 lam nong: {'thanh_o': 11, 'o_pct': 1, 'the_tien_trinh': 'buoc 5 anh + lo 5 anh + chu 5 trang thai'}
+Z38 thanh giai doan: {'thanh': '3 den x 60 buoc', 'do_thi': '(11, 154, 715, 505)', 'the': 'gop 8..118 + 126..508'}
+Z39 khoa gas: {'khoa_nut_gas': 2, 'tat_bien_cam': 3}
+Z33 phông Cài đặt: {'man_phong': '26', 'xoa': 207, 'con': 25, 'nut_cai_dat': 7, 'o_roi_cai_dat': 2, 'den_cai_dat_them_man': 3, 'bo_24kg': 3}
+Z42 giai thich thong so: {'man': ['32', '33', '34', '35'], 'the': 27, 'nut': ['5@x368', '24@x368', '25@x368', '30@x536'], 'dock_dong_theo': 3, 'macro_dong_ho_dong': 489}
+Z41 o nhom Phu tro: {'man': 6, 'cong_tac': 18, 'phong': '26'}
+Z29 nền đáy màn phụ mọi cỡ: 0 màn
+Z44 goi y do thi trong: 2 man
+Z45 nhay icon canh bao nghiem trong: 6 man
+Z43 bo ao V7: {'mat_toi': 55, 'chu_trang_tren_sang': 280, 'net_toi': 0, 'vach_do': 0, 'so_bt_et': 3, 'nhan_kenh': 3, 'khoa_con_lai': 9295, 'anh': {'toi': 60, 'sang': 296, 'mau': 219, 'giu': 0}, 'nen_khoi_dong': '#C9C6C4'}
+Z46 chu tren nut Start do: {'hau_qua': 1, 'ly_do_khoa': 2, 'bo_cham': 1}
+Z46b so ma tren o canh bao do: 6 man
+Z47 cong tac Phu tro ve thang mau V7: {'the': 18, 'bang': 6}
+Z48 vien bao co lua / khong lua trong o Lenh gas: 7 man
+Z52 dia chi web tren man Cai dat: {'o': 76, 'tcp_dong': 5}
+Z51 o dem nguoc tren 4 o lenh tu dong: 53
+Z53 dem nguoc cho lua: 7 man
+Z54 chot canh bao theo suon (bam Xac nhan xoa duoc): {'dong': 487, 'giu': 479, 'dich_moi': 8}
+Z55 cau hinh may: {'man36': 67, 'o_man9_x': 368, 'dock': 3, 'macro_dong_ho': 487, 'an_thiet_bi': {'dock': 7, 'phu_tro': 18, 'cai_dat': 5}, 'khoa_num': 9, 'dai': 273, 'canh_bao': [(306, 422), (307, 423)], 'lua_dong': 890, 'cong_tac_io_v7': 19}
+Z49 chu "Tu dong" tren the Gas khong de chu "Gas": 2
+Z50 chuan hoa cau chu: {'cau': 96, 'cho_thay': 69}, canh bao {'vi': 83, 'en': 262}
+Z40 gac: khong con tro $600..$699; 83 o dang dung trong $820..$919
+('F:/Project/113_HMI/1_HMI_noVR_AI/_SOAT-LOI-OTL30A/ke-hoach-ui-v28-chuan-duc/thu-nghiem/AP4/R0-1013-ZOOM89.dpa', 'c46d9bf38c0b637f')

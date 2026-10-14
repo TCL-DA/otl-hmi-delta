@@ -915,6 +915,9 @@ def lam(src, out):
     print('Z51 o dem nguoc tren 4 o lenh tu dong: %d' % dem_nguoc(kit))
     import ui_cho_lua as CLU
     print('Z53 dem nguoc cho lua: %d man' % CLU.dung(kit))       # SAU Z48: đè lên viên lửa
+    print('Z54 chot canh bao theo suon (bam Xac nhan xoa duoc): %s' % CLU.chot_theo_suon(kit))
+    import ui_cau_hinh as CH             # Z55 (13/10): cấu hình máy $M62 / $M63 — màn 36, khoá theo cấu hình, cảnh báo 422 / 423
+    print('Z55 cau hinh may: %s' % CH.dung(kit))                # SAU Z42 (dải màn 32..35 + dock) và SAU Lua (thêm cauHinh())
     print('Z49 chu "Tu dong" tren the Gas khong de chu "Gas": %d' % chu_tu_dong_the_gas(kit))
     import ui_cau_chu as CC             # Z50 (12/10): câu chữ chuẩn kỹ thuật + vai Chuyên gia / Tiêu chuẩn — CUỐI, sau mọi bước đặt chữ
     print('Z50 chuan hoa cau chu: %s, canh bao %s' % (CC.dung(kit), CC.canh_bao(kit)))

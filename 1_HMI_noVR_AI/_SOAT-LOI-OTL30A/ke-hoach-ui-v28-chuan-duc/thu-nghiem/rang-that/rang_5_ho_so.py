@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """12/10/2026 chủ máy: "rang lưu 5 hồ sơ rang khác nhau" rồi "rang auto 5 hồ sơ rang đó, mỗi hồ sơ 1 mẻ" — trên HMI + board thật.
 Mỗi mẻ: lò ảo (lo_nhiet.py, TỰ mở COM3 — KHÔNG mở cổng trong OTL Toolbox) + quay 1 ảnh/giây + rang_that.py, dựng MP4.
-    python rang_5_ho_so.py <thư mục tổng> [luu|auto|ca_hai]
+    python rang_5_ho_so.py <thư mục tổng> [luu|auto|ca_hai] [bắt đầu pha lưu từ hồ sơ thứ mấy, 1..5]
 Pha 'luu': RANG THƯỜNG có lưu vào ô 5..9 (thợ theo 5 đường mẫu khác nhau). Pha 'auto': chọn từng ô, RANG TỰ ĐỘNG, không chạm gas."""
 import json
 import os
@@ -63,11 +63,12 @@ def main():
     tong = sys.argv[1]
     pha = sys.argv[2] if len(sys.argv) > 2 else 'ca_hai'
     os.makedirs(tong, exist_ok=True)
+    tu = int(sys.argv[3]) if len(sys.argv) > 3 else 1
     if pha in ('luu', 'ca_hai'):
-        for kb in HO_SO:
+        for kb in HO_SO[tu - 1:]:
             mot_me(tong, 'luu_o%d_%s' % (kb['O'], kb['TEN']), kb, ('ho_so', 'start'))
     if pha in ('auto', 'ca_hai'):
-        for kb in HO_SO:
+        for kb in HO_SO[(tu - 1 if pha == 'auto' else 0):]:
             mot_me(tong, 'auto_o%d_%s' % (kb['O'], kb['TEN']), kb, ('auto',))
     print('XONG pha %s' % pha, flush=True)
 

@@ -46,6 +46,40 @@ end
 '''
 
 
+O_MA_CU = '$943'
+CHOT_CU = ['IF {Link2}1@W40041 >= 401', 'IF {Link2}1@W40041 <= 414', '$990 = {Link2}1@W40041', 'ENDIF', 'ENDIF',
+           'IF {Link2}1@W40041 == 417', '$990 = {Link2}1@W40041', 'ENDIF']
+CHOT_MOI = ['IF {Link2}1@W40041 != %s' % O_MA_CU, '%s = {Link2}1@W40041' % O_MA_CU,
+            'IF %s >= 401' % O_MA_CU, 'IF %s <= 414' % O_MA_CU, '$990 = %s' % O_MA_CU, 'ENDIF', 'ENDIF',
+            'IF %s == 417' % O_MA_CU, '$990 = %s' % O_MA_CU, 'ENDIF', 'ENDIF']
+
+
+def chot_theo_suon(kit):
+    """Z54 (12/10/2026, đo panel + board thật): macro đồng hồ chốt mã nghiêm trọng vào $990 theo MỨC — chừng nào W40041 còn là
+    401..414 / 417 thì mỗi nhịp lại chốt. Board chỉ ghi W40041 khi có sự kiện MỚI, nên sau một lỗi (vd 414 cắt gas) mà máy đứng
+    yên, bấm 'Xác nhận đã xem' xoá $990 xong là nhịp sau chốt lại: KHÔNG XÁC NHẬN ĐƯỢC, bảng lịch sử thêm một dòng 'CHỜ XÁC NHẬN'
+    mỗi lần bấm. Nay chốt theo SƯỜN: chỉ chốt khi W40041 ĐỔI sang mã nghiêm trọng (nhớ mã cũ ở $943). Giữ từng byte các dòng khác
+    của macro (G3.ghi_macro_giu_byte)."""
+    import sys
+    sys.path.insert(0, 'F:/Project/112_Quanly/mcp-dpa')
+    import t_alarm_macro as TM
+    import ui_g3 as G3
+    kit.flush()
+    mb = TM._find_block(kit.ini, kind='ClockMacro')
+    goc = list(TM.src_lines(mb['lines']))
+    chu = [x.strip() for x in goc]
+    if CHOT_MOI[0] in chu:
+        return 0
+    vt = [i for i in range(len(chu) - len(CHOT_CU) + 1) if chu[i:i + len(CHOT_CU)] == CHOT_CU]
+    if len(vt) != 1:
+        raise K.LoiKit('Z54: cần đúng 1 khối chốt mã theo mức trong macro đồng hồ, thấy %d' % len(vt))
+    moi = goc[:vt[0]] + CHOT_MOI + goc[vt[0] + len(CHOT_CU):]
+    if len(moi) > 512:
+        raise K.LoiKit('Z54: macro đồng hồ %d dòng > 512' % len(moi))
+    giu, dich = G3.ghi_macro_giu_byte(kit, 'ClockMacro', mb['lines'], moi)
+    return {'dong': len(moi), 'giu': giu, 'dich_moi': dich}
+
+
 def dung(kit):
     """Tấm chờ lửa trên 7 màn có thanh dưới (như viên lửa Z48)."""
     import theme_otl as TO
