@@ -627,6 +627,30 @@ def bao_moi_hong(kit):
                  'nhan-dam', 'state-fault', 'l', mat='card', hien=('$849.0', 1))
 
 
+MAU_LUOI = 15001063                     # GridColor của đồ thị 9.1 màn 2 (đo ZOOM89)
+
+
+def gio_con_tro(kit, sid):
+    """Z56 (14/10/2026): đường 8 của đồ thị 9.1 đọc word 8 của bản ghi ($1708) = 10000 + giây rang (Lua lua_do_thi_gian.lua ghi).
+    Trục chung 0..350 (GlobeMinMax=1) -> giá trị >= 10000 nằm ngoài vùng vẽ; tô màu lưới, nét 1 cho chắc. Chạm đồ thị: con trỏ
+    chép giá trị tại điểm đó ra $1124, Lua giải ra $1125 phút / $1126 giây. Ô $1124..$1126 đo trống 14/10 (ZOOM89).
+    LocalDotNum8 = 0: DotNum của 9.1 CHIA giá trị (BT 1557 -> 155,7) — đường giờ là số nguyên thô."""
+    from ui_kit_v28 import W
+    kit.flush()
+    tim = [i for i, (e, _) in enumerate(W.elements_of(kit.ini, sid))
+           if (W.getk(bytes(e), 'Type'), W.getk(bytes(e), 'SubType')) == ('9', '1') and W.getk(bytes(e), 'ValueCopyAddr6') == '$966']
+    if len(tim) != 1:
+        raise SystemExit('Z56: cần đúng 1 đồ thị 9.1 chép BT ra $966 trên màn %s, thấy %d' % (sid, len(tim)))
+    e = bytes(W.elements_of(kit.ini, sid)[tim[0]][0])
+    if W.getk(e, 'GlobeMinMax') != '1' or int(W.getk(e, 'CurveMax')) >= 10000:
+        raise SystemExit('Z56: trục đồ thị không còn 0..350 chung — giá trị giờ 10000+ có thể lọt vào vùng vẽ')
+    kit.op('set_prop', sid=sid, index=tim[0], props={'CurveEnable8': 1, 'LocalCurveAddr8': 1, 'MemPos8': 8, 'CurveWidth8': 1,
+                                                    'CurveColor8': MAU_LUOI, 'LocalMemLen8': 1, 'LocalMemFmt8': 1,
+                                                    'LocalIntNum8': 5, 'LocalDotNum8': 0})
+    kit.flush()
+    kit.con_tro_do_thi(sid, tim[0], {8: '$1124'})
+
+
 def the_con_tro_3_cap(kit):
     """Z11 (09/10 chủ máy chọn 'Bỏ cặp Gas'): thẻ con trỏ 2 (L['con-tro']) có 4 cặp nhãn + ô số BT · ET · RoR · Gas, hết chỗ
     ('Gas0' dính). Giữ nguyên phần tử (không lệch nPartsID), dàn lại 3 cặp đầu với khe nhãn–số 7 px, cặp Gas thu về 1 px
@@ -658,6 +682,8 @@ def the_con_tro_3_cap(kit):
     # 12/10 chủ máy (ảnh màn rang): "trên và dưới nó khác gì nhau v" — thẻ này là SỐ TẠI CON TRỎ đồ thị (chạm đồ thị để đọc lại
     # một điểm), nhưng không có dấu gì nên trông y như số đang đo ở trên (luật description-similarity). Đặt lại icon con trỏ
     # 24 px ở đầu thẻ như bản vẽ ĐNTĐ-09 (v28_layout 'con-tro'), ba cặp số dàn sau icon (khe đo 12,5 px).
+    # Z56/Z57 (14/10): thêm đường giờ rang cho con trỏ; dòng 'Tại mm:ss' + thẻ 2 dòng đặt ở bước CUỐI (the_2_dong).
+    gio_con_tro(kit, sid)
     trai = le + 24 + 6
     j = kit.them_den(sid, '$816.0')            # icon tĩnh: đèn mang CÙNG ảnh ở hai trạng thái (mẫu ảnh 2:52 không còn ở R0)
     kit.hop(sid, j, (x0 + le, y0 + 1, x0 + le + 24, y0 + 25))
@@ -918,9 +944,17 @@ def lam(src, out):
     print('Z54 chot canh bao theo suon (bam Xac nhan xoa duoc): %s' % CLU.chot_theo_suon(kit))
     import ui_cau_hinh as CH             # Z55 (13/10): cấu hình máy $M62 / $M63 — màn 36, khoá theo cấu hình, cảnh báo 422 / 423
     print('Z55 cau hinh may: %s' % CH.dung(kit))                # SAU Z42 (dải màn 32..35 + dock) và SAU Lua (thêm cauHinh())
+    import ui_ma_96 as M96              # Z56 (14/10): dòng cảnh báo mã 96 (mẻ đang lưu quá 50 phút) — giờ con trỏ nằm trong Z11
+    print('Z56 canh bao ma 96: dong %s' % M96.them(kit))
     print('Z49 chu "Tu dong" tren the Gas khong de chu "Gas": %d' % chu_tu_dong_the_gas(kit))
     import ui_cau_chu as CC             # Z50 (12/10): câu chữ chuẩn kỹ thuật + vai Chuyên gia / Tiêu chuẩn — CUỐI, sau mọi bước đặt chữ
     print('Z50 chuan hoa cau chu: %s, canh bao %s' % (CC.dung(kit), CC.canh_bao(kit)))
+    import ui_the_2_dong as T2          # Z57 (14/10): thẻ con trỏ 2 dòng 'Tại mm:ss' + hạ nút Bắt đầu / Chế độ — SAU mọi bước đặt chữ
+    print('Z57 the con tro 2 dong: %s' % T2.dung(kit))
+    import ui_o_ho_so_chon as OHS       # Z58 (14/10): ảnh 'đã chọn' 30 ô hồ sơ in số hai lớp -> dựng lại từ ảnh thường — SAU đổi màu ảnh
+    print('Z58 anh o ho so da chon: %s' % OHS.dung(kit))
+    import ui_boot_logo as BL           # Z59 (14/10): ảnh khởi động mới (Illustrator) — thay khối DIB sau CustomerLogoSize
+    print('Z59 boot logo: %s' % BL.dung(kit))
     kiem_nen_man_phu(kit)
     print('Z40 gac: khong con tro $600..$699; %d o dang dung trong $820..$919' % DK0.kiem_sach(kit))
     return kit.save(out)

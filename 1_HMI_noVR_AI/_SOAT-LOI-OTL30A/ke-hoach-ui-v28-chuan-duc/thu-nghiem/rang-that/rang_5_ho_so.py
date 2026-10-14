@@ -44,11 +44,15 @@ def mot_me(tong, ten_me, kb, buoc):
         for x in sorted(os.listdir(kh)):
             if x.endswith('.jpg'):
                 f.write("file '%s/%s'\nduration 1\n" % (kh, x))
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', kh + '/ds.txt', '-vf',
-                    'fps=1,format=yuv420p', '-c:v', 'libx264', mp4])
-    for x in os.listdir(kh):                                   # ảnh khung đã vào MP4 (kho ảnh) -> không giữ trong project
-        if x.endswith('.jpg'):
-            os.remove(os.path.join(kh, x))
+    ff = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', kh + '/ds.txt', '-vf',
+                         'fps=1,format=yuv420p', '-c:v', 'libx264', mp4])
+    # 14/10/2026: ffmpeg hỏng (đường dẫn tương đối) mà vẫn xoá khung = mất trắng video mẻ -> chỉ xoá khi MP4 đã có thật
+    if ff.returncode == 0 and os.path.isfile(mp4) and os.path.getsize(mp4) > 0:
+        for x in os.listdir(kh):                               # ảnh khung đã vào MP4 (kho ảnh) -> không giữ trong project
+            if x.endswith('.jpg'):
+                os.remove(os.path.join(kh, x))
+    else:
+        print('   LOI dung video (ffmpeg %s) - GIU khung anh o %s' % (ff.returncode, kh), flush=True)
     kq = []
     for b in buoc:
         f = '%s/%s.log' % (ph, b)

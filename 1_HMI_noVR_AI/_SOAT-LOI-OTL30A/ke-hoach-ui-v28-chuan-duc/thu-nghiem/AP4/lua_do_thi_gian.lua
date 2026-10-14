@@ -12,8 +12,22 @@
 -- qua 90 % (16,2 phut) moi gian MOT lan len 25 phut
 local KHUNG = {18, 25}
 local NDIEM = 168
-local KENH = {1, 2, 3, 5, 6, 7, 12}       -- word cua khoi $820..$832 giu goc: BT, ET, RoR, gio, trong, gas, BT moc
+local KENH = {1, 2, 3, 5, 6, 7, 8, 12}    -- word cua khoi $820..$832 giu goc: BT, ET, RoR, gio, trong, gas, GIO RANG, BT moc
 local MOC = 12
+-- 14/10 (Z56, chu may: "nen co them phut va giay rang tuong ung"): word 8 cua BAN GHI do thi = 10000 + giay rang ($828 phut,
+-- $829 giay). Lon hon truc 0..350 nen duong 8 (mau luoi) khong ve vao vung duong cong; con tro chep gia tri tai diem do ra $1124,
+-- Lua giai ra $1125 phut / $1126 giay cho the con tro. Khoi $820 (web, bang lich su) KHONG doi.
+local GIO = 8
+local GIO_GOC = 10000
+local function gioRang() return GIO_GOC + rd(828) * 60 + rd(829) end
+local gioCuCT = -1
+local function gioConTro()                  -- giai o con tro $1124 -> $1125 phut, $1126 giay (chua cham / so la -> 0 : 0)
+    local v = rd(1124)
+    if v == gioCuCT then return end
+    gioCuCT = v
+    local s = (v >= GIO_GOC) and (v - GIO_GOC) or 0
+    wr(1125, math.floor(s / 60)); wr(1126, s % 60)
+end
 local goc = {}
 local dtCo, dtGiay, dtPhan, dtSecCu = 0, 0, 0, -1
 local dtCap, dtP, dtI = 1, 0, 0
@@ -42,7 +56,7 @@ local function dtLuuGiay(s)                 -- so lieu goc cua giay s (chi can t
     if dtCap >= #KHUNG then return end
     for _, k in ipairs(KENH) do
         if goc[k] == nil then goc[k] = {} end
-        goc[k][s] = (k == MOC) and mocGiay or rd(820 + k)
+        if k == MOC then goc[k][s] = mocGiay elseif k == GIO then goc[k][s] = gioRang() else goc[k][s] = rd(820 + k) end
     end
     mocGiay = 0
 end
@@ -121,6 +135,7 @@ end
 
 local function doThi()
     xoaKhiStart()
+    gioConTro()
     local m = rd(MOC + 820)
     if m > mocGiay then mocGiay = m end
     if m > mocMau then mocMau = m end
@@ -167,6 +182,7 @@ local function doThi()
         for k = 0, 12 do wr(1700 + k, 0) end
         for _, k in ipairs(KENH) do
             local v = (k == MOC) and mocMau or rd(820 + k)
+            if k == GIO then v = gioRang() end
             if k == ROR and tpGiay == nil then v = 0 end
             wr(1700 + k, v)
         end

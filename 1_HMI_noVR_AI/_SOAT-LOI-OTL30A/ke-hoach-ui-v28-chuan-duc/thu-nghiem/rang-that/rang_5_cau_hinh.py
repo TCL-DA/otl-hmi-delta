@@ -55,7 +55,9 @@ def dat_cau_hinh(ten, v):
 
 
 def main():
-    tong = sys.argv[1]
+    tong = os.path.abspath(sys.argv[1]).replace('\\', '/')   # 14/10: đường dẫn tương đối -> ffmpeg concat ghép đôi đường dẫn
+    if len(sys.argv) > 2 and sys.argv[2] == 'bu':
+        return chay_bu(tong)
     tu = int(sys.argv[2]) if len(sys.argv) > 2 else 1
     os.makedirs(tong, exist_ok=True)
     R5.VIDEO = 'F:/Kho-anh/10_Video/HMI-v28-panel/' + time.strftime('%y%m%d')
@@ -81,6 +83,39 @@ def main():
         time.sleep(4)
         print('Sau bài: $M62 = %s, $M63 = %s (board chốt lại khi công tắc lửa TẮT)' % (T.M(62), T.M(63)), flush=True)
     print('XONG rang_5_cau_hinh', flush=True)
+
+
+BU = [  # 14/10 chạy bù (sáng: C1 bỏ qua vì công tắc lửa tắt, C6 AUTO hỏng vì thẻ SD 120): (cấu hình, các mẻ)
+    (THU_TU[1], ('auto',)),
+    (THU_TU[0], ('thuong', 'auto')),
+]
+
+
+def chay_bu(tong):
+    os.makedirs(tong, exist_ok=True)
+    R5.VIDEO = 'F:/Kho-anh/10_Video/HMI-v28-panel/' + time.strftime('%y%m%d')
+    kb = R5.HO_SO[0]
+    try:
+        for (ten, v), me in BU:
+            if T.doc(0) != 0 or T.doc(1) != 0:
+                raise SystemExit('máy KHÔNG rảnh (START / gas đang bật) trước %s — dừng' % ten)
+            if not dat_cau_hinh(ten, v):
+                print('BO QUA %s: cấu hình không vào' % ten, flush=True)
+                continue
+            if not cho_cong_tac(1, 'giữ BẬT suốt các mẻ của %s' % ten):
+                print('BO QUA %s: chưa bật công tắc lửa' % ten, flush=True)
+                continue
+            for m in me:
+                T.ghi(955, 2026)
+                time.sleep(4)
+                R5.mot_me(tong, '%s_%s' % (ten, m), kb, ('ho_so', 'start') if m == 'thuong' else ('auto',))
+    finally:
+        T.ghi(1, 0)
+        T.ghi_M(63, 0)
+        T.ghi_M(62, T.BAN_THU)
+        time.sleep(4)
+        print('Sau bài: $M62 = %s, $M63 = %s (board chốt lại khi công tắc lửa TẮT)' % (T.M(62), T.M(63)), flush=True)
+    print('XONG rang bu', flush=True)
 
 
 if __name__ == '__main__':
