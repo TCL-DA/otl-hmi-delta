@@ -3,6 +3,8 @@
 Điều khiển DIAScreen 1.8 KHÔNG bằng phím / chuột hệ thống (feedback_khong_tu_bam_chuot_phim): chỉ WM_COMMAND vào cửa sổ chính +
 BM_CLICK / WM_SETTEXT vào đúng điều khiển của hộp thoại Win32. Từng bước, mỗi bước chụp PrintWindow mọi cửa sổ của DIAScreen.
 
+    python nap_panel.py mang <file.dpa> [ip] [--thu]   # ⭐ MỘT LỆNH nạp qua dây mạng (~1-2 phút) — mcp-dpa/emu/dia_download.py
+                                                       #   (--thu: dò thấy panel rồi Close, không nạp). Dùng lệnh này trước.
     python nap_panel.py mo <file.dpa>       # mở project, chờ nạp xong
     python nap_panel.py tai                 # gửi ID_DOWNLOAD (50068) vào DIAScreen đang mở
     python nap_panel.py xem [nhan]          # liệt kê cửa sổ / hộp thoại + điều khiển, chụp ảnh -> nap/<nhan>_*.png
@@ -89,7 +91,7 @@ def mo(dpa):
         if DC.loaded_window(proc.pid):
             print('đã mở project sau %.0f s' % (time.time() - t0))
             return
-        time.sleep(3)
+        time.sleep(1)
     raise SystemExit('chưa mở xong sau 600 s')
 
 
@@ -97,6 +99,11 @@ if __name__ == '__main__':
     lenh = sys.argv[1]
     if lenh == 'mo':
         mo(sys.argv[2])
+    elif lenh == 'mang':
+        import dia_download
+        a = [x for x in sys.argv[2:] if not x.startswith('--')]
+        print(dia_download.nap_mang(os.path.abspath(a[0]), a[1] if len(a) > 1 else dia_download.IP_MAC_DINH,
+                                    thu='--thu' in sys.argv))
     elif lenh == 'tai':
         main = DC.loaded_window(pid1())
         if not main:
