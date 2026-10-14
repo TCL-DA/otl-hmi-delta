@@ -234,7 +234,42 @@ def lam_nong():
     chup('p3_lam-nong-xong')
 
 
+def man_hien():
+    """$21 = màn panel đang hiện (đo 14/10: màn Hồ sơ = 6, màn rang = 2)."""
+    return (doc_tu(21) or [None])[0]
+
+
+def ve_man2():
+    """Về màn rang bằng ô điều khiển đổi màn W40050 = $49 (KHÔNG chạm: góc trái trên màn rang là ô Hồ sơ, không phải nút Vận hành)."""
+    mb().ghi(49, [2])
+    time.sleep(2.5)
+
+
+def can_man(ma, viec):
+    """⛔ 14/10/2026 SỰ CỐ: start() chạm toạ độ nút Bắt đầu mẻ khi panel còn ở màn Hồ sơ (6) -> trúng 'Xoá toàn bộ', bước sau bấm
+    'Đồng ý' -> board xoá cả 30 hồ sơ trên thẻ SD bàn thử (mã 110). Từ nay MỌI cú chạm có hậu quả phải đúng màn, sai là DỪNG HẲN."""
+    m = man_hien()
+    if m != ma:
+        chup('CHAN_%s_man%s' % (viec, m))
+        su_kien('⛔ CHẶN: định %s nhưng panel đang ở màn %s (cần màn %s) — DỪNG, không chạm' % (viec, m, ma))
+        raise SystemExit('CHAN %s: man %s != %s' % (viec, m, ma))
+
+
+def ve_rang_thuong():
+    """Mẻ thường cần chế độ RANG THƯỜNG. 14/10: mẻ AUTO trước để máy ở Tự động ($925.0 = 1) -> chọn ô / nhập số không ăn, phím gõ lọt
+    vào ô tên số 10. Nút chế độ là nút ĐẢO: đang Tự động thì bấm một lần + hộp xác nhận."""
+    ve_man2()
+    can_man(2, 'doi_che_do')
+    if (doc_tu(925) or [0])[0] % 2 == 1:
+        cham(*tam(MODE), cho=1.5)
+        cham(*tam(HOP_OK), cho=1.5)
+    if (doc_tu(925) or [1])[0] % 2 != 0:
+        chup('CHAN_van_tu_dong')
+        raise SystemExit('CHAN: khong ve duoc RANG THUONG ($925 = %s)' % doc_tu(925))
+
+
 def ho_so():
+    ve_rang_thuong()
     cham(*tam(VE), cho=2.0)
     cham(*tam(NAV[1]), cho=2.5)
     for _ in range((O - 1) // 10):
@@ -263,11 +298,17 @@ def ho_so():
 
 
 def start():
+    ve_man2()                                    # 14/10: luôn về màn rang trước — xem can_man (sự cố xoá toàn bộ hồ sơ)
+    can_man(2, 'Start')
     cham(*tam(START), cho=3.0, giu=1.2)          # 09/10 panel thật: giữ 0,5 s hụt 2 lần, giữ 1,2 s thì ăn (nút giữ-xác-nhận)
     if lo().get('w_start') != 1 and (doc_tu(0) or [0])[0] != 1:
+        can_man(2, 'Start_lan2')
         cham(*tam(START), cho=3.0, giu=2.0)      # 12/10 17:0x: giữ 1,2 s hụt 2 lần liền, giữ 2,0 s thì ăn ngay
     if lo().get('w_start') != 1 and (doc_tu(0) or [0])[0] != 1:
         chup('s1_hop-ghi-de')
+        # hộp ghi đè hồ sơ chỉ bật từ màn rang; màn Hồ sơ (6) / Xoá hồ sơ (8) / Xoá toàn bộ (11) thì KHÔNG bấm Đồng ý
+        if man_hien() in (6, 8, 11):
+            can_man(2, 'Dong_y_hop')
         cham(*tam(HOP_DONG_Y), cho=3.0)
     r = cho(lambda v, r: r.get('w_start') == 1, 15, 'START')
     kiem('Start batch -> W40001 = 1', r is not None, r and r[1].get('w_start'))
