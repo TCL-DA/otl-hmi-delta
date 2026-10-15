@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Z56 (14/10/2026): bài thử trên PC cho phần GIỜ RANG của lua_do_thi_gian.lua (chạy bằng lupa, rd / wr / sys giả).
-  G1 điểm sống: word 8 của bản ghi ($1708) = 10000 + giây rang ($828 phút, $829 giây)
-  G2 con trỏ: $1124 = 10000 + 312 -> $1125 = 5, $1126 = 12 ; $1124 = 0 (chưa chạm) -> 0 / 0
+  G1 điểm sống: word 8 của bản ghi ($1708) = giây rang THÔ ($828 phút, $829 giây)
+  G2 con trỏ: $1124 = 312 -> $1125 = 5, $1126 = 12 ; $1124 = 0 (chưa chạm) -> 0 / 0
   G3 sau khi giãn khung (vẽ lại cả đường từ số gốc) word 8 vẫn mang đúng giờ rang của điểm đó
   G4 các kênh cũ không đổi: BT ($1701) vẫn ghi số của $821
     python thu_lua_gio_con_tro.py"""
@@ -60,15 +60,15 @@ def main():
     chay(f, mem, gio, 120)
     song = [g for g in ghi if g[8]]
     kiem('G1 có điểm sống mang giờ rang (word 8 khác 0)', len(song) > 5, len(song))
-    sai = [g for g in song if not (10000 <= g[8] <= 10000 + 121)]
-    kiem('G1 word 8 = 10000 + giây rang (0..120 s)', not sai, sai[:2])
+    sai = [g for g in song if not (0 <= g[8] <= 121)]
+    kiem('G1 word 8 = giây rang thô (0..120 s)', not sai, sai[:2])
     tang = all(b[8] >= a[8] for a, b in zip(song, song[1:]))
     kiem('G1 giờ rang tăng dần theo điểm', tang)
-    kiem('G4 BT word 1 = $821 (900 + giây)', all(g[1] == g[8] - 10000 + 900 or abs(g[1] - (g[8] - 10000 + 900)) <= 1
+    kiem('G4 BT word 1 = $821 (900 + giây)', all(g[1] == g[8] + 900 or abs(g[1] - (g[8] + 900)) <= 1
                                                  for g in song), [(g[1], g[8]) for g in song[:3]])
-    mem[1124] = 10000 + 312
+    mem[1124] = 312
     f()
-    kiem('G2 $1124 = 10312 -> 05:12', (mem.get(1125), mem.get(1126)) == (5, 12), (mem.get(1125), mem.get(1126)))
+    kiem('G2 $1124 = 312 -> 05:12', (mem.get(1125), mem.get(1126)) == (5, 12), (mem.get(1125), mem.get(1126)))
     mem[1124] = 0
     f()
     kiem('G2 $1124 = 0 (chưa chạm) -> 00:00', (mem.get(1125), mem.get(1126)) == (0, 0), (mem.get(1125), mem.get(1126)))
@@ -79,7 +79,7 @@ def main():
     chay(f, mem, gio, 120)
     kiem('G3 đã giãn khung + vẽ lại ($703 >= 1)', mem.get(703, 0) >= 1, mem.get(703))
     sau = [g for g in ghi[-200:] if g[8]]
-    sai = [g for g in sau if not (10000 <= g[8] <= 10000 + 20 * 60) or abs(g[1] - (g[8] - 10000 + 900)) > 2]
+    sai = [g for g in sau if not (0 <= g[8] <= 20 * 60) or abs(g[1] - (g[8] + 900)) > 2]
     kiem('G3 sau vẽ lại: word 8 vẫn khớp BT của cùng giây', sau and not sai, sai[:2])
     print('KET QUA thu_lua_gio_con_tro: %d/%d dat' % (sum(KQ), len(KQ)))
     sys.exit(0 if all(KQ) else 1)

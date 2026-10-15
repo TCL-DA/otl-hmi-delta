@@ -18,7 +18,9 @@ local MOC = 12
 -- $829 giay). Lon hon truc 0..350 nen duong 8 (mau luoi) khong ve vao vung duong cong; con tro chep gia tri tai diem do ra $1124,
 -- Lua giai ra $1125 phut / $1126 giay cho the con tro. Khoi $820 (web, bang lich su) KHONG doi.
 local GIO = 8
-local GIO_GOC = 10000
+-- 15/10 (panel that): do thi 2:77 nField = 7 -> Delta chi chep con tro cho 7 duong dau, duong 8 khong chep -> the 'Tai 00:00'.
+-- Sua: nField = 8, duong 8 truc rieng 0..30000 (GlobeMinMax = 0), word 8 = giay rang THO (nam trong truc, ve sat day mau luoi).
+local GIO_GOC = 0
 local function gioRang() return GIO_GOC + rd(828) * 60 + rd(829) end
 local gioCuCT = -1
 local function gioConTro()                  -- giai o con tro $1124 -> $1125 phut, $1126 giay (chua cham / so la -> 0 : 0)
