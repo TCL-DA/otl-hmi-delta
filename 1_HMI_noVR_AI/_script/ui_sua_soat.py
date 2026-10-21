@@ -162,8 +162,10 @@ def _mat_dac(kit, sid, i):
                                                  'FgFillEndColor': mau_mat})
     if sid in MAN_HOP:
         # panel thật LO108: mặt đặc CHƯA đủ — hộp 17 / 18 mở lần đầu sau khởi động vẫn chỉ vẽ đuôi tiêu đề. Tiêu đề hiện theo
-        # $812.0 do Lua bật ~0,5 s sau khi hộp mở (lua_do_thi_gian.lua tieuDeHop) -> panel vẽ ở lần thứ hai, đủ chữ.
+        # $812.0 do Lua bật ~0,5 s sau khi hộp mở (lua_do_thi_gian.lua tieuDeHop) -> panel vẽ ở lần thứ hai.
+        # LO109 đo lại: vẫn hỏng 1/2 lần khởi động (chữ đậm vẽ lúc chạy) -> tiêu đề thành CHỮ DẠNG ẢNH (DIAScreen vẽ sẵn lúc biên dịch).
         _hien(kit, sid, i, CO_TIEU_DE_HOP + '.0', 1)
+        kit.op('set_prop', sid=sid, index=i, props={'UseBMPText': 1})
     return 1
 
 
