@@ -47,7 +47,8 @@ GIAI_DOAN = (('Heating', 'Làm nóng'), ('Drying', 'Làm khô'), ('Browning', 'C
              ('Cooling', 'Làm nguội'))
 # chỉ số = $887
 TEN = (('Ready', 'Sẵn sàng'), ('Heating up', 'Làm nóng'), ('Drying', 'Làm khô'), ('Browning', 'Chuyển nâu'),
-       ('Development', 'Phát triển'), ('Cooling', 'Làm nguội'), ('Batch done', 'Xong mẻ'), ('No profile', 'Chưa có hồ sơ'))
+       ('Development', 'Phát triển'), ('Cooling', 'Làm nguội'), ('Batch done', 'Xong mẻ'), ('No profile', 'Chưa có hồ sơ'),
+       ('Drum cooling', 'Chờ lồng nguội'))          # 8 (Z66, 21/10): mã 53 — board tắt gas chờ BT nguội (lua_tho.lua)
 # Z20: '\n' = ngắt dòng theo câu (soi HMIApp: ngắt tự động để lại một chữ mồ côi 'signal.' / 'coming.' / 'batch.' ở dòng 2)
 VIEC = (('Press Start batch to begin.', 'Bấm Start batch để bắt đầu.'),
         ('The drum is heating.\nWait for the charge signal.', 'Trống đang nóng lên.\nChờ máy báo nạp hạt.'),
@@ -56,7 +57,8 @@ VIEC = (('Press Start batch to begin.', 'Bấm Start batch để bắt đầu.')
         ('First crack.\nStay at the machine - drop is coming.', 'Hạt đang nổ.\nĐứng tại máy - sắp xả.'),
         ('Beans are cooling in the tray.', 'Hạt đang nguội trên khay.'),
         ('Empty the cooling tray,\nthen start the next batch.', 'Lấy hạt khỏi khay,\nrồi chạy mẻ tiếp.'),
-        ('Open Profiles and load a profile first.', 'Mở Hồ sơ và nạp một hồ sơ trước.'))
+        ('Open Profiles and load a profile first.', 'Mở Hồ sơ và nạp một hồ sơ trước.'),
+        ('Drum is hotter than charge.\nGas is off until it cools.', 'Lồng nóng hơn nhiệt nạp.\nMáy tắt gas chờ nguội.'))
 MUC_LOAI = (('nhiet', '$890', ('Heat', 'Độ nóng')),               # Z20: 'Drum heat' dễ lẫn với hàng 'Drum' (tốc độ trống)
              ('gas', '$891', ('Gas', 'Gas')), ('gio', '$892', ('Air', 'Gió')),
             ('trong', '$893', ('Drum', 'Trống')))

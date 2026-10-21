@@ -1,0 +1,630 @@
+1	OCZEKUJE NA POTWIERDZENIE
+2	Klawiatura numeryczna
+3	Palarnia w spoczynku
+4	Uruchamianie systemu
+5	Wszystkie urządzenia OK - palarnia gotowa
+6	System uruchomiony ponownie
+7	Tryb debugowania aktywny
+8	Zmieniono ID Modbus - wymagany restart
+9	Zmieniono prędkość Modbus - wymagany restart
+10	Sterowanie z PC (Artisan) aktywne
+11	Sterowanie z PC wyłączone - powrót do HMI
+12	Karta SD zainicjowana
+13	Brak karty SD lub błąd odczytu
+14	Synchronizacja zegara czasu rzeczywistego
+15	Odczyt dat profili z karty SD
+16	Nagrzewanie: start
+17	BT powyżej celu - czekam na ostygnięcie
+18	Zapalanie palnika
+19	Zapłon nieudany - ponawiam
+20	Zapłon nieudany po 3 próbach
+21	Palnik zapalony - płomień potwierdzony
+22	Grzanie do temperatury docelowej
+23	Utrzymanie temperatury docelowej
+24	Minęły 3 min - BT poniżej celu
+25	Nagrzewanie zakończone - upłynął ustawiony czas
+26	Nagrzewanie anulowane z HMI
+27	Nagrzewanie przekroczyło maksymalny czas
+28	BT nie rośnie od 60 s, a ET rośnie
+29	Czujnik BT nie odpowiada od 120 s - sprawdź teraz
+30	Powietrze zmniejszone, by zatrzymać ciepło (palnik na maks.)
+31	Powietrze zwiększone, by oddać ciepło (palnik na 0 %)
+32	Przeregulowanie BT podczas nagrzewania
+33	Tabela wyprzedzająca: nauczono poziomu gazu dla tej strefy
+34	Tabela wyprzedzająca nagrzewania wczytana z SD
+35	Tabela wyprzedzająca nagrzewania zapisana na SD
+36	Wykryto zimny bęben (ET poniżej BT)
+37	Wykryto gorący bęben (ET powyżej BT)
+38	Nauczono odpowiedzi palnika dla tej strefy
+39	Chłodzenie zakończone - przygotowanie zapłonu
+40	Czekam na zbieżność ET i BT po chłodzeniu
+41	Przedmuch komory spalania przed zapłonem
+42	Tryb precyzyjny: utrzymanie celu ±1 °C
+43	UWAGA: błędny stan nagrzewania - wymuszono wartości bezpieczne
+44	Utrata płomienia podczas grzania - ponowny zapłon
+45	UWAGA: skok BT / ET o ponad 50 °C w 5 s
+46	Program palenia w spoczynku
+47	Reset danych dla nowej partii
+48	Czekam na spadek BT przed ponownym zapłonem
+49	Czekam na sygnał płomienia
+50	Czekam, aż BT osiągnie temperaturę załadunku
+51	Czekam na polecenie załadunku
+52	Czekam na TP (załadunek do TP)
+53	Czekam na DE (żółknięcie)
+54	Czekam na FCs (pierwszy crack)
+55	Rozpoczęto fazę rozwoju
+56	Zrzut ziaren do sita chłodzącego
+57	Chłodzenie: mieszadło i wentylator pracują
+58	Wysyp ziaren z sita chłodzącego
+59	Stan pętli 1
+60	Stan pętli 2
+61	Palenie automatyczne (profil) w toku
+62	Palenie ręczne (zapis) w toku
+63	Osiągnięto TP
+64	Osiągnięto DE (żółknięcie)
+65	Osiągnięto FCs (pierwszy crack)
+66	Zrzut wykonany
+67	Klapa załadunku otwarta
+68	Klapa załadunku zamknięta
+69	Drzwi bębna otwarte
+70	Drzwi bębna zamknięte
+71	Klapa sita otwarta
+72	Klapa sita zamknięta
+73	Automatyczna kalibracja gazu wg temperatury
+74	Regulator RoR koryguje gaz
+75	Start zegara palenia
+76	Palenie zakończone
+77	Wczytywanie profilu z SD
+78	Profil wczytany
+79	Błąd wczytania profilu (plik uszkodzony lub brak)
+80	Zapis profilu na SD
+81	Profil zapisany
+82	Błąd zapisu profilu
+83	Usuwanie profilu
+84	Profil usunięty
+85	Błąd usuwania profilu
+86	Usuwanie wszystkich profili
+87	Start dziennika palenia (CSV)
+88	Zapis dziennika palenia (1 s)
+89	Dziennik palenia zamknięty
+90	Tabela podciśnienia wczytana (/pid_ff.txt)
+91	Tabela podciśnienia zapisana (/pid_ff.txt)
+92	Tabela nagrzewania wczytana (/ph_ff.txt)
+93	Tabela nagrzewania zapisana (/ph_ff.txt)
+94	Wybrano slot profilu
+95	Daty profili przesłane do HMI
+96	Błąd wczytania: brak pliku .csv lub .txt
+97	Regulator podciśnienia - normalnie
+98	Powietrze +1 krok (podciśnienie za niskie)
+99	Powietrze -1 krok (podciśnienie za wysokie)
+100	Powietrze ustawione na wartość z tabeli
+101	Tabela podciśnienia: nowy wpis
+102	Tabela podciśnienia: wpis zaktualizowany
+103	Tabela podciśnienia pełna (50 wpisów)
+104	Start auto-strojenia podciśnienia
+105	Czekam 15 s przed przemiataniem powietrza
+106	Przemiatanie powietrza 0-100 % co 1 %
+107	Auto-strojenie zakończone - zapisano na SD
+108	Auto-strojenie anulowane z HMI
+109	Reset regulatora podciśnienia (zmiana nastawy)
+110	Nastawa podciśnienia ograniczona do 90-250 Pa
+111	Regulator podciśnienia wył. - bezpośrednie sterowanie powietrzem
+112	Regulator podciśnienia wł.
+113	Polecenie HMI: start partii
+114	Polecenie HMI: palnik wł. / wył.
+115	Polecenie HMI: załadunek
+116	Polecenie HMI: zrzut
+117	Polecenie HMI: wysyp z sita
+118	Polecenie HMI: chłodzenie
+119	Polecenie HMI: podajnik
+120	Polecenie HMI: odkamieniacz
+121	Polecenie HMI: dopalacz
+122	Polecenie HMI: zapisz profil
+123	Polecenie HMI: nagrzewanie
+124	Polecenie PC: zapłon
+125	Polecenie PC: załadunek
+126	Polecenie PC: zrzut
+127	Polecenie PC: wysyp z sita
+128	Polecenie PC: chłodzenie
+129	Nastawa BT zaktualizowana
+130	Nastawa podciśnienia zaktualizowana
+131	Zmieniono parametr ($M)
+132	Żądanie odświeżenia listy profili
+133	Przekaźnik palnika wł.
+134	Przekaźnik palnika wył.
+135	Sygnał płomienia potwierdzony
+136	Utrata sygnału płomienia
+137	Gaz rośnie (ograniczona szybkość)
+138	Gaz maleje (ograniczona szybkość)
+139	Gaz ograniczony maksimum z HMI
+140	Źródło gazu: pokrętło ręczne
+141	Źródło gazu: PC (Artisan)
+142	Źródło gazu: profil auto
+143	Źródło gazu: nagrzewanie
+144	Przekaźnik bębna wł.
+145	Przekaźnik bębna wył.
+146	Prędkość bębna wysłana do falownika
+147	Źródło powietrza: pokrętło ręczne
+148	Źródło powietrza: PC (Artisan)
+149	Źródło powietrza: regulator podciśnienia
+150	Źródło powietrza: nagrzewanie
+151	Odliczanie auto-zamknięcia klapy załadunku
+152	Odliczanie auto-zamknięcia drzwi bębna
+153	Odliczanie auto-zamknięcia klapy sita
+154	Chłodzenie i mieszadło wł.
+155	Chłodzenie i mieszadło wył.
+156	Odliczanie chłodzenia
+157	Przekaźnik dopalacza wł.
+158	Przekaźnik dopalacza wył.
+159	Opóźnienie startu dopalacza
+160	Długi siłownik zrzutu otwarty
+161	Długi siłownik zrzutu zamknięty
+162	Podajnik wł.
+163	Podajnik wył.
+164	Odliczanie podajnika
+165	Cykl czyszczenia podajnika
+166	Odkamieniacz wł.
+167	Odkamieniacz wył.
+168	Odliczanie odkamieniacza
+169	Podajnik auto w spoczynku
+170	Podajnik auto pracuje
+171	Podajnik: czekam na wagę docelową
+172	Podajnik: osiągnięto wagę docelową
+173	Podajnik: błąd lub przekroczony czas
+174	Auto-napełnianie zasobnika wł.
+175	Auto-napełnianie zasobnika wył.
+176	Odliczanie auto-napełniania
+177	Dane wagi poprawne
+178	Dane wagi błędne (błąd odczytu)
+179	Waga ujemna (nie ustawiono zera)
+180	Waga powyżej progu wysokiego
+181	Waga powyżej progu średniego
+182	Waga powyżej progu niskiego
+183	Waga w tolerancji (wysoki)
+184	Waga w tolerancji (średni)
+185	Waga w tolerancji (niski)
+186	BT w normie
+187	ET w normie
+188	NIEBEZPIECZEŃSTWO: BT powyżej 250 °C - gaz wył.
+189	NIEBEZPIECZEŃSTWO: ET powyżej 350 °C - gaz wył.
+190	Błędny odczyt BT (0 lub nietypowy)
+191	Błędny odczyt ET (0 lub nietypowy)
+192	Za duża różnica BT / ET (podejrzenie awarii czujnika)
+193	Podciśnienie powyżej maksimum (maxPT)
+194	Podciśnienie poniżej minimum (minPT)
+195	Bęben nagrzewa się (BT stałe, ET rośnie)
+196	RoR BT zatrzymany
+197	Przeregulowanie BT przy nagrzewaniu lub paleniu
+198	Błąd Modbus: HMI
+199	Błąd Modbus: czujnik BT
+200	Błąd Modbus: czujnik ET
+201	Błąd Modbus: falownik bębna
+202	Błąd Modbus: falownik powietrza
+203	Błąd Modbus: moduł przekaźników IO
+204	Błąd Modbus: czujnik podciśnienia
+205	Błąd CRC Modbus (zakłócenia linii)
+206	Przekroczony czas odpowiedzi Modbus
+207	Odpowiedź Modbus z błędnego ID
+208	Funkcja Modbus nieobsługiwana przez urządzenie
+209	Błędny adres rejestru Modbus
+210	Błędna wartość danych Modbus
+211	Wewnętrzny błąd urządzenia Modbus
+212	Błąd polecenia restartu HMI
+213	Błąd zapisu prędkości bębna do falownika
+214	Błąd zapisu powietrza do falownika
+215	Sprawdzanie połączenia HMI
+216	HMI połączone
+217	HMI BŁĄD - sprawdź kabel
+218	Sprawdzanie czujnika BT
+219	Czujnik BT połączony
+220	Czujnik BT BŁĄD - sprawdź kabel RS485
+221	Sprawdzanie czujnika ET
+222	Czujnik ET połączony
+223	Czujnik ET BŁĄD - sprawdź kabel RS485
+224	Sprawdzanie falownika powietrza
+225	Falownik powietrza połączony
+226	Falownik powietrza BŁĄD - sprawdź kabel RS485
+227	Sprawdzanie falownika bębna
+228	Falownik bębna połączony
+229	Falownik bębna BŁĄD - sprawdź kabel RS485
+230	Sprawdzanie modułu przekaźników IO
+231	Moduł przekaźników IO połączony
+232	Moduł przekaźników IO BŁĄD - sprawdź kabel RS485
+233	Sprawdzanie karty SD
+234	Karta SD OK
+235	Regulator RoR nieaktywny
+236	Regulator RoR aktywny
+237	Więcej gazu, by podnieść RoR
+238	Mniej gazu, by obniżyć RoR
+239	Czekam na stabilizację po zmianie gazu
+240	ET wyprzedza BT (normalne opóźnienie 5-15 s)
+241	RoR BT zatrzymany - zwiększono gaz
+242	Prognoza: BT przekroczy cel
+243	RoR zwalnia - gaz utrzymany
+244	UWAGA: gwałtowny spadek RoR BT
+245	Nauczono poziomu gazu (zimny bęben) dla tej strefy
+246	Nauczono poziomu gazu (gorący bęben) dla tej strefy
+247	Zaktualizowano odpowiedź palnika dla tej strefy
+248	Chłodzenie: więcej powietrza, by odebrać ciepło
+249	Chłodzenie: mniej powietrza (za szybkie chłodzenie)
+250	Grzanie: więcej gazu (RoR za wolny)
+251	Grzanie: mniej gazu (RoR za szybki)
+252	Grzanie: mniej powietrza, by zatrzymać ciepło (gaz już na maks.)
+253	Grzanie: więcej powietrza, by oddać nadmiar ciepła (gaz już na 0 %)
+254	Utrzymanie: korekta gazu dla stabilnej BT
+255	Utrzymanie: korekta powietrza dla stabilnej temperatury
+256	BT stabilna na celu; zapis danych
+257	Zapisano stan regulatora podciśnienia przed nagrzewaniem
+258	Przywrócono stan regulatora podciśnienia po nagrzewaniu
+259	Błąd wczytania profilu: brak / błędne CHARGE BT
+260	Błąd wczytania profilu: brak TP
+261	Błąd wczytania profilu: brak DROP lub za krótkie palenie
+262	Błąd wczytania profilu: brak / błędne DROP BT
+263	Błąd wczytania profilu: błędne właściwości profilu TXT
+264	ALARM POŻAROWY: BT powyżej 250 °C - palnik natychmiast wyłączony
+265	NIEBEZPIECZEŃSTWO: niekontrolowany wzrost temperatury
+266	Awaria instalacji gazowej - sprawdź zawór i przewód gazowy
+267	Krytyczna awaria czujnika BT - sprawdź lub wymień
+268	Krytyczna awaria czujnika ET - sprawdź lub wymień
+269	Awaria falownika bębna - sprawdź zasilanie i połączenie
+270	Awaria falownika powietrza - sprawdź zasilanie i połączenie
+271	Awaria modułu przekaźników IO - sprawdź kabel
+272	Awaria karty SD - sprawdź lub wymień kartę
+273	Zapłon palnika nieudany 3 razy z rzędu - sprawdź gaz i palnik
+274	Krytyczna awaria podajnika auto
+275	Awaria układu podciśnienia - sprawdź czujnik ciśnienia
+276	ALARM POŻAROWY: BT rośnie ponad 500 °C/min - palnik wyłączony
+277	Zbyt długie oczekiwanie na płomień - gaz odcięty, partia anulowana
+278	Nie wykryto TP - TP wzięte z minimum (szacunek)
+279	Za długi rozwój - sprawdź temperaturę zrzutu
+280	Drzwi zrzutu nie zamknęły się - stop, brak nowego załadunku
+281	Trwa nagrzewanie - auto-strojenie powietrza anulowane
+282	Tabela powietrza pełna - dane przemiatania niepełne
+283	BT stoi blisko temperatury zrzutu - dodaję gaz
+284	Gaz na maks., BT nie rośnie - sprawdź gaz / palnik, rozważ ręczny zrzut
+285	Maszyna nieskonfigurowana - Ekspert: Ustawienia > System > Maszyna
+286	Konfiguracja odrzucona - zachowano poprzednią
+287	Palenie ponad 50 min - profil zapisuje pierwsze 50 min; AUTO nie zrzuci samo
+288	# = poza dozwolonym zakresem
+289	--:-- i --
+290	0 = brak automatycznego chłodzenia
+294	100 % = jak w profilu
+297	2 Ekspert · 1 Standard · 0 wył.¶PIN 1000 ... 65535
+298	5 błędnych PIN - blokada 30 s.
+299	Znak # w polu oznacza, że zapisana wartość jest poza dozwolonym zakresem. Dotknij pola i wpisz wartość z zakresu podanego obok.
+300	Konto
+301	Potwierdź
+302	Akt.
+303	Aktywne
+304	Adres tej maszyny na łączu PC (Artisan, OTL Roast Lab). Musi być taki sam jak w programie PC.
+305	Ustaw
+306	Po zrzucie dopalacz pracuje jeszcze tyle czasu, by spalić resztę dymu, potem się wyłącza. 0 = wyłączenie od razu przy zrzucie.
+307	Po Starcie gaz pozostaje wyłączony, aż BT spadnie o tyle poniżej temperatury załadunku. Wtedy palnik zapala się ponownie i grzeje do załadunku.
+308	Dopalacz
+309	Temperatura włączenia dopalacza (°C)
+310	Praca dopalacza po zrzucie (s)
+311	Powietrze‖Pow.‖Pw
+312	Powietrze wg nastawy podciśnienia (Pa)
+313	Auto-strojenie PID powietrza
+314	Trwa strojenie PID powietrza
+315	Przemiatanie powietrza wyznacza parametry.
+316	Alarmy
+317	wszystko
+318	Dozwolony zakres
+319	Dozwolony zakres 150 … 230 °C
+320	Dozwolony zakres 2 … 60 min
+321	Przy‖O
+322	Auto
+323	Liczba powtórzeń partii auto
+324	Auto-załadunek: klapa otwiera się, gdy BT jest w granicach ± tej wartości od temperatury załadunku. Większa: załadunek wcześniej, mniej dokładnie.
+325	Limit auto-korekty gazu po FCs (%)
+326	Limit auto-korekty gazu przed DE (%)
+327	Limit auto-korekty gazu od DE do FCs (%)
+328	Auto-wyłączenie gazu przy zrzucie / stopie
+329	Podajnik auto
+330	Auto-załadunek
+331	PALENIE AUTO
+332	Tylko palenie auto
+333	Tylko palenie AUTO. Gdy BT odbiega od zapisanego profilu, maszyna krok po kroku dodaje lub odejmuje gaz. To największa korekta dozwolona przed DE (żółknięcie). Wyżej: krzywa jest bliżej profilu, ale gaz waha się mocniej.
+334	Palenie AUTO z podajnikiem auto: liczba partii palonych jedna po drugiej. Maleje po każdej partii; przy 1 maszyna zatrzymuje się po zrzucie.
+335	Palenie auto ≥ 2 partie: załaduj po DE
+336	Auto-wysyp z sita po chłodzeniu
+337	Auto-start przed wysypem z sita
+338	Auto-start podczas palenia
+339	Auto: maszyna ustawia gaz, powietrze, bęben
+340	Pomocnicze
+341	Urządzenia pomocnicze
+342	Czeka na potw. · kod
+343	Wstecz
+344	Błędny profil
+345	Partia / profil
+346	Partia w toku
+347	Dane partii
+348	Partia gotowa
+349	Partia w toku: wybór zablokowany
+350	Poniżej minimum: sekwencja stop
+351	UTRACONO POŁĄCZENIE Z PŁYTĄ
+352	Brązowienie
+353	Faza brązowienia.¶Obserwuj pierwszy crack.
+354	Rejestr odczytu BT / ET
+355	Nastawa regulatora BT (°C)
+356	Rejestr nastawy BT
+358	Anuluj
+359	Zmień mój PIN
+360	Załadunek‖Zasyp
+361	Czas otwarcia klapy załadunku (s)
+362	Temp. załadunku
+363	Tolerancja temperatury załadunku (°C)
+364	Załadunek → DE
+365	Załadunek → Zrzut
+366	Wykres
+367	Wykres zaczyna zapis tuż przed załadunkiem.
+368	Opróżnij sito¶przed kolejną partią.
+369	Zamknij
+370	Porównaj
+371	Pokrętła (VR)
+372	Sterowanie na HMI
+373	Chłodzenie
+374	Wentylator¶chłodzenia
+375	Chłodzenie po zrzucie (s)
+376	Chłodzenie na sicie.
+377	Czas otwarcia klapy sita (s)
+378	Alarm krytyczny
+379	Obecny
+380	Bieżąca partia
+381	Obecny PIN jest błędny.
+382	Data i godzina
+384	Usuń
+385	Usuń wszystko
+386	Usunąć wszystkie profile?
+387	Usunąć profil?
+388	Usuwa wszystkie 30 profili i nazw.
+389	Odkamieniacz
+390	Wyprzedzenie odkamieniacza (s)
+391	Czas pracy odkamieniacza (s)
+392	ROZW
+393	Rozwój
+394	Widoczne do¶potwierdzenia.
+395	Zrzut
+396	Drzwi zrzutu otwarte
+397	Bęben
+398	Zrzut¶z bębna
+399	Bęben + wentylator wyciągowy
+400	Czas otwarcia drzwi bębna (s)
+401	Grzanie bębna.¶Czekaj na polecenie załadunku.
+402	Suszenie
+403	Faza suszenia.¶Nie otwieraj drzwi.
+404	Podczas palenia dopalacz włącza się sam, gdy BT osiągnie tę temperaturę. Niżej: dym spalany wcześniej, większe zużycie gazu.
+405	Wcześniejsze chłodzenie (°C)
+406	Wpisz PIN, aby obsługiwać palarnię.
+407	Wpisz kod od OTL:
+409	Ekspert
+410	Zgubiony PIN Eksperta?
+411	Zewnętrzny moduł przekaźników
+413	FCs → Zrzut
+414	Czas przedmuchu podajnika (s)
+415	Pierwszy crack.¶Zostań przy maszynie - zaraz zrzut.
+416	Płomień
+417	Zapomniany PIN? Spytaj szefa.
+418	Gaz
+419	Gaz %
+420	Gaz + powietrze
+421	Poziom gazu, gdy bęben wraca do temperatury załadunku. Wyżej: krótsza przerwa między partiami, ale łatwiej przegrzać.
+422	Gaz wył. przy zrzucie¶i zatrzymaniu programu
+423	Spadek temperatury do ponownego zapłonu (°C)‖Spadek temp. do zapłonu (°C)
+424	Gaz się wyłączy
+425	Gaz pozostaje WŁ.
+426	Zawór gazu
+427	Gaz przy grzaniu do załadunku (%)
+428	Gaz, powietrze, bęben: ręcznie.
+429	Gaz, powietrze: auto;¶bęben: ręcznie.
+430	Gaz: sterowanie automatyczne.
+431	Pomoc
+432	Pomoc · Załadunek, odkamieniacz
+433	Pomoc · Regulator, palnik
+434	Pomoc · Drzwi, korekta gazu
+435	Pomoc · Waga i podajnik
+436	Poziom grzania‖Moc
+437	Nagrzej
+438	Postęp nagrzewania
+439	Grzanie
+440	Grzanie bębna
+441	Nagrzewanie
+442	Ukryj PIN
+443	Historia
+444	Czas otwarcia klapy załadunku, gdy ziarna wpadają do bębna; potem zamyka się sama. Za krótko: ziarna zostają w lejku. Za długo: ciepło ucieka przez otwartą klapę.
+445	Czas otwarcia klapy sita, by wysypać ostudzone ziarna; potem zamyka się sama. Ustaw tak długo, by mieszadło opróżniło całe sito.
+446	Czas pracy odkamieniacza w sekwencji chłodzenia; potem zatrzymuje się sam. 0 = odkamieniacz nie startuje sam.
+447	Czas otwarcia drzwi bębna przy zrzucie, aby wszystkie ziarna spadły na sito; potem zamykają się same. Za krótko: ziarna zostają w bębnie i palą się z następną partią.
+448	I = wł. · O = wył.
+449	Zapal
+450	Zapłon
+451	Zapalanie palnika…
+452	Zapłon nieudany (kod 25).¶Sprawdź zasilanie gazem i czujnik płomienia, potem uruchom nagrzewanie ponownie.
+453	Błąd zapłonu - sprawdź zasilanie gazem
+454	Pokrętło
+455	Pokrętło uszkodzone: użyj przycisków +/−
+456	JĘZYK
+457	Największa korekta gazu dozwolona po FCs, w fazie rozwoju. Maszyna koryguje co 5 %. Duża wartość pozwala gazowi skakać pod koniec palenia; trzymaj ją nisko dla stabilnego końca.
+458	Największa korekta gazu dozwolona od DE (żółknięcie) do FCs (pierwszy crack). Zwiększ, jeśli palenie stale opóźnia się względem profilu w tej fazie; zmniejsz, jeśli gaz ciągle się waha.
+459	Ograniczone odczytem wagi
+460	Najpierw wczytaj profil w Profilach.
+461	Wsad na partię (kg)
+462	Wczytany
+463	Podajnik
+464	Podajnik staje przy ustawionej wadze
+465	Zablokowane‖Blokada
+466	ZABLOKOWANE
+467	Zablokowane podczas partii
+468	Wyloguj
+469	Najdłuższy czas pracy podajnika po włączeniu; potem staje sam. Przy auto-załadunku zatrzymanie po czasie przed osiągnięciem wagi daje błąd podajnika. Ustaw 0 = bez limitu czasu.
+470	Mało - uzupełnij
+471	Maszyna
+472	Maszyna nieskonfigurowana: Ekspert otwiera Ustawienia › System › Maszyna
+473	Zarządzaj
+474	Ręcznie
+475	ręczne (°C)
+476	PALENIE RĘCZNE
+477	Maksymalny limit gazu (%)
+478	Min. waga pozostała do załadunku (kg)
+479	Mieszadło
+480	Modbus ID 7: bęben / wentylator, mieszadło
+481	Rejestr Modbus regulatora BT, który odbiera nastawę. Ustawienie fabryczne: zmieniaj tylko z instrukcją regulatora.
+482	Rejestr Modbus, który płyta czyta z regulatorów temperatury BT i ET. Ustawienie fabryczne: zmieniaj tylko przy zmianie modelu regulatora.
+483	Wymaga zewnętrznego modułu przekaźników
+484	Nowy
+485	Nowe PIN-y różne / za krótkie.
+486	Dalej
+487	Następna partia według wybranego profilu.
+488	Brak alarmów krytycznych¶do potwierdzenia.
+489	Brak płomienia‖Bez ognia
+490	Bez czekania na płomień;¶limit gazu 50 %
+491	Brak profilu
+492	Nie wczytano profilu
+493	Brak
+494	Nie wczytano
+495	Jeszcze nie zapisano
+496	Nie zapisano: mieszadło wymaga przekaźnika‖Nie zapisano: brak przekaźnika
+497	Nie zapisano: brak pokrętła gazu
+498	Nie zapisano: zatrzymaj maszynę
+499	Uwaga
+500	Dla palnika premix: palenie nie czeka na sygnał płomienia, a gaz jest ograniczony do 50 %. Ustaw zgodnie z palnikiem w maszynie.
+501	Wł.: palnik gaśnie przy zrzucie i zatrzymaniu programu. Wył.: płomień pozostaje, by bęben był gorący dla następnej partii.
+502	Wł.: wentylator wyciągowy sam utrzymuje nastawę podciśnienia (Pa) z ekranu obsługi. Wył.: pracuje wg nastawy powietrza w %.
+503	Otwórz menu
+504	Otwórz nagrzewanie
+505	Otwórz raport
+506	Obsługa
+507	Dziennik operacji
+508	Operacje
+509	Kod OTL
+510	Ponad 100 % = dłużej
+511	Nadpisz
+512	Nadpisać profil?
+513	Nadpisz uruchamia partię teraz.
+514	Raport panelu
+515	Menu systemowe panelu
+516	Parametry
+517	Sterowanie z PC
+518	Prędkość Modbus PC
+519	ID slave Modbus PC
+520	PC / aplikacja steruje gazem, powietrzem, bębnem poza Auto
+521	Faza
+522	Faza jeszcze nieosiągnięta:
+523	PIN już używany.
+524	PIN zmieniony.
+525	Odzyskanie PIN - zadzwoń do OTL
+526	Nagrzewanie
+527	Czas nagrzewania (min)
+528	Nagrzewanie
+529	Palnik premix
+530	Naciśnij Start partii.
+531	Czujnik ciśnienia + PID powietrza (falownik powietrza RS485 ID 5)
+532	Dolna granica czujnika ciśnienia (Pa)
+533	Górna granica czujnika ciśnienia (Pa)
+534	Profil
+535	profil
+536	Profil porównywany
+537	Profile
+538	Profile · Partia vs profil
+539	Profile · strona 1/3
+540	Profile · strona 2/3
+541	Profile · strona 3/3
+542	Postęp
+543	Jak czytać kolumnę %
+544	Gotowe
+545	Gotowe do palenia
+546	Wartości receptury:¶tylko tryb Eksperta.
+547	Wartości receptury: tylko tryb Eksperta.
+548	Odśwież
+549	Odrzucono: zostaw jednego Eksperta.
+550	Odrzucono: PIN 1000 ... 65535.
+551	Odrzucono: PIN już używany.
+552	Powtórz
+553	Podaj ten kod OTL:
+554	Restart, gdy¶BT lub ET > 80 °C
+555	Dziennik palenia
+556	Etap palenia
+557	Startuje sam w sekwencji chłodzenia
+558	Zapisz
+559	Zapisano
+560	Waga
+561	Skaluje zawór gazu: polecenie 100 % otwiera zawór tylko do tego poziomu. Przy paleniu AUTO obowiązuje limit zapisany w profilu, jeśli jest niższy.
+562	Jasność ekranu
+563	Ekran zablokowany
+564	Wybrany profil
+565	Osobny przekaźnik mieszadła
+566	Wymagany dostęp serwisowy
+567	Ust.
+568	Ustaw datę i godzinę
+569	Nastawa (SV), którą płyta zapisuje do regulatora temperatury BT i przesyła do programu PC.
+570	Ustawienia
+571	Ustawienia ·¶Załadunek, odkamieniacz
+572	Ustawienia ·¶Regulator, palnik
+573	Ustawienia ·¶Drzwi, korekta gazu
+574	Ustawienia · Konta
+575	Ustawienia · Maszyna
+576	Ustawienia · Nagrzewanie
+577	Ustawienia · Waga i podajnik
+578	Ustawienia · System
+579	Pokaż PIN
+580	Zalogowany
+581	Prędkość łącza PC. Musi być taka sama jak w programie PC. Brak danych na PC po zmianie: uruchom maszynę ponownie.
+582	Standard
+583	Start partii
+584	Start partii: nagrzewanie się zatrzymuje, gaz bez zmian. Zablokowane podczas strojenia PID powietrza.
+585	Start nagrzewania
+586	Start strojenia
+587	Stop nagrzewania
+588	Stop programu
+589	Stop strojenia
+590	Zatrzymano
+591	Staje przy wadze¶docelowej lub po czasie
+592	Wystarczy
+593	Przełączono na PALENIE AUTO
+594	Przełączono na PALENIE RĘCZNE
+595	System
+596	Tabela
+597	Dotknij, aby wpisać PIN
+598	Cel
+599	Temperatura docelowa (°C)
+600	PIN tymczasowy (użytkownik 1):
+601	PIN tymczasowy - zmień go teraz.
+602	Znak #
+603	Partia zapisywana jest jako profil.
+604	Wentylator chłodzenia i mieszadło startują tyle °C przed temperaturą zrzutu, aby sito już dmuchało, gdy spadną ziarna. 0 = wył.
+605	Odkamieniacz startuje tyle sekund przed końcem chłodzenia, by pracować na pełnych obrotach, gdy otworzy się klapa sita.
+606	Ta partia
+607	Tego nie można cofnąć.
+608	Ta ręczna partia zapisuje się tutaj.
+609	Całkowity czas palenia
+610	Wysyp¶z sita
+611	Tryb wysypu z sita
+612	Ponów za (s):
+613	Poniżej 100 % = krócej
+614	Odblokowano. PIN tymczasowy:
+615	Odświeżane co sekundę,¶gdy ten ekran jest otwarty.
+616	Użytkownik
+617	Konta i hasła
+618	Lista użytkowników - tylko Ekspert
+619	Podciśnienie‖Podciśn.
+620	Sterowanie podciśnieniem
+621	Regulacja podciśnienia
+622	Ważny
+623	Poprzednie partie
+624	Czekaj
+625	Waga na wadze (kg)
+626	Gdy załadunek osiągnie wagę docelową, a waga pokazuje nadal więcej niż ta wartość, podajnik staje normalnie. Przy tej wartości lub niżej zasobnik jest prawie pusty: podajnik dalej dmucha, by przeczyścić rurę.
+627	Bez wagi: pracuje¶ustawioną liczbę sekund
+628	Błędny kod.
+629	Błędny PIN - spróbuj ponownie.
+631	‹ Ust.
+632	Powietrze %
+635	Bęben %
+637	Min
+638	Sek
+639	Nagrzew.
+640	Bęben cieplejszy niż temp. załadunku.¶Gaz wył., aż BT spadnie, potem ponowny zapłon.
+641	Chłodzenie bębna
+642	Bęben cieplejszy niż załadunek.¶Gaz wył., aż ostygnie.
+643	Stare dane zastąpione dopiero przy załadunku.

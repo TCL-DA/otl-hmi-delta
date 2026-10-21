@@ -135,8 +135,45 @@ local function xoaKhiStart()
     if stXoa2 > 0 then stXoa2 = stXoa2 - 1; if stXoa2 == 0 then wr(1723, 0) end end
 end
 
+-- 21/10 (Z66, soat panel that): $815 = dong goi y giua vung do thi (man 2 / 21), chi khi DANG CO ME va KHONG phai cong nhan
+-- (man tho co cau rieng - hop goi y tung de len mat dong ho): 1 = do thi tu ghi truoc khi nap, 2 = ma 53 (long nong hon nhiet nap,
+-- board tat gas cho BT nguoi). Dung me xong ($848 = 0) thi tat - truoc day $816 giu 1 sau khi Dung.
+local function goiY()
+    local v = 0
+    if rd(848) == 1 and rd(926) == 0 then
+        if rd(846) == 53 then v = 2 elseif rd(DT_TRONG) == 1 then v = 1 end
+    end
+    wr(815, v)
+end
+
+-- 21/10 (Z66): mo man Ho so (6 / 12 / 13) luc may ranh -> tu "Lam moi" (dao W40039 = $38, board doc lai ngay gio 30 o).
+-- Panel khoi dong lai thi bang ngay gio ($600..$809) ve 0 -> truoc day tho thay 00/00/00 toi khi tu bam Lam moi.
+local hsCu = true
+local function lamMoiHoSo()
+    local s = rd(21)
+    local hs = (s == 6 or s == 12 or s == 13)
+    if hs and not hsCu and rd(848) == 0 then wr(38, (rd(38) == 0) and 1 or 0) end
+    hsCu = hs
+end
+
+-- 21/10 (Z66, panel that): hop thoai 8 / 11 / 16 / 17 / 18 / 20 MO LAN DAU sau khoi dong chi ve duoi tieu de ("DONG") -> tieu de an
+-- theo $812.0, hien sau 2 nhip (~0,5 s) khi hop dang mo: panel ve tieu de o lan ve thu hai (lan nay ve du).
+local hopDem = 0
+local function tieuDeHop()
+    local s = rd(21)
+    if s == 8 or s == 11 or s == 16 or s == 17 or s == 18 or s == 20 then
+        if hopDem < 2 then hopDem = hopDem + 1 end
+    else
+        hopDem = 0
+    end
+    wr(812, (hopDem >= 2) and 1 or 0)
+end
+
 local function doThi()
     xoaKhiStart()
+    goiY()
+    lamMoiHoSo()
+    tieuDeHop()
     gioConTro()
     local m = rd(MOC + 820)
     if m > mocGiay then mocGiay = m end

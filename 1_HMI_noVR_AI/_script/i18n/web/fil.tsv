@@ -1,0 +1,487 @@
+1	Lumaktaw sa screen ng panel
+2	O Tesla · roaster
+3	Kumokonekta…
+4	Nakatigil
+5	Karapatang kontrolin ang panel
+6	Live na halaga
+7	RoR °C/min
+8	Hangin %
+9	Drum %
+10	Live na halaga at buod
+11	Data ng makina · 2 s
+12	Pinakabagong alarma — buksan ang listahan ng event
+13	Alarma
+14	Mga batch — buksan ang listahan ng batch
+15	Huling batch
+16	Nagro-roast
+17	Ipahiga ang telepono para lumaki ang screen ng panel.
+18	HMI screen ng roaster
+19	Mga function
+20	Mga batch
+21	Mga ulat
+22	Memorya
+23	Mga event
+24	Settings
+25	Isara
+26	Naka-lock sa makina ang remote control
+27	Tingin lamang
+28	Ikaw ang may kontrol
+29	Bitawan
+30	Kontrolado ni {ai}
+31	Humiling
+32	Walang may kontrol
+33	 — i-click ang screen ng panel para kunin ang kontrol
+34	 ({ai}). Pagkalipas ng 2 minutong walang galaw mula sa kanila, ang pag-click sa screen ng panel ay magbibigay sa iyo ng kontrol.
+35	Bundle ng trace log (naka-encrypt)
+36	I-download ang naka-encrypt na log bundle (.otllog)
+37	Isang file na may event log, access log, buod ng batch at talaan ng sira. Naka-encrypt ang file: O Tesla lamang ang makakabukas.
+38	Apoy
+39	May apoy
+40	Walang apoy
+41	Nawala ang koneksyon sa panel
+42	Nagro-roast ·
+43	Nawala ang koneksyon sa web
+44	Pagkatapos ng Drop
+45	Development
+47	Pagpapatuyo
+48	Bago ang Charge
+49	{n} alarma ng makina na hindi pa nakikita
+50	Memory card ng panel
+51	Mga event ng makina
+52	Mula
+53	Hanggang
+54	Mabilis na saklaw
+55	Ngayon
+56	7 araw
+57	30 araw
+58	Lahat
+59	Ni-roast ni
+60	Profile
+61	Timbang ng green [kg]
+62	Timbang ng roasted [kg]
+64	Hopper
+65	Pinagmulan
+66	Proseso
+67	Kulay ng giniling
+68	Densidad [g/l]
+69	Mga tala
+70	set {kg}
+71	Maghanap ng batch
+72	Hanapin ang pinagmulan, profile, lot, tala…
+73	I-filter ayon sa antas ng roast
+74	Lahat ng antas
+75	Walang batch na tugma sa filter.
+76	Alisin ang filter
+77	{a} / {b} batch
+78	Alisin
+79	Ihambing
+80	{n} batch ang napili
+81	{n} batch ang napili — pumili ng kahit isa pa
+82	Green coffee
+83	Batch na ito
+84	Resulta
+85	Lot
+86	Taon ng ani
+87	Moisture ng green [%]
+88	Laki ng screen
+89	Layunin ng timpla
+90	Antas ng roast
+91	Temp · halumigmig ng kuwarto
+92	Paglamig [min]
+93	Nakikitang depekto
+94	Iskor sa cupping
+95	Tala sa cupping
+96	espresso · filter
+98	quaker · scorching · tipping
+99	Mode
+100	Awtomatikong tukuyin
+101	Awtomatiko
+102	Manual
+103	Kanselahin
+104	I-save
+105	Na-save ang detalye ng batch.
+106	Hindi ma-save:
+107	BT °C bawat minuto mula Charge
+108	RoR BT °C/min
+109	Hindi maihambing
+110	 (sanggunian)
+111	Inihahambing ang {n} batch
+112	← Listahan ng batch
+113	Sangguniang batch
+114	Batch
+115	FCs sa
+116	Drop sa
+117	Dev %
+118	Paglihis ng BT
+119	Marka
+120	Paglihis ng BT = RMS na pagkakaiba ng BT laban sa sangguniang batch (hindi kasama ang unang 60 s). Wala pang 3 °C: malapit · 3–6: medyo lihis · lampas 6: malayo (gabay lamang).
+121	malapit
+122	medyo lihis
+123	malayo
+124	sanggunian
+125	Dev {x}%
+126	memory card
+127	Excel ng batch {x}
+128	.alog file ng batch {x}
+129	Ihambing
+130	Piliin ang batch {x} para ihambing
+131	Sheet
+132	Roast sheet ng kumpanya, batch {x}
+133	I-edit
+134	I-edit ang detalye ng batch {x}
+135	Burahin ang batch {x}
+136	Walang batch sa saklaw na ito.
+137	Ihambing ang {n} napiling batch
+138	Ihambing ang mga napiling batch
+139	{n} batch
+140	Burahin ang batch {x}? (ililipat sa recycle bin, maibabalik)
+141	Inilipat ang batch sa recycle bin.
+142	Hindi mabura:
+143	Excel ng na-filter na batch
+144	Ipakita ang {n} pang batch ({k} natitira)
+145	I-download ang Excel
+146	Template ng kumpanya (kapareho ng sample file na 138_HMI)
+147	Ulat ng batch
+148	Listahan ng batch: oras ng drop, marka ng Charge / TP / DE / FCs / Drop, oras ng roast, % development, timbang, Agtron, bawas-timbang.
+149	Estadistika ng alarma
+150	Bawat sira / babala: simula, wakas, paglalarawan, lunas, klase, bilang.
+151	Mga aksyon ng operator
+152	Bawat pagbabago ng gas / hangin / drum (lumang → bagong halaga) at mga pindot ng button na naitala ng firmware.
+153	Loader
+154	Bawat cycle ng loader: oras ng pagkarga, end code. Wala pang cut-off na timbang kaya wala pang grado.
+155	Pana-panahong maintenance
+156	Wala pa: hindi pa binibilang ng makina ang oras ng takbo ng motor. May iminungkahing counter na naghihintay ng pag-apruba.
+157	Iba pang pagsusuri
+158	Buod ng batch: mga marka, 3 yugto, RoR max, kulay ayon sa threshold, chart bawat batch, awtomatikong puna.
+159	Gawi ng roaster
+160	Bilang at laki ng pagbabago ng gas / hangin / drum bawat yugto, reaksyon pagkatapos ng TP, aksyon sa screen, pagkakapare-pareho ng mga batch.
+161	Mga sira ng makina
+162	Mga code ng sira / babala ng board ayon sa bilang, ang roaster na naka-duty sa bawat linya, estadistika ayon sa roaster / araw / oras / batch, at buong event log na mafi-filter.
+163	Lingguhang archive
+164	Paalala
+165	Hawak ng memory card ang huling {n} batch (ring buffer): lampas doon, napapatungan ang pinakalumang batch — ligtas ang mga batch na nakuha na ng web. Buksan ang web para makuha ang mga ito sa oras.
+166	Siksik
+167	Mga card
+168	Uri ng listahan
+169	Isang linya bawat batch — ▸ binubuksan ang buong card
+170	Isang buong card bawat batch (malaking chart, marka, mabilis na edit)
+171	Buksan ang .alog
+172	Ihambing ({n})
+173	Linggo {w}
+174	Event log
+175	Web access log
+176	Bawat linggo, bagong file ang sinisimulan ng web; nananatili rito ang lumang linggo at mada-download anumang oras.
+177	Wala pang linggo.
+178	Mga account at operator
+179	Sino ang nag-login / logout sa panel, maling PIN, pag-lock, pagpalit ng PIN, at sino ang pumindot ng Start sa aling batch (ayon sa personal na PIN).
+180	Ginagawa ang ulat…
+183	.alog bundle (.zip)
+184	Buksan ang anumang .alog file (mula sa ibang makina o roastery) para tingnan at ihambing sa mga batch ng makinang ito — walang naiimbak sa server.
+185	Naglalaman ang .alog file ng BT, ET, marka ng Charge / DE / FCs / Drop at mga event ng gas · hangin · drum. Mabubuksan ito ng anumang software na nagbabasa ng .alog; gamitin bilang background profile para mag-roast muli.
+186	I-download ang .zip ng na-filter na batch
+187	Walang batch.
+188	Binabasa ang memory card ng panel…
+189	Status
+190	Isinusulat ng panel ang bawat batch at event sa USB stick sa screen; kinukuha ito ng web bawat 30 segundo.
+191	Handa
+192	Sira
+193	Batch sa card
+194	Mga rekord (10 s/sample)
+195	Mga event na naitala
+196	Kunin ngayon
+197	Nakuha ang {n} bagong batch, {k} event
+198	Error sa pagbasa ng memory card — subukan muli.
+199	I-filter ayon sa uri
+200	Sira at babala
+201	Mga aksyon
+202	Mga account
+203	Wala pang event.
+204	Code {ma}
+205	Kritikal
+206	Event
+207	Ipakita ang {n} pang event
+208	Access sa lokal na network
+209	Binubuksan ng ibang computer ang isa sa mga link na ito:
+210	Web account
+211	Naka-login:
+212	kontrol — maaaring i-click ang panel
+213	tingin lamang
+214	Isang account bawat tao; ang admin ang gumagawa / nagla-lock ng account gamit ang bao_ve.py sa computer na katabi ng roaster.
+215	Mag-log out
+216	Pahintulot na i-click ang panel
+217	Computer na ito:
+218	maaaring mag-click
+219	Kasalukuyang setting:
+220	Palitan sa cho_bam.txt katabi ng web (tat-ca / listahan ng IP / burahin ang file = computer lamang na katabi ng roaster). Gumawa ng unang account gamit ang "bao_ve.py them" at lilipat ang web sa login bawat tao.
+221	Address {ip} · naka-imbak ang data sa
+222	Wika
+223	Para sa web interface na ito. May sariling pagpili ng wika ang screen ng panel sa Settings ng makina.
+224	Walang alarma.
+225	Wala pang batch.
+226	Drop {bt} °C · {t}
+227	Walang marka ng Drop
+228	Development {x} %
+229	computer lamang na katabi ng roaster
+230	Naglo-load…
+231	Subukan muli
+232	Hindi ma-load ang data — subukan muli.
+233	Hindi ma-load ang data. Suriin ang koneksyon sa web server at subukan muli.
+234	{n} beses na sunod-sunod, mula {gio}
+235	{n} beses na sunod-sunod
+236	Ulat ng makina:
+237	Command palette
+238	Maghanap ng batch (petsa, profile, pinagmulan…) o magbukas ng panel
+239	↑ ↓ pumili · Enter buksan · Esc isara
+240	Panel
+241	Walang tugma
+242	Tungkol sa O Tesla · otlpro.com
+244	Buksan ang otlpro.com
+245	Opisina
+246	Pabrika
+247	Telepono
+249	Email
+250	Tax code
+251	Tumawag
+252	Roaster at control software na dinisenyo at ginawa ng O Tesla sa Vietnam.
+253	Kahapon
+254	Hindi alam ang petsa
+255	Filter
+256	Filter — {n} aktibo
+257	Antas ng roast · sangguniang batch · saklaw ng petsa · maikling rekord
+258	I-download
+259	Isang hilera bawat batch: marka, oras, temperatura, inilagay na impormasyon
+260	BT, ET, marka at event ng gas · hangin · drum — background para mag-roast muli
+261	Tingnan at ihambing ang anumang .alog file — hindi naiimbak sa server
+262	Custom…
+263	Ipakita
+264	Sangguniang batch lamang
+265	Isama ang maikling rekord
+266	Saklaw ng petsa
+267	Rekord na walang Drop, mas maikli sa 1 minuto (aksidenteng start, test ng makina)
+268	Alisin lahat ng filter
+269	{n} maikling rekord (walang Drop, wala pang 1 minuto) nakatupi sa bawat araw
+270	Tingnan
+271	Tingnan ang roast curve ng batch {x}
+272	Walang Drop
+273	Kulang ang marka
+274	{n} susuriin
+275	Roast {t}
+276	Naitala {t}
+277	Wala pang data
+278	Batch {x}
+279	.alog file
+280	Hindi ma-load ang batch na ito.
+281	Ihambing sa
+282	Bago ang Charge
+283	Mahahalagang numero
+284	Pagsusuri
+285	Tatlong yugto
+286	Pagbabago ng gas / hangin / drum ({n})
+287	Ang mga threshold ay sangguniang karanasan (tala ng O Tesla), hindi pamantayan. Ang kulay, bawas-timbang at cupping ang nagpapasya kung maganda ang roast.
+288	Ilagay ang detalye
+289	Roast sheet
+290	Kabuuang oras
+291	Itupi
+292	Itupi ang batch {x}
+293	Piliin para ihambing / mag-apply ng template
+294	Buksan ang buong card ng batch {x}
+295	Buksan ang buong card: malaking chart, marka, antas ng roast, tala, download
+296	Parehong scale para sa lahat: {a} min · {b}–{c} °C
+297	I-apply ang template
+298	— pumili ng template —
+299	Ilagay / i-edit
+300	I-tap para i-edit
+301	Punan mula sa template
+302	Burahin ang template
+303	I-save bilang template
+304	I-save ang mga field ng Green coffee + Batch na ito bilang template
+305	Pangalan ng template, hal. Cau Dat Washed · lot 12
+306	Wala pang template — gumawa sa "Ilagay / i-edit" → I-save bilang template
+307	Napunan mula sa template "{x}" — i-edit kung kailangan, pagkatapos i-tap ang I-save.
+308	Burahin ang template "{x}"? (hindi magbabago ang mga batch na gumamit nito)
+309	Nabura ang template.
+310	Mag-type muna ng pangalan ng template.
+311	Na-save ang template "{x}".
+312	Na-apply ang template "{x}" — i-tap ang anumang kahon para i-edit.
+313	I-apply ang template "{x}" sa {n} napiling batch? Papalitan ang mga field na nasa template; mananatili ang iba.
+314	Na-apply ang template "{x}" sa {n} batch.
+315	ΔBT development
+317	RoR sa FCs
+318	RoR sa Drop
+319	ET sa Drop
+320	Average na gas
+321	Pinakamataas na gas
+322	Mga pagbabago
+323	Bawas-timbang
+324	Hakbang ng sample
+325	RoR mula sa makina
+326	RoR na kinwenta ng web (ΔBT / 30 s)
+327	sa {t}
+328	ET − BT {x} °C
+329	gas {a} · hangin {b} · drum {c}
+330	Suriin
+331	OK
+332	Tip:
+333	Kulang ang marka para hatiin sa tatlong yugto.
+334	Yugto
+335	Mula
+336	Hanggang
+337	Tagal
+338	Oras
+339	Channel
+340	Pagbabago
+348	Gas
+349	Hangin
+350	Drum
+351	min
+352	Gas %
+353	RoR BT
+354	Walang naitalang pagbabago.
+355	Buksan ang .alog file
+356	Min
+357	Light
+358	Medium-light
+359	Medium
+360	Medium-dark
+361	Dark
+362	Kailangan ng karapatang kontrol para mag-save (mag-login gamit ang control account).
+363	Dev {x} pts
+364	Drop BT {x} °C
+365	vs sanggunian {x}:
+366	Binago
+367	I-edit ang tala
+368	Na-save ang antas ng roast: {x}
+369	Inalis ang antas ng roast.
+370	Itinakda bilang sanggunian — ipinapakita na ng mga batch na pareho ang profile ang pagkakaiba nila.
+371	Inalis ang sanggunian.
+372	Ano ang binago mula sa nakaraang batch
+373	hal. simulang gas −5 %, charge +5 °C (isang bagay lang ang baguhin bawat subok)
+374	lasa, kulay, usok, insidente…
+375	Na-save ang tala.
+376	Pagkakapare-pareho ayon sa profile
+377	(walang profile na nailagay)
+378	Average ± standard deviation ng kumpletong batch na pareho ang profile. Maliit na ± = pare-parehong roast. Malaking agwat: suriin ang preheat, pagitan ng batch, laki ng batch at lot ng beans.
+379	Impormasyon ng batch
+380	Moisture ng green
+381	Densidad
+382	Laki ng batch
+383	mula sa setpoint ng makina
+384	Pagitan mula sa nakaraang batch
+385	Unang batch ng shift
+386	nakaraang Drop hanggang sa Charge na ito
+387	Timbang ng roasted
+388	Paglamig
+389	Kulang pa sa minimum na data set:
+390	pinagmulan
+391	proseso
+392	moisture ng green
+393	densidad
+394	laki ng batch
+395	bawas-timbang (timbangin bago / pagkatapos)
+396	kulay (Agtron / giniling)
+397	cupping
+398	Hindi patunay ng kalidad ang curve lamang — i-tap ang kahon para punan, o mag-apply ng template sa itaas.
+399	Kumpleto na ang minimum na data set ng batch na ito.
+400	Development {t} · {p}%
+401	Charge {x} kg
+402	Bawas-timbang {x}%
+403	Parehong scale sa bawat card: {a} min · {b}–{c} °C · RoR 0–{d}
+404	I-tap ang "Tingnan" sa isang batch para makita ang curve, numero at pagsusuri. O buksan ang anumang .alog file (mula sa ibang makina o roastery) para ihambing sa mga batch ng makinang ito.
+405	Binabasa ang file…
+406	Hindi mabuksan ang file:
+407	Roast chart: BT, ET, RoR at gas / hangin / drum bawat minuto mula Charge
+408	Pangkalahatang-tanaw
+409	Pangkalahatang-tanaw ng {n} batch sa filter
+410	Kumpleto
+411	Ave. na oras ng roast
+412	Ave. na development
+413	Ave. na Drop
+414	Ave. na RoR max
+415	Batch na susuriin
+416	Pinakamadalas
+417	Walang kumpletong batch sa saklaw na ito.
+418	Wala
+419	batch
+420	Mga batch na naka-sync sa web
+421	Ginamit na talaan ng batch (kasya ang {n} batch)
+422	Hindi kailangang bukas ang web para sa roaster: itinatala ng panel ang bawat batch sa memory card nito; sa bawat pagbukas ng web, kinukuha nito ang buong kasaysayan, pinakabago muna.
+423	Kinukuha pa ang {n} batch…
+424	Halos puno na ang talaan ng batch sa memory card — makipag-ugnayan sa O Tesla para i-archive ang data at linisin ang card.
+425	Kumukuha na ng batch ang web — maghintay sandali.
+426	{n} pa ang kinukuha mula sa memory card
+427	Walang marka ng Charge
+428	Binibilang ang oras mula sa simula ng log; hindi makwenta ang numero ng yugto.
+429	Walang Drop ang batch
+430	Huminto ang log sa {cuoi} nang walang marka ng Drop — test run, preheat, o naantalang batch.
+431	Hindi tinatasa ang development ng batch na ito.
+432	Walang marka ng FCs (first crack)
+433	Hindi makwenta ang development %.
+434	Pindutin ang FCs sa panel sa first crack para makuha ang numerong ito.
+435	Maikling development: {pt} %
+436	Medyo maikling development: {pt} %
+437	Development {pt} % — nasa sangguniang saklaw
+438	Medyo mahabang development: {pt} %
+439	Mahabang development: {pt} %
+440	Pagkatapos ng FCs {dev}; karaniwang sangguniang saklaw 20–25 % (karanasan, hindi pamantayan).
+441	Kung maasim / lasang damo: bumuo ng kapaki-pakinabang na development sa pamamahala ng enerhiya bago ang FCs, hindi lang sa pagpapahaba ng dulo.
+442	Suriin ang kulay sa loob / labas ng bean at ang cupping bago baguhin ang anuman.
+443	Kung matabang / baked: tingnan ang enerhiya sa dulo ng Maillard; iwasang patagalin pagkatapos ng FCs.
+444	Panganib ng matabang (baked) na tasa: suriin ang enerhiya bago ang FCs at ang Drop point.
+445	Maikling batch: {tong}
+446	Mahabang batch: {tong}
+447	Wala pang 7 minuto — depende sa laki ng batch at makina.
+448	Lampas 18 minuto — depende sa laki ng batch at makina.
+449	Bagsak ng RoR malapit sa FCs
+450	Bumagsak ang RoR mula {tu} hanggang {den} °C/min sa {t}.
+451	 Binawasan ang gas ng {n} puntos malapit sa FCs.
+452	Kadalasang dahil sa maaga / malakas na pagbawas ng gas o pagbabago ng hangin malapit sa FCs: bawasan nang mas kaunti o ilipat ng isang hakbang.
+453	Pag-angat ng RoR pagkatapos ng FCs
+454	Tumaas ang RoR mula sa pinakamababang {tu} hanggang {den} °C/min sa {t}.
+455	 Itinaas ang gas ng {n} puntos sa development.
+456	Kadalasang naimbak na init o huling pagtaas ng gas para ayusin ang bagsak: pamahalaan nang mas maaga ang enerhiya, alisin ang huling pagtaas.
+457	Tumataas muli ang RoR sa gitna ng roast
+458	Tumaas ang RoR ng {tang} °C/min sa loob ng mga 1.5 minuto, bandang {t}.
+459	Magandang panimula ang pababang RoR — suriin ang pagbabago ng gas / hangin bago iyon.
+460	Halos tumigil ang BT
+461	RoR ≤ 0.5 °C/min sa loob ng {dai} mula {t}.
+462	Ang matagal na kakulangan sa enerhiya ay nagpapa-baked ng tasa: magdagdag ng kontroladong momentum bago bumaba.
+463	Maayos na bumababa ang RoR, walang bagsak / pag-angat
+464	Walang bagsak malapit sa FCs, walang pag-angat pagkatapos ng FCs, walang pagtaas sa gitna ng roast.
+465	Puwang sa data {dai}
+466	May puwang sa log sa {t}.
+467	Suriin ang koneksyon web ↔ panel o ang memory card.
+468	Abnormal na talon ng BT {nhay} °C
+469	Sa {t}, sa pagitan ng dalawang magkalapit na sample — hindi totoong pagbabago ng temperatura.
+470	Paghinalaan ang probe / wiring / ingay: suriin bago baguhin ang profile.
+471	Halos hindi gumagalaw ang ET ({et} °C)
+472	Malaki ang galaw ng BT pero hindi gumagalaw ang ET — natanggal o sira ang ET probe.
+473	Suriin ang ET probe; hindi magagamit ang ET ng batch na ito.
+474	Maikling development
+475	Medyo maikling development
+476	Medyo mahabang development
+477	Mahabang development
+478	Maikling batch
+479	Mahabang batch
+480	Puwang sa data
+481	Abnormal na talon ng BT
+482	Halos hindi gumagalaw ang ET
+483	Itupi ang {n} maikling rekord
+484	+ {n} maikling rekord
+485	Walang kumpletong batch
+486	Iisang scale ang lahat ng curve: {a} min · {b}–{c} °C
+487	I-save ang larawan
+488	I-save ang chart + numero ng batch bilang PNG (para ipadala sa chat / email)
+489	Na-save ang larawan ng batch.
+490	sang.
+491	Stamp na larawan
+492	Oras ng roast
+493	Roast profile
+494	Mga milestone
+495	gas / hangin / drum: average sa yugto
+496	I-download ang larawan
+497	Gumawa ng stamp na larawan na may lahat ng numero ng batch para i-post sa Facebook / Zalo
+498	Nakopya ang stamp na larawan — i-paste lang sa post mo.
+499	Pindutin nang matagal ang larawan → Kopyahin / I-save / Ibahagi
+500	I-right-click ang larawan → Kopyahin ang larawan, o i-download ito.
+501	Hindi magawa ang stamp na larawan.
+502	Hindi magawa ang larawan ng batch.

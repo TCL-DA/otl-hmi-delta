@@ -1,0 +1,487 @@
+1	Przejdź do ekranu panelu
+2	O Tesla · palarnia
+3	Łączenie…
+4	Bezczynny
+5	Prawo sterowania panelem
+6	Wartości na żywo
+7	RoR °C/min
+8	Powietrze %
+9	Bęben %
+10	Wartości na żywo i podsumowanie
+11	Dane maszyny · 2 s
+12	Ostatnie alarmy — otwórz listę zdarzeń
+13	Alarmy
+14	Partie — otwórz listę partii
+15	Ostatnia partia
+16	Palenie
+17	Obróć telefon poziomo, aby powiększyć ekran panelu.
+18	Ekran HMI palarni
+19	Funkcje
+20	Partie
+21	Raporty
+22	Pamięć
+23	Zdarzenia
+24	Ustawienia
+25	Zamknij
+26	Sterowanie zdalne jest zablokowane na maszynie
+27	Tylko podgląd
+28	Sterujesz
+29	Oddaj
+30	Steruje {ai}
+31	Poproś
+32	Nikt nie steruje
+33	 — kliknij ekran panelu, aby przejąć sterowanie
+34	 ({ai}). Po 2 minutach bez działania tej osoby kliknięcie ekranu panelu da ci sterowanie.
+35	Pakiet logów (szyfrowany)
+36	Pobierz szyfrowany pakiet logów (.otllog)
+37	Jeden plik z dziennikiem zdarzeń, dziennikiem dostępu, podsumowaniami partii i tabelą usterek. Plik jest szyfrowany: tylko O Tesla może go otworzyć.
+38	Płomień
+39	Płomień jest
+40	Brak płomienia
+41	Utracono połączenie z panelem
+42	Palenie ·
+43	Utracono połączenie z siecią
+44	Po zrzucie
+45	Rozwój
+47	Suszenie
+48	Przed zasypem
+49	{n} niewidzianych alarmów maszyny
+50	Karta pamięci panelu
+51	Zdarzenia maszyny
+52	Od
+53	Do
+54	Szybki zakres
+55	Dziś
+56	7 dni
+57	30 dni
+58	Wszystko
+59	Palił
+60	Profil
+61	Waga zielonej [kg]
+62	Waga palonej [kg]
+64	Kosz zasypowy
+65	Pochodzenie
+66	Obróbka
+67	Kolor zmielonej
+68	Gęstość [g/l]
+69	Notatki
+70	zad. {kg}
+71	Szukaj partii
+72	Szukaj pochodzenia, profilu, partii, notatek…
+73	Filtruj po stopniu palenia
+74	Wszystkie stopnie
+75	Żadna partia nie pasuje do filtra.
+76	Wyczyść filtr
+77	{a} / {b} partii
+78	Wyczyść
+79	Porównaj
+80	Wybrano {n} partii
+81	Wybrano {n} partię — wybierz co najmniej jeszcze jedną
+82	Zielona kawa
+83	Ta partia
+84	Wynik
+85	Partia
+86	Zbiór
+87	Wilgotność zielonej [%]
+88	Sito
+89	Przeznaczenie
+90	Stopień palenia
+91	Temp. · wilgotność pomieszczenia
+92	Chłodzenie [min]
+93	Widoczne wady
+94	Ocena cupping
+95	Notatki cupping
+96	espresso · przelew
+98	quakery · przypalenia · tipping
+99	Tryb
+100	Wykryj automatycznie
+101	Automatyczny
+102	Ręczny
+103	Anuluj
+104	Zapisz
+105	Dane partii zapisane.
+106	Nie zapisano:
+107	BT °C na minutę od zasypu
+108	RoR BT °C/min
+109	Nie można porównać
+110	 (wzorzec)
+111	Porównanie {n} partii
+112	← Lista partii
+113	Partia wzorcowa
+114	Partia
+115	FCs o
+116	Drop o
+117	Rozwój %
+118	Odchyłka BT
+119	Ocena
+120	Odchyłka BT = średnia kwadratowa różnicy BT względem partii wzorcowej (pierwsze 60 s pominięte). Poniżej 3 °C: blisko · 3–6: lekko odbiega · powyżej 6: mocno odbiega (orientacyjnie).
+121	blisko
+122	lekko odbiega
+123	mocno odbiega
+124	wzorzec
+125	Rozwój {x}%
+126	karta pamięci
+127	Excel partii {x}
+128	Plik .alog partii {x}
+129	Porównaj
+130	Wybierz partię {x} do porównania
+131	Karta
+132	Firmowa karta palenia, partia {x}
+133	Edytuj
+134	Edytuj dane partii {x}
+135	Usuń partię {x}
+136	Brak partii w tym zakresie.
+137	Porównaj {n} wybrane partie
+138	Porównaj wybrane partie
+139	{n} partii
+140	Usunąć partię {x}? (do kosza, można przywrócić)
+141	Partia przeniesiona do kosza.
+142	Nie usunięto:
+143	Excel przefiltrowanych partii
+144	Pokaż {n} partii więcej (zostało {k})
+145	Pobierz Excel
+146	Szablony firmowe (jak pliki wzorcowe 138_HMI)
+147	Raport partii
+148	Lista partii: czas zrzutu, znaczniki Charge / TP / DE / FCs / Drop, czas palenia, % rozwoju, wagi, Agtron, ubytek masy.
+149	Statystyki alarmów
+150	Każda usterka / ostrzeżenie: początek, koniec, opis, zaradzenie, klasa, liczba.
+151	Działania operatora
+152	Każda zmiana gazu / powietrza / bębna (stara → nowa wartość) i naciśnięcia przycisków zapisane przez firmware.
+153	Podajnik
+154	Każdy cykl podajnika: czas ładowania, kod zakończenia. Brak jeszcze wagi odcięcia, więc bez oceny.
+155	Konserwacja okresowa
+156	Jeszcze niedostępne: maszyna nie liczy godzin pracy silników. Licznik został zaproponowany i czeka na akceptację.
+157	Więcej analiz
+158	Podsumowanie partii: znaczniki, 3 fazy, RoR max, kolory progów, wykres każdej partii, uwagi automatyczne.
+159	Zachowanie palacza
+160	Liczba i wielkość zmian gazu / powietrza / bębna w fazach, reakcja po TP, działania na ekranie, powtarzalność między partiami.
+161	Usterki maszyny
+162	Kody usterek / ostrzeżeń płyty według liczby, palacz na zmianie w każdym wierszu, statystyki wg palacza / dnia / godziny / partii oraz pełny filtrowany dziennik zdarzeń.
+163	Archiwum tygodniowe
+164	Uwaga
+165	Karta pamięci przechowuje {n} ostatnich partii (bufor cykliczny): powyżej tej liczby najstarsza partia na karcie jest nadpisywana — partie pobrane już do sieci zostają. Otwieraj stronę, by pobrać je na czas.
+166	Zwięźle
+167	Karty
+168	Widok listy
+169	Jedna linia na partię — ▸ otwiera pełną kartę
+170	Jedna pełna karta na partię (duży wykres, znaczniki, szybka edycja)
+171	Otwórz .alog
+172	Porównaj ({n})
+173	Tydzień {w}
+174	Dziennik zdarzeń
+175	Dziennik dostępu do strony
+176	Co tydzień strona zaczyna nowy plik; starsze tygodnie zostają tutaj i można je zawsze pobrać.
+177	Brak tygodni.
+178	Konta i operatorzy
+179	Kto logował się / wylogował na panelu, błędne PIN-y, blokady, zmiany PIN-u oraz kto nacisnął Start dla której partii (wg osobistego PIN-u).
+180	Tworzenie raportu…
+183	Pakiet .alog (.zip)
+184	Otwórz dowolny plik .alog (z innej maszyny lub palarni), aby go obejrzeć i porównać z partiami tej maszyny — nic nie jest zapisywane na serwerze.
+185	Plik .alog zawiera BT, ET, znaczniki Charge / DE / FCs / Drop oraz zdarzenia gaz · powietrze · bęben. Otworzy go każdy program czytający pliki .alog; użyj go jako profilu tła, aby palić ponownie.
+186	Pobierz .zip przefiltrowanych partii
+187	Brak partii.
+188	Odczyt karty pamięci panelu…
+189	Stan
+190	Panel zapisuje każdą partię i każde zdarzenie na pamięci USB w ekranie; strona pobiera je co 30 sekund.
+191	Gotowe
+192	Usterka
+193	Partie na karcie
+194	Rekordy (10 s/próbka)
+195	Zapisane zdarzenia
+196	Pobierz teraz
+197	Pobrano {n} nowych partii, {k} zdarzeń
+198	Błąd odczytu karty pamięci — spróbuj ponownie.
+199	Filtruj po typie
+200	Usterki i ostrzeżenia
+201	Działania
+202	Konta
+203	Brak zdarzeń.
+204	Kod {ma}
+205	Krytyczne
+206	Zdarzenie
+207	Pokaż {n} zdarzeń więcej
+208	Dostęp w sieci lokalnej
+209	Inne komputery otwierają jeden z linków:
+210	Konto web
+211	Zalogowany:
+212	sterowanie — może klikać panel
+213	tylko podgląd
+214	Jedno konto na osobę; administrator tworzy / blokuje konta przez bao_ve.py na komputerze obok palarni.
+215	Wyloguj
+216	Uprawnienie klikania panelu
+217	Ten komputer:
+218	może klikać
+219	Obecne ustawienie:
+220	Zmień w pliku cho_bam.txt obok strony (tat-ca / lista IP / usunięcie pliku = tylko komputer obok palarni). Utwórz pierwsze konto przez „bao_ve.py them”, a strona przejdzie na logowanie osobiste.
+221	Adres {ip} · dane zapisane w
+222	Język
+223	Dla tego interfejsu web. Ekran panelu ma własny wybór języka w Ustawieniach maszyny.
+224	Brak alarmów.
+225	Brak partii.
+226	Drop {bt} °C · {t}
+227	Brak znacznika Drop
+228	Rozwój {x} %
+229	tylko komputer obok palarni
+230	Ładowanie…
+231	Ponów
+232	Nie udało się wczytać danych — spróbuj ponownie.
+233	Nie udało się wczytać danych. Sprawdź połączenie z serwerem web i spróbuj ponownie.
+234	{n} razy z rzędu, od {gio}
+235	{n} razy z rzędu
+236	Maszyna zgłasza:
+237	Paleta poleceń
+238	Znajdź partię (data, profil, pochodzenie…) lub otwórz panel
+239	↑ ↓ wybierz · Enter otwórz · Esc zamknij
+240	Panel
+241	Brak wyników
+242	O firmie O Tesla · otlpro.com
+244	Otwórz otlpro.com
+245	Biuro
+246	Fabryka
+247	Telefon
+249	E-mail
+250	NIP
+251	Zadzwoń
+252	Palarnia i oprogramowanie sterujące zaprojektowane i wykonane przez O Tesla w Wietnamie.
+253	Wczoraj
+254	Nieznana data
+255	Filtr
+256	Filtr — aktywne: {n}
+257	Stopień palenia · partie wzorcowe · zakres dat · krótkie zapisy
+258	Pobierz
+259	Jeden wiersz na partię: znaczniki, czasy, temperatury, wpisane dane
+260	BT, ET, znaczniki i zdarzenia gaz · powietrze · bęben — tło do ponownego palenia
+261	Podgląd i porównanie dowolnego pliku .alog — bez zapisu na serwerze
+262	Własny…
+263	Pokaż
+264	Tylko partie wzorcowe
+265	Z krótkimi zapisami
+266	Zakres dat
+267	Zapisy bez Drop, krótsze niż 1 minuta (przypadkowy start, test maszyny)
+268	Wyczyść wszystkie filtry
+269	{n} krótkich zapisów (bez Drop, poniżej 1 minuty) zwiniętych w każdym dniu
+270	Pokaż
+271	Pokaż krzywą partii {x}
+272	Bez Drop
+273	Brak znaczników
+274	{n} do sprawdzenia
+275	Palenie {t}
+276	Zapis {t}
+277	Brak danych
+278	Partia {x}
+279	Plik .alog
+280	Nie udało się wczytać tej partii.
+281	Porównaj z
+282	Przed Charge
+283	Kluczowe dane
+284	Analiza
+285	Trzy fazy
+286	Zmiany gaz / powietrze / bęben ({n})
+287	Progi to doświadczenie referencyjne (notatki O Tesla), nie normy. O dobrym paleniu decydują kolor, ubytek masy i cupping.
+288	Wpisz dane
+289	Karta palenia
+290	Czas całkowity
+291	Zwiń
+292	Zwiń partię {x}
+293	Wybierz do porównania / zastosowania szablonu
+294	Otwórz pełną kartę partii {x}
+295	Otwórz pełną kartę: duży wykres, znaczniki, stopień palenia, notatki, pliki
+296	Ta sama skala dla wszystkich: {a} min · {b}–{c} °C
+297	Zastosuj szablon
+298	— wybierz szablon —
+299	Wpisz / edytuj
+300	Dotknij, aby edytować
+301	Wypełnij z szablonu
+302	Usuń szablon
+303	Zapisz jako szablon
+304	Zapisz pola Zielona kawa + Ta partia jako szablon
+305	Nazwa szablonu, np. Cau Dat myta · partia 12
+306	Brak szablonów — utwórz w „Wpisz / edytuj” → Zapisz jako szablon
+307	Wypełniono z szablonu „{x}” — popraw w razie potrzeby i dotknij Zapisz.
+308	Usunąć szablon „{x}”? (partie, które go użyły, się nie zmienią)
+309	Szablon usunięty.
+310	Najpierw wpisz nazwę szablonu.
+311	Szablon „{x}” zapisany.
+312	Szablon „{x}” zastosowany — dotknij pola, aby edytować.
+313	Zastosować szablon „{x}” do {n} wybranych partii? Pola z szablonu zostaną zastąpione, pozostałe zostają.
+314	Szablon „{x}” zastosowany do {n} partii.
+315	Rozwój ΔBT
+317	RoR przy FCs
+318	RoR przy Drop
+319	ET przy Drop
+320	Średni gaz
+321	Najwyższy gaz
+322	Zmiany
+323	Ubytek masy
+324	Krok próbki
+325	RoR z maszyny
+326	RoR liczony przez stronę (ΔBT / 30 s)
+327	o {t}
+328	ET − BT {x} °C
+329	gaz {a} · powietrze {b} · bęben {c}
+330	Sprawdź
+331	OK
+332	Wskazówka:
+333	Za mało znaczników, by podzielić na trzy fazy.
+334	Faza
+335	Od
+336	Do
+337	Czas trwania
+338	Czas
+339	Kanał
+340	Zmiana
+348	Gaz
+349	Powietrze
+350	Bęben
+351	min
+352	Gaz %
+353	RoR BT
+354	Nie zapisano żadnych zmian.
+355	Otwórz plik .alog
+356	Min
+357	Jasny
+358	Średnio-jasny
+359	Średni
+360	Średnio-ciemny
+361	Ciemny
+362	Zapis wymaga prawa sterowania (zaloguj się kontem sterującym).
+363	Rozwój {x} pkt
+364	Drop BT {x} °C
+365	vs wzorzec {x}:
+366	Zmieniono
+367	Edytuj notatkę
+368	Zapisano stopień palenia: {x}
+369	Stopień palenia wyczyszczony.
+370	Ustawiono jako wzorzec — partie z tym samym profilem pokazują teraz różnicę względem niego.
+371	Wzorzec usunięty.
+372	Co zmieniono względem poprzedniej partii
+373	np. gaz startowy −5 %, zasyp +5 °C (jedna zmiana na próbę)
+374	smak, kolor, dym, zdarzenia…
+375	Notatka zapisana.
+376	Powtarzalność wg profilu
+377	(nie wpisano profilu)
+378	Średnia ± odchylenie standardowe pełnych partii o tym samym profilu. Mały ± = równe palenie. Duży rozrzut: sprawdź nagrzewanie, przerwę między partiami, wielkość wsadu i partię ziarna.
+379	Informacje o partii
+380	Wilgotność zielonej
+381	Gęstość
+382	Wielkość wsadu
+383	z nastawy maszyny
+384	Przerwa od poprzedniej partii
+385	Pierwsza partia zmiany
+386	poprzedni Drop do tego Charge
+387	Waga palonej
+388	Chłodzenie
+389	Brakuje jeszcze w minimalnym zestawie danych:
+390	pochodzenie
+391	obróbka
+392	wilgotność zielonej
+393	gęstość
+394	wielkość wsadu
+395	ubytek masy (zważ przed / po)
+396	kolor (Agtron / zmielona)
+397	cupping
+398	Sama krzywa nie dowodzi jakości — dotknij pola, by je wypełnić, lub zastosuj szablon powyżej.
+399	Minimalny zestaw danych tej partii jest kompletny.
+400	Rozwój {t} · {p}%
+401	Wsad {x} kg
+402	Ubytek masy {x}%
+403	Ta sama skala na każdej karcie: {a} min · {b}–{c} °C · RoR 0–{d}
+404	Dotknij „Pokaż” przy partii, aby zobaczyć krzywą, dane i analizę. Lub otwórz dowolny plik .alog (z innej maszyny lub palarni), aby porównać z partiami tej maszyny.
+405	Odczyt pliku…
+406	Nie można otworzyć pliku:
+407	Wykres palenia: BT, ET, RoR oraz gaz / powietrze / bęben co minutę od Charge
+408	Przegląd
+409	Przegląd {n} partii w filtrze
+410	Pełne
+411	Śr. czas palenia
+412	Śr. rozwój
+413	Śr. Drop
+414	Śr. RoR max
+415	Partie do sprawdzenia
+416	Najczęstsze
+417	Brak pełnej partii w tym zakresie.
+418	Brak
+419	partii
+420	Partie zsynchronizowane ze stroną
+421	Wykorzystana tabela partii (mieści {n} partii)
+422	Palarnia nie potrzebuje otwartej strony: panel zapisuje każdą partię na karcie pamięci; po otwarciu strony pobierana jest cała historia, od najnowszych.
+423	{n} partii nadal jest pobieranych…
+424	Tabela partii na karcie pamięci jest prawie pełna — skontaktuj się z O Tesla, aby zarchiwizować dane i wyczyścić kartę.
+425	Strona już pobiera partie — poczekaj chwilę.
+426	{n} kolejnych pobieranych z karty pamięci
+427	Brak znacznika Charge
+428	Czas liczony od początku zapisu; nie można obliczyć danych faz.
+429	Partia bez Drop
+430	Zapis kończy się o {cuoi} bez znacznika Drop — próba, nagrzewanie lub przerwana partia.
+431	Rozwój tej partii nie jest oceniany.
+432	Brak znacznika FCs (pierwszy trzask)
+433	Nie można obliczyć % rozwoju.
+434	Naciśnij FCs na panelu przy pierwszym trzasku, aby uzyskać tę wartość.
+435	Krótki rozwój: {pt} %
+436	Nieco krótki rozwój: {pt} %
+437	Rozwój {pt} % — w zakresie referencyjnym
+438	Nieco długi rozwój: {pt} %
+439	Długi rozwój: {pt} %
+440	Po FCs {dev}; typowy zakres referencyjny 20–25 % (doświadczenie, nie norma).
+441	Jeśli kwaśne / trawiaste: buduj użyteczny rozwój, zarządzając energią wcześniej przed FCs, a nie tylko wydłużając koniec.
+442	Sprawdź kolor ziarna wewnątrz / na zewnątrz i cupping, zanim coś zmienisz.
+443	Jeśli płaskie / pieczone: sprawdź energię pod koniec Maillarda; unikaj przeciągania po FCs.
+444	Ryzyko płaskiej (pieczonej) filiżanki: sprawdź energię przed FCs i punkt Drop.
+445	Krótka partia: {tong}
+446	Długa partia: {tong}
+447	Poniżej 7 minut — zależy od wsadu i maszyny.
+448	Powyżej 18 minut — zależy od wsadu i maszyny.
+449	Załamanie RoR przy FCs
+450	RoR spadł z {tu} do {den} °C/min o {t}.
+451	 Gaz zmniejszono o {n} pkt w okolicy FCs.
+452	Często od zbyt wczesnego / mocnego cięcia gazu lub zmiany powietrza przy FCs: tnij mniej lub przesuń o krok.
+453	Odbicie RoR po FCs
+454	RoR wzrósł z minimum {tu} do {den} °C/min o {t}.
+455	 Gaz zwiększono o {n} pkt w czasie rozwoju.
+456	Zwykle zgromadzone ciepło lub późne dodanie gazu po załamaniu: zarządzaj energią wcześniej, zrezygnuj z późnego dodania.
+457	RoR rośnie ponownie w połowie palenia
+458	RoR wzrósł o {tang} °C/min w ok. 1,5 minuty, około {t}.
+459	Malejący RoR to dobry punkt wyjścia — sprawdź zmianę gazu / powietrza tuż przed.
+460	BT prawie stoi
+461	RoR ≤ 0,5 °C/min przez {dai} od {t}.
+462	Długi brak energii zwykle daje pieczony smak: dodaj kontrolowany impet przed spadkiem.
+463	RoR maleje płynnie, bez załamania / odbicia
+464	Brak załamania przy FCs, brak odbicia po FCs, brak wzrostu w połowie palenia.
+465	Luka w danych {dai}
+466	Luka w zapisie o {t}.
+467	Sprawdź łącze strona ↔ panel lub kartę pamięci.
+468	Nienormalny skok BT {nhay} °C
+469	O {t}, między dwiema bliskimi próbkami — to nie rzeczywista zmiana temperatury.
+470	Podejrzewaj sondę / okablowanie / zakłócenia: sprawdź przed zmianą profilu.
+471	ET prawie stałe ({et} °C)
+472	BT bardzo się zmienia, a ET stoi — sonda ET odłączona lub uszkodzona.
+473	Sprawdź sondę ET; wartości ET tej partii są nieużyteczne.
+474	Krótki rozwój
+475	Nieco krótki rozwój
+476	Nieco długi rozwój
+477	Długi rozwój
+478	Krótka partia
+479	Długa partia
+480	Luka w danych
+481	Nienormalny skok BT
+482	ET prawie stałe
+483	Zwiń {n} krótkich zapisów
+484	+ {n} krótkich zapisów
+485	Brak pełnej partii
+486	Wszystkie krzywe w jednej skali: {a} min · {b}–{c} °C
+487	Zapisz obraz
+488	Zapisz wykres + dane partii jako PNG (do wysłania czatem / e-mailem)
+489	Obraz partii zapisany.
+490	wz.
+491	Obraz-pieczątka
+492	Czas palenia
+493	Profil palenia
+494	Znaczniki
+495	gaz / powietrze / bęben: średnia w fazie
+496	Pobierz obraz
+497	Utwórz obraz-pieczątkę ze wszystkimi danymi partii do publikacji na Facebooku / Zalo
+498	Obraz skopiowany — wklej go do posta.
+499	Przytrzymaj obraz → Kopiuj / Zapisz / Udostępnij
+500	Kliknij obraz prawym przyciskiem → Kopiuj obraz, lub pobierz go.
+501	Nie udało się utworzyć obrazu-pieczątki.
+502	Nie udało się utworzyć obrazu partii.

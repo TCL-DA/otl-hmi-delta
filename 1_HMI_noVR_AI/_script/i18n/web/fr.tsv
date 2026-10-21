@@ -1,0 +1,487 @@
+1	Aller à l'écran du panneau
+2	O Tesla · torréfacteur
+3	Connexion…
+4	Au repos
+5	Droits de commande du panneau
+6	Valeurs en direct
+7	RoR °C/min
+8	Air %
+9	Tambour %
+10	Valeurs en direct et résumé
+11	Données machine · 2 s
+12	Dernières alarmes — ouvrir la liste des événements
+13	Alarmes
+14	Lots — ouvrir la liste des lots
+15	Dernier lot
+16	Torréfaction
+17	Tournez le téléphone pour agrandir l'écran du panneau.
+18	Écran HMI du torréfacteur
+19	Fonctions
+20	Lots
+21	Rapports
+22	Mémoire
+23	Événements
+24	Réglages
+25	Fermer
+26	La commande à distance est verrouillée sur la machine
+27	Lecture seule
+28	Vous avez la main
+29	Rendre
+30	Commandé par {ai}
+31	Demander
+32	Personne ne commande
+33	 — cliquez sur l'écran du panneau pour prendre la main
+34	 ({ai}). Après 2 minutes sans action de sa part, un clic sur l'écran du panneau vous donne la main.
+35	Journal de traçage (chiffré)
+36	Télécharger le journal chiffré (.otllog)
+37	Un fichier avec le journal des événements, le journal d'accès, les résumés de lots et la table des défauts. Fichier chiffré : seul O Tesla peut l'ouvrir.
+38	Flamme
+39	Flamme allumée
+40	Pas de flamme
+41	Connexion au panneau perdue
+42	Torréfaction ·
+43	Connexion web perdue
+44	Après Drop
+45	Développement
+47	Séchage
+48	Avant Charge
+49	{n} alarmes machine non vues
+50	Carte mémoire du panneau
+51	Événements machine
+52	Du
+53	Au
+54	Période rapide
+55	Aujourd'hui
+56	7 jours
+57	30 jours
+58	Tout
+59	Torréfié par
+60	Profil
+61	Poids vert [kg]
+62	Poids torréfié [kg]
+64	Trémie
+65	Origine
+66	Procédé
+67	Couleur moulue
+68	Densité [g/l]
+69	Notes
+70	consigne {kg}
+71	Chercher des lots
+72	Chercher origine, profil, lot, notes…
+73	Filtrer par niveau de torréfaction
+74	Tous niveaux
+75	Aucun lot ne correspond au filtre.
+76	Effacer le filtre
+77	{a} / {b} lots
+78	Effacer
+79	Comparer
+80	{n} lots sélectionnés
+81	{n} lot sélectionné — choisissez-en au moins un autre
+82	Café vert
+83	Ce lot
+84	Résultat
+85	Lot
+86	Récolte
+87	Humidité du vert [%]
+88	Calibre
+89	Usage
+90	Niveau de torréfaction
+91	Temp. · humidité pièce
+92	Refroidissement [min]
+93	Défauts visibles
+94	Note de cupping
+95	Notes de cupping
+96	espresso · filtre
+98	quakers · brûlures · pointes brûlées
+99	Mode
+100	Détection auto
+101	Automatique
+102	Manuel
+103	Annuler
+104	Enregistrer
+105	Détails du lot enregistrés.
+106	Échec de l'enregistrement :
+107	BT °C par minute depuis Charge
+108	RoR BT °C/min
+109	Comparaison impossible
+110	 (référence)
+111	Comparaison de {n} lots
+112	← Liste des lots
+113	Lot de référence
+114	Lot
+115	FCs à
+116	Drop à
+117	Dév. %
+118	Écart BT
+119	Évaluation
+120	Écart BT = écart quadratique moyen du BT par rapport au lot de référence (60 premières s ignorées). Moins de 3 °C : proche · 3–6 : un peu éloigné · plus de 6 : très éloigné (indicatif).
+121	proche
+122	un peu éloigné
+123	très éloigné
+124	référence
+125	Dév. {x}%
+126	carte mémoire
+127	Excel du lot {x}
+128	Fichier .alog du lot {x}
+129	Comparer
+130	Sélectionner le lot {x} pour comparer
+131	Fiche
+132	Fiche de torréfaction de l'entreprise, lot {x}
+133	Saisir
+134	Saisir les détails du lot {x}
+135	Supprimer le lot {x}
+136	Aucun lot sur cette période.
+137	Comparer les {n} lots sélectionnés
+138	Comparer les lots sélectionnés
+139	{n} lots
+140	Supprimer le lot {x} ? (mis à la corbeille, récupérable)
+141	Lot mis à la corbeille.
+142	Échec de la suppression :
+143	Excel des lots filtrés
+144	Afficher {n} lots de plus (reste {k})
+145	Télécharger Excel
+146	Modèles de l'entreprise (comme les fichiers exemples 138_HMI)
+147	Rapport des lots
+148	Liste des lots : heure de vidage, repères Charge / TP / DE / FCs / Drop, durée, % de développement, poids, Agtron, perte de poids.
+149	Statistiques des alarmes
+150	Chaque défaut / avertissement : début, fin, description, remède, classe, nombre.
+151	Actions de l'opérateur
+152	Chaque changement de gaz / air / tambour (ancienne → nouvelle valeur) et les appuis de boutons enregistrés par le firmware.
+153	Chargeur
+154	Chaque cycle du chargeur : temps de chargement, code de fin. Pas encore de poids de coupure, donc pas de notation.
+155	Maintenance périodique
+156	Pas encore disponible : la machine ne compte pas les heures de marche des moteurs. Un compteur a été proposé et attend validation.
+157	Analyses complémentaires
+158	Synthèse des lots : repères, 3 phases, RoR max, couleurs par seuil, un graphique par lot, remarques automatiques.
+159	Comportement du torréfacteur
+160	Nombre et ampleur des changements gaz / air / tambour par phase, réaction après TP, actions à l'écran, régularité entre lots.
+161	Défauts machine
+162	Codes de défaut / avertissement de la carte par nombre, le torréfacteur en poste pour chaque ligne, statistiques par torréfacteur / jour / heure / lot, et le journal complet filtrable.
+163	Archive hebdomadaire
+164	Remarque
+165	La carte mémoire garde les {n} derniers lots (anneau) : au-delà, le plus ancien est écrasé — les lots déjà récupérés par le web sont conservés. Ouvrez le web pour les récupérer à temps.
+166	Compact
+167	Cartes
+168	Mode d'affichage
+169	Une ligne par lot — ▸ ouvre la carte complète
+170	Une carte complète par lot (grand graphique, repères, saisie rapide)
+171	Ouvrir .alog
+172	Comparer ({n})
+173	Semaine {w}
+174	Journal des événements
+175	Journal d'accès web
+176	Chaque semaine le web crée un nouveau fichier ; les semaines passées restent ici et sont téléchargeables à tout moment.
+177	Aucune semaine pour l'instant.
+178	Comptes et opérateurs
+179	Qui s'est connecté / déconnecté sur le panneau, PIN erronés, blocages, changements de PIN, et qui a lancé quel lot (par PIN personnel).
+180	Création du rapport…
+183	Lot .alog (.zip)
+184	Ouvrez n'importe quel fichier .alog (d'une autre machine ou torréfaction) pour le voir et le comparer aux lots de cette machine — rien n'est stocké sur le serveur.
+185	Le fichier .alog contient BT, ET, les repères Charge / DE / FCs / Drop et les événements gaz · air · tambour. Tout logiciel lisant les .alog l'ouvre ; utilisez-le comme profil de fond pour refaire la torréfaction.
+186	Télécharger le .zip des lots filtrés
+187	Aucun lot.
+188	Lecture de la carte mémoire du panneau…
+189	État
+190	Le panneau enregistre chaque lot et chaque événement sur la clé USB de l'écran ; le web les récupère toutes les 30 secondes.
+191	Prêt
+192	Défaut
+193	Lots sur la carte
+194	Enregistrements (10 s/échantillon)
+195	Événements enregistrés
+196	Récupérer maintenant
+197	{n} nouveaux lots, {k} événements récupérés
+198	Erreur de lecture de la carte mémoire — réessayez.
+199	Filtrer par type
+200	Défauts et avertissements
+201	Actions
+202	Comptes
+203	Aucun événement pour l'instant.
+204	Code {ma}
+205	Critique
+206	Événement
+207	Afficher {n} événements de plus
+208	Accès sur le réseau local
+209	Les autres ordinateurs ouvrent un de ces liens :
+210	Compte web
+211	Connecté :
+212	commande — peut cliquer sur le panneau
+213	lecture seule
+214	Un compte par personne ; l'administrateur crée / bloque les comptes avec bao_ve.py sur l'ordinateur à côté du torréfacteur.
+215	Se déconnecter
+216	Autorisation de clic sur le panneau
+217	Cet ordinateur :
+218	peut cliquer
+219	Réglage actuel :
+220	À modifier dans cho_bam.txt à côté du web (tat-ca / liste d'IP / supprimer le fichier = seulement l'ordinateur à côté du torréfacteur). Créez le premier compte avec « bao_ve.py them » et le web passe à la connexion par personne.
+221	Adresse {ip} · données stockées dans
+222	Langue
+223	Pour cette interface web. L'écran du panneau a son propre choix de langue dans les Réglages de la machine.
+224	Aucune alarme.
+225	Aucun lot pour l'instant.
+226	Drop {bt} °C · {t}
+227	Pas de repère Drop
+228	Développement {x} %
+229	seulement l'ordinateur à côté du torréfacteur
+230	Chargement…
+231	Réessayer
+232	Chargement des données impossible — réessayez.
+233	Chargement des données impossible. Vérifiez la connexion au serveur web puis réessayez.
+234	{n} fois de suite, depuis {gio}
+235	{n} fois de suite
+236	La machine signale :
+237	Palette de commandes
+238	Chercher un lot (date, profil, origine…) ou ouvrir un volet
+239	↑ ↓ choisir · Entrée ouvrir · Échap fermer
+240	Volet
+241	Aucun résultat
+242	À propos d'O Tesla · otlpro.com
+244	Ouvrir otlpro.com
+245	Bureau
+246	Usine
+247	Téléphone
+249	E-mail
+250	N° fiscal
+251	Appeler
+252	Torréfacteur et logiciel de commande conçus et fabriqués par O Tesla au Vietnam.
+253	Hier
+254	Date inconnue
+255	Filtre
+256	Filtre — {n} actif(s)
+257	Niveau de torréfaction · lots de référence · période · enregistrements courts
+258	Télécharger
+259	Une ligne par lot : repères, durées, températures, infos saisies
+260	BT, ET, repères et événements gaz · air · tambour — profil de fond pour refaire
+261	Voir et comparer n'importe quel fichier .alog — non stocké sur le serveur
+262	Personnalisé…
+263	Afficher
+264	Lots de référence seulement
+265	Inclure les enregistrements courts
+266	Période
+267	Enregistrements sans Drop, de moins d'1 minute (démarrage accidentel, essai machine)
+268	Effacer tous les filtres
+269	{n} enregistrements courts (sans Drop, moins d'1 minute) repliés sous chaque jour
+270	Voir
+271	Voir la courbe du lot {x}
+272	Sans Drop
+273	Repères manquants
+274	{n} à vérifier
+275	Torréfaction {t}
+276	Enregistré {t}
+277	Pas encore de données
+278	Lot {x}
+279	Fichier .alog
+280	Impossible de charger ce lot.
+281	Comparer avec
+282	Avant Charge
+283	Chiffres clés
+284	Analyse
+285	Trois phases
+286	Changements gaz / air / tambour ({n})
+287	Les seuils sont une expérience de référence (notes O Tesla), pas des normes. La couleur, la perte de poids et le cupping décident si une torréfaction est bonne.
+288	Saisir les détails
+289	Fiche de torréfaction
+290	Durée totale
+291	Replier
+292	Replier le lot {x}
+293	Sélectionner pour comparer / appliquer un modèle
+294	Ouvrir la carte complète du lot {x}
+295	Ouvrir la carte complète : grand graphique, repères, niveau, notes, téléchargements
+296	Même échelle pour tous : {a} min · {b}–{c} °C
+297	Appliquer un modèle
+298	— choisir un modèle —
+299	Saisir / modifier
+300	Touchez pour modifier
+301	Remplir depuis un modèle
+302	Supprimer le modèle
+303	Enregistrer comme modèle
+304	Enregistrer les champs Café vert + Ce lot comme modèle
+305	Nom du modèle, ex. Cau Dat Lavé · lot 12
+306	Pas encore de modèle — créez-en un dans « Saisir / modifier » → Enregistrer comme modèle
+307	Rempli depuis le modèle « {x} » — modifiez si besoin, puis touchez Enregistrer.
+308	Supprimer le modèle « {x} » ? (les lots qui l'ont utilisé ne changent pas)
+309	Modèle supprimé.
+310	Saisissez d'abord un nom de modèle.
+311	Modèle « {x} » enregistré.
+312	Modèle « {x} » appliqué — touchez une case pour modifier.
+313	Appliquer le modèle « {x} » aux {n} lots sélectionnés ? Les champs du modèle sont remplacés ; les autres restent.
+314	Modèle « {x} » appliqué à {n} lots.
+315	Développement ΔBT
+317	RoR à FCs
+318	RoR à Drop
+319	ET à Drop
+320	Gaz moyen
+321	Gaz maximum
+322	Changements
+323	Perte de poids
+324	Pas d'échantillon
+325	RoR de la machine
+326	RoR calculé par le web (ΔBT / 30 s)
+327	à {t}
+328	ET − BT {x} °C
+329	gaz {a} · air {b} · tambour {c}
+330	À vérifier
+331	OK
+332	Conseil :
+333	Pas assez de repères pour découper en trois phases.
+334	Phase
+335	De
+336	À
+337	Durée
+338	Heure
+339	Canal
+340	Changement
+348	Gaz
+349	Air
+350	Tambour
+351	min
+352	Gaz %
+353	RoR BT
+354	Aucun changement enregistré.
+355	Ouvrir un fichier .alog
+356	Min
+357	Clair
+358	Moyen-clair
+359	Moyen
+360	Moyen-foncé
+361	Foncé
+362	L'enregistrement exige les droits de commande (connectez-vous avec un compte de commande).
+363	Dév. {x} pts
+364	BT au Drop {x} °C
+365	vs référence {x} :
+366	Modifié
+367	Modifier la note
+368	Niveau enregistré : {x}
+369	Niveau effacé.
+370	Défini comme référence — les lots du même profil affichent maintenant leur écart.
+371	Référence retirée.
+372	Ce qui a changé depuis le lot précédent
+373	ex. gaz de départ −5 %, charge +5 °C (une seule chose par essai)
+374	goût, couleur, fumée, incidents…
+375	Note enregistrée.
+376	Régularité par profil
+377	(aucun profil saisi)
+378	Moyenne ± écart-type des lots complets du même profil. ± faible = torréfaction régulière. Grande dispersion : vérifiez le préchauffage, l'intervalle entre lots, la taille du lot et le lot de grains.
+379	Informations du lot
+380	Humidité du vert
+381	Densité
+382	Taille du lot
+383	d'après la consigne machine
+384	Intervalle depuis le lot précédent
+385	Premier lot de l'équipe
+386	Drop précédent jusqu'à ce Charge
+387	Poids torréfié
+388	Refroidissement
+389	Il manque encore au jeu minimal de données :
+390	origine
+391	procédé
+392	humidité du vert
+393	densité
+394	taille du lot
+395	perte de poids (peser avant / après)
+396	couleur (Agtron / moulu)
+397	cupping
+398	Une courbe seule ne prouve pas la qualité — touchez une case pour la remplir, ou appliquez un modèle ci-dessus.
+399	Le jeu minimal de données de ce lot est complet.
+400	Développement {t} · {p}%
+401	Charge {x} kg
+402	Perte de poids {x}%
+403	Même échelle sur chaque carte : {a} min · {b}–{c} °C · RoR 0–{d}
+404	Touchez « Voir » sur un lot pour sa courbe, ses chiffres et son analyse. Ou ouvrez n'importe quel fichier .alog (d'une autre machine ou torréfaction) pour le comparer aux lots de cette machine.
+405	Lecture du fichier…
+406	Impossible d'ouvrir le fichier :
+407	Graphique : BT, ET, RoR et gaz / air / tambour par minute depuis Charge
+408	Vue d'ensemble
+409	Vue d'ensemble des {n} lots du filtre
+410	Complets
+411	Durée moy.
+412	Développement moy.
+413	Drop moy.
+414	RoR max moy.
+415	Lots à vérifier
+416	Le plus fréquent
+417	Aucun lot complet sur cette période.
+418	Aucun
+419	lots
+420	Lots synchronisés avec le web
+421	Table des lots utilisée (contient {n} lots)
+422	Le torréfacteur n'a pas besoin que le web soit ouvert : le panneau enregistre chaque lot sur sa carte mémoire ; à chaque ouverture du web, tout l'historique est récupéré, le plus récent d'abord.
+423	{n} lots encore en cours de récupération…
+424	La table des lots de la carte mémoire est presque pleine — contactez O Tesla pour archiver les données et vider la carte.
+425	Le web récupère déjà les lots — patientez un instant.
+426	{n} de plus en cours de récupération depuis la carte mémoire
+427	Pas de repère Charge
+428	Le temps compte depuis le début de l'enregistrement ; les chiffres de phase ne peuvent pas être calculés.
+429	Le lot n'a pas de Drop
+430	L'enregistrement s'arrête à {cuoi} sans repère Drop — essai, préchauffage ou lot interrompu.
+431	Le développement n'est pas évalué pour ce lot.
+432	Pas de repère FCs (premier crack)
+433	Le % de développement ne peut pas être calculé.
+434	Appuyez sur FCs au panneau au premier crack pour obtenir ce chiffre.
+435	Développement court : {pt} %
+436	Développement un peu court : {pt} %
+437	Développement {pt} % — dans la plage de référence
+438	Développement un peu long : {pt} %
+439	Développement long : {pt} %
+440	Après FCs {dev} ; plage de référence courante 20–25 % (expérience, pas une norme).
+441	Si acide / herbacé : construisez un développement utile en gérant l'énergie plus tôt avant FCs, pas seulement en allongeant la fin.
+442	Vérifiez la couleur intérieure / extérieure du grain et le cupping avant de changer quoi que ce soit.
+443	Si plat / cuit : regardez l'énergie en fin de Maillard ; évitez de traîner après FCs.
+444	Risque de tasse plate (cuite) : vérifiez l'énergie avant FCs et le point de Drop.
+445	Lot court : {tong}
+446	Lot long : {tong}
+447	Moins de 7 minutes — dépend de la taille du lot et de la machine.
+448	Plus de 18 minutes — dépend de la taille du lot et de la machine.
+449	Chute du RoR autour de FCs
+450	Le RoR est tombé de {tu} à {den} °C/min à {t}.
+451	 Le gaz a été réduit de {n} points autour de FCs.
+452	Souvent dû à une coupure de gaz trop tôt / trop forte ou à un changement d'air autour de FCs : coupez moins ou décalez d'un cran.
+453	Remontée du RoR après FCs
+454	Le RoR est remonté d'un minimum de {tu} à {den} °C/min à {t}.
+455	 Le gaz a été augmenté de {n} points pendant le développement.
+456	Généralement chaleur stockée ou hausse de gaz tardive pour corriger une chute : gérez l'énergie plus tôt, supprimez la hausse tardive.
+457	Le RoR remonte en milieu de torréfaction
+458	Le RoR a monté de {tang} °C/min en 1,5 minute environ, vers {t}.
+459	Un RoR décroissant est un bon point de départ — vérifiez le changement gaz / air juste avant.
+460	BT presque bloqué
+461	RoR ≤ 0,5 °C/min pendant {dai} à partir de {t}.
+462	Un long manque d'énergie donne souvent une tasse cuite : apportez un élan maîtrisé avant le creux.
+463	Le RoR décroît régulièrement, sans chute / remontée
+464	Pas de chute autour de FCs, pas de remontée après FCs, pas de hausse en milieu de torréfaction.
+465	Trou de données {dai}
+466	Trou dans l'enregistrement à {t}.
+467	Vérifiez la liaison web ↔ panneau ou la carte mémoire.
+468	Saut anormal du BT {nhay} °C
+469	À {t}, entre deux échantillons proches — pas un vrai changement de température.
+470	Suspectez la sonde / le câblage / le bruit : vérifiez avant de modifier le profil.
+471	ET presque constant ({et} °C)
+472	Le BT varie beaucoup mais l'ET ne bouge pas — sonde ET débranchée ou défectueuse.
+473	Vérifiez la sonde ET ; les valeurs ET de ce lot ne sont pas exploitables.
+474	Développement court
+475	Développement un peu court
+476	Développement un peu long
+477	Développement long
+478	Lot court
+479	Lot long
+480	Trou de données
+481	Saut anormal du BT
+482	ET presque constant
+483	Replier {n} enregistrements courts
+484	+ {n} enregistrements courts
+485	Aucun lot complet
+486	Toutes les courbes à la même échelle : {a} min · {b}–{c} °C
+487	Enregistrer l'image
+488	Enregistrer le graphique + les chiffres du lot en PNG (à envoyer par chat / e-mail)
+489	Image du lot enregistrée.
+490	réf.
+491	Image tampon
+492	Durée de torréfaction
+493	Profil de torréfaction
+494	Repères
+495	gaz / air / tambour : moyenne sur la phase
+496	Télécharger l'image
+497	Créer une image tampon avec tous les chiffres du lot à publier sur Facebook / Zalo
+498	Image tampon copiée — collez-la simplement dans votre publication.
+499	Appui long sur l'image → Copier / Enregistrer / Partager
+500	Clic droit sur l'image → Copier l'image, ou téléchargez-la.
+501	Impossible de créer l'image tampon.
+502	Impossible de créer l'image du lot.

@@ -1,0 +1,631 @@
+1	EN ATTENTE D'ACQUITTEMENT
+2	Pavé numérique
+3	Torréfacteur à l'arrêt
+4	Démarrage du système
+5	Tous les équipements OK - torréfacteur prêt
+6	Système redémarré
+7	Mode débogage actif
+8	ID Modbus modifié - redémarrage nécessaire
+9	Débit Modbus modifié - redémarrage nécessaire
+10	Commande PC (Artisan) active
+11	Commande PC coupée - retour à l'HMI
+12	Carte SD initialisée
+13	Carte SD absente ou illisible
+14	Synchronisation de l'horloge temps réel
+15	Lecture des dates des profils sur la carte SD
+16	Préchauffage : démarré
+17	BT au-dessus de la cible - attente de refroidissement
+18	Allumage du brûleur
+19	Échec d'allumage - nouvel essai
+20	Échec d'allumage après 3 essais
+21	Brûleur allumé - flamme confirmée
+22	Chauffe jusqu'à la température cible
+23	Maintien à la température cible
+24	3 min écoulées - BT sous la cible
+25	Préchauffage terminé - durée réglée écoulée
+26	Préchauffage annulé depuis l'HMI
+27	Préchauffage : durée maximale dépassée
+28	BT stable depuis 60 s alors que ET monte
+29	Sonde BT sans réponse après 120 s - vérifier maintenant
+30	Air réduit pour garder la chaleur (brûleur au maximum)
+31	Air augmenté pour évacuer la chaleur (brûleur à 0 %)
+32	Dépassement de BT pendant le préchauffage
+33	Table d'anticipation : niveau de gaz appris pour cette zone
+34	Table d'anticipation du préchauffage chargée depuis la SD
+35	Table d'anticipation du préchauffage enregistrée sur la SD
+36	Tambour froid détecté (ET sous BT)
+37	Tambour chaud détecté (ET au-dessus de BT)
+38	Réponse du brûleur apprise pour cette zone
+39	Refroidissement terminé - préparation de l'allumage
+40	Attente de la convergence ET / BT après refroidissement
+41	Purge de la chambre de combustion avant allumage
+42	Mode précision : maintien de la cible ±1 °C
+43	ATTENTION : état du préchauffage incohérent - valeurs de sécurité imposées
+44	Flamme perdue pendant la chauffe - nouvel allumage
+45	ATTENTION : saut de BT / ET de plus de 50 °C en 5 s
+46	Programme de torréfaction à l'arrêt
+47	Réinitialisation des données pour un nouveau lot
+48	Attente du refroidissement de BT avant rallumage
+49	Attente du signal de flamme
+50	Attente de BT à la température de charge
+51	Attente de l'ordre de charge
+52	Attente du TP (charge à TP)
+53	Attente du DE (jaunissement)
+54	Attente du FCs (premier crack)
+55	Phase de développement démarrée
+56	Vidage des grains dans le bac de refroidissement
+57	Refroidissement : brasseur et ventilateur en marche
+58	Vidage des grains du bac de refroidissement
+59	État de boucle 1
+60	État de boucle 2
+61	Torréfaction auto (profil) en cours
+62	Torréfaction manuelle (enregistrement) en cours
+63	TP atteint
+64	DE (jaunissement) atteint
+65	FCs (premier crack) atteint
+66	Vidage atteint
+67	Trappe de charge ouverte
+68	Trappe de charge fermée
+69	Porte du tambour ouverte
+70	Porte du tambour fermée
+71	Porte du bac ouverte
+72	Porte du bac fermée
+73	Calibrage automatique du gaz selon la température
+74	Régulateur RoR : ajustement du gaz
+75	Chronomètre de torréfaction démarré
+76	Torréfaction terminée
+77	Chargement du profil depuis la SD
+78	Profil chargé
+79	Échec du chargement du profil (fichier corrompu ou absent)
+80	Enregistrement du profil sur la SD
+81	Profil enregistré
+82	Échec de l'enregistrement du profil
+83	Suppression du profil
+84	Profil supprimé
+85	Échec de la suppression du profil
+86	Suppression de tous les profils
+87	Journal de torréfaction (CSV) démarré
+88	Écriture du journal de torréfaction (1 s)
+89	Journal de torréfaction fermé
+90	Table d'anticipation dépression chargée (/pid_ff.txt)
+91	Table d'anticipation dépression enregistrée (/pid_ff.txt)
+92	Table d'anticipation préchauffage chargée (/ph_ff.txt)
+93	Table d'anticipation préchauffage enregistrée (/ph_ff.txt)
+94	Emplacement de profil sélectionné
+95	Dates des profils envoyées à l'HMI
+96	Échec du chargement : aucun fichier .csv ou .txt
+97	Régulateur de dépression normal
+98	Air +1 pas (dépression trop faible)
+99	Air -1 pas (dépression trop forte)
+100	Air réglé sur la valeur apprise
+101	Table de dépression : nouvelle valeur apprise
+102	Table de dépression : valeur mise à jour
+103	Table de dépression pleine (50 valeurs)
+104	Auto-réglage de la dépression démarré
+105	Attente de 15 s avant le balayage d'air
+106	Balayage de l'air 0-100 % par pas de 1 %
+107	Auto-réglage de la dépression terminé - enregistré sur la SD
+108	Auto-réglage de la dépression annulé depuis l'HMI
+109	Régulateur de dépression réinitialisé (consigne modifiée)
+110	Consigne de dépression limitée à 90-250 Pa
+111	Régulateur de dépression coupé - commande directe de l'air
+112	Régulateur de dépression actif
+113	Ordre HMI : démarrer le lot
+114	Ordre HMI : brûleur marche / arrêt
+115	Ordre HMI : charge
+116	Ordre HMI : vidage
+117	Ordre HMI : vidage du bac
+118	Ordre HMI : refroidissement
+119	Ordre HMI : chargeur
+120	Ordre HMI : épierreur
+121	Ordre HMI : post-combustion
+122	Ordre HMI : enregistrer le profil
+123	Ordre HMI : préchauffage
+124	Ordre PC : allumage
+125	Ordre PC : charge
+126	Ordre PC : vidage
+127	Ordre PC : vidage du bac
+128	Ordre PC : refroidissement
+129	Consigne BT mise à jour
+130	Consigne de dépression mise à jour
+131	Paramètre ($M) modifié
+132	Rechargement de la liste des profils demandé
+133	Relais du brûleur activé
+134	Relais du brûleur désactivé
+135	Signal de flamme confirmé
+136	Signal de flamme perdu
+137	Gaz en hausse (vitesse limitée)
+138	Gaz en baisse (vitesse limitée)
+139	Gaz limité par le maximum HMI
+140	Source du gaz : bouton manuel
+141	Source du gaz : PC (Artisan)
+142	Source du gaz : profil auto
+143	Source du gaz : préchauffage
+144	Relais du tambour activé
+145	Relais du tambour désactivé
+146	Vitesse du tambour envoyée au variateur
+147	Source de l'air : bouton manuel
+148	Source de l'air : PC (Artisan)
+149	Source de l'air : régulateur de dépression
+150	Source de l'air : préchauffage
+151	Fermeture auto de la trappe de charge en cours
+152	Fermeture auto de la porte du tambour en cours
+153	Fermeture auto de la porte du bac en cours
+154	Refroidissement et brasseur en marche
+155	Refroidissement et brasseur arrêtés
+156	Minuterie de refroidissement en cours
+157	Relais de post-combustion activé
+158	Relais de post-combustion désactivé
+159	Temporisation de démarrage de la post-combustion
+160	Vérin de vidage long ouvert
+161	Vérin de vidage long fermé
+162	Chargeur en marche
+163	Chargeur arrêté
+164	Minuterie du chargeur en cours
+165	Cycle de nettoyage du chargeur en cours
+166	Épierreur en marche
+167	Épierreur arrêté
+168	Minuterie de l'épierreur en cours
+169	Chargeur auto au repos
+170	Chargeur auto en marche
+171	Chargeur : attente du poids cible
+172	Chargeur : poids cible atteint
+173	Chargeur : échec ou temps dépassé
+174	Remplissage auto du silo activé
+175	Remplissage auto du silo désactivé
+176	Minuterie du remplissage auto en cours
+177	Données de la balance valides
+178	Données de la balance invalides (erreur de lecture)
+179	Balance négative (zéro non réglé)
+180	Poids au-dessus du seuil haut
+181	Poids au-dessus du seuil moyen
+182	Poids au-dessus du seuil bas
+183	Poids dans la tolérance (haut)
+184	Poids dans la tolérance (moyen)
+185	Poids dans la tolérance (bas)
+186	BT normale
+187	ET normale
+188	DANGER : BT au-dessus de 250 °C - gaz coupé
+189	DANGER : ET au-dessus de 350 °C - gaz coupé
+190	Lecture BT invalide (0 ou anormale)
+191	Lecture ET invalide (0 ou anormale)
+192	Écart BT / ET trop grand (défaut de sonde probable)
+193	Dépression au-dessus du maximum (maxPT)
+194	Dépression sous le minimum (minPT)
+195	Imprégnation thermique du tambour (BT stable, ET monte)
+196	RoR de BT bloqué
+197	Dépassement de BT en préchauffage ou en torréfaction
+198	Défaut Modbus : HMI
+199	Défaut Modbus : sonde BT
+200	Défaut Modbus : sonde ET
+201	Défaut Modbus : variateur du tambour
+202	Défaut Modbus : variateur de l'air
+203	Défaut Modbus : module relais IO
+204	Défaut Modbus : capteur de dépression
+205	Erreur CRC Modbus (parasites sur la ligne)
+206	Délai de réponse Modbus dépassé
+207	Réponse Modbus d'un mauvais ID
+208	Fonction Modbus non prise en charge par l'appareil
+209	Adresse de registre Modbus invalide
+210	Valeur de donnée Modbus invalide
+211	Défaut interne de l'appareil Modbus
+212	Échec de l'ordre de redémarrage de l'HMI
+213	Échec d'écriture de la vitesse du tambour au variateur
+214	Échec d'écriture de l'air au variateur
+215	Vérification de la liaison HMI
+216	HMI connecté
+217	HMI EN ÉCHEC - vérifier le câble
+218	Vérification de la sonde BT
+219	Sonde BT connectée
+220	Sonde BT EN ÉCHEC - vérifier le câble RS485
+221	Vérification de la sonde ET
+222	Sonde ET connectée
+223	Sonde ET EN ÉCHEC - vérifier le câble RS485
+224	Vérification du variateur de l'air
+225	Variateur de l'air connecté
+226	Variateur de l'air EN ÉCHEC - vérifier le câble RS485
+227	Vérification du variateur du tambour
+228	Variateur du tambour connecté
+229	Variateur du tambour EN ÉCHEC - vérifier le câble RS485
+230	Vérification du module relais IO
+231	Module relais IO connecté
+232	Module relais IO EN ÉCHEC - vérifier le câble RS485
+233	Vérification de la carte SD
+234	Carte SD OK
+235	Régulateur RoR inactif
+236	Régulateur RoR actif
+237	Hausse du gaz pour augmenter le RoR
+238	Baisse du gaz pour réduire le RoR
+239	Attente de stabilisation après changement de gaz
+240	ET en avance sur BT (retard normal 5-15 s)
+241	RoR de BT bloqué - gaz augmenté
+242	Prévision : BT va dépasser la cible
+243	RoR en décélération - gaz maintenu
+244	ATTENTION : chute brutale du RoR de BT
+245	Niveau de gaz appris (tambour froid) pour cette zone
+246	Niveau de gaz appris (tambour chaud) pour cette zone
+247	Réponse du brûleur mise à jour pour cette zone
+248	Refroidissement : air augmenté pour extraire la chaleur
+249	Refroidissement : air réduit (refroidissement trop rapide)
+250	Chauffe : gaz augmenté (RoR trop lent)
+251	Chauffe : gaz réduit (RoR trop rapide)
+252	Chauffe : air réduit pour garder la chaleur (gaz déjà au maximum)
+253	Chauffe : air augmenté pour évacuer l'excès de chaleur (gaz déjà à 0 %)
+254	Maintien : ajustement du gaz pour stabiliser la BT
+255	Maintien : ajustement de l'air pour aider à stabiliser la température
+256	BT stable à la cible ; enregistrement des données
+257	État du régulateur de dépression enregistré avant le préchauffage
+258	État du régulateur de dépression restauré après le préchauffage
+259	Échec du chargement : CHARGE BT absente / invalide
+260	Échec du chargement : TP absent
+261	Échec du chargement : DROP absent ou torréfaction trop courte
+262	Échec du chargement : DROP BT absente / invalide
+263	Échec du chargement : propriétés du profil TXT invalides
+264	ALARME INCENDIE : BT au-dessus de 250 °C - brûleur coupé immédiatement
+265	DANGER : emballement de la température
+266	Défaut du circuit gaz - vérifier la vanne et la conduite
+267	Défaut critique de la sonde BT - contrôler ou remplacer
+268	Défaut critique de la sonde ET - contrôler ou remplacer
+269	Défaut du variateur du tambour - vérifier l'alimentation et la liaison
+270	Défaut du variateur de l'air - vérifier l'alimentation et la liaison
+271	Défaut du module relais IO - vérifier le câble
+272	Défaut de la carte SD - vérifier ou remplacer la carte
+273	Échec d'allumage 3 fois de suite - vérifier le gaz et le brûleur
+274	Défaut critique du chargeur auto
+275	Défaut du circuit de dépression - vérifier le capteur de pression
+276	ALARME INCENDIE : BT monte de plus de 500 °C/min - brûleur coupé
+277	Attente de flamme trop longue - gaz coupé, lot annulé
+278	TP non détecté - TP pris au minimum enregistré (estimation)
+279	Développement trop long - vérifier la température de vidage
+280	La porte de vidage ne s'est pas fermée - arrêt, pas de nouvelle charge
+281	Préchauffage en cours - auto-réglage de l'air annulé
+282	Table d'anticipation de l'air pleine - balayage incomplet
+283	BT bloquée près de la température de vidage - ajout de gaz
+284	Gaz au maximum, BT ne monte pas - vérifier gaz / brûleur, envisager un vidage manuel
+285	Machine non configurée - Expert : Réglages > Système > Machine
+286	Configuration refusée - configuration précédente conservée
+287	Torréfaction de plus de 50 min - le profil garde les 50 premières min ; l'AUTO ne videra pas seul
+288	# = hors de la plage autorisée
+289	--:-- et --
+290	0 = pas de refroidissement automatique
+294	100 % = comme le profil
+297	2 Expert · 1 Standard · 0 arrêt¶PIN 1000 ... 65535
+298	5 PIN erronés - bloqué 30 s.
+299	Un # dans une case signifie que la valeur enregistrée est hors de la plage autorisée. Touchez la case et saisissez une valeur dans la plage indiquée à côté.
+300	Compte
+301	Acquitter
+302	Réel
+303	Actives
+304	Adresse de cette machine sur la liaison PC (Artisan, OTL Roast Lab). Elle doit être identique à celle du logiciel PC.
+305	Régler
+306	Après le vidage, la post-combustion continue pendant ce temps pour brûler la fumée restante, puis s'arrête. 0 = arrêt dès le vidage.
+307	Après Démarrer, le gaz reste coupé jusqu'à ce que BT soit descendue de cette valeur sous la température de charge. Puis le brûleur se rallume et chauffe jusqu'à la charge.
+308	Post-combustion
+309	Température de mise en marche de la post-combustion (°C)‖Temp. post-combustion (°C)
+310	Post-combustion après vidage (s)
+311	Air
+312	L'air suit la consigne de dépression (Pa)
+313	Auto-réglage du PID d'air
+314	Réglage du PID d'air en cours
+315	Le balayage d'air identifie les paramètres.
+316	Alarmes
+317	tout
+318	Plage autorisée
+319	Plage autorisée 150 … 230 °C
+320	Plage autorisée 2 … 60 min
+321	À
+322	Auto
+323	Nombre de lots auto à répéter
+324	Charge auto : la trappe de charge s'ouvre lorsque BT est à ± cette valeur de la température de charge. Plus grand : charge plus tôt, moins précise.
+325	Limite de correction auto du gaz après FCs (%)
+326	Limite de correction auto du gaz avant DE (%)
+327	Limite de correction auto du gaz de DE à FCs (%)
+328	Coupure auto du gaz au vidage / à l'arrêt
+329	Chargeur auto
+330	Chargement auto
+331	TORRÉFACTION AUTO‖MODE AUTO
+332	Torréfaction auto uniquement
+333	Torréfaction AUTO uniquement. Quand BT s'écarte du profil enregistré, la machine ajoute ou retire du gaz pas à pas. C'est la plus grande correction autorisée avant DE (jaunissement). Plus haut : suit la courbe de plus près, mais le gaz varie davantage.
+334	Torréfaction AUTO avec chargeur auto : nombre de lots torréfiés à la suite. Il diminue après chaque lot ; à 1, la machine s'arrête après le vidage.
+335	Torréfaction auto ≥ 2 lots : charger après DE
+336	Vidage auto du bac après refroidissement
+337	Marche auto avant le vidage du bac
+338	Marche auto pendant la torréfaction
+339	Auto : la machine règle gaz, air, tambour
+340	Auxiliaire
+341	Équipements auxiliaires
+342	Attente acquit. · code
+343	Retour
+344	Profil erroné
+345	Lot / profil
+346	Lot en cours
+347	Données du lot
+348	Lot terminé
+349	Lot en cours : sélection verrouillée
+350	Sous le minimum : la séquence s'arrête
+351	LIAISON CARTE PERDUE
+352	Brunissement
+353	Phase de brunissement.¶Surveillez le premier crack.
+354	Registre de lecture BT / ET
+355	Consigne du régulateur BT (°C)
+356	Registre de consigne BT
+358	Annuler
+359	Changer mon PIN
+360	Charge
+361	Durée d'ouverture de la trappe de charge (s)
+362	Temp. de charge
+363	Tolérance de température de charge (°C)
+364	Charge → DE
+365	Charge → Vidage
+366	Courbe
+367	La courbe s'enregistre juste avant la charge.
+368	Videz le bac¶avant le lot suivant.
+369	Fermer
+370	Comparer
+371	Boutons de réglage (VR)
+372	Commande sur l'HMI
+373	Refroidissement
+374	Refroi-¶dissement
+375	Refroidissement après vidage (s)
+376	Refroidissement dans le bac.
+377	Durée d'ouverture de la porte du bac (s)
+378	Alarme critique
+379	Actuel
+380	Lot en cours
+381	Le PIN actuel est faux.
+382	Date et heure
+384	Supprimer
+385	Tout supprimer
+386	Supprimer tous les profils ?
+387	Supprimer le profil ?
+388	Supprime les 30 profils et leurs noms.
+389	Épierreur
+390	Avance de l'épierreur (s)
+391	Durée de marche de l'épierreur (s)
+392	DÉV
+393	Développement
+394	Affiché jusqu'à¶l'acquittement.
+395	Vidage
+396	Porte de vidage ouverte
+397	Tambour‖Tamb.
+398	Vider¶tambour
+399	Tambour + ventilateur d'extraction
+400	Durée d'ouverture de la porte du tambour (s)
+401	Chauffe du tambour.¶Attendez l'ordre de charge.
+402	Séchage
+403	Phase de séchage.¶N'ouvrez pas les portes.
+404	Pendant la torréfaction, la post-combustion se met en marche seule quand BT atteint cette température. Plus bas : la fumée est brûlée plus tôt, plus de gaz consommé.
+405	Avance du refroidissement (°C)
+406	Saisissez le PIN pour utiliser le torréfacteur.
+407	Saisissez le code fourni par OTL :
+409	Expert
+410	PIN Expert perdu ?
+411	Module relais externe
+413	FCs → Vidage
+414	Durée de soufflage du chargeur (s)
+415	Premier crack.¶Restez à la machine - vidage imminent.
+416	Flamme
+417	PIN oublié ? Demandez à votre responsable.
+418	Gaz
+419	Gaz %
+420	Gaz + air
+421	Niveau de gaz utilisé pendant que le tambour remonte à la température de charge. Plus haut : attente plus courte entre les lots, mais dépassement plus facile.
+422	Gaz coupé au vidage¶et à l'arrêt du programme
+423	Baisse de température pour rallumer le gaz (°C)
+424	Le gaz se coupe
+425	Le gaz reste ALLUMÉ
+426	Vanne gaz
+427	Gaz pendant la chauffe avant charge (%)
+428	Gaz, air, tambour : commande manuelle.
+429	Gaz, air : automatique ;¶tambour : manuel.
+430	Gaz : commande automatique.
+431	Aide
+432	Aide · Charge, épierreur
+433	Aide · Régulateur, brûleur
+434	Aide · Portes, correction gaz
+435	Aide · Balance et chargeur
+436	Niveau de chauffe‖Puissance
+437	Chauffer
+438	Progression du préchauffage
+439	Chauffe
+440	Chauffe du tambour
+441	Préchauffage
+442	Masquer les PIN
+443	Historique
+444	Durée d'ouverture de la trappe de charge pendant que les grains tombent dans le tambour ; elle se ferme ensuite seule. Trop court : des grains restent dans la trémie. Trop long : la chaleur s'échappe par la trappe ouverte.
+445	Durée d'ouverture de la porte du bac pour sortir les grains refroidis ; elle se ferme ensuite seule. Réglez assez long pour que le brasseur vide tout le bac.
+446	Durée de marche de l'épierreur dans la séquence de refroidissement ; il s'arrête ensuite seul. 0 = l'épierreur ne démarre pas seul.
+447	Durée d'ouverture de la porte du tambour au vidage pour que tous les grains tombent dans le bac ; elle se ferme ensuite seule. Trop court : des grains restent dans le tambour et brûlent dans le lot suivant.
+448	I = marche · O = arrêt
+449	Allumer
+450	Allumage‖Allum.
+451	Allumage du brûleur…
+452	Échec d'allumage (code 25).¶Vérifiez l'arrivée de gaz et le détecteur de flamme, puis relancez le préchauffage.
+453	Défaut d'allumage - vérifiez l'arrivée de gaz
+454	Bouton
+455	Bouton en panne : utilisez les touches +/−
+456	LANGUE
+457	Plus grande correction de gaz autorisée après FCs, pendant le développement. La machine corrige par pas de 5 %. Une grande valeur permet au gaz de sauter en fin de torréfaction ; gardez-la basse pour une fin stable.
+458	Plus grande correction de gaz autorisée de DE (jaunissement) à FCs (premier crack). Augmentez-la si la torréfaction reste en retard sur le profil dans cette phase ; baissez-la si le gaz oscille sans cesse.
+459	Limité à la lecture de la balance
+460	Chargez d'abord un profil dans Profils.
+461	Charge par lot (kg)
+462	Chargé
+463	Chargeur
+464	Le chargeur s'arrête au poids réglé
+465	Verrouillé
+466	VERROUILLÉ
+467	Verrouillé pendant un lot
+468	Déconnexion
+469	Durée maximale de marche du chargeur après sa mise en marche ; il s'arrête ensuite seul. En chargement auto, un arrêt par le temps avant d'atteindre le poids déclenche un défaut du chargeur. Réglez 0 pour aucune limite.
+470	Bas - remplir
+471	Machine
+472	Machine non configurée : l'Expert ouvre Réglages › Système › Machine
+473	Gérer
+474	Manuel
+475	manuel (°C)
+476	TORRÉFACTION MANUELLE‖MODE MANUEL
+477	Limite maximale du gaz (%)
+478	Poids minimal restant à charger (kg)
+479	Brasseur
+480	Modbus ID 7 : tambour / ventilateur, brasseur
+481	Registre Modbus du régulateur BT qui reçoit la consigne. Réglage d'usine : à modifier uniquement avec la notice du régulateur.
+482	Registre Modbus que la carte lit sur les régulateurs de température BT et ET. Réglage d'usine : à modifier uniquement si le modèle de régulateur change.
+483	Nécessite le module relais externe
+484	Nouveau
+485	Nouveaux PIN différents / trop courts.
+486	Suivant
+487	Le lot suivant suit le profil sélectionné.
+488	Aucune alarme critique¶en attente d'acquittement.
+489	Pas de flamme‖Sans flamme‖Éteint
+490	Sans attente de flamme ;¶gaz limité à 50 %
+491	Aucun profil
+492	Aucun profil chargé
+493	Non installé
+494	Non chargé
+495	Pas encore enregistré
+496	Non enregistré : le brasseur exige un relais
+497	Non enregistré : pas de bouton gaz
+498	Non enregistré : arrêtez la machine
+499	Remarque
+500	Pour un brûleur prémix : la torréfaction n'attend pas le signal de flamme et le gaz est limité à 50 %. Réglez selon le brûleur monté sur la machine.
+501	Activé : le brûleur s'éteint au vidage et à l'arrêt du programme. Désactivé : la flamme reste allumée pour garder le tambour chaud pour le lot suivant.
+502	Activé : le ventilateur d'extraction s'ajuste seul pour tenir la consigne de dépression (Pa) de l'écran de conduite. Désactivé : il tourne à la consigne d'air en %.
+503	Ouvrir le menu
+504	Ouvrir le préchauffage
+505	Ouvrir le rapport
+506	Conduite
+507	Journal des opérations
+508	Opérations
+509	Code OTL
+510	Plus de 100 % = plus long
+511	Écraser
+512	Écraser le profil ?
+513	Écraser démarre le lot maintenant.
+514	Rapport du panneau
+515	Menu système du panneau
+516	Paramètres
+517	Commande PC
+518	Débit Modbus du PC
+519	ID esclave Modbus du PC
+520	Le PC / l'appli commande gaz, air, tambour hors Auto
+521	Phase
+522	Phase pas encore atteinte :
+523	PIN déjà utilisé.
+524	PIN modifié.
+525	Récupération du PIN - appelez OTL
+526	Préchauffage
+527	Durée du préchauffage (min)
+528	Préchauffage
+529	Brûleur prémix
+530	Appuyez sur Démarrer le lot.
+531	Capteur de pression + PID d'air (variateur d'air RS485 ID 5)
+532	Limite basse du capteur de pression (Pa)
+533	Limite haute du capteur de pression (Pa)
+534	Profil
+535	profil
+536	Profil comparé
+537	Profils
+538	Profils · Lot / profil
+539	Profils · page 1/3
+540	Profils · page 2/3
+541	Profils · page 3/3
+542	Progression
+543	Lire la colonne %
+544	Prêt
+545	Prêt à torréfier
+546	Valeurs de recette :¶mode Expert uniquement.
+547	Valeurs de recette : mode Expert uniquement.
+548	Actualiser
+549	Refusé : gardez un Expert.
+550	Refusé : PIN 1000 ... 65535.
+551	Refusé : PIN déjà utilisé.
+552	Répéter
+553	Communiquez ce code à OTL :
+554	Redémarre quand¶BT ou ET > 80 °C
+555	Journal de torréfaction
+556	Étape de torréfaction
+557	Marche auto dans la séquence de refroidissement
+558	Enregistrer
+559	Enregistré
+560	Balance
+561	Met le gaz à l'échelle : un ordre de gaz de 100 % n'ouvre la vanne que jusqu'à ce niveau. En torréfaction AUTO, la limite enregistrée avec le profil s'applique si elle est plus basse.
+562	Luminosité de l'écran
+563	Écran verrouillé
+564	Profil sélectionné
+565	Relais séparé du brasseur
+566	Accès service requis
+567	Réglé‖Rég
+568	Régler la date et l'heure
+569	Consigne (SV) que la carte écrit dans le régulateur de température BT et transmet au logiciel PC.
+570	Réglages
+571	Réglages ·¶Charge, épierreur
+572	Réglages ·¶Régulateur, brûleur
+573	Réglages ·¶Portes, correction gaz
+574	Réglages · Comptes
+575	Réglages · Machine
+576	Réglages · Préchauffage
+577	Réglages · Balance et chargeur
+578	Réglages · Système
+579	Afficher les PIN
+580	Connecté
+581	Vitesse de la liaison PC. Elle doit être identique à celle du logiciel PC. Plus de données sur le PC après un changement : redémarrez la machine.
+582	Standard
+583	Démarrer le lot
+584	Démarrer le lot : le préchauffage s'arrête, le gaz reste inchangé. Bloqué pendant le réglage du PID d'air.
+585	Démarrer le préchauffage
+586	Démarrer le réglage
+587	Arrêter le préchauffage
+588	Arrêter le programme
+589	Arrêter le réglage
+590	Arrêté
+591	S'arrête au poids¶cible ou au temps
+592	Suffisant
+593	Passé en TORRÉFACTION AUTO
+594	Passé en TORRÉFACTION MANUELLE
+595	Système
+596	Tableau
+597	Saisir le PIN
+598	Cible
+599	Température cible (°C)
+600	PIN temporaire (utilisateur 1) :
+601	PIN temporaire - changez-le maintenant.
+602	Le signe #
+603	Le lot est enregistré comme profil.
+604	Le ventilateur de refroidissement et le brasseur démarrent ce nombre de °C avant la température de vidage, pour que le bac souffle déjà quand les grains arrivent. 0 = désactivé.
+605	L'épierreur démarre ce nombre de secondes avant la fin du refroidissement, pour tourner à pleine vitesse quand la porte du bac s'ouvre.
+606	Ce lot
+607	Action irréversible.
+608	Ce lot manuel est enregistré ici.
+609	Durée totale de torréfaction
+610	Vider¶le bac
+611	Mode de vidage du bac
+612	Réessayer dans (s) :
+613	Moins de 100 % = plus court
+614	Déverrouillé. PIN temporaire :
+615	Mis à jour chaque seconde¶tant que cet écran est ouvert.
+616	Utilisateur
+617	Comptes et mots de passe
+618	Liste des utilisateurs - Expert uniquement
+619	Dépression‖Vide
+620	Régulation de dépression
+621	Régulation de la dépression
+622	Valide
+623	Voir les lots précédents
+624	Attendre
+625	Poids sur la balance (kg)
+626	Quand le chargement atteint le poids cible et que la balance indique encore plus que cette valeur, le chargeur s'arrête normalement. À cette valeur ou en dessous, le silo est presque vide : le chargeur continue de souffler pour vider le tuyau.
+627	Sans balance : marche¶le nombre de secondes réglé
+628	Code erroné.
+629	PIN erroné - réessayez.
+631	‹ Consigne‖‹ Cons.
+632	Air %
+634	Config
+635	Tambour %
+637	Min
+638	Sec
+639	Préchauffe
+640	Tambour plus chaud que la charge.¶Gaz coupé jusqu'au refroidissement de BT, puis rallumage.
+641	Refroid. tambour
+642	Tambour plus chaud que la charge.¶Gaz coupé jusqu'au refroidissement.
+643	Anciennes données remplacées à la charge.

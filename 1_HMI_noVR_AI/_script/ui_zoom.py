@@ -101,10 +101,16 @@ VONG_TOM_TAT = (
 # = 0 khi có điểm đầu tiên. $816 nằm trong $811..$819 board không ghi.
 CO_DO_THI_TRONG = '$816.0'
 GOI_Y_DO_THI = ('The curve starts by itself shortly before charge.', 'Đường cong tự vẽ ngay trước khi nạp hạt.')
+# Z66 (21/10, soát panel thật): hộp gợi ý đọc $815 do Lua tính — bit 0 = gợi ý đồ thị ($816 VÀ đang có mẻ VÀ không phải công
+# nhân), bit 1 = mã 53 (lồng nóng hơn nhiệt nạp, board tắt gas chờ BT nguội; trước đây HMI chỉ hiện "52 Đang reset dữ liệu").
+# Trước Z66 hộp đọc thẳng $816: còn sau khi Dừng mẻ và đè lên mặt đồng hồ của màn công nhân.
+CO_GOI_Y = '$815'
+GOI_Y_NGUOI = ('Drum hotter than charge temperature.\r\nGas stays off until BT cools, then re-lights.',
+               'Lồng nóng hơn nhiệt nạp.\r\nMáy tắt gas chờ BT nguội rồi tự mồi lửa lại.')
 
 
 def goi_y_do_thi(kit):
-    """Dòng gợi ý giữa vùng đồ thị (màn 2 + màn 21), mặt đặc màu thẻ để không lẫn vào lưới; chỉ hiện khi $816.0 = 1."""
+    """Dòng gợi ý giữa vùng đồ thị (màn 2 + màn 21), mặt đặc màu thẻ để không lẫn vào lưới: $815.0 gợi ý đồ thị, $815.1 chờ nguội."""
     from ui_kit_v28 import W
     kit.flush()
     n = 0
@@ -113,7 +119,9 @@ def goi_y_do_thi(kit):
         x, y, w, h = [int(float(W.getk(el, k) or 0)) for k in ('X', 'Y', 'Width', 'Height')]
         cx, cy = x + w // 2, y + h // 2
         kit.them_chu(sid, (cx - 220, cy - 24, cx + 220, cy + 24), GOI_Y_DO_THI[0], GOI_Y_DO_THI[1], 'nhan', 'ink-2', 'c',
-                     hien=(CO_DO_THI_TRONG, 1), mat='card')
+                     hien=(CO_GOI_Y + '.0', 1), mat='card')
+        kit.them_chu(sid, (cx - 220, cy - 24, cx + 220, cy + 24), GOI_Y_NGUOI[0], GOI_Y_NGUOI[1], 'nhan', 'ink-2', 'c',
+                     hien=(CO_GOI_Y + '.1', 1), mat='card')
         n += 1
     return n
 
@@ -631,10 +639,12 @@ MAU_LUOI = 15001063                     # GridColor của đồ thị 9.1 màn 2
 
 
 def gio_con_tro(kit, sid):
-    """Z56 (14/10/2026): đường 8 của đồ thị 9.1 đọc word 8 của bản ghi ($1708) = 10000 + giây rang (Lua lua_do_thi_gian.lua ghi).
-    Trục chung 0..350 (GlobeMinMax=1) -> giá trị >= 10000 nằm ngoài vùng vẽ; tô màu lưới, nét 1 cho chắc. Chạm đồ thị: con trỏ
-    chép giá trị tại điểm đó ra $1124, Lua giải ra $1125 phút / $1126 giây. Ô $1124..$1126 đo trống 14/10 (ZOOM89).
-    LocalDotNum8 = 0: DotNum của 9.1 CHIA giá trị (BT 1557 -> 155,7) — đường giờ là số nguyên thô."""
+    """Z56 (14/10/2026): đường 8 của đồ thị 9.1 đọc word 8 của bản ghi ($1708) = giây rang thô (Lua lua_do_thi_gian.lua ghi,
+    GIO_GOC = 0). Chạm đồ thị: con trỏ chép giá trị tại điểm đó ra $1124, Lua giải ra $1125 phút / $1126 giây. Ô $1124..$1126
+    đo trống 14/10 (ZOOM89). LocalDotNum8 = 0: DotNum của 9.1 CHIA giá trị (BT 1557 -> 155,7) — đường giờ là số nguyên thô.
+    15/10 (panel thật, thẻ 'Tại' luôn 00:00): nField = 7 thì Delta CHỈ chép con trỏ cho 7 đường đầu -> nField >= 8. Đường 8 trục
+    riêng 0..30000 (GlobeMinMax = 0, mỗi đường dùng LineCurveMin/Max riêng) -> giây rang nằm sát đáy, nét màu lưới. Bản vá này
+    đã nằm trong R0-1015-ZOOM99 (vá thẳng .dpa); 19/10 đưa vào nguồn để dựng lại không mất."""
     from ui_kit_v28 import W
     kit.flush()
     tim = [i for i, (e, _) in enumerate(W.elements_of(kit.ini, sid))
@@ -642,11 +652,17 @@ def gio_con_tro(kit, sid):
     if len(tim) != 1:
         raise SystemExit('Z56: cần đúng 1 đồ thị 9.1 chép BT ra $966 trên màn %s, thấy %d' % (sid, len(tim)))
     e = bytes(W.elements_of(kit.ini, sid)[tim[0]][0])
-    if W.getk(e, 'GlobeMinMax') != '1' or int(W.getk(e, 'CurveMax')) >= 10000:
-        raise SystemExit('Z56: trục đồ thị không còn 0..350 chung — giá trị giờ 10000+ có thể lọt vào vùng vẽ')
+    tren, duoi = W.getk(e, 'CurveMax'), W.getk(e, 'CurveMin')
+    if int(tren) >= 10000:
+        raise SystemExit('Z56: trục đồ thị không còn 0..350 — kiểm lại trước khi tách trục đường giờ')
+    lech = [n for n in range(1, 8) if (W.getk(e, 'LineCurveMin%d' % n), W.getk(e, 'LineCurveMax%d' % n)) != (duoi, tren)]
+    if lech:
+        raise SystemExit('Z56: đường %s có trục riêng khác trục chung — tắt GlobeMinMax sẽ làm lệch BT/ET' % lech)
     kit.op('set_prop', sid=sid, index=tim[0], props={'CurveEnable8': 1, 'LocalCurveAddr8': 1, 'MemPos8': 8, 'CurveWidth8': 1,
                                                     'CurveColor8': MAU_LUOI, 'LocalMemLen8': 1, 'LocalMemFmt8': 1,
-                                                    'LocalIntNum8': 5, 'LocalDotNum8': 0})
+                                                    'LocalIntNum8': 5, 'LocalDotNum8': 0,
+                                                    'nField': max(8, int(W.getk(e, 'nField') or 0)), 'GlobeMinMax': 0,
+                                                    'LineCurveMin8': 0, 'LineCurveMax8': 30000})
     kit.flush()
     kit.con_tro_do_thi(sid, tim[0], {8: '$1124'})
 
@@ -960,8 +976,17 @@ def lam(src, out):
     import ui_cot_phai as CP            # Z61 (14/10): dàn lại cột phải màn 2 (hàng ± 66, khe 14 / 6 / 8, ảnh nút vẽ lại) — SAU Z57
     print('Z61 cot phai man 2: %s' % CP.dung(kit))
     print('Z62 lop phu Tu dong len tren the con tro: %s' % T2.lop_phu_len_tren(kit))   # CUỐI: đổi thứ tự phần tử màn 2
+    import ui_the_num as TN             # Z63 (20/10): thẻ rộng + thước khi theo núm vặn — SAU Z61 (toạ độ thẻ hẹp) và Z62 (thứ tự lớp)
+    print('Z63 the rong theo num: %s' % TN.dung(kit))
+    import ui_sua_soat as SS             # Z66 (21/10): sửa lỗi soát tính năng panel thật (xoá hồ sơ, 'Trước', ô cảnh báo…) — TRƯỚC Z64
+    print('Z66 sua loi soat panel that: %s' % SS.dung(kit))
+    import ui_chon_ngon_ngu as CNN       # Z65 (21/10): cửa sổ chọn 14 ngôn ngữ có cờ (màn 37 từ 15, màn 38 từ 1) — TRƯỚC Z64
+    print('Z65 chon ngon ngu: %s' % CNN.dung(kit))
     kiem_nen_man_phu(kit)
     print('Z40 gac: khong con tro $600..$699; %d o dang dung trong $820..$919' % DK0.kiem_sach(kit))
+    import ui_da_ngon_ngu as DNN         # Z64 (20/10): thêm 12 khe ngôn ngữ (i18n/*.tsv) — CUỐI CÙNG: chép mọi chữ đã dựng xong
+    print('Z64 da ngon ngu: %s' % DNN.dung(kit))
+    print('Z67 mo ta phan tu cho nhat ky thao tac: %s' % SS.mo_ta(kit))   # SAU Z64: mô tả lấy chữ đã dịch của nhãn
     return kit.save(out)
 
 

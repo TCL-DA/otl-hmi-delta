@@ -1,0 +1,630 @@
+1	HINIHINTAY ANG KUMPIRMASYON
+2	Numeric keypad
+3	Naka-standby ang roaster
+4	Nagsisimula ang system
+5	OK lahat ng device - handa na ang roaster
+6	Nag-restart ang system
+7	Aktibo ang debug mode
+8	Binago ang Modbus ID - kailangang i-restart
+9	Binago ang Modbus baud rate - kailangang i-restart
+10	Aktibo ang PC control (Artisan)
+11	Naka-off ang PC control - bumalik sa HMI
+12	Handa na ang SD card
+13	Walang SD card o hindi mabasa
+14	Sini-sync ang real-time clock
+15	Binabasa ang mga petsa ng profile sa SD card
+16	Utos na preheat: nagsimula
+17	Lampas sa target ang BT - hinihintay lumamig
+18	Sinisindihan ang burner
+19	Bigo ang pagsindi - susubukan ulit
+20	Bigo ang pagsindi pagkatapos ng 3 subok
+21	Nakasindi ang burner - kumpirmado ang apoy
+22	Pinapainit hanggang target na temperatura
+23	Pinapanatili sa target na temperatura
+24	Lumipas ang 3 min - mababa pa ang BT
+25	Tapos ang preheat - naubos ang itinakdang oras
+26	Kinansela ang preheat mula sa HMI
+27	Lumampas ang preheat sa pinakamahabang oras
+28	Hindi tumataas ang BT nang 60 s habang tumataas ang ET
+29	Hindi tumutugon ang BT sensor pagkatapos ng 120 s - suriin ngayon
+30	Binawasan ang hangin para mapanatili ang init (burner sa maximum)
+31	Dinagdagan ang hangin para mailabas ang init (burner sa 0 %)
+32	Lumampas ang BT habang nagpe-preheat
+33	Feed-forward table: natutunan ang gas level para sa zone na ito
+34	Na-load mula SD ang preheat feed-forward table
+35	Na-save sa SD ang preheat feed-forward table
+36	Malamig ang drum (mas mababa ang ET kaysa BT)
+37	Mainit ang drum (mas mataas ang ET kaysa BT)
+38	Natutunan ang tugon ng burner para sa zone na ito
+39	Tapos ang paglamig - inihahanda ang pagsindi
+40	Hinihintay magtagpo ang ET at BT pagkatapos lumamig
+41	Nililinis ang combustion chamber bago sindihan
+42	Precision mode: pinapanatili ang target ±1 °C
+43	BABALA: mali ang estado ng preheat - pinilit sa ligtas na halaga
+44	Nawala ang apoy habang nagpapainit - sisindihan ulit
+45	BABALA: tumalon ang BT / ET nang higit 50 °C sa 5 s
+46	Naka-standby ang roast program
+47	Nire-reset ang data para sa bagong batch
+48	Hinihintay lumamig ang BT bago sindihan ulit
+49	Hinihintay ang flame signal
+50	Hinihintay maabot ng BT ang charge temperature
+51	Hinihintay ang utos na charge
+52	Hinihintay ang TP (charge hanggang TP)
+53	Hinihintay ang DE (pagdilaw)
+54	Hinihintay ang FCs (first crack)
+55	Nagsimula ang development phase
+56	Ibinubuhos ang beans sa cooling tray
+57	Paglamig: umaandar ang mixer at cooling fan
+58	Inilalabas ang beans mula sa cooling tray
+59	Loop state 1
+60	Loop state 2
+61	Tumatakbo ang auto roast (profile)
+62	Tumatakbo ang manual roast (nire-record)
+63	Naabot ang TP
+64	Naabot ang DE (pagdilaw)
+65	Naabot ang FCs (first crack)
+66	Naabot ang drop
+67	Bukas ang charge door
+68	Sarado ang charge door
+69	Bukas ang drum door
+70	Sarado ang drum door
+71	Bukas ang tray door
+72	Sarado ang tray door
+73	Awtomatikong gas calibration ayon sa temperatura
+74	Inaayos ng RoR controller ang gas
+75	Nagsimula ang roast timer
+76	Tapos ang roast
+77	Nilo-load ang profile mula SD
+78	Na-load ang profile
+79	Bigo ang pag-load ng profile (sira o walang file)
+80	Sine-save ang profile sa SD
+81	Na-save ang profile
+82	Bigo ang pag-save ng profile
+83	Binubura ang profile
+84	Nabura ang profile
+85	Bigo ang pagbura ng profile
+86	Binubura ang lahat ng profile
+87	Nagsimula ang roast log (CSV)
+88	Isinusulat ang roast log (1 s)
+89	Sarado ang roast log
+90	Na-load ang vacuum table (/pid_ff.txt)
+91	Na-save ang vacuum table (/pid_ff.txt)
+92	Na-load ang preheat table (/ph_ff.txt)
+93	Na-save ang preheat table (/ph_ff.txt)
+94	Napili ang profile slot
+95	Naipadala sa HMI ang mga petsa ng profile
+96	Bigo ang pag-load: walang .csv o .txt na file
+97	Normal ang vacuum controller
+98	Hangin +1 hakbang (mababa ang vacuum)
+99	Hangin -1 hakbang (mataas ang vacuum)
+100	Tumalon ang hangin sa natutunang halaga
+101	Vacuum table: may bagong natutunan
+102	Vacuum table: na-update ang entry
+103	Puno ang vacuum table (50 entry)
+104	Nagsimula ang vacuum auto-tuning
+105	Maghihintay ng 15 s bago ang air sweep
+106	Air sweep 0-100 % bawat 1 %
+107	Tapos ang vacuum auto-tuning - na-save sa SD
+108	Kinansela ang vacuum auto-tuning mula sa HMI
+109	Na-reset ang vacuum controller (binago ang setpoint)
+110	Limitado ang vacuum setpoint sa 90-250 Pa
+111	Naka-off ang vacuum controller - direktang kontrol ng hangin
+112	Naka-on ang vacuum controller
+113	Utos ng HMI: simulan ang batch
+114	Utos ng HMI: burner on / off
+115	Utos ng HMI: charge
+116	Utos ng HMI: drop
+117	Utos ng HMI: alisan ang tray
+118	Utos ng HMI: paglamig
+119	Utos ng HMI: loader
+120	Utos ng HMI: destoner
+121	Utos ng HMI: afterburner
+122	Utos ng HMI: i-save ang profile
+123	Utos ng HMI: preheat
+124	Utos ng PC: pagsindi
+125	Utos ng PC: charge
+126	Utos ng PC: drop
+127	Utos ng PC: alisan ang tray
+128	Utos ng PC: paglamig
+129	Na-update ang BT setpoint
+130	Na-update ang vacuum setpoint
+131	Binago ang parameter ($M)
+132	Hiniling na i-reload ang listahan ng profile
+133	Naka-on ang burner relay
+134	Naka-off ang burner relay
+135	Kumpirmado ang flame signal
+136	Nawala ang flame signal
+137	Tumataas ang gas (limitado ang bilis)
+138	Bumababa ang gas (limitado ang bilis)
+139	Limitado ang gas ng maximum ng HMI
+140	Pinagmulan ng gas: manual knob
+141	Pinagmulan ng gas: PC (Artisan)
+142	Pinagmulan ng gas: auto profile
+143	Pinagmulan ng gas: preheat
+144	Naka-on ang drum relay
+145	Naka-off ang drum relay
+146	Naipadala sa inverter ang bilis ng drum
+147	Pinagmulan ng hangin: manual knob
+148	Pinagmulan ng hangin: PC (Artisan)
+149	Pinagmulan ng hangin: vacuum controller
+150	Pinagmulan ng hangin: preheat
+151	Tumatakbo ang auto-close timer ng charge door
+152	Tumatakbo ang auto-close timer ng drum door
+153	Tumatakbo ang auto-close timer ng tray door
+154	Naka-on ang paglamig at mixer
+155	Naka-off ang paglamig at mixer
+156	Tumatakbo ang cooling timer
+157	Naka-on ang afterburner relay
+158	Naka-off ang afterburner relay
+159	Delay bago umandar ang afterburner
+160	Bukas ang mahabang discharge cylinder
+161	Sarado ang mahabang discharge cylinder
+162	Naka-on ang loader
+163	Naka-off ang loader
+164	Tumatakbo ang loader timer
+165	Tumatakbo ang paglilinis ng loader
+166	Naka-on ang destoner
+167	Naka-off ang destoner
+168	Tumatakbo ang destoner timer
+169	Naka-standby ang auto loader
+170	Tumatakbo ang auto loader
+171	Hinihintay ng loader ang target na timbang
+172	Loader: naabot ang target na timbang
+173	Loader: bigo o naubos ang oras
+174	Naka-on ang auto bin fill
+175	Naka-off ang auto bin fill
+176	Tumatakbo ang auto bin fill timer
+177	Valid ang data ng timbangan
+178	Hindi valid ang data ng timbangan (error sa pagbasa)
+179	Negatibo ang timbangan (hindi naka-zero)
+180	Timbang lampas sa mataas na threshold
+181	Timbang lampas sa katamtamang threshold
+182	Timbang lampas sa mababang threshold
+183	Timbang pasok sa tolerance (mataas)
+184	Timbang pasok sa tolerance (katamtaman)
+185	Timbang pasok sa tolerance (mababa)
+186	Normal ang BT
+187	Normal ang ET
+188	PANGANIB: BT lampas 250 °C - naka-off ang gas
+189	PANGANIB: ET lampas 350 °C - naka-off ang gas
+190	Hindi valid ang BT (0 o abnormal)
+191	Hindi valid ang ET (0 o abnormal)
+192	Masyadong malaki ang agwat ng BT / ET (posibleng sira ang sensor)
+193	Vacuum lampas sa maximum (maxPT)
+194	Vacuum mas mababa sa minimum (minPT)
+195	Sumisipsip ng init ang drum (patag ang BT, tumataas ang ET)
+196	Huminto ang RoR ng BT
+197	Lumampas ang BT habang preheat o roast
+198	Modbus fault: HMI
+199	Modbus fault: BT sensor
+200	Modbus fault: ET sensor
+201	Modbus fault: drum inverter
+202	Modbus fault: air inverter
+203	Modbus fault: IO relay module
+204	Modbus fault: vacuum sensor
+205	Modbus CRC error (ingay sa linya)
+206	Modbus timeout sa pagsagot
+207	Sagot ng Modbus mula sa maling ID
+208	Hindi suportado ng device ang Modbus function
+209	Hindi valid ang Modbus register address
+210	Hindi valid ang Modbus data value
+211	Internal na sira ng Modbus device
+212	Bigo ang utos na i-restart ang HMI
+213	Bigo ang pagsulat ng bilis ng drum sa inverter
+214	Bigo ang pagsulat ng hangin sa inverter
+215	Sinusuri ang koneksyon ng HMI
+216	Nakakonekta ang HMI
+217	BIGO ang HMI - suriin ang kable
+218	Sinusuri ang BT sensor
+219	Nakakonekta ang BT sensor
+220	BIGO ang BT sensor - suriin ang RS485 cable
+221	Sinusuri ang ET sensor
+222	Nakakonekta ang ET sensor
+223	BIGO ang ET sensor - suriin ang RS485 cable
+224	Sinusuri ang air inverter
+225	Nakakonekta ang air inverter
+226	BIGO ang air inverter - suriin ang RS485 cable
+227	Sinusuri ang drum inverter
+228	Nakakonekta ang drum inverter
+229	BIGO ang drum inverter - suriin ang RS485 cable
+230	Sinusuri ang IO relay module
+231	Nakakonekta ang IO relay module
+232	BIGO ang IO relay module - suriin ang RS485 cable
+233	Sinusuri ang SD card
+234	OK ang SD card
+235	Hindi aktibo ang RoR controller
+236	Aktibo ang RoR controller
+237	Dinagdagan ang gas para tumaas ang RoR
+238	Binawasan ang gas para bumaba ang RoR
+239	Hinihintay maging stable pagkatapos baguhin ang gas
+240	Nauuna ang ET sa BT (normal na antala 5-15 s)
+241	Huminto ang RoR ng BT - dinagdagan ang gas
+242	Hula: lalampas ang BT sa target
+243	Bumabagal ang RoR - pinanatili ang gas
+244	BABALA: biglang bumabagsak ang RoR ng BT
+245	Natutunan ang gas level (malamig na drum) para sa zone na ito
+246	Natutunan ang gas level (mainit na drum) para sa zone na ito
+247	Na-update ang tugon ng burner para sa zone na ito
+248	Paglamig: dinagdagan ang hangin para ilabas ang init
+249	Paglamig: binawasan ang hangin (masyadong mabilis lumamig)
+250	Pag-init: dinagdagan ang gas (mabagal ang RoR)
+251	Pag-init: binawasan ang gas (mabilis ang RoR)
+252	Pag-init: binawasan ang hangin para mapanatili ang init (gas nasa maximum na)
+253	Pag-init: dinagdagan ang hangin para ilabas ang sobrang init (gas nasa 0 % na)
+254	Hold: inaayos ang gas para maging stable ang BT
+255	Hold: inaayos ang hangin para tumulong sa stability
+256	Stable ang BT sa target; nire-record ang data
+257	Na-save ang estado ng vacuum regulator bago mag-preheat
+258	Ibinalik ang estado ng vacuum regulator pagkatapos ng preheat
+259	Bigo ang pag-load ng profile: wala / mali ang CHARGE BT
+260	Bigo ang pag-load ng profile: walang TP
+261	Bigo ang pag-load ng profile: walang DROP o masyadong maikli ang roast
+262	Bigo ang pag-load ng profile: wala / mali ang DROP BT
+263	Bigo ang pag-load ng profile: mali ang TXT profile properties
+264	FIRE ALARM: BT lampas 250 °C - pinatay agad ang burner
+265	PANGANIB: hindi makontrol ang temperatura
+266	Sira sa gas system - suriin ang valve at gas line
+267	Kritikal na sira ng BT sensor - suriin o palitan
+268	Kritikal na sira ng ET sensor - suriin o palitan
+269	Sira ang drum inverter - suriin ang power at koneksyon
+270	Sira ang air inverter - suriin ang power at koneksyon
+271	Sira ang IO relay module - suriin ang kable
+272	Sira ang SD card - suriin o palitan ang card
+273	Bigo ang pagsindi ng burner nang 3 beses - suriin ang gas at burner
+274	Kritikal na sira ng auto loader
+275	Sira ang vacuum system - suriin ang pressure sensor
+276	FIRE ALARM: BT tumataas nang higit 500 °C/min - pinatay ang burner
+277	Masyadong matagal hinintay ang apoy - pinutol ang gas, kinansela ang batch
+278	Hindi nahuli ang TP - kinuha ang TP sa pinakamababang reading (tantya)
+279	Masyadong mahaba ang development - suriin ang drop temperature
+280	Hindi nagsara ang drop door - huminto, walang bagong charge
+281	Nagpe-preheat - kinansela ang air auto-tuning
+282	Puno ang air feed-forward table - kulang ang sweep data
+283	Huminto ang BT malapit sa drop temperature - nagdadagdag ng gas
+284	Gas nasa max, hindi tumataas ang BT - suriin ang gas / burner, isaalang-alang ang manual drop
+285	Hindi pa naka-setup ang makina - Expert: Settings > System > Machine
+286	Tinanggihan ang setup - pinanatili ang dating setup
+287	Roast lampas 50 min - unang 50 min lang ang naka-save; hindi kusang magda-drop ang AUTO
+288	# = labas sa pinapayagang saklaw
+289	--:-- at --
+290	0 = walang awtomatikong paglamig
+294	100 % = kapareho ng profile
+297	2 Expert · 1 Standard · 0 off¶PIN 1000 ... 65535
+298	5 maling PIN - naka-lock 30 s.
+299	Ang # sa isang value box ay nangangahulugang labas sa pinapayagang saklaw ang naka-save na halaga. I-tap ang box at maglagay ng halagang pasok sa saklaw na nakasulat sa tabi nito.
+300	Account
+301	Kumpirmahin
+302	Aktwal
+303	Aktibo
+304	Address ng makinang ito sa PC link (Artisan, OTL Roast Lab). Dapat kapareho ng nasa PC software.
+305	Ayusin
+306	Pagkatapos ng drop, tuloy ang afterburner nang ganito katagal para sunugin ang natitirang usok, saka mag-o-off. 0 = off agad sa drop.
+307	Pagkatapos ng Start, naka-off ang gas hanggang bumaba ang BT nang ganito sa ilalim ng charge temperature. Saka sisindi ulit ang burner at magpapainit hanggang charge.
+308	Afterburner
+309	Temperatura ng pag-on ng afterburner (°C)
+310	Afterburner pagkatapos ng drop (s)
+311	Hangin‖Air
+312	Sumusunod ang hangin sa vacuum setpoint (Pa)
+313	Auto-tuning ng air PID
+314	Tumatakbo ang air PID tuning
+315	Tinutukoy ng air sweep ang mga parameter.
+316	Alarma
+317	lahat
+318	Pinapayagang saklaw
+319	Pinapayagang saklaw 150 … 230 °C
+320	Pinapayagang saklaw 2 … 60 min
+321	Sa
+322	Auto
+323	Bilang ng ulit ng auto batch
+324	Auto charge: bubukas ang charge door kapag ang BT ay nasa ± ng halagang ito mula sa charge temperature. Mas malaki: mas maagang charge, hindi gaanong eksakto.
+325	Limit ng auto gas correction pagkatapos ng FCs (%)
+326	Limit ng auto gas correction bago ang DE (%)
+327	Limit ng auto gas correction mula DE hanggang FCs (%)
+328	Auto gas off sa drop / stop
+329	Auto loader
+330	Auto loading
+331	AUTO ROAST
+332	Auto roast lamang
+333	AUTO roast lamang. Kapag lumayo ang BT sa naka-save na profile, unti-unting nagdadagdag o nagbabawas ng gas ang makina. Ito ang pinakamalaking pagtatama bago ang DE (pagdilaw). Mas mataas: mas malapit sa curve, pero mas umuuga ang gas.
+334	AUTO roast na may auto loader: bilang ng batch na sunud-sunod iro-roast. Bumababa pagkatapos ng bawat batch; sa 1, hihinto ang makina pagkatapos ng drop.
+335	Auto roast ≥ 2 batch: mag-load pagkatapos ng DE
+336	Auto na pag-alis sa tray pagkatapos lumamig
+337	Kusang mag-on bago alisan ang tray
+338	Kusang mag-on habang nagro-roast
+339	Auto: ang makina ang nagtatakda ng gas, hangin, drum
+340	Pantulong
+341	Mga pantulong na device
+342	Hinihintay kumpirmasyon · code‖Hintay kumpirma · code
+343	Bumalik
+344	Sirang profile
+345	Batch / profile
+346	May batch na tumatakbo‖Batch aktibo
+347	Data ng batch
+348	Tapos ang batch
+349	May batch: naka-lock ang pagpili
+350	Mas mababa sa minimum: titigil ang sequence
+351	NAWALA ANG KONEKSYON SA BOARD
+352	Browning
+353	Browning phase.¶Bantayan ang first crack.
+354	BT / ET read register
+355	Setpoint ng BT controller (°C)
+356	BT setpoint register
+358	Kanselahin
+359	Palitan ang aking PIN
+360	Charge
+361	Tagal ng bukas na charge door (s)
+362	Charge temp.
+363	Tolerance ng charge temperature (°C)
+364	Charge → DE
+365	Charge → Drop
+366	Tsart
+367	Nagre-record ang tsart bago mismo ang charge.
+368	Linisin ang tray¶bago ang susunod na batch.
+369	Isara
+370	Ihambing
+371	Control knobs (VR)
+372	Kontrol sa HMI
+373	Paglamig
+374	Cooling¶fan
+375	Paglamig pagkatapos ng drop (s)
+376	Lumalamig sa tray.
+377	Tagal ng bukas na tray door (s)
+378	Kritikal na alarma
+379	Kasalukuyan
+380	Kasalukuyang batch
+381	Mali ang kasalukuyang PIN.
+382	Petsa at oras
+384	Burahin
+385	Burahin lahat
+386	Burahin lahat ng profile?
+387	Burahin ang profile?
+388	Buburahin ang lahat ng 30 profile at pangalan.
+389	Destoner
+390	Maagang pag-on ng destoner (s)
+391	Tagal ng takbo ng destoner (s)
+392	DEV
+393	Development
+394	Ipinapakita hanggang¶makumpirma.
+395	Drop
+396	Bukas ang drop door
+397	Drum
+398	Drum¶drop
+399	Drum + exhaust fan
+400	Tagal ng bukas na drum door (s)
+401	Pinapainit ang drum.¶Hintayin ang utos na charge.
+402	Pagpapatuyo‖Pagtuyo
+403	Drying phase.¶Huwag buksan ang mga pinto.
+404	Habang nagro-roast, kusang nag-o-on ang afterburner kapag naabot ng BT ang temperaturang ito. Mas mababa: mas maagang nasusunog ang usok, mas maraming gas.
+405	Maagang paglamig (°C)
+406	Ilagay ang PIN para paandarin ang roaster.
+407	Ilagay ang code mula sa OTL:
+409	Expert
+410	Nawala ang Expert PIN?
+411	External relay module
+413	FCs → Drop
+414	Tagal ng hihip ng feeder (s)
+415	First crack.¶Manatili sa makina - malapit na ang drop.
+416	May apoy
+417	Nakalimutan ang PIN? Tanungin ang manager.
+418	Gas
+419	Gas %
+420	Gas + hangin
+421	Gas level habang umiinit ulit ang drum hanggang charge temperature. Mas mataas: mas maikling paghihintay sa pagitan ng batch, pero mas madaling lumampas.
+422	Gas off sa drop¶at sa pagtigil ng program
+423	Baba ng temperatura para i-on ulit ang gas (°C)
+424	Mag-o-off ang gas
+425	Mananatiling ON ang gas
+426	Gas valve
+427	Gas habang pinapainit para sa charge (%)
+428	Gas, hangin, drum: manual na kontrol.
+429	Gas, hangin: awtomatiko;¶drum: manual.
+430	Gas: awtomatikong kontrol.
+431	Gabay
+432	Gabay · Charge, destoner
+433	Gabay · Controller, burner
+434	Gabay · Mga pinto, gas offset
+435	Gabay · Timbangan at loader
+436	Antas ng init
+437	Painitin
+438	Progreso ng preheat
+439	Painit
+440	Pinapainit ang drum
+441	Preheat
+442	Itago ang PIN
+443	Kasaysayan
+444	Gaano katagal bukas ang charge door habang bumabagsak ang beans sa drum; saka kusang magsasara. Masyadong maikli: may maiiwang beans sa hopper. Masyadong mahaba: lalabas ang init sa bukas na pinto.
+445	Gaano katagal bukas ang tray door para itulak palabas ang malamig na beans; saka kusang magsasara. Itakda nang sapat para maubos ng mixer ang buong tray.
+446	Gaano katagal tatakbo ang destoner sa cooling sequence; saka kusang titigil. 0 = hindi kusang aandar ang destoner.
+447	Gaano katagal bukas ang drum door sa drop para mahulog lahat ng beans sa tray; saka kusang magsasara. Masyadong maikli: may maiiwang beans sa drum at masusunog sa susunod na batch.
+448	I = on · O = off
+449	Sindihan
+450	Sumisindi‖Sindi
+451	Sinisindihan ang burner…
+452	Bigo ang pagsindi (code 25).¶Suriin ang gas supply at flame sensor, saka i-restart ang preheat.
+453	Sira sa pagsindi - suriin ang gas supply
+454	Knob
+455	Sira ang knob: gamitin ang +/− button
+456	WIKA
+457	Pinakamalaking gas correction pagkatapos ng FCs, habang development. Nagtatama ang makina bawat 5 %. Ang malaking halaga ay nagpapatalon sa gas sa dulo ng roast; panatilihing mababa para stable ang pagtatapos.
+458	Pinakamalaking gas correction mula DE (pagdilaw) hanggang FCs (first crack). Taasan kung laging nahuhuli ang roast sa profile sa phase na ito; babaan kung paakyat-baba ang gas.
+459	Limitado sa basa ng timbangan
+460	Mag-load muna ng profile sa Profiles.
+461	Load bawat batch (kg)
+462	Na-load
+463	Loader
+464	Humihinto ang loader sa itinakdang timbang
+465	Naka-lock
+466	NAKA-LOCK
+467	Naka-lock habang may batch
+468	Mag-log out
+469	Pinakamahabang oras ng loader pagkatapos i-on; saka kusang titigil. Sa auto loading, ang paghinto dahil sa oras bago maabot ang timbang ay magbibigay ng loader fault. Itakda sa 0 para walang limit.
+470	Mababa - punuin
+471	Makina
+472	Hindi pa naka-setup ang makina: buksan ng Expert ang Settings › System › Machine
+473	Pamahalaan
+474	Manual
+475	manual (°C)
+476	MANUAL ROAST
+477	Maximum na gas limit (%)
+478	Pinakamababang natitirang timbang na ilo-load (kg)‖Min. natitirang timbang (kg)
+479	Mixer
+480	Modbus ID 7: drum / fan, mixer
+481	Modbus register ng BT controller na tumatanggap ng setpoint. Factory setting: baguhin lang kung hawak ang manual ng controller.
+482	Modbus register na binabasa ng board mula sa BT at ET temperature controller. Factory setting: baguhin lang kapag nagpalit ng modelo ng controller.
+483	Kailangan ang external relay module
+484	Bago
+485	Magkaiba / masyadong maikli ang bagong PIN.
+486	Susunod
+487	Susundin ng susunod na batch ang napiling profile.
+488	Walang kritikal na alarma¶na hinihintay kumpirmahin.
+489	Walang apoy
+490	Walang hintay sa flame signal;¶gas limit 50 %
+491	Walang profile
+492	Walang na-load na profile‖Walang profile
+493	Wala
+494	Hindi na-load
+495	Hindi pa naka-save
+496	Hindi na-save: kailangan ng relay ang mixer
+497	Hindi na-save: walang gas knob
+498	Hindi na-save: ihinto ang makina
+499	Paalala
+500	Para sa premix burner: hindi hinihintay ng roast ang flame signal at limitado ang gas sa 50 %. Itakda ayon sa burner ng makina.
+501	On: nag-o-off ang burner sa drop at kapag huminto ang program. Off: nananatili ang apoy para mainit ang drum sa susunod na batch.
+502	On: kusang inaayos ng exhaust fan ang sarili para hawakan ang vacuum setpoint (Pa) sa operate screen. Off: tumatakbo ang fan sa air % setpoint.
+503	Buksan ang menu
+504	Buksan ang preheat
+505	Buksan ang report
+506	Operate
+507	Log ng operasyon
+508	Mga operasyon
+509	OTL code
+510	Higit 100 % = mas matagal
+511	I-overwrite
+512	I-overwrite ang profile?
+513	Ang I-overwrite ay sisimulan na ang batch.
+514	Report ng panel
+515	System menu ng panel
+516	Mga parameter
+517	PC control
+518	PC Modbus baud rate
+519	PC Modbus slave ID
+520	Kinokontrol ng PC/app ang gas, hangin, drum sa labas ng Auto
+521	Phase
+522	Hindi pa naaabot na phase:
+523	Gamit na ang PIN.
+524	Napalitan ang PIN.
+525	Pag-recover ng PIN - tawagan ang OTL
+526	Preheat
+527	Oras ng preheat (min)
+528	Nagpe-preheat
+529	Premix burner
+530	Pindutin ang Simulan ang batch.
+531	Pressure sensor + air PID (air inverter RS485 ID 5)
+532	Mababang limit ng pressure sensor (Pa)
+533	Mataas na limit ng pressure sensor (Pa)
+534	Profile
+535	profile
+536	Inihahambing na profile
+537	Mga profile
+538	Mga profile · Batch vs. profile
+539	Mga profile · pahina 1/3
+540	Mga profile · pahina 2/3
+541	Mga profile · pahina 3/3
+542	Progreso
+543	Pagbasa sa % column
+544	Handa
+545	Handa nang mag-roast
+546	Recipe values:¶Expert mode lamang.
+547	Recipe values: Expert mode lamang.
+548	I-refresh
+549	Tinanggihan: magtira ng isang Expert.
+550	Tinanggihan: PIN 1000 ... 65535.
+551	Tinanggihan: gamit na ang PIN.
+552	Ulitin
+553	I-report ang code na ito sa OTL:
+554	Mag-restart kapag¶BT o ET > 80 °C
+555	Roast log
+556	Yugto ng roast
+557	Kusang tumatakbo sa cooling sequence
+558	I-save
+559	Na-save
+560	Timbangan
+561	Nag-i-scale ng gas valve: ang 100 % na utos ng gas ay nagbubukas ng valve hanggang dito lang. Sa AUTO roast, ang limit na naka-save sa profile ang masusunod kung mas mababa.
+562	Liwanag ng screen
+563	Naka-lock ang screen
+564	Napiling profile
+565	Hiwalay na relay ng mixer
+566	Kailangan ng service access
+567	Set
+568	Itakda ang petsa at oras
+569	Setpoint (SV) na isinusulat ng board sa BT temperature controller at ipinapadala sa PC software.
+570	Settings
+571	Settings ·¶Charge, destoner
+572	Settings ·¶Controller, burner
+573	Settings ·¶Mga pinto, gas offset
+574	Settings · Mga account
+575	Settings · Makina
+576	Settings · Preheat
+577	Settings · Timbangan at loader
+578	Settings · System
+579	Ipakita ang PIN
+580	Naka-sign in
+581	Bilis ng PC link. Dapat kapareho ng nasa PC software. Walang data sa PC pagkatapos baguhin: i-restart ang makina.
+582	Standard
+583	Simulan ang batch
+584	Simulan ang batch: titigil ang preheat, hindi babaguhin ang gas. Naka-block habang air PID tuning.
+585	Simulan ang preheat
+586	Simulan ang tuning
+587	Ihinto ang preheat
+588	Ihinto ang program
+589	Ihinto ang tuning
+590	Huminto
+591	Hihinto sa target¶na timbang o oras
+592	Sapat
+593	Lumipat sa AUTO ROAST
+594	Lumipat sa MANUAL ROAST
+595	System
+596	Talahanayan‖Talaan
+597	I-tap para ilagay ang PIN
+598	Target
+599	Target na temperatura (°C)
+600	Pansamantalang PIN (user 1):
+601	Pansamantalang PIN - palitan ngayon.
+602	Ang # na simbolo
+603	Nire-record ang batch bilang profile.
+604	Aandar ang cooling fan at mixer nang ganitong °C bago ang drop temperature, para umiihip na ang tray pagdating ng beans. 0 = off.
+605	Aandar ang destoner nang ganitong segundo bago matapos ang paglamig, para buong bilis ito pagbukas ng tray door.
+606	Batch na ito
+607	Hindi na ito maibabalik.
+608	Dito sine-save ang manual batch na ito.
+609	Kabuuang oras ng roast
+610	Tray¶door
+611	Mode ng pag-alis sa tray
+612	Subukan ulit sa (s):
+613	Mas mababa sa 100 % = mas maikli
+614	Na-unlock. Pansamantalang PIN:
+615	Ina-update bawat segundo¶habang bukas ang screen.
+616	User
+617	Mga account at password
+618	Listahan ng user - Expert lamang
+619	Vacuum
+620	Vacuum control
+621	Kontrol ng vacuum pressure
+622	Valid
+623	Tingnan ang mga lumang batch
+624	Maghintay
+625	Timbang sa timbangan (kg)
+626	Kapag naabot ng loading ang target na timbang at higit pa rito ang nasa timbangan, normal na hihinto ang loader. Kapag ganito o mas mababa, halos ubos na ang bin: patuloy na hihipan ng loader para malinis ang tubo.
+627	Walang timbangan: tatakbo¶ayon sa itinakdang segundo
+628	Maling code.
+629	Maling PIN - subukan ulit.
+631	‹ Set
+632	Hangin %
+635	Drum %
+637	Min
+638	Seg
+639	Pag-init
+640	Mas mainit ang drum kaysa charge temperature.¶Patay ang gas hanggang lumamig ang BT, saka sisindi ulit.
+641	Pinapalamig ang drum
+642	Mas mainit ang drum kaysa charge.¶Patay ang gas hanggang lumamig.
+643	Papalitan lang ang lumang data sa charge.

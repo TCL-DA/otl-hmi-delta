@@ -1,0 +1,630 @@
+1	MENUNGGU KONFIRMASI
+2	Papan angka
+3	Mesin sangrai siaga
+4	Sistem sedang dinyalakan
+5	Semua perangkat OK - mesin sangrai siap
+6	Sistem dinyalakan ulang
+7	Mode debug aktif
+8	ID Modbus diubah - perlu restart
+9	Baud rate Modbus diubah - perlu restart
+10	Kontrol PC (Artisan) aktif
+11	Kontrol PC mati - kontrol kembali ke HMI
+12	Kartu SD siap
+13	Kartu SD tidak ada atau tidak terbaca
+14	Menyinkronkan jam waktu nyata
+15	Memindai tanggal profil di kartu SD
+16	Perintah pemanasan awal: dimulai
+17	BT di atas target - menunggu turun
+18	Menyalakan burner
+19	Penyalaan gagal - mencoba lagi
+20	Penyalaan gagal setelah 3 kali
+21	Burner menyala - sinyal api terkonfirmasi
+22	Memanaskan ke suhu target
+23	Menahan di suhu target
+24	3 menit berlalu - BT di bawah target
+25	Pemanasan awal selesai - waktu habis
+26	Pemanasan awal dibatalkan dari HMI
+27	Pemanasan awal melewati waktu maksimum
+28	BT tidak naik selama 60 s sementara ET naik
+29	Sensor BT tidak merespons setelah 120 s - periksa sekarang
+30	Aliran udara dikurangi untuk menahan panas (burner maksimum)
+31	Aliran udara dinaikkan untuk membuang panas (burner 0 %)
+32	BT melewati target saat pemanasan awal
+33	Tabel feed-forward: level gas dipelajari untuk zona ini
+34	Tabel feed-forward pemanasan dimuat dari SD
+35	Tabel feed-forward pemanasan disimpan ke SD
+36	Drum dingin terdeteksi (ET di bawah BT)
+37	Drum panas terdeteksi (ET di atas BT)
+38	Respons burner dipelajari untuk zona ini
+39	Pendinginan selesai - menyiapkan penyalaan
+40	Menunggu ET dan BT menyatu setelah pendinginan
+41	Membersihkan ruang bakar sebelum penyalaan
+42	Mode presisi: menahan target ±1 °C
+43	PERINGATAN: status pemanasan salah - diatur ke nilai aman
+44	Api padam saat memanaskan - menyalakan ulang
+45	PERINGATAN: BT / ET melonjak lebih dari 50 °C dalam 5 s
+46	Program sangrai siaga
+47	Mengatur ulang data untuk batch baru
+48	Menunggu BT turun sebelum menyala ulang
+49	Menunggu sinyal api
+50	Menunggu BT mencapai suhu charge
+51	Menunggu perintah charge
+52	Menunggu TP (charge ke TP)
+53	Menunggu DE (menguning)
+54	Menunggu FCs (first crack)
+55	Fase development dimulai
+56	Menuang biji ke baki pendingin
+57	Pendinginan: pengaduk dan kipas pendingin jalan
+58	Mengeluarkan biji dari baki pendingin
+59	Status loop 1
+60	Status loop 2
+61	Sangrai otomatis (profil) berjalan
+62	Sangrai manual (merekam) berjalan
+63	TP tercapai
+64	DE (menguning) tercapai
+65	FCs (first crack) tercapai
+66	Drop tercapai
+67	Pintu charge terbuka
+68	Pintu charge tertutup
+69	Pintu drum terbuka
+70	Pintu drum tertutup
+71	Pintu baki terbuka
+72	Pintu baki tertutup
+73	Kalibrasi gas otomatis menurut suhu
+74	Kontroler RoR menyesuaikan gas
+75	Timer sangrai dimulai
+76	Sangrai selesai
+77	Memuat profil dari SD
+78	Profil dimuat
+79	Gagal memuat profil (file rusak atau tidak ada)
+80	Menyimpan profil ke SD
+81	Profil tersimpan
+82	Gagal menyimpan profil
+83	Menghapus profil
+84	Profil terhapus
+85	Gagal menghapus profil
+86	Menghapus semua profil
+87	Log sangrai (CSV) dimulai
+88	Menulis log sangrai (1 s)
+89	Log sangrai ditutup
+90	Tabel vakum dimuat (/pid_ff.txt)
+91	Tabel vakum disimpan (/pid_ff.txt)
+92	Tabel pemanasan dimuat (/ph_ff.txt)
+93	Tabel pemanasan disimpan (/ph_ff.txt)
+94	Slot profil dipilih
+95	Tanggal profil dikirim ke HMI
+96	Gagal memuat: tidak ada file .csv atau .txt
+97	Kontroler vakum normal
+98	Udara +1 langkah (vakum terlalu rendah)
+99	Udara -1 langkah (vakum terlalu tinggi)
+100	Udara langsung ke nilai tabel
+101	Tabel vakum: entri baru dipelajari
+102	Tabel vakum: entri diperbarui
+103	Tabel vakum penuh (50 entri)
+104	Penyetelan otomatis vakum dimulai
+105	Menunggu 15 s sebelum sapuan udara
+106	Menyapu udara 0-100 % per 1 %
+107	Penyetelan vakum selesai - disimpan ke SD
+108	Penyetelan vakum dibatalkan dari HMI
+109	Kontroler vakum direset (setpoint berubah)
+110	Setpoint vakum dibatasi 90-250 Pa
+111	Kontroler vakum mati - kontrol udara langsung
+112	Kontroler vakum aktif
+113	Perintah HMI: mulai batch
+114	Perintah HMI: burner nyala / mati
+115	Perintah HMI: charge
+116	Perintah HMI: drop
+117	Perintah HMI: kosongkan baki
+118	Perintah HMI: pendinginan
+119	Perintah HMI: loader
+120	Perintah HMI: destoner
+121	Perintah HMI: afterburner
+122	Perintah HMI: simpan profil
+123	Perintah HMI: pemanasan awal
+124	Perintah PC: penyalaan
+125	Perintah PC: charge
+126	Perintah PC: drop
+127	Perintah PC: kosongkan baki
+128	Perintah PC: pendinginan
+129	Setpoint BT diperbarui
+130	Setpoint vakum diperbarui
+131	Parameter ($M) diubah
+132	Muat ulang daftar profil diminta
+133	Relai burner nyala
+134	Relai burner mati
+135	Sinyal api terkonfirmasi
+136	Sinyal api hilang
+137	Gas naik (laju dibatasi)
+138	Gas turun (laju dibatasi)
+139	Gas dibatasi maksimum HMI
+140	Sumber gas: knob manual
+141	Sumber gas: PC (Artisan)
+142	Sumber gas: profil otomatis
+143	Sumber gas: pemanasan awal
+144	Relai drum nyala
+145	Relai drum mati
+146	Kecepatan drum dikirim ke inverter
+147	Sumber udara: knob manual
+148	Sumber udara: PC (Artisan)
+149	Sumber udara: kontroler vakum
+150	Sumber udara: pemanasan awal
+151	Timer tutup otomatis pintu charge berjalan
+152	Timer tutup otomatis pintu drum berjalan
+153	Timer tutup otomatis pintu baki berjalan
+154	Pendinginan dan pengaduk nyala
+155	Pendinginan dan pengaduk mati
+156	Timer pendinginan berjalan
+157	Relai afterburner nyala
+158	Relai afterburner mati
+159	Tunda mulai afterburner
+160	Silinder buang panjang terbuka
+161	Silinder buang panjang tertutup
+162	Loader nyala
+163	Loader mati
+164	Timer loader berjalan
+165	Siklus pembersihan loader berjalan
+166	Destoner nyala
+167	Destoner mati
+168	Timer destoner berjalan
+169	Loader otomatis siaga
+170	Loader otomatis berjalan
+171	Loader menunggu berat target
+172	Loader: berat target tercapai
+173	Loader: gagal atau waktu habis
+174	Isi otomatis bin nyala
+175	Isi otomatis bin mati
+176	Timer isi otomatis bin berjalan
+177	Data timbangan valid
+178	Data timbangan tidak valid (galat baca)
+179	Timbangan negatif (nol belum diatur)
+180	Berat di atas ambang tinggi
+181	Berat di atas ambang sedang
+182	Berat di atas ambang rendah
+183	Berat dalam toleransi (tinggi)
+184	Berat dalam toleransi (sedang)
+185	Berat dalam toleransi (rendah)
+186	BT normal
+187	ET normal
+188	BAHAYA: BT di atas 250 °C - gas mati
+189	BAHAYA: ET di atas 350 °C - gas mati
+190	Bacaan BT tidak valid (0 atau abnormal)
+191	Bacaan ET tidak valid (0 atau abnormal)
+192	Selisih BT / ET terlalu besar (dugaan sensor rusak)
+193	Vakum di atas maksimum (maxPT)
+194	Vakum di bawah minimum (minPT)
+195	Drum menyerap panas (BT datar, ET naik)
+196	RoR BT macet
+197	BT melewati target saat pemanasan atau sangrai
+198	Gangguan Modbus: HMI
+199	Gangguan Modbus: sensor BT
+200	Gangguan Modbus: sensor ET
+201	Gangguan Modbus: inverter drum
+202	Gangguan Modbus: inverter udara
+203	Gangguan Modbus: modul relai IO
+204	Gangguan Modbus: sensor vakum
+205	Galat CRC Modbus (gangguan jalur)
+206	Batas waktu respons Modbus
+207	Balasan Modbus dari ID salah
+208	Fungsi Modbus tidak didukung perangkat
+209	Alamat register Modbus tidak valid
+210	Nilai data Modbus tidak valid
+211	Gangguan internal perangkat Modbus
+212	Perintah restart HMI gagal
+213	Gagal menulis kecepatan drum ke inverter
+214	Gagal menulis udara ke inverter
+215	Memeriksa koneksi HMI
+216	HMI terhubung
+217	HMI GAGAL - periksa kabel
+218	Memeriksa sensor BT
+219	Sensor BT terhubung
+220	Sensor BT GAGAL - periksa kabel RS485
+221	Memeriksa sensor ET
+222	Sensor ET terhubung
+223	Sensor ET GAGAL - periksa kabel RS485
+224	Memeriksa inverter udara
+225	Inverter udara terhubung
+226	Inverter udara GAGAL - periksa kabel RS485
+227	Memeriksa inverter drum
+228	Inverter drum terhubung
+229	Inverter drum GAGAL - periksa kabel RS485
+230	Memeriksa modul relai IO
+231	Modul relai IO terhubung
+232	Modul relai IO GAGAL - periksa kabel RS485
+233	Memeriksa kartu SD
+234	Kartu SD OK
+235	Kontroler RoR tidak aktif
+236	Kontroler RoR aktif
+237	Gas naik untuk menaikkan RoR
+238	Gas turun untuk menurunkan RoR
+239	Menunggu stabil setelah gas diubah
+240	ET mendahului BT (jeda normal 5-15 s)
+241	RoR BT macet - gas dinaikkan
+242	Prakiraan: BT akan melewati target
+243	RoR melambat - gas ditahan
+244	PERINGATAN: RoR BT anjlok
+245	Level gas dipelajari (drum dingin) untuk zona ini
+246	Level gas dipelajari (drum panas) untuk zona ini
+247	Respons burner diperbarui untuk zona ini
+248	Pendinginan: udara naik untuk membuang panas
+249	Pendinginan: udara turun (terlalu cepat dingin)
+250	Pemanasan: gas naik (RoR terlalu lambat)
+251	Pemanasan: gas turun (RoR terlalu cepat)
+252	Pemanasan: udara dikurangi untuk menahan panas (gas sudah maksimum)
+253	Pemanasan: udara dinaikkan untuk membuang panas berlebih (gas sudah 0 %)
+254	Tahan suhu: atur level gas agar BT stabil
+255	Tahan suhu: atur aliran udara untuk membantu stabil
+256	BT stabil di target; merekam data
+257	Status regulator vakum disimpan sebelum pemanasan
+258	Status regulator vakum dipulihkan setelah pemanasan
+259	Gagal memuat profil: CHARGE BT tidak ada / salah
+260	Gagal memuat profil: TP tidak ada
+261	Gagal memuat profil: DROP tidak ada atau sangrai terlalu singkat
+262	Gagal memuat profil: DROP BT tidak ada / salah
+263	Gagal memuat profil: properti profil TXT salah
+264	ALARM KEBAKARAN: BT melewati 250 °C - burner langsung dimatikan
+265	BAHAYA: suhu tak terkendali
+266	Gangguan sistem gas - periksa katup dan jalur gas
+267	Gangguan kritis sensor BT - periksa atau ganti
+268	Gangguan kritis sensor ET - periksa atau ganti
+269	Gangguan inverter drum - periksa daya dan koneksi
+270	Gangguan inverter udara - periksa daya dan koneksi
+271	Gangguan modul relai IO - periksa kabel
+272	Gangguan kartu SD - periksa atau ganti kartu
+273	Penyalaan burner gagal 3 kali berturut-turut - periksa gas dan burner
+274	Gangguan kritis loader otomatis
+275	Gangguan sistem vakum - periksa sensor tekanan
+276	ALARM KEBAKARAN: BT naik lebih dari 500 °C/min - burner dimatikan
+277	Menunggu api terlalu lama - gas diputus, batch dibatalkan
+278	TP terlewat - TP diambil dari titik terendah (perkiraan)
+279	Development terlalu lama - periksa suhu drop
+280	Pintu drop tidak menutup - berhenti, tidak ada charge baru
+281	Pemanasan awal berjalan - penyetelan udara dibatalkan
+282	Tabel udara penuh - data sapuan tidak lengkap
+283	BT macet dekat suhu drop - menambah gas
+284	Gas maksimum, BT tidak naik - periksa gas / burner, pertimbangkan drop manual
+285	Mesin belum diatur - Ahli: Pengaturan > Sistem > Mesin
+286	Pengaturan mesin ditolak - pengaturan lama dipertahankan
+287	Sangrai lebih dari 50 min - profil hanya menyimpan 50 min pertama; AUTO tidak akan drop sendiri
+288	# = di luar rentang yang diizinkan
+289	--:-- dan --
+290	0 = tanpa pendinginan otomatis
+294	100 % = sama dengan profil
+297	2 Ahli · 1 Standar · 0 mati¶PIN 1000 ... 65535
+298	5 kali PIN salah - terkunci 30 s.
+299	Tanda # di kotak nilai berarti nilai tersimpan di luar rentang yang diizinkan. Ketuk kotak dan masukkan nilai dalam rentang di sebelahnya.
+300	Akun
+301	Konfirmasi
+302	Aktual
+303	Aktif
+304	Alamat mesin ini pada sambungan PC (Artisan, OTL Roast Lab). Harus sama dengan di perangkat lunak PC.
+305	Atur
+306	Setelah drop, afterburner tetap jalan selama ini untuk membakar sisa asap, lalu mati. 0 = mati tepat saat drop.
+307	Setelah Mulai, gas tetap mati sampai BT turun sejauh ini di bawah suhu charge. Lalu burner menyala lagi dan memanaskan sampai charge.
+308	Afterburner
+309	Suhu nyala afterburner (°C)
+310	Afterburner jalan setelah drop (s)
+311	Udara‖Air
+312	Udara mengikuti setpoint vakum (Pa)
+313	Penyetelan otomatis PID udara
+314	Penyetelan PID udara berjalan
+315	Sapuan udara menentukan parameter.
+316	Alarm
+317	semua
+318	Rentang diizinkan
+319	Rentang diizinkan 150 … 230 °C
+320	Rentang diizinkan 2 … 60 min
+321	Pada‖@
+322	Otomatis
+323	Jumlah ulang batch otomatis
+324	Charge otomatis: pintu charge terbuka saat BT berada dalam ± nilai ini dari suhu charge. Lebih besar: charge lebih awal, kurang tepat.
+325	Batas koreksi gas otomatis setelah FCs (%)
+326	Batas koreksi gas otomatis sebelum DE (%)
+327	Batas koreksi gas otomatis DE ke FCs (%)
+328	Gas mati otomatis saat drop / stop
+329	Loader otomatis
+330	Pengisian otomatis
+331	SANGRAI OTOMATIS
+332	Hanya sangrai otomatis
+333	Hanya sangrai AUTO. Saat BT menyimpang dari profil tersimpan, mesin menambah atau mengurangi gas bertahap. Ini koreksi terbesar yang diizinkan sebelum DE (menguning). Lebih tinggi: mengikuti kurva lebih rapat, tetapi gas lebih berayun.
+334	Sangrai AUTO dengan loader otomatis: jumlah batch yang disangrai berurutan. Berkurang setiap batch; pada 1 mesin berhenti setelah drop.
+335	Sangrai otomatis ≥ 2 batch: isi setelah DE
+336	Kosongkan baki otomatis setelah pendinginan
+337	Nyala otomatis sebelum baki dikosongkan
+338	Nyala otomatis selama sangrai
+339	Otomatis: mesin mengatur gas, udara, drum
+340	Tambahan
+341	Perangkat tambahan
+342	Tunggu konfirmasi · kode
+343	Kembali
+344	Profil rusak
+345	Batch / profil
+346	Batch berjalan
+347	Data batch
+348	Batch selesai
+349	Batch berjalan: pilihan terkunci
+350	Di bawah minimum: urutan berhenti
+351	KONEKSI BOARD HILANG
+352	Pencoklatan
+353	Fase pencoklatan.¶Pantau first crack.
+354	Register baca BT / ET
+355	Setpoint kontroler BT (°C)
+356	Register setpoint BT
+358	Batal
+359	Ganti PIN saya
+360	Charge
+361	Lama buka pintu charge (s)
+362	Suhu charge
+363	Toleransi suhu charge (°C)
+364	Charge → DE
+365	Charge → Drop
+366	Grafik
+367	Grafik mulai merekam sesaat sebelum charge.
+368	Bersihkan baki¶sebelum batch berikutnya.
+369	Tutup
+370	Bandingkan
+371	Knob kontrol (VR)
+372	Kontrol di HMI
+373	Pendinginan
+374	Kipas¶pendingin
+375	Pendinginan setelah drop (s)
+376	Pendinginan di baki.
+377	Lama buka pintu baki (s)
+378	Alarm kritis
+379	Saat ini
+380	Batch saat ini
+381	PIN saat ini salah.
+382	Tanggal dan waktu
+384	Hapus
+385	Hapus semua
+386	Hapus semua profil?
+387	Hapus profil?
+388	Menghapus 30 profil beserta namanya.
+389	Destoner
+390	Destoner lebih awal (s)
+391	Lama jalan destoner (s)
+392	DEV
+393	Development
+394	Tampil sampai¶dikonfirmasi.
+395	Drop
+396	Pintu drop terbuka
+397	Drum
+398	Buka¶pintu drum
+399	Drum + kipas buang
+400	Lama buka pintu drum (s)
+401	Memanaskan drum.¶Tunggu perintah charge.
+402	Pengeringan‖Kering
+403	Fase pengeringan.¶Jangan buka pintu.
+404	Selama sangrai, afterburner menyala sendiri saat BT mencapai suhu ini. Lebih rendah: asap dibakar lebih awal, gas lebih boros.
+405	Pendinginan lebih awal (°C)
+406	Masukkan PIN untuk mengoperasikan mesin.
+407	Masukkan kode dari OTL:
+409	Ahli
+410	PIN Ahli hilang?
+411	Modul relai eksternal
+413	FCs → Drop
+414	Lama tiup feeder (s)
+415	First crack.¶Tetap di mesin - drop segera.
+416	Ada api
+417	Lupa PIN? Tanya manajer Anda.
+418	Gas
+419	Gas %
+420	Gas + udara
+421	Level gas saat drum memanas kembali ke suhu charge. Lebih tinggi: jeda antar batch lebih singkat, tetapi lebih mudah kelewatan.
+422	Gas mati saat drop¶dan saat program berhenti
+423	Penurunan suhu untuk menyalakan gas lagi (°C)‖Turun suhu nyala ulang (°C)
+424	Gas akan mati
+425	Gas tetap NYALA
+426	Katup gas
+427	Gas saat memanaskan ke charge (%)
+428	Gas, udara, drum: kontrol manual.
+429	Gas, udara: otomatis;¶drum: manual.
+430	Gas: kontrol otomatis.
+431	Panduan
+432	Panduan · Charge, destoner
+433	Panduan · Kontroler, burner
+434	Panduan · Pintu, koreksi gas
+435	Panduan · Timbangan dan loader
+436	Level panas
+437	Panaskan
+438	Progres pemanasan
+439	Panaskan
+440	Memanaskan drum
+441	Pemanasan awal
+442	Sembunyikan PIN
+443	Riwayat
+444	Lama pintu charge terbuka saat biji jatuh ke drum; lalu menutup sendiri. Terlalu singkat: biji tertinggal di hopper. Terlalu lama: panas keluar lewat pintu terbuka.
+445	Lama pintu baki pendingin terbuka untuk mendorong biji keluar; lalu menutup sendiri. Atur cukup lama agar pengaduk mengosongkan seluruh baki.
+446	Lama destoner berjalan dalam urutan pendinginan; lalu berhenti sendiri. 0 = destoner tidak menyala sendiri.
+447	Lama pintu drum terbuka saat drop agar semua biji jatuh ke baki; lalu menutup sendiri. Terlalu singkat: biji tertinggal di drum dan gosong di batch berikutnya.
+448	I = nyala · O = mati
+449	Nyalakan
+450	Menyala‖Nyala
+451	Menyalakan burner…
+452	Penyalaan gagal (kode 25).¶Periksa pasokan gas dan sensor api, lalu ulangi pemanasan awal.
+453	Penyalaan gagal - periksa pasokan gas
+454	Knob
+455	Knob rusak: pakai tombol +/− sekarang
+456	BAHASA
+457	Koreksi gas terbesar yang diizinkan setelah FCs, selama development. Mesin mengoreksi per 5 %. Nilai besar membuat gas melonjak di akhir sangrai; jaga tetap rendah agar akhir stabil.
+458	Koreksi gas terbesar yang diizinkan dari DE (menguning) ke FCs (first crack). Naikkan jika sangrai selalu tertinggal dari profil di fase ini; turunkan jika gas terus naik-turun.
+459	Dibatasi bacaan timbangan
+460	Muat profil di Profil terlebih dahulu.
+461	Muatan per batch (kg)
+462	Dimuat
+463	Loader
+464	Loader berhenti pada berat yang diatur
+465	Terkunci
+466	TERKUNCI
+467	Terkunci saat batch berjalan
+468	Keluar
+469	Waktu terlama loader berjalan setelah dinyalakan; lalu berhenti sendiri. Saat pengisian otomatis, berhenti karena waktu sebelum berat tercapai memicu gangguan loader. Atur 0 tanpa batas waktu.
+470	Rendah - isi ulang
+471	Mesin
+472	Mesin belum diatur: Ahli membuka Pengaturan › Sistem › Mesin
+473	Kelola
+474	Manual
+475	manual (°C)
+476	SANGRAI MANUAL
+477	Batas gas maksimum (%)
+478	Sisa berat minimum untuk diisi (kg)
+479	Pengaduk
+480	Modbus ID 7: drum / kipas, pengaduk
+481	Register Modbus kontroler BT yang menerima setpoint. Setelan pabrik: ubah hanya dengan manual kontroler.
+482	Register Modbus yang dibaca board dari kontroler suhu BT dan ET. Setelan pabrik: ubah hanya jika model kontroler berganti.
+483	Perlu modul relai eksternal
+484	Baru
+485	PIN baru berbeda / terlalu pendek.
+486	Lanjut
+487	Batch berikutnya mengikuti profil terpilih.
+488	Tidak ada alarm kritis¶yang menunggu konfirmasi.
+489	Tidak ada api‖Tanpa api
+490	Tanpa tunggu sinyal api;¶batas gas 50 %
+491	Tidak ada profil
+492	Belum ada profil dimuat
+493	Tidak ada
+494	Belum dimuat
+495	Belum disimpan
+496	Tidak disimpan: pengaduk perlu relai
+497	Tidak disimpan: tanpa knob gas
+498	Tidak disimpan: hentikan mesin
+499	Catatan
+500	Untuk burner premix: sangrai tidak menunggu sinyal api dan gas dibatasi 50 %. Atur sesuai burner yang terpasang di mesin.
+501	Nyala: burner mati saat drop dan saat program berhenti. Mati: api tetap menyala agar drum tetap panas untuk batch berikutnya.
+502	Nyala: kipas buang menyesuaikan sendiri untuk menahan setpoint vakum (Pa) di layar operasi. Mati: kipas jalan pada setpoint udara %.
+503	Buka menu
+504	Buka pemanasan awal
+505	Buka laporan
+506	Operasi
+507	Log operasi
+508	Operasi
+509	Kode OTL
+510	Di atas 100 % = lebih lama
+511	Timpa
+512	Timpa profil?
+513	Timpa memulai batch sekarang.
+514	Laporan panel
+515	Menu sistem panel
+516	Parameter
+517	Kontrol PC
+518	Baud rate Modbus PC
+519	ID slave Modbus PC
+520	PC/aplikasi mengontrol gas, udara, drum di luar Auto
+521	Fase
+522	Fase belum tercapai:
+523	PIN sudah dipakai.
+524	PIN diganti.
+525	Pemulihan PIN - hubungi OTL
+526	Pemanasan awal
+527	Waktu pemanasan awal (min)
+528	Pemanasan awal
+529	Burner premix
+530	Tekan Mulai batch untuk memulai.
+531	Sensor tekanan + PID udara (inverter udara RS485 ID 5)
+532	Batas bawah sensor tekanan (Pa)
+533	Batas atas sensor tekanan (Pa)
+534	Profil
+535	profil
+536	Profil pembanding
+537	Profil
+538	Profil · Batch vs profil
+539	Profil · hal. 1/3
+540	Profil · hal. 2/3
+541	Profil · hal. 3/3
+542	Progres
+543	Membaca kolom %
+544	Siap
+545	Siap sangrai
+546	Nilai resep:¶hanya mode Ahli.
+547	Nilai resep: hanya mode Ahli.
+548	Muat ulang
+549	Ditolak: sisakan satu Ahli.
+550	Ditolak: PIN 1000 ... 65535.
+551	Ditolak: PIN sudah dipakai.
+552	Ulangi
+553	Laporkan kode ini ke OTL:
+554	Menyala ulang saat¶BT atau ET > 80 °C
+555	Log sangrai
+556	Tahap sangrai
+557	Jalan otomatis dalam urutan pendinginan
+558	Simpan
+559	Tersimpan
+560	Timbangan
+561	Menskalakan katup gas: perintah gas 100 % hanya membuka katup sampai level ini. Saat sangrai AUTO, batas yang tersimpan di profil berlaku jika lebih rendah.
+562	Kecerahan layar
+563	Layar terkunci
+564	Profil terpilih
+565	Relai pengaduk terpisah
+566	Perlu akses servis
+567	Atur
+568	Atur tanggal dan waktu
+569	Setpoint (SV) yang ditulis board ke kontroler suhu BT dan dilaporkan ke perangkat lunak PC.
+570	Pengaturan
+571	Pengaturan ·¶Charge, destoner
+572	Pengaturan ·¶Kontroler, burner
+573	Pengaturan ·¶Pintu, koreksi gas
+574	Pengaturan · Akun
+575	Pengaturan · Mesin
+576	Pengaturan · Pemanasan awal
+577	Pengaturan · Timbangan dan loader
+578	Pengaturan · Sistem
+579	Tampilkan PIN
+580	Masuk sebagai
+581	Kecepatan sambungan PC. Harus sama dengan di perangkat lunak PC. Tidak ada data di PC setelah diubah: nyalakan ulang mesin.
+582	Standar
+583	Mulai batch
+584	Mulai batch: pemanasan awal berhenti, gas tidak berubah. Terkunci saat penyetelan PID udara.
+585	Mulai pemanasan awal
+586	Mulai penyetelan
+587	Hentikan pemanasan awal
+588	Hentikan program
+589	Hentikan penyetelan
+590	Berhenti
+591	Berhenti pada berat¶target atau waktu
+592	Cukup
+593	Beralih ke SANGRAI OTOMATIS
+594	Beralih ke SANGRAI MANUAL
+595	Sistem
+596	Tabel
+597	Masukkan PIN
+598	Target
+599	Suhu target (°C)
+600	PIN sementara (pengguna 1):
+601	PIN sementara - ganti sekarang.
+602	Tanda #
+603	Batch direkam sebagai profil.
+604	Kipas pendingin dan pengaduk mulai sekian °C sebelum suhu drop, agar baki sudah meniup udara saat biji tiba. 0 = mati.
+605	Destoner mulai sekian detik sebelum waktu pendinginan habis, agar berputar penuh saat pintu baki terbuka.
+606	Batch ini
+607	Ini tidak bisa dibatalkan.
+608	Batch manual ini disimpan di sini.
+609	Total waktu sangrai
+610	Buka¶pintu baki
+611	Mode pengosongan baki
+612	Coba lagi dalam (s):
+613	Di bawah 100 % = lebih singkat
+614	Terbuka. PIN sementara:
+615	Diperbarui tiap detik¶selama layar ini terbuka.
+616	Pengguna
+617	Akun pengguna dan kata sandi
+618	Daftar pengguna - hanya Ahli
+619	Vakum
+620	Kontrol vakum
+621	Kontrol tekanan vakum
+622	Valid
+623	Lihat batch sebelumnya
+624	Tunggu
+625	Berat di timbangan (kg)
+626	Saat pengisian mencapai berat target dan timbangan masih menunjukkan lebih dari nilai ini, loader berhenti normal. Pada atau di bawah nilai ini bin dianggap hampir kosong: loader terus meniup untuk membersihkan pipa.
+627	Tanpa timbangan: jalan¶sesuai detik yang diatur
+628	Kode salah.
+629	PIN salah - coba lagi.
+631	‹ Atur
+632	Udara %
+635	Drum %
+637	Mnt
+638	Dtk
+639	Pemanasan
+640	Drum lebih panas dari suhu charge.¶Gas mati sampai BT turun, lalu menyala ulang.
+641	Drum mendingin
+642	Drum lebih panas dari charge.¶Gas mati sampai dingin.
+643	Data lama diganti hanya saat charge.

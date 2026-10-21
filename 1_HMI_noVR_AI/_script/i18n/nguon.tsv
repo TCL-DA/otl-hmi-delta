@@ -1,0 +1,644 @@
+so	ho	rong	cao	co	en	vi
+1	canh_bao				AWAITING ACK	CHỜ XÁC NHẬN
+2	ban_phim				Numeric Keypad	Numeric Keypad
+3	canh_bao				Roaster idle	Máy rang ở trạng thái chờ
+4	canh_bao				System starting up	Hệ thống đang khởi động
+5	canh_bao				All devices OK - roaster ready	Tất cả thiết bị đạt, máy sẵn sàng vận hành
+6	canh_bao				System restarted	Hệ thống vừa được khởi động lại
+7	canh_bao				Debug mode active	Chế độ gỡ lỗi đang bật
+8	canh_bao				Modbus ID changed - restart required	Đã đổi ID Modbus, cần khởi động lại máy
+9	canh_bao				Modbus baud rate changed - restart required	Đã đổi tốc độ Modbus, cần khởi động lại
+10	canh_bao				PC control (Artisan) active	Điều khiển từ máy tính (Artisan) đang bật
+11	canh_bao				PC control off - control returned to HMI	Tắt điều khiển máy tính, chuyển về màn hình HMI
+12	canh_bao				SD card initialized	Thẻ nhớ SD khởi tạo thành công
+13	canh_bao				SD card missing or unreadable	Không tìm thấy hoặc lỗi thẻ nhớ SD
+14	canh_bao				Synchronizing real-time clock	Đang đồng bộ đồng hồ thời gian thực
+15	canh_bao				Scanning profile timestamps on SD card	Đang quét ngày giờ các hồ sơ rang trên SD
+16	canh_bao				Preheat command: started	Lệnh làm nóng máy: bắt đầu
+17	canh_bao				BT above target - waiting for cool-down	Nhiệt độ BT cao hơn mức đích, chờ máy nguội bớt
+18	canh_bao				Igniting burner	Đang bật đầu đốt
+19	canh_bao				Ignition failed - retrying	Bật đầu đốt thất bại, đang thử lại
+20	canh_bao				Ignition failed after 3 attempts	Bật đầu đốt thất bại sau 3 lần thử
+21	canh_bao				Burner lit - flame signal confirmed	Đầu đốt đã bật thành công, có tín hiệu lửa
+22	canh_bao				Heating to target temperature	Đang tăng nhiệt đến nhiệt độ mục tiêu
+23	canh_bao				Holding at target temperature	Đang giữ nhiệt tại nhiệt độ mục tiêu
+24	canh_bao				3 min elapsed - BT below target	Quá 3 phút, BT chưa đạt nhiệt độ mục tiêu
+25	canh_bao				Preheat complete - set time elapsed	Làm nóng máy rang hoàn tất, hết thời gian cài đặt
+26	canh_bao				Preheat cancelled from HMI	Làm nóng máy rang bị huỷ từ HMI
+27	canh_bao				Preheat exceeded maximum time	Làm nóng máy rang hết tổng thời gian cho phép
+28	canh_bao				BT not rising for 60 s while ET rises	BT không tăng sau 60 giây trong khi ET tăng
+29	canh_bao				BT sensor not responding after 120 s - check now	Cảm biến BT không phản ứng sau 120 giây, kiểm tra ngay
+30	canh_bao				Airflow reduced to retain heat (burner at maximum)	Giảm tốc độ gió để giữ nhiệt (đầu đốt đã đạt công suất tối đa)
+31	canh_bao				Airflow increased to release heat (burner at 0 %)	Tăng tốc độ gió để xả bớt nhiệt (đầu đốt đã về 0%)
+32	canh_bao				BT overshoot during preheat	Nhiệt độ BT vượt quá mức mục tiêu trong lúc làm nóng
+33	canh_bao				Feed-forward table: gas level learned for this zone	Bảng học tự động: đã học được mức lửa cho vùng nhiệt này
+34	canh_bao				Preheat feed-forward table loaded from SD	Đã tải bảng học tự động làm nóng từ thẻ nhớ SD
+35	canh_bao				Preheat feed-forward table saved to SD	Đã lưu bảng học tự động làm nóng vào thẻ nhớ SD
+36	canh_bao				Drum cold detected (ET below BT)	Phát hiện trống rang còn nguội (ET thấp hơn BT)
+37	canh_bao				Drum hot detected (ET above BT)	Phát hiện trống rang đã nóng (ET cao hơn BT)
+38	canh_bao				Burner response gain learned for this zone	Đã học hệ số phản ứng đầu đốt cho vùng nhiệt này
+39	canh_bao				Cooling phase done - preparing ignition	Giai đoạn làm nguội xong, chuẩn bị bật đầu đốt
+40	canh_bao				Waiting for ET and BT to converge after cooling	Đang chờ ET và BT hội tụ sau khi làm nguội
+41	canh_bao				Purging the combustion chamber before ignition	Thổi sạch buồng đốt trước khi mồi lửa
+42	canh_bao				Precision mode: holding target ±1 °C	Chế độ chính xác: giữ nhiệt đích ±1 °C
+43	canh_bao				WARNING: preheat state check failed - forced to safe values	CẢNH BÁO: trạng thái làm nóng sai - đã đưa về giá trị an toàn
+44	canh_bao				Flame lost while heating - retrying ignition	Mất tín hiệu lửa giữa lúc đốt - đang mồi lại
+45	canh_bao				WARNING: BT / ET jumped over 50 °C in 5 s	CẢNH BÁO: cảm biến BT / ET biến thiên bất thường > 50 °C / 5 s
+46	canh_bao				Roast program idle	Chương trình rang chưa chạy
+47	canh_bao				Resetting data for new batch	Đang đặt lại dữ liệu cho mẻ rang mới
+48	canh_bao				Waiting for BT to cool before re-ignition	Chờ BT nguội xuống để chuẩn bị bật lại đầu đốt
+49	canh_bao				Waiting for flame signal	Chờ tín hiệu lửa từ đầu đốt
+50	canh_bao				Waiting for BT to reach charge temperature	Chờ BT đạt nhiệt độ nạp, chuẩn bị mở cửa nạp liệu
+51	canh_bao				Waiting for charge command	Chờ lệnh nạp liệu vào trống rang
+52	canh_bao				Waiting for TP (charge to TP)	Đang chờ đạt TP: giai đoạn từ nạp liệu đến TP
+53	canh_bao				Waiting for DE (yellow)	Đang chờ đạt DE (chuyển vàng)
+54	canh_bao				Waiting for FCs (first crack)	Đang chờ đạt FCs
+55	canh_bao				Development phase started	Bắt đầu giai đoạn phát triển
+56	canh_bao				Dropping beans into cooling tray	Đang xả hạt từ trống rang xuống khay làm nguội
+57	canh_bao				Cooling: mixer and cooling fan running	Làm nguội: cánh đảo và quạt làm nguội đang chạy
+58	canh_bao				Discharging beans from cooling tray	Đang xả hạt từ khay làm nguội xuống thùng chứa
+59	canh_bao				Loop state 1	Trạng thái vòng lặp 1
+60	canh_bao				Loop state 2	Trạng thái vòng lặp 2
+61	canh_bao				Auto roast (profile) running	Chế độ rang tự động theo hồ sơ đang chạy
+62	canh_bao				Manual roast (recording) running	Chế độ rang thủ công (ghi hồ sơ) đang chạy
+63	canh_bao				TP reached	Đã đạt TP
+64	canh_bao				DE (yellow) reached	Đã đạt DE (chuyển vàng)
+65	canh_bao				FCs (first crack) reached	Đã đạt FCs (nổ lần 1)
+66	canh_bao				Drop reached	Đã xả hạt (Drop)
+67	canh_bao				Charge door opened	Cửa nạp liệu đã mở
+68	canh_bao				Charge door closed	Cửa nạp liệu đã đóng
+69	canh_bao				Drum door opened	Cửa xả trống rang đã mở
+70	canh_bao				Drum door closed	Cửa xả trống rang đã đóng
+71	canh_bao				Tray discharge door opened	Cửa xả khay làm nguội đã mở
+72	canh_bao				Tray discharge door closed	Cửa xả khay làm nguội đã đóng
+73	canh_bao				Auto gas calibration by temperature	Đang tự động hiệu chỉnh mức lửa theo nhiệt độ
+74	canh_bao				RoR controller adjusting gas	Bộ điều khiển tốc độ tăng nhiệt đang điều chỉnh lửa
+75	canh_bao				Roast timer started	Đồng hồ rang bắt đầu đếm giờ
+76	canh_bao				Roast finished	Kết thúc quá trình rang
+77	canh_bao				Loading profile from SD	Đang tải hồ sơ rang từ thẻ nhớ SD
+78	canh_bao				Profile loaded	Tải hồ sơ rang thành công
+79	canh_bao				Profile load failed (file corrupt or missing)	Tải hồ sơ thất bại (tệp lỗi hoặc không tồn tại)
+80	canh_bao				Saving profile to SD	Đang lưu hồ sơ rang vào thẻ nhớ SD
+81	canh_bao				Profile saved	Lưu hồ sơ rang thành công
+82	canh_bao				Profile save failed	Lưu hồ sơ rang thất bại
+83	canh_bao				Deleting profile	Đang xóa một hồ sơ rang
+84	canh_bao				Profile deleted	Xóa hồ sơ rang thành công
+85	canh_bao				Profile delete failed	Xóa hồ sơ rang thất bại
+86	canh_bao				Deleting all profiles	Đang xóa tất cả hồ sơ rang
+87	canh_bao				Roast log (CSV) started	Bắt đầu ghi dữ liệu rang ra file CSV
+88	canh_bao				Writing roast log (1 s)	Đang ghi dữ liệu rang theo từng giây
+89	canh_bao				Roast log closed	Kết thúc ghi dữ liệu rang
+90	canh_bao				Vacuum feed-forward table loaded (/pid_ff.txt)	Đã tải bảng học điều áp hút từ /pid_ff.txt
+91	canh_bao				Vacuum feed-forward table saved (/pid_ff.txt)	Đã lưu bảng học điều áp hút vào /pid_ff.txt
+92	canh_bao				Preheat feed-forward table loaded (/ph_ff.txt)	Đã tải bảng học làm nóng từ /ph_ff.txt
+93	canh_bao				Preheat feed-forward table saved (/ph_ff.txt)	Đã lưu bảng học làm nóng vào /ph_ff.txt
+94	canh_bao				Profile slot selected	Đã chọn số hiệu hồ sơ
+95	canh_bao				Profile dates loaded to HMI	Đã quét ngày giờ tất cả hồ sơ lên màn hình HMI
+96	canh_bao				Profile load failed: no .csv or .txt file	Tải hồ sơ thất bại: không có tệp .csv hoặc .txt
+97	canh_bao				Vacuum controller normal	Bộ điều áp hút đang hoạt động bình thường
+98	canh_bao				Airflow +1 step (vacuum too low)	Tốc độ gió tăng 1 bước (áp hút quá thấp)
+99	canh_bao				Airflow -1 step (vacuum too high)	Tốc độ gió giảm 1 bước (áp hút quá cao)
+100	canh_bao				Airflow jumped to learned table value	Tốc độ gió chuyển thẳng tới giá trị trong bảng học
+101	canh_bao				Vacuum table: new entry learned	Bảng học điều áp hút: thêm mục mới đã học
+102	canh_bao				Vacuum table: entry updated	Bảng học điều áp hút: cập nhật mục hiện có
+103	canh_bao				Vacuum table full (50 entries)	Bảng học điều áp hút đầy (tối đa 50 mục)
+104	canh_bao				Vacuum auto-tuning started	Bắt đầu quá trình tự động chỉnh điều áp hút
+105	canh_bao				Waiting 15 s before airflow sweep	Đang chờ 15 giây trước khi quét tốc độ gió
+106	canh_bao				Sweeping airflow 0-100 % in 1 % steps	Đang quét tốc độ gió từ 0 đến 100% từng bước 1%
+107	canh_bao				Vacuum auto-tuning done - saved to SD	Chỉnh điều áp hút hoàn tất, đã lưu kết quả vào SD
+108	canh_bao				Vacuum auto-tuning cancelled from HMI	Chỉnh điều áp hút bị huỷ từ HMI
+109	canh_bao				Vacuum controller reset (setpoint changed)	Bộ điều áp hút khởi động lại do giá trị đặt thay đổi
+110	canh_bao				Vacuum setpoint limited to 90-250 Pa	Giá trị đặt áp hút bị giới hạn trong khoảng 90-250 Pa
+111	canh_bao				Vacuum controller off - direct airflow control	Bộ điều áp hút đã tắt, điều khiển tốc độ gió trực tiếp
+112	canh_bao				Vacuum controller on	Bộ điều áp hút đã bật
+113	canh_bao				HMI command: Start batch	Lệnh từ HMI: Bắt đầu mẻ
+114	canh_bao				HMI command: burner on / off	Lệnh từ HMI: bật/tắt đầu đốt
+115	canh_bao				HMI command: charge	Lệnh từ HMI: nạp liệu vào trống rang
+116	canh_bao				HMI command: drop	Lệnh từ HMI: xả liệu ra ngoài
+117	canh_bao				HMI command: tray discharge	Lệnh từ HMI: xả khay làm nguội
+118	canh_bao				HMI command: cooling	Lệnh từ HMI: làm nguội
+119	canh_bao				HMI command: loader	Lệnh từ HMI: máy hút liệu
+120	canh_bao				HMI command: destoner	Lệnh từ HMI: máy tách đá
+121	canh_bao				HMI command: afterburner	Lệnh từ HMI: buồng đốt khói
+122	canh_bao				HMI command: save profile	Lệnh từ HMI: lưu hồ sơ rang
+123	canh_bao				HMI command: preheat	Lệnh từ HMI: làm nóng máy rang
+124	canh_bao				PC command: ignition	Máy tính (Artisan) gửi lệnh bật đầu đốt
+125	canh_bao				PC command: charge	Máy tính (Artisan) gửi lệnh nạp liệu cà phê
+126	canh_bao				PC command: drop	Máy tính (Artisan) gửi lệnh xả cà phê từ trống rang
+127	canh_bao				PC command: tray discharge	Máy tính (Artisan) gửi lệnh xả khay làm nguội
+128	canh_bao				PC command: cooling	Máy tính (Artisan) gửi lệnh làm nguội + đảo
+129	canh_bao				BT setpoint updated	Giá trị đặt nhiệt độ BT được cập nhật từ HMI hoặc máy tính
+130	canh_bao				Vacuum setpoint updated	Giá trị đặt áp hút được cập nhật
+131	canh_bao				Parameter ($M) changed	Một thông số cài đặt ($M) đã thay đổi
+132	canh_bao				Profile list reload requested	Yêu cầu tải lại danh sách hồ sơ từ thẻ nhớ SD
+133	canh_bao				Burner relay on	Rơ le đầu đốt đã bật
+134	canh_bao				Burner relay off	Rơ le đầu đốt đã tắt
+135	canh_bao				Flame signal confirmed	Nhận được tín hiệu lửa (cảm biến xác nhận có lửa)
+136	canh_bao				Flame signal lost	Mất tín hiệu lửa (lửa tắt đột ngột)
+137	canh_bao				Gas ramping up (rate limited)	Mức lửa đang tăng dần (giới hạn tốc độ tăng)
+138	canh_bao				Gas ramping down (rate limited)	Mức lửa đang giảm dần (giới hạn tốc độ giảm)
+139	canh_bao				Gas limited by HMI maximum	Mức lửa bị giới hạn bởi ngưỡng tối đa trên HMI
+140	canh_bao				Gas source: manual knob	Mức lửa điều khiển từ biến trở tay (thủ công)
+141	canh_bao				Gas source: PC (Artisan)	Mức lửa điều khiển từ phần mềm máy tính (Artisan)
+142	canh_bao				Gas source: auto profile	Mức lửa điều khiển tự động theo hồ sơ rang
+143	canh_bao				Gas source: preheat	Mức lửa điều khiển bởi hệ thống làm nóng máy
+144	canh_bao				Drum relay on	Rơ le trống rang đã bật
+145	canh_bao				Drum relay off	Rơ le trống rang đã tắt
+146	canh_bao				Drum speed written to inverter	Tốc độ trống rang đã ghi thành công vào biến tần
+147	canh_bao				Airflow source: manual knob	Tốc độ gió điều khiển từ biến trở tay (thủ công)
+148	canh_bao				Airflow source: PC (Artisan)	Tốc độ gió điều khiển từ phần mềm máy tính (Artisan)
+149	canh_bao				Airflow source: vacuum controller	Tốc độ gió điều khiển bởi bộ điều áp hút tự động
+150	canh_bao				Airflow source: preheat	Tốc độ gió điều khiển bởi hệ thống làm nóng máy
+151	canh_bao				Charge door auto-close timer running	Đang đếm giờ tự đóng cửa nạp liệu
+152	canh_bao				Drum door auto-close timer running	Đang đếm giờ tự đóng cửa xả trống rang
+153	canh_bao				Tray discharge auto-close timer running	Đang đếm giờ tự đóng cửa xả khay làm nguội
+154	canh_bao				Cooling and mixer on	Làm nguội + đảo đã bật
+155	canh_bao				Cooling and mixer off	Làm nguội + đảo đã tắt
+156	canh_bao				Cooling timer running	Đang đếm giờ làm nguội + đảo
+157	canh_bao				Afterburner relay on	Rơ le buồng đốt khói đã bật
+158	canh_bao				Afterburner relay off	Rơ le buồng đốt khói đã tắt
+159	canh_bao				Afterburner start delay	Buồng đốt khói đang chờ trễ trước khi bật
+160	canh_bao				Long discharge cylinder open	Xi lanh xả dài đã mở
+161	canh_bao				Long discharge cylinder closed	Xi lanh xả dài đã đóng
+162	canh_bao				Loader on	Máy hút liệu đã bật
+163	canh_bao				Loader off	Máy hút liệu đã tắt
+164	canh_bao				Loader timer running	Bộ đếm thời gian máy hút liệu đang chạy
+165	canh_bao				Loader cleaning cycle running	Chu kỳ vệ sinh máy hút liệu đang chạy
+166	canh_bao				Destoner on	Máy tách đá đã bật
+167	canh_bao				Destoner off	Máy tách đá đã tắt
+168	canh_bao				Destoner timer running	Bộ đếm thời gian máy tách đá đang chạy
+169	canh_bao				Auto loader idle	Hút liệu tự động đang nghỉ
+170	canh_bao				Auto loader running	Hút liệu tự động đang hoạt động
+171	canh_bao				Loader waiting for target weight	Hút liệu đang chờ đạt trọng lượng mục tiêu
+172	canh_bao				Loader: target weight reached	Hút liệu: đã đạt trọng lượng mục tiêu
+173	canh_bao				Loader: failed or timed out	Hút liệu: thất bại hoặc hết thời gian chờ
+174	canh_bao				Auto bin fill on	Hệ thống tự động đổ đầy thùng chứa đã bật
+175	canh_bao				Auto bin fill off	Hệ thống tự động đổ đầy thùng chứa đã tắt
+176	canh_bao				Auto bin fill timer running	Bộ đếm tự động đổ đầy thùng chứa đang chạy
+177	canh_bao				Scale data valid	Dữ liệu cân hợp lệ, đã nhận thành công
+178	canh_bao				Scale data invalid (read or parse error)	Dữ liệu cân không hợp lệ (lỗi đọc hoặc phân tích)
+179	canh_bao				Scale reads negative (zero not set)	Cân đọc giá trị âm (chưa đặt điểm 0)
+180	canh_bao				Weight above high threshold	Trọng lượng vượt qua ngưỡng cao
+181	canh_bao				Weight above medium threshold	Trọng lượng vượt qua ngưỡng trung bình
+182	canh_bao				Weight above low threshold	Trọng lượng vượt qua ngưỡng thấp
+183	canh_bao				Weight within tolerance (high)	Trọng lượng nằm trong sai số cho phép mức cao
+184	canh_bao				Weight within tolerance (medium)	Trọng lượng nằm trong sai số cho phép mức trung
+185	canh_bao				Weight within tolerance (low)	Trọng lượng nằm trong sai số cho phép mức thấp
+186	canh_bao				BT normal	Nhiệt độ BT đang ở mức bình thường
+187	canh_bao				ET normal	Nhiệt độ ET đang ở mức bình thường
+188	canh_bao				DANGER: BT above 250 °C - gas off	NGUY HIỂM: Nhiệt độ BT vượt 250°C - đã tắt lửa
+189	canh_bao				DANGER: ET above 350 °C - gas off	NGUY HIỂM: Nhiệt độ ET vượt 350°C - đã tắt lửa
+190	canh_bao				BT reading invalid (0 or abnormal)	Không đọc được nhiệt độ BT (giá trị 0 hoặc bất thường)
+191	canh_bao				ET reading invalid (0 or abnormal)	Không đọc được nhiệt độ ET (giá trị 0 hoặc bất thường)
+192	canh_bao				BT / ET deviation too large (sensor fault suspected)	Nhiệt độ BT và ET lệch nhau quá lớn (nghi lỗi cảm biến)
+193	canh_bao				Vacuum above maximum (maxPT)	Áp hút vượt quá ngưỡng tối đa (maxPT)
+194	canh_bao				Vacuum below minimum (minPT)	Áp hút dưới ngưỡng tối thiểu (minPT)
+195	canh_bao				Drum heat soak (BT flat while ET rises)	Trống rang đang tích nhiệt (BT không tăng dù ET tăng)
+196	canh_bao				BT RoR stalled	Tốc độ tăng nhiệt BT đứng yên, không thay đổi
+197	canh_bao				BT overshoot during preheat or roast	Nhiệt độ BT vượt quá mức mục tiêu trong lúc làm nóng hoặc rang
+198	canh_bao				Modbus fault: HMI	Lỗi kết nối Modbus với màn hình HMI
+199	canh_bao				Modbus fault: BT sensor	Lỗi kết nối Modbus với cảm biến nhiệt BT
+200	canh_bao				Modbus fault: ET sensor	Lỗi kết nối Modbus với cảm biến nhiệt ET
+201	canh_bao				Modbus fault: drum inverter	Lỗi kết nối Modbus với biến tần điều khiển trống
+202	canh_bao				Modbus fault: airflow inverter	Lỗi kết nối Modbus với biến tần điều khiển tốc độ gió
+203	canh_bao				Modbus fault: IO relay module	Lỗi kết nối Modbus với bộ rơ le IO
+204	canh_bao				Modbus fault: vacuum sensor	Lỗi kết nối Modbus với cảm biến áp hút
+205	canh_bao				Modbus CRC error (line noise)	Lỗi kiểm tra CRC gói tin Modbus (dữ liệu bị nhiễu)
+206	canh_bao				Modbus response timeout	Hết thời gian chờ phản hồi từ thiết bị Modbus
+207	canh_bao				Modbus reply from wrong device ID	Nhận phản hồi từ sai ID thiết bị
+208	canh_bao				Modbus function not supported by device	Mã hàm Modbus không được thiết bị hỗ trợ
+209	canh_bao				Modbus register address invalid	Địa chỉ thanh ghi Modbus yêu cầu không hợp lệ
+210	canh_bao				Modbus data value invalid	Giá trị dữ liệu Modbus gửi đi không hợp lệ
+211	canh_bao				Modbus device internal fault	Thiết bị Modbus báo lỗi xử lý nội bộ
+212	canh_bao				HMI restart command failed	Lệnh khởi động lại màn hình HMI không thành công
+213	canh_bao				Drum speed write to inverter failed	Ghi tốc độ trống vào biến tần thất bại
+214	canh_bao				Airflow write to inverter failed	Ghi tốc độ gió vào biến tần thất bại
+215	canh_bao				Checking HMI connection	Đang kiểm tra kết nối màn hình HMI
+216	canh_bao				HMI connected	Màn hình HMI kết nối thành công
+217	canh_bao				HMI FAILED - check cable	Màn hình HMI THẤT BẠI - kiểm tra cáp kết nối
+218	canh_bao				Checking BT sensor	Đang kiểm tra cảm biến nhiệt độ BT
+219	canh_bao				BT sensor connected	Cảm biến nhiệt BT kết nối thành công
+220	canh_bao				BT sensor FAILED - check RS485 cable	Cảm biến nhiệt BT THẤT BẠI - kiểm tra cáp RS485
+221	canh_bao				Checking ET sensor	Đang kiểm tra cảm biến nhiệt độ ET
+222	canh_bao				ET sensor connected	Cảm biến nhiệt ET kết nối thành công
+223	canh_bao				ET sensor FAILED - check RS485 cable	Cảm biến nhiệt ET THẤT BẠI - kiểm tra cáp RS485
+224	canh_bao				Checking airflow inverter	Đang kiểm tra biến tần điều khiển tốc độ gió
+225	canh_bao				Airflow inverter connected	Biến tần tốc độ gió kết nối thành công
+226	canh_bao				Airflow inverter FAILED - check RS485 cable	Biến tần tốc độ gió THẤT BẠI - kiểm tra cáp RS485
+227	canh_bao				Checking drum inverter	Đang kiểm tra biến tần điều khiển trống rang
+228	canh_bao				Drum inverter connected	Biến tần trống rang kết nối thành công
+229	canh_bao				Drum inverter FAILED - check RS485 cable	Biến tần trống rang THẤT BẠI - kiểm tra cáp RS485
+230	canh_bao				Checking IO relay module	Đang kiểm tra bộ rơ le IO
+231	canh_bao				IO relay module connected	Bộ rơ le IO kết nối thành công
+232	canh_bao				IO relay module FAILED - check RS485 cable	Bộ rơ le IO THẤT BẠI - kiểm tra cáp RS485
+233	canh_bao				Checking SD card	Đang kiểm tra thẻ nhớ SD
+234	canh_bao				SD card OK	Thẻ nhớ SD kết nối và hoạt động bình thường
+235	canh_bao				RoR controller inactive	Bộ điều khiển tốc độ tăng nhiệt chưa kích hoạt
+236	canh_bao				RoR controller active	Bộ điều khiển tốc độ tăng nhiệt đang hoạt động
+237	canh_bao				Gas up to raise RoR	Tăng mức lửa để đẩy nhanh tốc độ tăng nhiệt
+238	canh_bao				Gas down to lower RoR	Giảm mức lửa để làm chậm tốc độ tăng nhiệt
+239	canh_bao				Waiting for process to settle after gas change	Đang chờ hệ thống ổn định sau khi điều chỉnh lửa
+240	canh_bao				ET leading BT (normal lag 5-15 s)	ET đang tăng trước BT (trễ bình thường 5-15 giây)
+241	canh_bao				BT RoR stalled - gas increased	Tốc độ tăng nhiệt BT đứng yên, đã tăng lửa để phục hồi
+242	canh_bao				Forecast: BT will overshoot target	Dự báo: nhiệt độ BT sẽ vượt quá mức mục tiêu
+243	canh_bao				RoR decelerating - gas held	Tốc độ tăng nhiệt đang giảm, giữ lửa cho hệ thống ổn định
+244	canh_bao				WARNING: BT RoR crashing	CẢNH BÁO: Tốc độ tăng nhiệt BT đang giảm mạnh đột ngột
+245	canh_bao				Gas level learned (cold drum) for this zone	Đã học mức lửa khi trống rang nguội cho vùng nhiệt này
+246	canh_bao				Gas level learned (hot drum) for this zone	Đã học mức lửa khi trống rang nóng cho vùng nhiệt này
+247	canh_bao				Burner response gain updated for this zone	Hệ số phản ứng đầu đốt đã được cập nhật cho vùng nhiệt
+248	canh_bao				Cooling: airflow up to extract heat	Làm nguội: tăng tốc độ gió để hút nhiệt ra ngoài
+249	canh_bao				Cooling: airflow down (cooling too fast)	Làm nguội: giảm tốc độ gió vì đang nguội quá nhanh
+250	canh_bao				Heat-up: gas up (RoR too slow)	Tăng nhiệt: tăng mức lửa vì tốc độ tăng nhiệt quá chậm
+251	canh_bao				Heat-up: gas down (RoR too fast)	Tăng nhiệt: giảm mức lửa vì tốc độ tăng nhiệt quá nhanh
+252	canh_bao				Heat-up: reduce airflow to retain heat (gas already at maximum)	Tăng nhiệt: giảm tốc độ gió để giữ nhiệt (lửa đã tối đa)
+253	canh_bao				Heat-up: increase airflow to release excess heat (gas already at 0%)	Tăng nhiệt: tăng tốc độ gió để xả nhiệt dư (lửa đã về 0%)
+254	canh_bao				Hold temperature: adjust gas level to stabilize BT temperature	Giữ nhiệt: điều chỉnh mức lửa để nhiệt độ BT ổn định
+255	canh_bao				Hold temperature: adjust airflow to help stabilize temperature	Giữ nhiệt: điều chỉnh tốc độ gió để hỗ trợ ổn định nhiệt
+256	canh_bao				BT temperature stable at target; recording data	Nhiệt độ BT ổn định tại mức mục tiêu, đang ghi nhớ dữ liệu
+257	canh_bao				Vacuum regulator state saved before preheat	Đã lưu trạng thái bộ điều áp hút trước khi làm nóng máy
+258	canh_bao				Vacuum regulator state restored after preheat off	Đã khôi phục trạng thái bộ điều áp hút sau khi tắt làm nóng
+259	canh_bao				Profile load failed: missing / invalid CHARGE BT	Lỗi tải hồ sơ: thiếu hoặc sai CHARGE BT
+260	canh_bao				Profile load failed: missing TP	Lỗi tải hồ sơ: thiếu TP
+261	canh_bao				Profile load failed: missing DROP or roast too short	Lỗi tải hồ sơ: thiếu DROP hoặc thời gian rang quá ngắn
+262	canh_bao				Profile load failed: missing / invalid DROP BT	Lỗi tải hồ sơ: thiếu hoặc sai DROP BT
+263	canh_bao				Profile load failed: invalid TXT profile properties	Lỗi tải hồ sơ: thuộc tính hồ sơ TXT không hợp lệ
+264	canh_bao				FIRE ALARM: BT exceeded 250°C - burner shut off immediately	BÁO CHÁY: Nhiệt độ BT vượt 250°C - đã tắt lửa ngay lập tức
+265	canh_bao				DANGER: temperature runaway	NGUY HIỂM: nhiệt độ tăng mất kiểm soát
+266	canh_bao				Gas system fault - check valve and gas line	Lỗi hệ thống gas - kiểm tra van và đường ống dẫn gas
+267	canh_bao				BT sensor critical fault - inspect or replace	Cảm biến nhiệt BT lỗi nghiêm trọng - kiểm tra hoặc thay thế
+268	canh_bao				ET sensor critical fault - inspect or replace	Cảm biến nhiệt ET lỗi nghiêm trọng - kiểm tra hoặc thay thế
+269	canh_bao				Roasting drum inverter fault - check power and connection	Biến tần trống rang lỗi - kiểm tra nguồn điện và kết nối
+270	canh_bao				Airflow inverter fault - check power and connection	Biến tần tốc độ gió lỗi - kiểm tra nguồn điện và kết nối
+271	canh_bao				IO relay module fault - check cable	Bộ rơ le IO lỗi - kiểm tra cáp kết nối
+272	canh_bao				SD card fault - check or replace SD card	Thẻ nhớ SD lỗi - kiểm tra hoặc thay thế thẻ nhớ
+273	canh_bao				Burner ignition failed 3 consecutive times - check gas and burner	Bật đầu đốt thất bại 3 lần liên tiếp - kiểm tra gas và đầu đốt
+274	canh_bao				Auto loader critical fault	Hút liệu tự động lỗi nghiêm trọng
+275	canh_bao				Vacuum system fault - check pressure sensor	Hệ thống áp hút lỗi - kiểm tra cảm biến áp suất
+276	canh_bao				FIRE ALARM: BT rising over 500 °C/min - burner shut off	BÁO CHÁY: BT tăng trên 500 °C/phút - đã tắt lửa
+277	canh_bao				Flame wait too long - gas cut, batch cancelled	Chờ lửa quá lâu - đã cắt gas, huỷ mẻ
+278	canh_bao				TP window missed - TP taken from recorded low (estimate)	Không bắt được TP trong cửa sổ - TP lấy theo đáy đã ghi (ước lượng)
+279	canh_bao				Development too long - check drop temperature	Giai đoạn phát triển quá dài - kiểm tra nhiệt xả
+280	canh_bao				Drop door did not close - stopped, no new charge	Cửa xả không đóng lại - đã dừng, không nạp mẻ mới
+281	canh_bao				Preheat running - air auto-tuning cancelled	Đang làm nóng trống - đã huỷ tự dò gió
+282	canh_bao				Air feed-forward table full - sweep data incomplete	Bảng học gió đã đầy - dữ liệu quét bị thiếu
+283	canh_bao				BT stalled near drop temp - adding gas	BT đứng sát nhiệt xả - đang bù thêm gas
+284	canh_bao				Gas at max, BT not rising - check gas / burner, consider manual drop	Bù gas tối đa, BT không tăng - kiểm tra gas / đầu phun, cân nhắc xả tay
+285	canh_bao				Machine not set up - Expert: Settings > System > Machine	Máy chưa cấu hình - Chuyên gia: Cài đặt > Hệ thống > Cấu hình
+286	canh_bao				Machine setup rejected - kept the previous setup	Cấu hình máy bị từ chối - giữ cấu hình cũ
+287	canh_bao				Roast over 50 min - saved profile keeps the first 50 min; AUTO will not drop by itself	Mẻ quá 50 phút - hồ sơ chỉ giữ 50 phút đầu; rang tự động sẽ không tự xả
+288	chu	284	24	16	# = outside allowed range	# = ngoài dải cho phép
+289	chu	260	26	16	--:-- and --	--:-- và --
+290	chu	302	22	16	0 = no automatic cooling	0 = không tự làm nguội
+291	chu	174	24	18	0.0 … 1.0 °C	0.0 … 1.0 °C
+292	chu	174	24	18	1 … 10 °C	1 … 10 °C
+293	chu	174	24	18	10 … 100 °C	10 … 100 °C
+294	chu	260	26	16	100 % = same as profile	100 % = bằng hồ sơ
+295	chu	174	24	18	100 … 500 °C	100 … 500 °C
+296	chu	174	24	18	180 … 300 °C	180 … 300 °C
+297	chu	302	44	16	2 Expert · 1 Standard · 0 off¶PIN 1000 ... 65535	2 Chuyên gia · 1 Tiêu chuẩn · 0 tắt¶PIN 1000 ... 65535
+298	chu	476	36	16	5 wrong PINs - locked 30 s.	Sai quá 5 lần - khoá 30 giây.
+299	chu	302	136	16	A # in a value box means the stored¶value is outside the allowed range. Tap¶the box and enter a value inside the¶range shown next to it.	Dấu # trong ô số nghĩa là giá trị đang¶lưu nằm ngoài dải cho phép. Chạm vào¶ô và nhập một giá trị trong dải ghi bên¶cạnh.
+300	chu	66	20	16	Account	T.khoản
+301	chu	260	70	18	Acknowledge	Xác nhận đã xem
+302	chu	45	19	16	Act.	Thực
+303	chu	686	26	18	Active	Đang có
+304	chu	302	92	16	Address of this machine on the PC link¶(Artisan, OTL Roast Lab). It must be the¶same as in the PC software.	Địa chỉ của máy trên đường nối máy¶tính (Artisan, OTL Roast Lab). Phải trùng¶với cài đặt trong phần mềm.
+305	chu	248	44	18	Adjust	Chỉnh độ sáng
+306	chu	302	92	16	After drop the afterburner keeps¶running this long to burn the remaining¶smoke, then switches off. 0 = it switches¶off right at drop.	Sau khi xả, buồng đốt khói chạy thêm¶đúng thời gian này để đốt hết khói còn¶lại rồi tự tắt. 0 = tắt ngay lúc xả.
+307	chu	302	92	16	After Start, gas stays off until BT has¶fallen this far below the charge¶temperature. Then the burner lights¶again and heats up to charge.	Sau khi bấm Bắt đầu, gas tắt cho tới khi¶BT xuống thấp hơn nhiệt độ nạp đúng¶mức này. Đầu đốt bật lại và gia nhiệt¶tới nhiệt nạp.
+308	chu	132	22	16	Afterburner	Buồng đốt khói
+309	chu	302	22	16	Afterburner on temperature (°C)	Nhiệt độ bật đốt khói (°C)
+310	chu	302	22	16	Afterburner run-on after drop (s)	Đốt khói chạy thêm sau khi xả (s)
+311	chu	30	20	16	Air	Gió
+312	chu	174	52	16	Air follows the¶vacuum setpoint (Pa)	Gió chạy theo áp hút¶đặt (Pa)
+313	chu	302	38	16	Air PID auto-tuning	Tự dò PID gió
+314	chu	358	38	18	Air PID tuning running	Đang dò PID gió
+315	chu	380	24	16	Air sweep identifies parameters.	Gió quét tự động để tìm thông số.
+316	chu	78	44	22	Alarms	Cảnh báo
+317	chu	78	20	16	all	toàn bộ
+318	chu	174	20	16	Allowed range	Dải cho phép
+319	chu	302	24	16	Allowed range 150 … 230 °C	Dải cho phép 150 … 230 °C
+320	chu	302	24	16	Allowed range 2 … 60 min	Dải cho phép 2 … 60 phút
+321	chu	25	20	16	At	Tại
+322	chu	65	19	16	Auto	Tự động
+323	chu	302	22	16	Auto batch repeat count	Số mẻ lặp tự động
+324	chu	302	92	16	Auto charge: the charge door opens¶when BT is within ± this value of the¶charge temperature. Larger: charges¶sooner, less exact.	Nạp tự động: cửa nạp mở khi BT nằm¶trong ± giá trị này quanh nhiệt độ nạp.¶Đặt lớn: nạp sớm hơn, kém chính xác¶hơn.
+325	chu	302	44	16	Auto gas correction limit¶after FCs (%)	Trần bù gas tự động¶sau FCs (%)
+326	chu	302	44	16	Auto gas correction limit¶before DE (%)	Trần bù gas tự động¶trước DE (%)
+327	chu	302	44	16	Auto gas correction limit¶DE to FCs (%)	Trần bù gas tự động¶từ DE tới FCs (%)
+328	chu	302	22	16	Auto gas off at drop / stop	Tự tắt gas khi xả / dừng
+329	chu	302	24	16	Auto loader	Hút liệu tự động
+330	chu	174	20	16	Auto loading	Hút tự động
+331	chu	164	30	16	AUTO ROAST	RANG TỰ ĐỘNG
+332	chu	274	22	16	Auto roast only	Chỉ dùng ở rang tự động
+333	chu	302	154	16	AUTO roast only. When BT drifts away¶from the saved profile, the machine¶adds or removes gas step by step. This¶is the largest correction allowed before¶DE (yellow). Higher: follows the curve¶more closely, but gas swings more.	Chỉ dùng khi rang AUTO. Khi BT lệch¶khỏi hồ sơ mẫu, máy tự cộng / trừ gas¶từng bậc. Đây là mức bù lớn nhất được¶phép trước DE (chuyển vàng). Đặt cao:¶bám đường mẫu sát hơn nhưng gas¶dao động nhiều hơn.
+334	chu	302	92	16	AUTO roast with auto loader: number¶of batches roasted in a row. It counts¶down after every batch; at 1 the¶machine stops after the drop.	Rang AUTO có hút liệu tự động: số mẻ¶rang liên tiếp. Xong mỗi mẻ giảm 1; còn¶1 thì máy dừng sau khi xả.
+335	chu	174	52	16	Auto roast ≥ 2 batches:¶load after DE	Rang tự động ≥ 2 mẻ:¶hút liệu sau DE
+336	chu	174	52	16	Auto tray discharge¶after cooling	Tự động xả khay¶sau làm nguội
+337	chu	172	78	16	Auto-on before tray¶discharge	Tự bật trước khi xả¶khay
+338	chu	172	78	16	Auto-on during the¶roast	Tự bật trong mẻ rang
+339	chu	272	40	16	Auto: machine sets gas, air, drum	Auto: máy tự chỉnh gas, gió, trống
+340	chu	80	44	16	Auxiliary	Phụ trợ
+341	chu	246	22	16	Auxiliary devices	Thiết bị phụ trợ
+342	chu	202	24	16	Awaiting ack. · code	Chờ xác nhận · mã
+343	chu	66	20	18	Back	Trước
+344	chu	106	17	16	Bad profile	Hồ sơ lỗi
+345	chu	136	32	16	Batch / profile	Mẻ / hồ sơ
+346	chu	104	18	16	Batch active	Đang có mẻ
+347	chu	102	70	16	Batch data	Số liệu mẻ
+348	chu	408	60	40	Batch done	Xong mẻ
+349	chu	346	24	16	Batch running: selection locked	Đang có mẻ: khoá chọn hồ sơ
+350	chu	302	22	16	Below minimum: sequence stops	Dưới mức tối thiểu: dừng chuỗi
+351	chu	276	44	18	BOARD CONNECTION LOST	MẤT KẾT NỐI BOARD
+352	chu	111	24	40	Browning	Chuyển nâu
+353	chu	400	60	20	Browning phase.¶Monitor first crack.	Hạt đang chuyển nâu.¶Theo dõi nổ lần 1.
+354	chu	302	22	16	BT / ET read register	Thanh ghi đọc BT / ET
+355	chu	302	22	16	BT controller setpoint (°C)	Giá trị đặt đồng hồ BT (°C)
+356	chu	302	22	16	BT setpoint register	Thanh ghi giá trị đặt BT
+357	chu	122	20	16	BT °C	BT °C
+358	chu	160	70	18	Cancel	Huỷ
+359	chu	302	26	16	Change my PIN	Đổi PIN của tôi
+360	chu	61	20	16	Charge	Nạp
+361	chu	302	22	16	Charge door open duration (s)	Thời gian mở cửa nạp (s)
+362	chu	162	22	16	Charge temp.	Nhiệt nạp
+363	chu	302	22	16	Charge temperature tolerance (°C)	Dung sai nhiệt độ nạp (°C)
+364	chu	234	24	16	Charge → DE	Nạp → DE
+365	chu	234	24	16	Charge → Drop	Nạp → Xả
+366	chu	80	66	16	Chart	Đồ thị
+367	chu	440	48	16	Chart starts recording just before charge.	Đồ thị tự ghi ngay trước khi nạp hạt.
+368	chu	400	60	20	Clear the tray¶before the next batch.	Dọn sạch khay¶trước mẻ kế tiếp.
+369	chu	80	44	16	Close	Đóng
+370	chu	81	20	16	Compare	So sánh
+371	chu	302	24	16	Control knobs (VR)	Núm vặn (VR)
+372	chu	302	24	16	Control on HMI	Điều khiển trên HMI
+373	chu	111	24	40	Cooling	Làm nguội
+374	chu	80	44	16	Cooling¶fan	Quạt làm¶nguội
+375	chu	302	38	16	Cooling after drop (s)	Làm nguội sau xả (s)
+376	chu	400	60	20	Cooling in tray.	Hạt đang nguội trên khay.
+377	chu	302	22	16	Cooling tray discharge duration (s)	Thời gian mở cửa xả khay (s)
+378	chu	260	26	18	Critical alarm	Cảnh báo nghiêm trọng
+379	chu	116	24	16	Current	Hiện tại
+380	chu	260	22	16	Current batch	Mẻ đang rang
+381	chu	302	26	16	Current PIN is wrong.	PIN hiện tại sai.
+382	chu	302	38	16	Date and time	Ngày và giờ
+383	chu	48	20	16	DE °C	DE °C
+384	chu	77	20	18	Delete	Xoá
+385	chu	160	70	18	Delete all	Xoá toàn bộ
+386	chu	358	38	18	Delete all profiles?	Xoá toàn bộ hồ sơ?
+387	chu	358	38	18	Delete profile?	Xoá hồ sơ?
+388	chu	380	24	16	Deletes all 30 profiles and names.	Xoá toàn bộ 30 hồ sơ và tên hồ sơ.
+389	chu	132	22	16	Destoner	Tách đá
+390	chu	302	22	16	Destoner lead time (s)	Bật tách đá trước khi hết giờ (s)
+391	chu	302	22	16	Destoner run time (s)	Thời gian chạy tách đá (s)
+392	chu	88	20	16	DEV	DEV
+393	chu	104	20	40	Development	Phát triển
+394	chu	260	44	16	Displayed until¶acknowledged.	Hiển thị cho tới khi¶bấm Xác nhận đã xem.
+395	chu	61	20	16	Drop	Xả
+396	chu	148	22	16	Drop door open	Cửa xả đang mở
+397	chu	50	20	16	Drum	Trống
+398	chu	80	44	16	Drum¶drop	Mở cửa¶trống
+399	chu	302	38	16	Drum + exhaust fan	Trống + quạt hút
+400	chu	302	22	16	Drum door open duration (s)	Thời gian mở cửa trống (s)
+401	chu	400	60	20	Drum heating.¶Wait for charge command.	Đang gia nhiệt trống.¶Chờ lệnh nạp hạt.
+402	chu	52	20	40	Drying	Làm khô
+403	chu	400	60	20	Drying phase.¶Do not open doors.	Giai đoạn sấy.¶Cấm mở cửa.
+404	chu	302	92	16	During a roast the afterburner switches¶on by itself when BT reaches this¶temperature. Lower: smoke is burnt¶earlier, more gas is used.	Trong mẻ rang, buồng đốt khói tự bật¶khi BT đạt nhiệt độ này. Đặt thấp: đốt¶khói sớm hơn, tốn gas hơn.
+405	chu	302	22	16	Early cooling offset (°C)	Độ lệch bật làm nguội sớm (°C)
+406	chu	560	24	16	Enter PIN to operate the roaster.	Nhập mã PIN để vận hành máy.
+407	chu	450	26	16	Enter the code issued by OTL:	Nhập mã do OTL cung cấp:
+408	chu	122	20	16	ET °C	ET °C
+409	chu	120	28	16	Expert	Chuyên gia
+410	chu	264	26	16	Expert PIN lost?	Mất PIN Chuyên gia?
+411	chu	302	24	16	External relay module	Module relay ngoài
+412	chu	54	20	16	FCs °C	FCs °C
+413	chu	234	24	16	FCs → Drop	FCs → Xả
+414	chu	302	22	16	Feeder blow time (s)	Thời gian thổi cấp liệu (s)
+415	chu	400	60	20	First crack.¶Stay at machine - drop imminent.	Nổ lần 1.¶Trực tại máy - sắp xả.
+416	chu	78	22	14	Flame on	Có lửa
+417	chu	560	24	16	Forgot your PIN? Ask your manager.	Quên PIN? Liên hệ quản lý.
+418	chu	32	20	16	Gas	Gas
+419	chu	49	18	16	Gas %	Gas %
+420	chu	140	22	16	Gas + air	Gas + gió
+421	chu	302	92	16	Gas level used while the drum heats¶back up to the charge temperature.¶Higher: shorter wait between batches,¶but easier to overshoot.	Mức gas dùng khi trống nóng trở lại tới¶nhiệt độ nạp. Đặt cao: chờ giữa hai mẻ¶ngắn hơn nhưng dễ vượt quá nhiệt nạp.
+422	chu	174	52	16	Gas off at drop¶and at program stop	Tắt gas lúc xả và¶lúc dừng chương trình
+423	chu	302	22	16	Gas restart temperature drop (°C)	Độ giảm nhiệt để bật lại gas (°C)
+424	chu	148	22	16	Gas shuts off	Gas sẽ tắt
+425	chu	148	22	16	Gas stays ON	Gas vẫn bật
+426	chu	80	22	16	Gas valve	Lệnh gas
+427	chu	302	22	16	Gas while heating to charge (%)	Gas khi gia nhiệt chờ nạp (%)
+428	chu	380	24	16	Gas, air, drum: manual control.	Điều khiển tay gas, gió, trống.
+429	chu	302	62	16	Gas, air: automatic;¶drum: manual.	Gas, gió: máy điều khiển;¶trống: chỉnh tay.
+430	chu	380	24	16	Gas: automatic control.	Gas do máy điều khiển.
+431	chu	80	20	16	Guide	Giải thích
+432	chu	528	70	22	Guide · Charge, destoner	Giải thích · Nạp, khói, tách đá
+433	chu	528	70	22	Guide · Controller, burner	Giải thích · Điều khiển, đầu đốt
+434	chu	528	70	22	Guide · Doors, gas offset	Giải thích · Mở cửa, bù gas
+435	chu	528	70	22	Guide · Scale and loader	Giải thích · Cân và hút liệu
+436	chu	100	22	16	Heat level	Mức nhiệt
+437	chu	100	24	16	Heat up	Làm nóng
+438	chu	302	30	16	Heat-up progress	Tiến trình làm nóng
+439	chu	110	24	16	Heating	Làm nóng
+440	chu	190	78	16	Heating the drum	Đang làm nóng trống
+441	chu	408	60	40	Heating up	Làm nóng
+442	chu	156	56	18	Hide PINs	Che PIN
+443	chu	686	26	18	History	Lịch sử
+444	chu	302	150	16	How long the charge door stays open¶while the beans fall into the drum; then¶it closes by itself. Too short: beans are¶left in the hopper. Too long: heat¶escapes through the open door.	Thời gian cửa nạp mở để hạt rơi vào¶trống, hết giờ cửa tự đóng. Quá ngắn:¶hạt còn sót trên phễu. Quá dài: nhiệt¶thoát qua cửa đang mở.
+445	chu	302	150	16	How long the cooling tray door stays¶open to push the cooled beans out;¶then it closes by itself. Set it long¶enough for the mixer to empty the¶whole tray.	Thời gian cửa khay làm nguội mở để¶đẩy hạt đã nguội ra ngoài, hết giờ cửa¶tự đóng. Đặt đủ dài để tay đảo gạt hết¶hạt khỏi khay.
+446	chu	302	92	16	How long the destoner runs in the¶cooling sequence; then it stops by itself.¶0 = the destoner does not start by itself.	Thời gian máy tách đá chạy trong chuỗi¶làm nguội, hết giờ tự dừng. 0 = máy¶tách đá không tự chạy.
+447	chu	302	150	16	How long the drum door stays open at¶drop so that all beans fall into the¶cooling tray; then it closes by itself. Too¶short: beans stay in the drum and burn¶into the next batch.	Thời gian cửa trống mở khi xả để hạt rơi¶hết xuống khay làm nguội, hết giờ cửa¶tự đóng. Quá ngắn: hạt còn sót trong¶trống, cháy lẫn sang mẻ sau.
+448	chu	198	22	16	I = on · O = off	I = bật · O = tắt
+449	chu	100	24	16	Ignite	Mồi lửa
+450	chu	49	22	13	Igniting	Chờ lửa
+451	chu	190	78	16	Igniting the burner…	Đang mồi lửa…
+452	chu	308	150	16	Ignition failed (code 25).¶Check gas supply and¶flame sensor, then¶restart preheat.	Mồi lửa thất bại (mã 25).¶Kiểm tra nguồn gas và¶cảm biến lửa, sau đó¶khởi động lại làm nóng.
+453	chu	190	78	16	Ignition fault - check¶gas supply	Mồi lửa lỗi - kiểm¶tra nguồn gas
+454	chu	88	20	16	Knob	Núm vặn
+455	chu	172	78	16	Knob broken: use +/−¶buttons now	Núm hỏng: chỉnh¶bằng nút +/− ngay
+456	chu	252	22	16	LANGUAGE	NGÔN NGỮ
+457	chu	302	154	16	Largest gas correction allowed after¶FCs, during development. The machine¶corrects in 5 % steps. A large value lets¶gas jump late in the roast; keep it low¶for a steady finish.	Mức bù gas lớn nhất được phép sau¶FCs, trong giai đoạn phát triển. Máy bù¶theo bậc 5 %. Đặt lớn thì gas có thể¶nhảy mạnh cuối mẻ; đặt thấp để đoạn¶cuối ổn định.
+458	chu	302	154	16	Largest gas correction allowed from DE¶(yellow) to FCs (first crack). Raise it if the¶roast keeps lagging behind the profile¶in this phase; lower it if gas keeps¶swinging up and down.	Mức bù gas lớn nhất được phép từ DE¶(chuyển vàng) tới FCs (nổ lần 1). Tăng¶nếu mẻ rang luôn chậm hơn hồ sơ mẫu¶ở đoạn này; giảm nếu gas dao động liên¶tục.
+459	chu	302	22	16	Limited to scale reading	Giới hạn theo số cân
+460	chu	400	60	20	Load a profile in Profiles first.	Vào Hồ sơ, nạp một hồ sơ trước.
+461	chu	302	38	16	Load per batch (kg)	Khối lượng hút mỗi mẻ (kg)
+462	chu	90	22	16	Loaded	Đã nạp
+463	chu	132	22	16	Loader	Hút liệu
+464	chu	172	78	16	Loader stops at the¶set weight	Hút liệu dừng theo¶khối lượng cài
+465	chu	66	20	16	Locked	Khoá
+466	chu	244	26	16	LOCKED	ĐANG KHOÁ
+467	chu	274	22	16	Locked while a batch runs	Khoá khi đang có mẻ
+468	chu	138	56	18	Log out	Đăng xuất
+469	chu	302	136	16	Longest time the loader runs after it is¶switched on; then it stops by itself. In¶auto loading, a stop by time before the¶weight is reached raises a loader fault.¶Set 0 for no time limit.	Thời gian dài nhất hút liệu chạy sau khi¶bật, hết giờ tự dừng. Khi hút tự động,¶dừng do hết giờ mà chưa đủ cân sẽ báo¶lỗi hút liệu. 0 = không giới hạn thời¶gian.
+470	chu	152	24	18	Low - refill	Thấp - bổ sung hạt
+471	chu	80	20	16	Machine	Cấu hình
+472	chu	700	30	16	Machine not set up: Expert opens Settings › System › Machine	Máy chưa cấu hình: Chuyên gia vào Cài đặt › Hệ thống › Cấu hình
+473	chu	220	56	18	Manage	Quản lý
+474	chu	66	19	16	Manual	Tay
+475	chu	162	22	16	manual (°C)	rang thường (°C)
+476	chu	164	30	16	MANUAL ROAST	RANG THƯỜNG
+477	chu	302	22	16	Maximum gas limit (%)	Trần gas (%)
+478	chu	302	22	16	Min. weight left to load (kg)	Còn lại tối thiểu để hút (kg)
+479	chu	80	44	16	Mixer	Tay đảo
+480	chu	172	78	16	Modbus ID 7: drum /¶fan, mixer	Modbus ID 7: trống /¶quạt, tay đảo
+481	chu	302	92	16	Modbus register of the BT controller¶that receives the setpoint. Factory¶setting: change it only with the¶controller manual at hand.	Thanh ghi Modbus của đồng hồ BT¶nhận giá trị đặt. Cài đặt gốc: chỉ đổi khi¶có tài liệu kỹ thuật của đồng hồ.
+482	chu	302	92	16	Modbus register the board reads from¶the BT and ET temperature controllers.¶Factory setting: change it only when the¶controller model changes.	Thanh ghi Modbus mà board đọc từ hai¶đồng hồ nhiệt BT và ET. Cài đặt gốc của¶nhà máy: chỉ đổi khi thay loại đồng hồ¶khác.
+483	chu	172	78	16	Needs the external¶relay module	Cần module relay¶ngoài
+484	chu	116	24	16	New	Mới
+485	chu	302	26	16	New PINs differ / too short.	PIN mới không khớp / ngắn.
+486	chu	66	20	16	Next	Sau
+487	chu	380	24	16	Next batch follows the selected profile.	Mẻ sau chạy theo hồ sơ đang chọn.
+488	chu	256	52	16	No critical alarm awaiting¶acknowledgement.	Không có cảnh báo nghiêm trọng¶chờ xác nhận.
+489	chu	78	22	14	No flame	Không lửa
+490	chu	174	52	16	No flame-signal wait;¶gas limit 50 %	Bỏ qua tín hiệu lửa;¶giới hạn gas 50 %
+491	chu	408	60	40	No profile	Chưa có hồ sơ
+492	chu	148	22	16	No profile loaded	Chưa nạp hồ sơ
+493	chu	150	28	16	Not installed	Máy không lắp
+494	chu	120	22	16	Not loaded	Chưa nạp
+495	chu	254	28	16	Not saved yet	Chưa lưu
+496	chu	254	28	16	Not saved: mixer needs relay	Chưa lưu: tay đảo cần relay
+497	chu	254	28	16	Not saved: no gas knob	Chưa lưu: thiếu núm gas
+498	chu	254	28	16	Not saved: stop machine	Chưa lưu: dừng máy trước
+499	chu	302	22	16	Note	Lưu ý
+500	chu	302	92	16	On for a premix burner: the roast does¶not wait for the flame signal and gas is¶limited to 50 %. Set it to match the¶burner fitted on the machine.	Bật khi máy lắp đầu đốt premix: không¶chờ tín hiệu lửa và gas giới hạn tối đa¶50 %. Đặt đúng theo đầu đốt đang lắp¶trên máy.
+501	chu	302	92	16	On: the burner switches off at drop and¶when the program stops. Off: the flame¶stays on to keep the drum hot for the¶next batch.	Bật: đầu đốt tắt khi xả và khi dừng¶chương trình. Tắt: giữ lửa để trống còn¶nóng cho mẻ sau.
+502	chu	302	92	16	On: the exhaust fan adjusts itself to¶hold the vacuum setpoint (Pa) on the¶operate screen. Off: the fan runs at the¶air % setpoint.	Bật: quạt hút tự chỉnh để giữ áp hút đặt¶(Pa) trên màn vận hành. Tắt: quạt chạy¶theo % gió đã đặt.
+503	chu	248	44	18	Open menu	Mở menu
+504	chu	248	44	18	Open preheat	Mở làm nóng trống
+505	chu	248	44	18	Open report	Xem báo cáo
+506	chu	82	20	16	Operate	Vận hành
+507	chu	984	26	18	Operation log	Nhật ký thao tác
+508	chu	96	66	16	Operations	Thao tác
+509	chu	176	56	18	OTL code	Mã OTL
+510	chu	260	26	16	Over 100 % = longer	Trên 100 % = dài hơn hồ sơ
+511	chu	160	70	18	Overwrite	Ghi đè
+512	chu	358	38	18	Overwrite profile?	Ghi đè hồ sơ?
+513	chu	380	24	16	Overwrite starts the batch now.	Bấm Ghi đè: mẻ bắt đầu ngay.
+514	chu	302	38	16	Panel report	Báo cáo panel
+515	chu	302	38	16	Panel system menu	Menu hệ thống panel
+516	chu	100	20	16	Parameters	Thông số
+517	chu	302	38	16	PC control	Điều khiển từ PC
+518	chu	302	22	16	PC Modbus baud rate	Tốc độ Modbus của PC (baud)
+519	chu	302	22	16	PC Modbus slave ID	Địa chỉ Modbus của PC
+520	chu	174	52	16	PC/app controls gas,¶air, drum outside Auto	PC/app điều khiển gas,¶gió, trống ngoài Auto
+521	chu	230	32	16	Phase	Giai đoạn
+522	chu	260	26	16	Phase not reached yet:	Giai đoạn chưa tới:
+523	chu	302	26	16	PIN already used.	PIN đã có người dùng.
+524	chu	302	26	16	PIN changed.	Đã đổi PIN.
+525	chu	450	28	16	PIN recovery - call OTL	Khôi phục PIN - gọi OTL
+526	chu	302	30	16	Preheat	Làm nóng trống
+527	chu	302	30	16	Preheat time (min)	Thời gian làm nóng (phút)
+528	chu	280	24	18	Preheating	Đang làm nóng
+529	chu	302	22	16	Premix burner	Đầu đốt premix
+530	chu	400	60	20	Press Start batch to begin.	Bấm Bắt đầu mẻ để chạy.
+531	chu	172	78	16	Pressure sensor + air¶PID (air inverter RS485¶ID 5)	Cảm biến áp hút + PID¶gió (biến tần gió¶RS485 ID 5)
+532	chu	302	38	16	Pressure sensor lower limit (Pa)	Giới hạn dưới cảm biến áp (Pa)
+533	chu	302	38	16	Pressure sensor upper limit (Pa)	Giới hạn trên cảm biến áp (Pa)
+534	chu	57	20	16	Profile	Hồ sơ
+535	chu	77	20	16	profile	hồ sơ
+536	chu	260	22	16	Profile compared	Hồ sơ đang so
+537	chu	78	44	16	Profiles	Hồ sơ
+538	chu	528	70	22	Profiles · Batch vs. profile	Hồ sơ · So sánh mẻ với hồ sơ
+539	chu	346	36	22	Profiles · page 1/3	Hồ sơ rang · trang 1/3
+540	chu	346	36	22	Profiles · page 2/3	Hồ sơ rang · trang 2/3
+541	chu	346	36	22	Profiles · page 3/3	Hồ sơ rang · trang 3/3
+542	chu	140	22	16	Progress	Tiến trình
+543	chu	260	28	18	Reading the % column	Cách đọc cột %
+544	chu	100	24	40	Ready	Sẵn sàng
+545	chu	190	78	16	Ready to roast	Đạt nhiệt - sẵn sàng¶rang
+546	chu	284	262	16	Recipe values:¶Expert mode only.	Thông số công thức chỉ hiện ở¶chế độ Chuyên gia.
+547	chu	640	24	16	Recipe values: Expert mode only.	Thông số công thức: chỉ chế độ Chuyên gia.
+548	chu	80	20	16	Refresh	Làm mới
+549	chu	302	44	16	Rejected: keep one Expert.	Từ chối: phải còn 1 Chuyên gia.
+550	chu	302	44	16	Rejected: PIN 1000 ... 65535.	Từ chối: PIN 1000 ... 65535.
+551	chu	302	44	16	Rejected: PIN already used.	Từ chối: PIN đã có người dùng.
+552	chu	116	24	16	Repeat	Nhập lại
+553	chu	450	26	16	Report this code to OTL:	Báo mã này cho OTL:
+554	chu	174	52	16	Restarts when¶BT or ET > 80 °C	Tự bật lại khi BT¶hoặc ET > 80 °C
+555	chu	302	38	22	Roast log	Nhật ký rang
+556	chu	400	24	16	Roast stage	Giai đoạn rang
+557	chu	174	52	16	Runs automatically in¶the cooling sequence	Tự chạy trong chuỗi¶làm nguội
+558	chu	80	20	18	Save	Lưu
+559	chu	254	28	16	Saved	Đã lưu
+560	chu	66	20	16	Scale	Cân
+561	chu	302	92	16	Scales the gas valve: a 100 % gas¶command opens the valve only to this¶level. In AUTO roast the limit saved with¶the profile applies if it is lower.	Co thang van gas: lệnh gas 100 % chỉ¶mở van tới mức này. Khi rang AUTO,¶máy dùng trần lưu trong hồ sơ nếu trần¶đó thấp hơn.
+562	chu	302	38	16	Screen brightness	Độ sáng màn hình
+563	chu	560	36	22	Screen locked	Màn hình đang khoá
+564	chu	260	20	16	Selected profile	Hồ sơ đang chọn
+565	chu	302	24	16	Separate mixer relay	Tay đảo relay riêng
+566	chu	274	22	16	Service access required	Cần quyền dịch vụ
+567	chu	26	20	16	Set	Cài
+568	chu	248	44	18	Set date and time	Đặt ngày giờ
+569	chu	302	92	16	Setpoint (SV) the board writes into the¶BT temperature controller and reports¶to the PC software.	Giá trị đặt (SV) mà board ghi vào đồng¶hồ nhiệt BT và gửi lên phần mềm máy¶tính.
+570	chu	78	20	22	Settings	Cài đặt
+571	chu	248	70	22	Settings ·¶Charge, destoner	Cài đặt ·¶Nạp, khói, tách đá
+572	chu	248	70	22	Settings ·¶Controller, burner	Cài đặt ·¶Điều khiển, đầu đốt
+573	chu	248	70	22	Settings ·¶Doors, gas offset	Cài đặt ·¶Mở cửa, bù gas
+574	chu	408	70	22	Settings · Accounts	Cài đặt · Tài khoản
+575	chu	254	40	22	Settings · Machine	Cài đặt · Cấu hình máy
+576	chu	528	70	22	Settings · Preheat	Cài đặt · Làm nóng trống
+577	chu	416	70	22	Settings · Scale and loader	Cài đặt · Cân và hút liệu
+578	chu	254	70	22	Settings · System	Cài đặt · Hệ thống
+579	chu	156	56	18	Show PINs	Hiện PIN
+580	chu	300	26	16	Signed in	Đang đăng nhập
+581	chu	302	92	16	Speed of the PC link. It must be the¶same as in the PC software. No data on¶the PC after a change: restart the¶machine.	Tốc độ truyền tới máy tính. Phải trùng¶với cài đặt trong phần mềm. Đổi xong¶mà máy tính mất số liệu: khởi động lại¶máy.
+582	chu	120	28	16	Standard	Tiêu chuẩn
+583	chu	150	18	16	Start batch	Bắt đầu mẻ
+584	chu	302	118	16	Start batch: preheat stops,¶gas unchanged.¶Blocked during air¶PID tuning.	Bấm Bắt đầu mẻ: làm nóng¶dừng, gas giữ nguyên.¶Không chạy khi đang dò¶PID gió.
+585	chu	302	70	18	Start preheat	Bắt đầu làm nóng
+586	chu	302	56	18	Start tuning	Bắt đầu dò
+587	chu	302	70	18	Stop preheat	Dừng làm nóng
+588	chu	150	18	16	Stop program	Dừng chương trình
+589	chu	160	56	18	Stop tuning	Dừng dò
+590	chu	190	24	18	Stopped	Đã dừng
+591	chu	174	52	16	Stops at target¶weight or time	Tự tắt khi đủ khối¶lượng hoặc hết giờ
+592	chu	152	24	18	Sufficient	Đủ
+593	chu	358	38	18	Switched to AUTO ROAST	Đã chuyển sang RANG TỰ ĐỘNG
+594	chu	358	38	18	Switched to MANUAL ROAST	Đã chuyển sang RANG THƯỜNG
+595	chu	80	20	16	System	Hệ thống
+596	chu	80	66	16	Table	Bảng số
+597	chu	214	58	16	Tap to enter PIN	Chạm để nhập PIN
+598	chu	68	26	18	Target	Đích
+599	chu	302	30	16	Target temperature (°C)	Nhiệt độ đích (°C)
+600	chu	286	36	16	Temporary PIN (user 1):	PIN tạm (người 1):
+601	chu	304	26	16	Temporary PIN - change it now.	PIN tạm - đổi ngay.
+602	chu	302	22	16	The # sign	Dấu #
+603	chu	380	24	16	The batch is recorded as a profile.	Mẻ được ghi lại thành hồ sơ.
+604	chu	302	92	16	The cooling fan and mixer start this¶many °C before the drop temperature,¶so the tray already moves air when the¶beans arrive. 0 = off.	Quạt làm nguội và tay đảo bật trước¶nhiệt độ xả đúng mức này, để khay đã¶có gió khi hạt rơi xuống. 0 = không bật¶sớm.
+605	chu	302	92	16	The destoner starts this many seconds¶before the cooling time ends, so it runs¶at full speed when the tray door opens.	Máy tách đá bật trước khi hết giờ làm¶nguội đúng số giây này, để đã chạy đủ¶tốc độ khi cửa khay mở.
+606	chu	136	32	16	This batch	Mẻ này
+607	chu	380	24	16	This cannot be undone.	Không thể khôi phục.
+608	chu	380	24	16	This manual batch is saved here.	Mẻ rang thường ghi vào hồ sơ này.
+609	chu	234	30	18	Total roast time	Tổng thời gian rang
+610	chu	80	44	16	Tray¶door	Mở cửa¶xả khay
+611	chu	302	38	16	Tray discharge mode	Chế độ xả khay
+612	chu	286	36	16	Try again in (s):	Thử lại sau (giây):
+613	chu	260	26	16	Under 100 % = shorter	Dưới 100 % = ngắn hơn hồ sơ
+614	chu	270	44	16	Unlocked. Temporary PIN:	Đã mở. PIN tạm:
+615	chu	260	46	16	Updated every second¶while this screen is open.	Số liệu cập nhật mỗi giây¶khi đang mở màn này.
+616	chu	100	46	16	User	Người
+617	chu	250	22	16	User accounts and passwords	Tài khoản và mật khẩu
+618	chu	1008	282	16	User list - Expert only	Danh sách người dùng - chỉ Chuyên gia
+619	chu	69	20	16	Vacuum	Áp hút
+620	chu	302	24	16	Vacuum control	Điều khiển áp hút
+621	chu	302	22	16	Vacuum pressure control	Điều áp hút (PID gió)
+622	chu	120	22	16	Valid	Hợp lệ
+623	chu	248	44	18	View past batches	Xem đồ thị mẻ cũ
+624	chu	116	56	18	Wait	Chờ
+625	chu	302	38	16	Weight on scale (kg)	Khối lượng trên cân (kg)
+626	chu	302	136	16	When loading reaches the target¶weight and the scale still shows more¶than this, the loader stops normally. At¶or below it the bin counts as nearly¶empty: the loader keeps blowing to¶clear the pipe.	Khi hút đủ cân mà cân còn trên mức¶này, hút liệu dừng bình thường. Bằng¶hoặc thấp hơn: xem là thùng gần¶hết, máy thổi tiếp để sạch đường ống.
+627	chu	172	78	16	Without scale: runs¶the set seconds	Không có cân: hút đủ¶số giây cài
+628	chu	450	44	16	Wrong code.	Sai mã.
+629	chu	476	36	16	Wrong PIN - retry.	Sai mã PIN - nhập lại.
+630	chu	26	20	18	°C	°C
+631	chu	62	20	16	‹ Set	‹ Đặt
+632	tieu_de				Air %	Gió %
+633	tieu_de				BT (°C)	Nhiệt hạt
+634	tieu_de				Config	Cài đặt
+635	tieu_de				Drum %	Trống %
+636	tieu_de				ET (°C)	Nhiệt khí
+637	tieu_de				Min	Phút
+638	tieu_de				Sec	Giây
+639	tieu_de				Warm up	Làm nóng
+640	chu	440	48	16	Drum hotter than charge temperature.¶Gas stays off until BT cools, then re-lights.	Lồng nóng hơn nhiệt nạp.¶Máy tắt gas chờ BT nguội rồi tự mồi lửa lại.
+641	chu	408	60	40	Drum cooling	Chờ lồng nguội
+642	chu	400	60	20	Drum is hotter than charge.¶Gas is off until it cools.	Lồng nóng hơn nhiệt nạp.¶Máy tắt gas chờ nguội.
+643	chu	380	24	16	Old data is replaced only at charge.	Dữ liệu cũ chỉ bị thay khi nạp hạt.

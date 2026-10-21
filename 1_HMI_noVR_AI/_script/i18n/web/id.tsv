@@ -1,0 +1,487 @@
+1	Lompat ke layar panel
+2	O Tesla · mesin sangrai
+3	Menghubungkan…
+4	Diam
+5	Hak kendali panel
+6	Nilai langsung
+7	RoR °C/mnt
+8	Udara %
+9	Drum %
+10	Nilai langsung dan ringkasan
+11	Data mesin · 2 s
+12	Alarm terbaru — buka daftar peristiwa
+13	Alarm
+14	Batch — buka daftar batch
+15	Batch terakhir
+16	Menyangrai
+17	Putar ponsel ke samping agar layar panel lebih besar.
+18	Layar HMI mesin sangrai
+19	Fungsi
+20	Batch
+21	Laporan
+22	Memori
+23	Peristiwa
+24	Pengaturan
+25	Tutup
+26	Kendali jarak jauh dikunci di mesin
+27	Hanya lihat
+28	Anda yang mengendalikan
+29	Lepaskan
+30	Dikendalikan oleh {ai}
+31	Minta
+32	Tidak ada yang mengendalikan
+33	 — klik layar panel untuk mengambil kendali
+34	 ({ai}). Setelah 2 menit tanpa masukan darinya, klik layar panel memberi Anda kendali.
+35	Paket log jejak (terenkripsi)
+36	Unduh paket log terenkripsi (.otllog)
+37	Satu file berisi log peristiwa, log akses, ringkasan batch, dan tabel gangguan. File terenkripsi: hanya O Tesla yang bisa membukanya.
+38	Api
+39	Api menyala
+40	Tanpa api
+41	Koneksi panel terputus
+42	Menyangrai ·
+43	Koneksi web terputus
+44	Setelah Drop
+45	Development
+47	Pengeringan
+48	Sebelum Charge
+49	{n} alarm mesin belum dilihat
+50	Kartu memori panel
+51	Peristiwa mesin
+52	Dari
+53	Sampai
+54	Rentang cepat
+55	Hari ini
+56	7 hari
+57	30 hari
+58	Semua
+59	Disangrai oleh
+60	Profil
+61	Berat hijau [kg]
+62	Berat sangrai [kg]
+64	Hopper
+65	Asal
+66	Proses
+67	Warna bubuk
+68	Densitas [g/l]
+69	Catatan
+70	set {kg}
+71	Cari batch
+72	Cari asal, profil, lot, catatan…
+73	Saring tingkat sangrai
+74	Semua tingkat
+75	Tidak ada batch yang cocok.
+76	Hapus saringan
+77	{a} / {b} batch
+78	Hapus
+79	Bandingkan
+80	{n} batch dipilih
+81	{n} batch dipilih — pilih minimal satu lagi
+82	Kopi hijau
+83	Batch ini
+84	Hasil
+85	Lot
+86	Tahun panen
+87	Kadar air hijau [%]
+88	Ukuran ayakan
+89	Tujuan seduh
+90	Tingkat sangrai
+91	Suhu · kelembapan ruang
+92	Pendinginan [mnt]
+93	Cacat terlihat
+94	Skor cupping
+95	Catatan cupping
+96	espresso · filter
+98	quaker · gosong permukaan · ujung gosong
+99	Mode
+100	Deteksi otomatis
+101	Otomatis
+102	Manual
+103	Batal
+104	Simpan
+105	Data batch tersimpan.
+106	Gagal menyimpan:
+107	BT °C per menit sejak Charge
+108	RoR BT °C/mnt
+109	Tidak dapat dibandingkan
+110	 (acuan)
+111	Membandingkan {n} batch
+112	← Daftar batch
+113	Batch acuan
+114	Batch
+115	FCs pada
+116	Drop pada
+117	Dev %
+118	Selisih BT
+119	Penilaian
+120	Selisih BT = akar rata-rata kuadrat selisih BT terhadap batch acuan (60 s pertama diabaikan). Di bawah 3 °C: dekat · 3–6: agak menyimpang · di atas 6: jauh menyimpang (panduan).
+121	dekat
+122	agak menyimpang
+123	jauh menyimpang
+124	acuan
+125	Dev {x}%
+126	kartu memori
+127	Excel batch {x}
+128	File .alog batch {x}
+129	Bandingkan
+130	Pilih batch {x} untuk dibandingkan
+131	Lembar
+132	Lembar sangrai perusahaan, batch {x}
+133	Isi
+134	Isi data batch {x}
+135	Hapus batch {x}
+136	Tidak ada batch pada rentang ini.
+137	Bandingkan {n} batch terpilih
+138	Bandingkan batch terpilih
+139	{n} batch
+140	Hapus batch {x}? (dipindah ke tempat sampah, bisa dipulihkan)
+141	Batch dipindah ke tempat sampah.
+142	Gagal menghapus:
+143	Excel batch tersaring
+144	Tampilkan {n} batch lagi (sisa {k})
+145	Unduh Excel
+146	Templat perusahaan (sama dengan file contoh 138_HMI)
+147	Laporan batch
+148	Daftar batch: waktu drop, tanda Charge / TP / DE / FCs / Drop, waktu sangrai, % development, berat, Agtron, susut.
+149	Statistik alarm
+150	Setiap gangguan / peringatan: mulai, selesai, deskripsi, penanganan, kelas, jumlah.
+151	Tindakan operator
+152	Setiap perubahan gas / udara / drum (nilai lama → baru) dan tekanan tombol yang dicatat firmware.
+153	Loader
+154	Setiap siklus loader: waktu isi, kode akhir. Belum ada berat potong, jadi belum dinilai.
+155	Perawatan berkala
+156	Belum tersedia: mesin belum menghitung jam kerja motor. Penghitung sudah diusulkan dan menunggu persetujuan.
+157	Analisis lanjutan
+158	Ringkasan batch: tanda, 3 fase, RoR max, pewarnaan ambang, grafik per batch, catatan otomatis.
+159	Perilaku penyangrai
+160	Jumlah dan besar perubahan gas / udara / drum per fase, reaksi setelah TP, aksi layar, konsistensi antar batch.
+161	Gangguan mesin
+162	Kode gangguan / peringatan board menurut jumlah, penyangrai yang bertugas di tiap baris, statistik per penyangrai / hari / jam / batch, dan log peristiwa lengkap yang bisa disaring.
+163	Arsip mingguan
+164	Catatan
+165	Kartu memori menyimpan {n} batch terakhir (cincin): lewat dari itu batch tertua di kartu ditimpa — batch yang sudah ditarik ke web tetap aman. Buka web untuk menariknya tepat waktu.
+166	Ringkas
+167	Kartu
+168	Tampilan daftar
+169	Satu baris per batch — ▸ membuka kartu lengkap
+170	Satu kartu lengkap per batch (grafik besar, tanda, edit cepat)
+171	Buka .alog
+172	Bandingkan ({n})
+173	Minggu {w}
+174	Log peristiwa
+175	Log akses web
+176	Setiap minggu web memulai file baru; minggu lama tetap di sini dan bisa diunduh kapan saja.
+177	Belum ada minggu.
+178	Akun dan operator
+179	Siapa masuk / keluar di panel, PIN salah, terkunci, ganti PIN, dan siapa menekan Start untuk batch mana (menurut PIN pribadi).
+180	Membuat laporan…
+183	Paket .alog (.zip)
+184	Buka file .alog apa pun (dari mesin atau roastery lain) untuk melihat dan membandingkannya dengan batch mesin ini — tidak disimpan di server.
+185	File .alog berisi BT, ET, tanda Charge / DE / FCs / Drop dan peristiwa gas · udara · drum. Perangkat lunak pembaca .alog bisa membukanya; gunakan sebagai profil latar untuk menyangrai ulang.
+186	Unduh .zip batch tersaring
+187	Tidak ada batch.
+188	Membaca kartu memori panel…
+189	Status
+190	Panel mencatat setiap batch dan peristiwa ke USB di layar; web mengambilnya setiap 30 detik.
+191	Siap
+192	Gangguan
+193	Batch di kartu
+194	Rekaman (10 s/sampel)
+195	Peristiwa tercatat
+196	Ambil sekarang
+197	Diambil {n} batch baru, {k} peristiwa
+198	Gagal membaca kartu memori — coba lagi.
+199	Saring jenis
+200	Gangguan & peringatan
+201	Tindakan
+202	Akun
+203	Belum ada peristiwa.
+204	Kode {ma}
+205	Kritis
+206	Peristiwa
+207	Tampilkan {n} peristiwa lagi
+208	Akses di jaringan lokal
+209	Komputer lain membuka salah satu tautan ini:
+210	Akun web
+211	Masuk sebagai:
+212	kendali — boleh klik panel
+213	hanya lihat
+214	Satu akun per orang; admin membuat / mengunci akun dengan bao_ve.py di komputer dekat mesin sangrai.
+215	Keluar
+216	Izin klik panel
+217	Komputer ini:
+218	boleh klik
+219	Pengaturan saat ini:
+220	Ubah di file cho_bam.txt di samping web (tat-ca / daftar IP / hapus file = hanya komputer dekat mesin sangrai). Buat akun pertama dengan "bao_ve.py them" dan web beralih ke login per orang.
+221	Alamat {ip} · data disimpan di
+222	Bahasa
+223	Untuk antarmuka web ini. Layar panel punya pilihan bahasa sendiri di Pengaturan mesin.
+224	Tidak ada alarm.
+225	Belum ada batch.
+226	Drop {bt} °C · {t}
+227	Tidak ada tanda Drop
+228	Development {x} %
+229	hanya komputer dekat mesin sangrai
+230	Memuat…
+231	Coba lagi
+232	Gagal memuat data — coba lagi.
+233	Gagal memuat data. Periksa koneksi ke server web lalu coba lagi.
+234	{n} kali berturut-turut, sejak {gio}
+235	{n} kali berturut-turut
+236	Mesin melaporkan:
+237	Palet perintah
+238	Cari batch (tanggal, profil, asal…) atau buka panel
+239	↑ ↓ pilih · Enter buka · Esc tutup
+240	Panel
+241	Tidak ada yang cocok
+242	Tentang O Tesla · otlpro.com
+244	Buka otlpro.com
+245	Kantor
+246	Pabrik
+247	Telepon
+249	Email
+250	NPWP
+251	Telepon
+252	Mesin sangrai dan perangkat lunak kendali dirancang dan dibuat oleh O Tesla di Vietnam.
+253	Kemarin
+254	Tanggal tidak diketahui
+255	Saring
+256	Saring — {n} aktif
+257	Tingkat sangrai · batch acuan · rentang tanggal · rekaman pendek
+258	Unduh
+259	Satu baris per batch: tanda, waktu, suhu, data yang diisi
+260	BT, ET, tanda dan peristiwa gas · udara · drum — latar untuk sangrai ulang
+261	Lihat dan bandingkan file .alog apa pun — tidak disimpan di server
+262	Kustom…
+263	Tampilkan
+264	Hanya batch acuan
+265	Termasuk rekaman pendek
+266	Rentang tanggal
+267	Rekaman tanpa Drop, kurang dari 1 menit (start tak sengaja, uji mesin)
+268	Hapus semua saringan
+269	{n} rekaman pendek (tanpa Drop, di bawah 1 menit) dilipat di tiap hari
+270	Lihat
+271	Lihat kurva sangrai batch {x}
+272	Tanpa Drop
+273	Tanda kurang
+274	{n} perlu dicek
+275	Sangrai {t}
+276	Tercatat {t}
+277	Belum ada data
+278	Batch {x}
+279	File .alog
+280	Gagal memuat batch ini.
+281	Bandingkan dengan
+282	Sebelum Charge
+283	Angka utama
+284	Analisis
+285	Tiga fase
+286	Perubahan gas / udara / drum ({n})
+287	Ambang adalah pengalaman acuan (catatan O Tesla), bukan standar. Warna, susut, dan cupping yang menentukan baik tidaknya sangrai.
+288	Isi data
+289	Lembar sangrai
+290	Total waktu
+291	Lipat
+292	Lipat batch {x}
+293	Pilih untuk membandingkan / menerapkan templat
+294	Buka kartu lengkap batch {x}
+295	Buka kartu lengkap: grafik besar, tanda, tingkat sangrai, catatan, unduhan
+296	Skala sama untuk semua: {a} mnt · {b}–{c} °C
+297	Terapkan templat
+298	— pilih templat —
+299	Isi / ubah
+300	Ketuk untuk mengubah
+301	Isi dari templat
+302	Hapus templat
+303	Simpan sebagai templat
+304	Simpan kolom Kopi hijau + Batch ini sebagai templat
+305	Nama templat, mis. Cau Dat Washed · lot 12
+306	Belum ada templat — buat di "Isi / ubah" → Simpan sebagai templat
+307	Diisi dari templat "{x}" — ubah bila perlu, lalu ketuk Simpan.
+308	Hapus templat "{x}"? (batch yang memakainya tidak berubah)
+309	Templat dihapus.
+310	Ketik nama templat dulu.
+311	Templat "{x}" tersimpan.
+312	Templat "{x}" diterapkan — ketuk kotak mana pun untuk mengubah.
+313	Terapkan templat "{x}" ke {n} batch terpilih? Kolom dalam templat diganti; kolom lain tetap.
+314	Templat "{x}" diterapkan ke {n} batch.
+315	Development ΔBT
+317	RoR saat FCs
+318	RoR saat Drop
+319	ET saat Drop
+320	Gas rata-rata
+321	Gas tertinggi
+322	Perubahan
+323	Susut
+324	Langkah sampel
+325	RoR dari mesin
+326	RoR dihitung web (ΔBT / 30 s)
+327	pada {t}
+328	ET − BT {x} °C
+329	gas {a} · udara {b} · drum {c}
+330	Cek
+331	OK
+332	Tips:
+333	Tanda tidak cukup untuk dibagi tiga fase.
+334	Fase
+335	Dari
+336	Sampai
+337	Durasi
+338	Waktu
+339	Kanal
+340	Perubahan
+348	Gas
+349	Udara
+350	Drum
+351	mnt
+352	Gas %
+353	RoR BT
+354	Tidak ada perubahan tercatat.
+355	Buka file .alog
+356	Mnt
+357	Terang
+358	Sedang-terang
+359	Sedang
+360	Sedang-gelap
+361	Gelap
+362	Menyimpan perlu hak kendali (masuk dengan akun kendali).
+363	Dev {x} poin
+364	BT Drop {x} °C
+365	vs acuan {x}:
+366	Diubah
+367	Ubah catatan
+368	Tingkat sangrai tersimpan: {x}
+369	Tingkat sangrai dihapus.
+370	Dijadikan acuan — batch dengan profil sama kini menampilkan selisihnya.
+371	Acuan dihapus.
+372	Apa yang diubah dari batch sebelumnya
+373	mis. gas awal −5 %, charge +5 °C (ubah satu hal per percobaan)
+374	rasa, warna, asap, kejadian…
+375	Catatan tersimpan.
+376	Konsistensi per profil
+377	(profil belum diisi)
+378	Rata-rata ± simpangan baku batch lengkap dengan profil sama. ± kecil = sangrai konsisten. Sebaran besar: cek pemanasan awal, jeda antar batch, ukuran batch, dan lot biji.
+379	Informasi batch
+380	Kadar air hijau
+381	Densitas
+382	Ukuran batch
+383	dari setelan mesin
+384	Jeda dari batch sebelumnya
+385	Batch pertama shift
+386	Drop sebelumnya ke Charge ini
+387	Berat sangrai
+388	Pendinginan
+389	Masih kurang dari data minimum:
+390	asal
+391	proses
+392	kadar air hijau
+393	densitas
+394	ukuran batch
+395	susut (timbang sebelum / sesudah)
+396	warna (Agtron / bubuk)
+397	cupping
+398	Kurva saja tidak membuktikan mutu — ketuk kotak untuk mengisinya, atau terapkan templat di atas.
+399	Data minimum batch ini sudah lengkap.
+400	Development {t} · {p}%
+401	Charge {x} kg
+402	Susut {x}%
+403	Skala sama di setiap kartu: {a} mnt · {b}–{c} °C · RoR 0–{d}
+404	Ketuk "Lihat" pada batch untuk melihat kurva, angka, dan analisisnya. Atau buka file .alog apa pun (dari mesin atau roastery lain) untuk dibandingkan dengan batch mesin ini.
+405	Membaca file…
+406	Gagal membuka file:
+407	Grafik sangrai: BT, ET, RoR dan gas / udara / drum per menit sejak Charge
+408	Ikhtisar
+409	Ikhtisar {n} batch dalam saringan
+410	Lengkap
+411	Rata-rata waktu sangrai
+412	Rata-rata development
+413	Rata-rata Drop
+414	Rata-rata RoR max
+415	Batch perlu dicek
+416	Paling sering
+417	Tidak ada batch lengkap pada rentang ini.
+418	Tidak ada
+419	batch
+420	Batch tersinkron ke web
+421	Tabel batch terpakai (memuat {n} batch)
+422	Mesin sangrai tidak perlu web terbuka: panel mencatat setiap batch ke kartu memori; setiap kali web dibuka, seluruh riwayat ditarik, terbaru dulu.
+423	{n} batch masih diambil…
+424	Tabel batch di kartu memori hampir penuh — hubungi O Tesla untuk mengarsipkan data dan mengosongkan kartu.
+425	Web sedang mengambil batch — tunggu sebentar.
+426	{n} lagi sedang diambil dari kartu memori
+427	Tidak ada tanda Charge
+428	Waktu dihitung dari awal log; angka fase tidak dapat dihitung.
+429	Batch tanpa Drop
+430	Log berhenti pada {cuoi} tanpa tanda Drop — uji coba, pemanasan awal, atau batch terhenti.
+431	Development batch ini tidak dinilai.
+432	Tidak ada tanda FCs (first crack)
+433	% development tidak dapat dihitung.
+434	Tekan FCs di panel saat first crack untuk mendapatkan angka ini.
+435	Development pendek: {pt} %
+436	Development agak pendek: {pt} %
+437	Development {pt} % — dalam rentang acuan
+438	Development agak panjang: {pt} %
+439	Development panjang: {pt} %
+440	Setelah FCs {dev}; rentang acuan umum 20–25 % (pengalaman, bukan standar).
+441	Jika asam / berumput: bangun development yang berguna dengan mengatur energi lebih awal sebelum FCs, bukan sekadar memperpanjang akhir.
+442	Cek warna dalam / luar biji dan cupping sebelum mengubah apa pun.
+443	Jika datar / baked: lihat energi di akhir Maillard; hindari berlarut setelah FCs.
+444	Risiko rasa datar (baked): cek energi sebelum FCs dan titik Drop.
+445	Batch pendek: {tong}
+446	Batch panjang: {tong}
+447	Di bawah 7 menit — tergantung ukuran batch dan mesin.
+448	Di atas 18 menit — tergantung ukuran batch dan mesin.
+449	RoR anjlok sekitar FCs
+450	RoR turun dari {tu} ke {den} °C/mnt pada {t}.
+451	 Gas dipotong {n} poin sekitar FCs.
+452	Sering karena memotong gas terlalu awal / keras atau mengubah udara sekitar FCs: potong lebih kecil atau geser satu langkah.
+453	RoR naik lagi setelah FCs
+454	RoR naik dari titik terendah {tu} ke {den} °C/mnt pada {t}.
+455	 Gas dinaikkan {n} poin selama development.
+456	Biasanya panas tersimpan atau gas dinaikkan terlambat untuk memperbaiki anjlok: atur energi lebih awal, hapus kenaikan terlambat.
+457	RoR naik lagi di tengah sangrai
+458	RoR naik {tang} °C/mnt dalam sekitar 1,5 menit, sekitar {t}.
+459	RoR yang menurun adalah titik awal yang baik — cek perubahan gas / udara tepat sebelumnya.
+460	BT hampir berhenti
+461	RoR ≤ 0,5 °C/mnt selama {dai} sejak {t}.
+462	Kekurangan energi panjang cenderung membuat rasa baked: tambahkan dorongan terkendali sebelum turun.
+463	RoR turun mulus, tanpa anjlok / naik lagi
+464	Tidak anjlok sekitar FCs, tidak naik lagi setelah FCs, tidak naik di tengah sangrai.
+465	Celah data {dai}
+466	Celah di log pada {t}.
+467	Cek koneksi web ↔ panel atau kartu memori.
+468	Lonjakan BT tidak wajar {nhay} °C
+469	Pada {t}, di antara dua sampel berdekatan — bukan perubahan suhu sebenarnya.
+470	Curigai probe / kabel / gangguan: cek sebelum mengubah profil.
+471	ET hampir tetap ({et} °C)
+472	BT berubah banyak tetapi ET diam — probe ET terlepas atau rusak.
+473	Cek probe ET; nilai ET batch ini tidak bisa dipakai.
+474	Development pendek
+475	Development agak pendek
+476	Development agak panjang
+477	Development panjang
+478	Batch pendek
+479	Batch panjang
+480	Celah data
+481	Lonjakan BT tidak wajar
+482	ET hampir tetap
+483	Lipat {n} rekaman pendek
+484	+ {n} rekaman pendek
+485	Tidak ada batch lengkap
+486	Semua kurva satu skala: {a} mnt · {b}–{c} °C
+487	Simpan gambar
+488	Simpan grafik + angka batch sebagai PNG (untuk dikirim via chat / email)
+489	Gambar batch tersimpan.
+490	acuan
+491	Gambar stempel
+492	Waktu sangrai
+493	Profil sangrai
+494	Tonggak
+495	gas / udara / drum: rata-rata dalam fase
+496	Unduh gambar
+497	Buat gambar stempel berisi semua angka batch untuk diposting di Facebook / Zalo
+498	Gambar stempel tersalin — tinggal tempel di postingan.
+499	Tekan lama gambar → Salin / Simpan / Bagikan
+500	Klik kanan gambar → Salin gambar, atau unduh.
+501	Gagal membuat gambar stempel.
+502	Gagal membuat gambar batch.

@@ -1,0 +1,503 @@
+so	vi	en
+1	Tới màn panel	Skip to panel screen
+2	O Tesla · máy rang	O Tesla · roaster
+3	Đang nối…	Connecting…
+4	Rảnh	Idle
+5	Quyền điều khiển màn panel	Panel control rights
+6	Số liệu sống	Live values
+7	RoR °C/ph	RoR °C/min
+8	Gió %	Air %
+9	Trống %	Drum %
+10	Số liệu sống và tóm tắt	Live values and summary
+11	Số liệu máy · 2 s	Machine data · 2 s
+12	Cảnh báo gần nhất — mở danh sách sự kiện	Latest alarms — open the event list
+13	Cảnh báo	Alarms
+14	Mẻ rang — mở danh sách mẻ	Batches — open the batch list
+15	Mẻ gần nhất	Last batch
+16	Đang rang	Roasting
+17	Xoay ngang điện thoại để màn panel to hơn.	Turn the phone sideways for a larger panel screen.
+18	Màn hình HMI máy rang	Roaster HMI screen
+19	Chức năng	Functions
+20	Mẻ rang	Batches
+21	Báo cáo	Reports
+22	Thẻ nhớ	Memory
+23	Sự kiện	Events
+24	Cài đặt	Settings
+25	Đóng	Close
+26	Máy đang khoá điều khiển từ xa	Remote control is locked at the machine
+27	Chỉ xem	View only
+28	Bạn đang điều khiển	You are in control
+29	Trả quyền	Release
+30	Đang do {ai} điều khiển	Controlled by {ai}
+31	Xin quyền	Request
+32	Chưa ai điều khiển	Nobody in control
+33	 — bấm vào màn panel để điều khiển	 — click the panel screen to take control
+34	 ({ai}). Người đó để yên 2 phút thì bạn bấm vào màn panel sẽ nhận quyền.	 ({ai}). After 2 minutes without input from them, clicking the panel screen gives you control.
+35	Gói log truy vết (mã hoá)	Trace log bundle (encrypted)
+36	Tải gói log mã hoá (.otllog)	Download encrypted log bundle (.otllog)
+37	Một tệp gồm nhật ký sự kiện, nhật ký truy cập, tóm tắt mẻ và bảng lỗi. Tệp được mã hoá: chỉ O Tesla mở được.	One file with the event log, access log, batch summaries and fault table. The file is encrypted: only O Tesla can open it.
+38	Lửa	Flame
+39	Có lửa	Flame on
+40	Không lửa	No flame
+41	Mất kết nối panel	Panel connection lost
+42	Đang rang · 	Roasting · 
+43	Mất kết nối web	Web connection lost
+44	Sau Drop	After drop
+45	Phát triển	Development
+46	Maillard	Maillard
+47	Sấy	Drying
+48	Trước Charge	Before charge
+49	{n} cảnh báo máy chưa xem	{n} unseen machine alarms
+50	Thẻ nhớ panel	Panel memory card
+51	Sự kiện máy	Machine events
+52	Từ ngày	From
+53	Đến ngày	To
+54	Chọn nhanh	Quick range
+55	Hôm nay	Today
+56	7 ngày	7 days
+57	30 ngày	30 days
+58	Tất cả	All
+59	Người rang	Roasted by
+60	Hồ sơ	Profile
+61	Trước rang [kg]	Green weight [kg]
+62	Sau rang [kg]	Roasted weight [kg]
+63	Agtron	Agtron
+64	Bồn nạp	Hopper
+65	Xuất xứ	Origin
+66	Sơ chế	Process
+67	Màu bột	Ground colour
+68	Tỉ trọng [g/l]	Density [g/l]
+69	Ghi chú	Notes
+70	đặt {kg}	set {kg}
+71	Tìm mẻ	Find batches
+72	Tìm xuất xứ, hồ sơ, lô, ghi chú…	Search origin, profile, lot, notes…
+73	Lọc mức rang	Filter by roast level
+74	Mọi mức	All levels
+75	Không có mẻ nào khớp bộ lọc.	No batch matches the filter.
+76	Bỏ lọc	Clear filter
+77	{a} / {b} mẻ	{a} / {b} batches
+78	Bỏ chọn	Clear
+79	So sánh	Compare
+80	Đã chọn {n} mẻ	{n} batches selected
+81	Đã chọn {n} mẻ — chọn thêm ít nhất 1 mẻ	{n} batch selected — pick at least one more
+82	Nhân xanh	Green coffee
+83	Mẻ này	This batch
+84	Kết quả	Result
+85	Lô	Lot
+86	Vụ mùa	Crop year
+87	Độ ẩm nhân [%]	Green moisture [%]
+88	Cỡ sàng	Screen size
+89	Mục đích pha	Brew purpose
+90	Mức rang	Roast level
+91	Nhiệt · ẩm phòng	Room temp · humidity
+92	Làm nguội [phút]	Cooling [min]
+93	Lỗi nhìn thấy	Visible defects
+94	Điểm cupping	Cupping score
+95	Mô tả cupping	Cupping notes
+96	espresso · filter	espresso · filter
+97	28 °C · 65 %	28 °C · 65 %
+98	quaker · cháy mặt · cháy đầu	quakers · scorching · tipping
+99	Chế độ	Mode
+100	Tự nhận	Auto-detect
+101	Tự động	Automatic
+102	Tay	Manual
+103	Huỷ	Cancel
+104	Lưu	Save
+105	Đã lưu thông tin mẻ.	Batch details saved.
+106	Không lưu được: 	Could not save: 
+107	BT °C theo phút từ Charge	BT °C by minute from charge
+108	RoR BT °C/phút	RoR BT °C/min
+109	Không so được	Cannot compare
+110	 (chuẩn)	 (reference)
+111	So sánh {n} mẻ	Comparing {n} batches
+112	← Danh sách mẻ	← Batch list
+113	Mẻ chuẩn	Reference batch
+114	Mẻ	Batch
+115	FCs lúc	FCs at
+116	Drop lúc	Drop at
+117	PT %	Dev %
+118	Lệch BT	BT deviation
+119	Đánh giá	Rating
+120	Lệch BT = trung bình bình phương độ chênh BT so với mẻ chuẩn (bỏ 60 s đầu). Dưới 3 °C: sát chuẩn · 3–6: hơi lệch · trên 6: lệch nhiều (gợi ý).	BT deviation = RMS difference of BT against the reference batch (first 60 s ignored). Under 3 °C: close · 3–6: slightly off · over 6: far off (guide only).
+121	sát chuẩn	close
+122	hơi lệch	slightly off
+123	lệch nhiều	far off
+124	mẻ chuẩn	reference
+125	PT {x}%	Dev {x}%
+126	thẻ nhớ	memory card
+127	Excel mẻ {x}	Excel for batch {x}
+128	File .alog mẻ {x}	.alog file for batch {x}
+129	So	Compare
+130	Chọn mẻ {x} để so sánh	Select batch {x} to compare
+131	Phiếu	Sheet
+132	Phiếu rang theo mẫu công ty, mẻ {x}	Company roast sheet, batch {x}
+133	Nhập	Edit
+134	Nhập thông tin mẻ {x}	Edit details of batch {x}
+135	Xoá mẻ {x}	Delete batch {x}
+136	Không có mẻ nào trong khoảng này.	No batches in this range.
+137	So sánh {n} mẻ đã chọn	Compare {n} selected batches
+138	So sánh mẻ đã chọn	Compare selected batches
+139	{n} mẻ	{n} batches
+140	Xoá mẻ {x}? (chuyển vào thùng rác, khôi phục được)	Delete batch {x}? (moved to the recycle bin, can be restored)
+141	Đã chuyển mẻ vào thùng rác.	Batch moved to the recycle bin.
+142	Không xoá được: 	Could not delete: 
+143	Excel các mẻ đã lọc	Excel of filtered batches
+144	Xem thêm {n} mẻ (còn {k})	Show {n} more batches ({k} left)
+145	Tải Excel	Download Excel
+146	Theo mẫu công ty (giống file mẫu 138_HMI)	Company templates (same as the 138_HMI sample files)
+147	Báo cáo mẻ rang	Batch report
+148	Danh sách mẻ: giờ xả, mốc Charge / TP / DE / Nổ 1 / Drop, thời gian rang, % phát triển, khối lượng, Agtron, hao hụt.	Batch list: drop time, Charge / TP / DE / FCs / Drop marks, roast time, development %, weights, Agtron, weight loss.
+149	Thống kê cảnh báo	Alarm statistics
+150	Mỗi lần báo lỗi / cảnh báo: bắt đầu, kết thúc, mô tả tiếng Anh, cách xử lý, lớp, số lần.	Every fault / warning: start, end, description, remedy, class, count.
+151	Thao tác vận hành	Operator actions
+152	Mỗi lần chỉnh gas / gió / trống (giá trị cũ → mới) và nút bấm firmware ghi nhận.	Every gas / air / drum change (old → new value) and the button presses recorded by the firmware.
+153	Hút liệu	Loader
+154	Mỗi chu kỳ bộ nạp liệu: thời gian hút, mã kết thúc. Chưa có số cân lúc cắt nên chưa chấm hạng.	Every loader cycle: loading time, end code. There is no cut-off weight yet, so no grading.
+155	Bảo trì định kỳ	Periodic maintenance
+156	Chưa làm được: máy chưa đếm giờ chạy động cơ. Đã có đề xuất bộ đếm, chờ duyệt.	Not available yet: the machine does not count motor running hours. A counter has been proposed and awaits approval.
+157	Phân tích thêm	More analysis
+158	Tổng hợp các mẻ: mốc, 3 giai đoạn, RoR max, tô màu theo ngưỡng, đồ thị từng mẻ, nhận xét tự động.	Batch summary: marks, 3 phases, RoR max, threshold colouring, a chart per batch, automatic remarks.
+159	Hành vi thợ rang	Roaster behaviour
+160	Số lần và mức chỉnh gas / gió / trống theo giai đoạn, phản ứng sau TP, thao tác màn hình, độ đều giữa các mẻ.	Number and size of gas / air / drum changes per phase, reaction after TP, screen actions, consistency between batches.
+161	Lỗi máy	Machine faults
+162	Mã lỗi / cảnh báo của board theo số lần, thợ rang lúc xảy ra (từng dòng), thống kê theo thợ / ngày / giờ / mẻ và nhật ký sự kiện đầy đủ có bộ lọc.	Board fault / warning codes by count, the roaster on duty for every line, statistics by roaster / day / hour / batch, plus the full filterable event log.
+163	Lưu trữ theo tuần	Weekly archive
+164	Lưu ý	Note
+165	Thẻ nhớ giữ {n} mẻ gần nhất (ghi vòng): quá số đó, mẻ cũ nhất trên thẻ được ghi đè — mẻ web đã lấy về thì không mất. Mở web để lấy về kịp.	The memory card keeps the latest {n} batches (ring buffer): beyond that the oldest batch on the card is overwritten — batches already pulled into the web are kept. Open the web to pull them in time.
+166	Gọn	Compact
+167	Thẻ	Cards
+168	Kiểu xem danh sách	List view
+169	Mỗi mẻ một dòng — ▸ để mở thẻ đầy đủ	One line per batch — ▸ opens the full card
+170	Mỗi mẻ một thẻ đầy đủ (giản đồ lớn, mốc, sửa nhanh)	One full card per batch (large chart, milestones, quick edit)
+171	Mở .alog	Open .alog
+172	So sánh ({n})	Compare ({n})
+173	Tuần {w}	Week {w}
+174	Nhật ký sự kiện	Event log
+175	Nhật ký truy cập web	Web access log
+176	Mỗi tuần máy tự mở một file mới; file các tuần cũ giữ nguyên ở đây, tải lại lúc nào cũng được.	Each week the web starts a new file; older weeks stay here and can be downloaded any time.
+177	Chưa có tuần nào.	No weeks yet.
+178	Tài khoản và người vận hành	Accounts and operators
+179	Ai đăng nhập / đăng xuất trên panel, sai PIN, bị khoá, đổi PIN, và mẻ nào do người nào bấm Start (theo mã PIN từng người).	Who logged in / out at the panel, wrong PINs, lock-outs, PIN changes, and who pressed Start for which batch (by personal PIN).
+180	Đang tạo báo cáo…	Creating report…
+181	Tiếng Việt	Tiếng Việt
+182	English	English
+183	Gói .alog (.zip)	.alog bundle (.zip)
+184	Mở một file .alog bất kỳ (của máy khác, của xưởng khác) để xem và so với mẻ của máy — không lưu lên máy chủ.	Open any .alog file (from another machine or roastery) to view it and compare with this machine’s batches — nothing is stored on the server.
+185	File .alog chứa BT, ET, mốc Charge / DE / FCs / Drop và sự kiện gas · gió · trống. Mở được bằng phần mềm đọc file .alog; dùng làm đường nền (background) để rang lại.	The .alog file holds BT, ET, Charge / DE / FCs / Drop marks and gas · air · drum events. Any software that reads .alog files opens it; use it as a background profile to roast again.
+186	Tải gói .zip các mẻ đã lọc	Download .zip of filtered batches
+187	Không có mẻ nào.	No batches.
+188	Đang đọc thẻ nhớ trên panel…	Reading the panel memory card…
+189	Trạng thái	Status
+190	Panel tự ghi mỗi mẻ và mỗi sự kiện vào USB cắm trên màn hình; web tự lấy về mỗi 30 giây.	The panel writes every batch and every event to the USB stick in the screen; the web fetches them every 30 seconds.
+191	Sẵn sàng	Ready
+192	Lỗi	Fault
+193	Mẻ trên thẻ	Batches on card
+194	Bản ghi (10 s/mẫu)	Records (10 s/sample)
+195	Sự kiện đã ghi	Events recorded
+196	Lấy về ngay	Fetch now
+197	Lấy {n} mẻ mới, {k} sự kiện	Fetched {n} new batches, {k} events
+198	Lỗi đọc thẻ nhớ — thử lại.	Memory card read error — try again.
+199	Lọc loại	Filter by type
+200	Lỗi & cảnh báo	Faults & warnings
+201	Thao tác	Actions
+202	Tài khoản	Accounts
+203	Chưa có sự kiện.	No events yet.
+204	Mã {ma}	Code {ma}
+205	Nghiêm trọng	Critical
+206	Sự kiện 	Event 
+207	Xem thêm {n} sự kiện	Show {n} more events
+208	Truy cập trong mạng nội bộ	Access on the local network
+209	Máy khác mở một trong các link:	Other computers open one of these links:
+210	Tài khoản web	Web account
+211	Đang đăng nhập: 	Logged in: 
+212	điều khiển — bấm được màn panel	control — may click the panel
+213	chỉ xem	view only
+214	Mỗi người một tài khoản; quản trị tạo / khoá tài khoản bằng bao_ve.py trên máy cạnh máy rang.	One account per person; the administrator creates / locks accounts with bao_ve.py on the computer next to the roaster.
+215	Đăng xuất	Log out
+216	Quyền bấm màn panel	Panel click permission
+217	Máy này: 	This computer: 
+218	được bấm	may click
+219	Thiết lập hiện tại: 	Current setting: 
+220	Đổi trong file cho_bam.txt cạnh web (tat-ca / danh sách IP / xoá file = chỉ máy cạnh máy rang). Tạo tài khoản đầu tiên bằng bao_ve.py them thì web chuyển sang đăng nhập theo người.	Change it in cho_bam.txt next to the web (tat-ca / list of IPs / delete the file = only the computer next to the roaster). Create the first account with "bao_ve.py them" and the web switches to per-person login.
+221	Địa chỉ {ip} · dữ liệu lưu tại 	Address {ip} · data stored in 
+222	Ngôn ngữ	Language
+223	Giao diện web này. Màn panel có công tắc ngôn ngữ riêng trong Cài đặt của máy.	For this web interface. The panel screen has its own language switch in the machine Settings.
+224	Không có cảnh báo.	No alarms.
+225	Chưa có mẻ nào.	No batches yet.
+226	Xả {bt} °C · {t}	Drop {bt} °C · {t}
+227	Chưa có mốc xả	No drop mark
+228	Phát triển {x} %	Development {x} %
+229	chỉ máy cạnh máy rang	only the computer next to the roaster
+230	Đang tải…	Loading…
+231	Thử lại	Retry
+232	Không tải được dữ liệu — thử lại.	Could not load the data — try again.
+233	Không tải được dữ liệu. Kiểm tra kết nối tới máy chủ web rồi thử lại.	Could not load the data. Check the connection to the web server and try again.
+234	{n} lần liền nhau, từ {gio}	{n} times in a row, since {gio}
+235	{n} lần liền nhau	{n} times in a row
+236	Máy đang báo: 	Machine reports: 
+237	Bảng lệnh	Command palette
+238	Tìm mẻ (ngày, hồ sơ, xuất xứ…) hoặc mở ngăn	Find a batch (date, profile, origin…) or open a panel
+239	↑ ↓ chọn · Enter mở · Esc đóng	↑ ↓ select · Enter open · Esc close
+240	Ngăn	Panel
+241	Không thấy gì khớp	Nothing matches
+242	Thông tin O Tesla · otlpro.com	About O Tesla · otlpro.com
+243	O Tesla	O Tesla
+244	Mở trang otlpro.com	Open otlpro.com
+245	Văn phòng	Office
+246	Nhà máy	Factory
+247	Điện thoại	Phone
+248	WhatsApp	WhatsApp
+249	Email	Email
+250	Mã số thuế	Tax code
+251	Gọi	Call
+252	Máy rang và phần mềm điều khiển do O Tesla thiết kế, chế tạo tại Việt Nam.	Roaster and control software designed and built by O Tesla in Vietnam.
+253	Hôm qua	Yesterday
+254	Không rõ ngày	Unknown date
+255	Lọc	Filter
+256	Lọc — đang bật {n} bộ lọc	Filter — {n} active
+257	Mức rang · mẻ chuẩn · khoảng ngày · bản ghi ngắn	Roast level · reference batches · date range · short records
+258	Tải về	Download
+259	Một dòng mỗi mẻ: mốc, thời gian, nhiệt, thông tin nhập	One row per batch: marks, times, temperatures, entered info
+260	BT, ET, mốc và sự kiện gas · gió · trống — làm đường nền để rang lại	BT, ET, marks and gas · air · drum events — use as a background to re-roast
+261	Xem và so một file .alog bất kỳ — không lưu lên máy chủ	View and compare any .alog file — not stored on the server
+262	Khác…	Custom…
+263	Hiện	Show
+264	Chỉ mẻ chuẩn	Reference batches only
+265	Cả bản ghi ngắn	Include short records
+266	Khoảng ngày	Date range
+267	Bản ghi chưa Drop, dài dưới 1 phút (bật nhầm, thử máy)	Records without Drop, shorter than 1 minute (accidental start, machine test)
+268	Bỏ mọi bộ lọc	Clear all filters
+269	{n} bản ghi ngắn (chưa Drop, dưới 1 phút) đang gập trong từng ngày	{n} short records (no Drop, under 1 minute) folded under each day
+270	Xem	View
+271	Xem đường rang mẻ {x}	View roast curve of batch {x}
+272	Chưa Drop	No Drop
+273	Thiếu mốc	Missing marks
+274	{n} cần xem	{n} to check
+275	Rang {t}	Roast {t}
+276	Ghi {t}	Logged {t}
+277	Chưa có số liệu	No data yet
+278	Mẻ {x}	Batch {x}
+279	File .alog	.alog file
+280	Không tải được mẻ này.	Could not load this batch.
+281	So với	Compare with
+282	Đoạn trước Charge	Before Charge
+283	Thông số	Key figures
+284	Phân tích	Analysis
+285	Ba giai đoạn	Three phases
+286	Thao tác gas / gió / trống ({n} lần)	Gas / air / drum changes ({n})
+287	Ngưỡng là kinh nghiệm tham khảo (tài liệu tham khảo O Tesla), không phải chuẩn. Rang đạt hay không do màu hạt, hao hụt và cupping quyết định.	Thresholds are reference experience (O Tesla reference notes), not standards. Colour, weight loss and cupping decide whether a roast is good.
+288	Nhập thông tin	Enter details
+289	Phiếu rang	Roast sheet
+290	Tổng thời gian	Total time
+291	Thu gọn	Collapse
+292	Thu gọn mẻ {x}	Collapse batch {x}
+293	Chọn để so sánh / áp mẫu	Select to compare / apply a template
+294	Mở thẻ đầy đủ mẻ {x}	Open the full card of batch {x}
+295	Mở thẻ đầy đủ: giản đồ lớn, mốc, mức rang, ghi chú, tải file	Open the full card: large chart, milestones, roast level, notes, downloads
+296	Chung một thang: {a} phút · {b}–{c} °C	Same scale for all: {a} min · {b}–{c} °C
+297	Áp mẫu	Apply template
+298	— chọn mẫu —	— choose a template —
+299	Nhập / sửa	Enter / edit
+300	Bấm để sửa	Tap to edit
+301	Điền theo mẫu	Fill from template
+302	Xoá mẫu	Delete template
+303	Lưu thành mẫu	Save as template
+304	Lưu ô Nhân xanh + Mẻ này thành mẫu	Save the Green coffee + This batch fields as a template
+305	Tên mẫu, vd: Cầu Đất Washed · lô 12	Template name, e.g. Cau Dat Washed · lot 12
+306	Chưa có mẫu — tạo ở "Nhập / sửa" → Lưu thành mẫu	No templates yet — create one in "Enter / edit" → Save as template
+307	Đã điền theo mẫu "{x}" — sửa nếu cần rồi bấm Lưu.	Filled from template "{x}" — edit if needed, then tap Save.
+308	Xoá mẫu "{x}"? (các mẻ đã áp mẫu này không đổi)	Delete template "{x}"? (batches that used it stay unchanged)
+309	Đã xoá mẫu.	Template deleted.
+310	Gõ tên mẫu trước.	Type a template name first.
+311	Đã lưu mẫu "{x}".	Template "{x}" saved.
+312	Đã áp mẫu "{x}" — bấm ô bất kỳ để sửa.	Template "{x}" applied — tap any box to edit.
+313	Áp mẫu "{x}" cho {n} mẻ đã chọn? Ô có trong mẫu được thay theo mẫu, ô khác giữ nguyên.	Apply template "{x}" to {n} selected batches? Fields in the template are replaced; other fields stay.
+314	Đã áp mẫu "{x}" cho {n} mẻ.	Template "{x}" applied to {n} batches.
+315	ΔBT phát triển	ΔBT development
+316	RoR max	RoR max
+317	RoR lúc FCs	RoR at FCs
+318	RoR lúc Drop	RoR at Drop
+319	ET lúc Drop	ET at Drop
+320	Gas trung bình	Average gas
+321	Gas cao nhất	Highest gas
+322	Số lần chỉnh	Changes
+323	Hao hụt	Weight loss
+324	Bước mẫu	Sample step
+325	RoR do máy tính	RoR from the machine
+326	RoR web tự tính (ΔBT / 30 s)	RoR computed by web (ΔBT / 30 s)
+327	lúc {t}	at {t}
+328	ET − BT {x} °C	ET − BT {x} °C
+329	gas {a} · gió {b} · trống {c}	gas {a} · air {b} · drum {c}
+330	Cần xem	Check
+331	Ổn	OK
+332	Gợi ý: 	Tip: 
+333	Chưa đủ mốc để chia 3 giai đoạn.	Not enough marks to split into three phases.
+334	Giai đoạn	Phase
+335	Từ	From
+336	Tới	To
+337	Thời lượng	Duration
+338	Lúc	Time
+339	Kênh	Channel
+340	Thay đổi	Change
+341	BT	BT
+342	ET	ET
+343	Charge	Charge
+344	TP	TP
+345	DE	DE
+346	FCs	FCs
+347	Drop	Drop
+348	Gas	Gas
+349	Gió	Air
+350	Trống	Drum
+351	phút	min
+352	Gas %	Gas %
+353	RoR BT	RoR BT
+354	Không có thao tác nào được ghi.	No changes were logged.
+355	Mở file .alog	Open .alog file
+356	Phút	Min
+357	Nhạt	Light
+358	Vừa nhạt	Medium-light
+359	Vừa	Medium
+360	Vừa đậm	Medium-dark
+361	Đậm	Dark
+362	Cần quyền điều khiển để lưu (đăng nhập tài khoản điều khiển).	Saving needs control rights (sign in with a control account).
+363	PT {x} điểm %	Dev {x} pts
+364	Drop BT {x} °C	Drop BT {x} °C
+365	So mẻ chuẩn {x}:	vs reference {x}:
+366	Đổi	Changed
+367	Sửa ghi chú	Edit note
+368	Đã lưu mức rang: {x}	Roast level saved: {x}
+369	Đã bỏ mức rang.	Roast level cleared.
+370	Đã đặt làm mẻ chuẩn — các mẻ cùng hồ sơ sẽ hiện chênh lệch so với mẻ này.	Set as reference — batches with the same profile now show their difference from it.
+371	Đã bỏ mẻ chuẩn.	Reference removed.
+372	Đổi gì so với mẻ trước	What changed from the previous batch
+373	vd: gas đầu −5 %, charge +5 °C (mỗi mẻ thử chỉ đổi một thứ)	e.g. start gas −5 %, charge +5 °C (change one thing per trial)
+374	vị, màu, khói, sự cố…	taste, colour, smoke, incidents…
+375	Đã lưu ghi chú.	Note saved.
+376	Độ lặp lại theo hồ sơ	Repeatability by profile
+377	(chưa ghi hồ sơ)	(no profile entered)
+378	Trung bình ± độ lệch chuẩn của các mẻ đủ mốc cùng hồ sơ. Số ± nhỏ = rang đều tay. Lệch nhiều: xem preheat, khoảng nghỉ giữa mẻ, cỡ mẻ và lô hạt.	Mean ± standard deviation of complete batches with the same profile. Small ± = consistent roasting. Large spread: check preheat, the gap between batches, batch size and the bean lot.
+379	Thông tin mẻ	Batch information
+380	Độ ẩm nhân	Green moisture
+381	Tỉ trọng	Density
+382	Cỡ mẻ	Batch size
+383	theo số đặt trên máy	from the machine setpoint
+384	Cách mẻ trước	Gap from previous batch
+385	Mẻ đầu ca	First batch of the shift
+386	từ Drop mẻ trước tới Charge	previous Drop to this Charge
+387	Sau rang	Roasted weight
+388	Làm nguội	Cooling
+389	Còn thiếu trong bộ dữ liệu tối thiểu: 	Still missing from the minimum data set: 
+390	xuất xứ	origin
+391	sơ chế	process
+392	độ ẩm nhân	green moisture
+393	tỉ trọng	density
+394	cỡ mẻ	batch size
+395	hao hụt (cân trước / sau)	weight loss (weigh before / after)
+396	màu (Agtron / màu bột)	colour (Agtron / ground)
+397	cupping	cupping
+398	Đường cong không tự chứng minh chất lượng — bấm vào ô để nhập, hoặc chọn mẫu ở trên.	A curve alone does not prove quality — tap a box to fill it in, or apply a template above.
+399	Đã đủ bộ dữ liệu tối thiểu của mẻ.	The minimum data set of this batch is complete.
+400	Phát triển {t} · {p}%	Development {t} · {p}%
+401	Nạp {x} kg	Charge {x} kg
+402	Hao hụt {x}%	Weight loss {x}%
+403	Mọi thẻ chung một thang: {a} phút · {b}–{c} °C · RoR 0–{d}	Same scale on every card: {a} min · {b}–{c} °C · RoR 0–{d}
+404	Bấm "Xem" ở từng mẻ để xem đường rang, thông số và phân tích. Hoặc mở một file .alog bất kỳ (của máy khác, của xưởng khác) để xem và so với mẻ của máy.	Tap "View" on a batch to see its curve, figures and analysis. Or open any .alog file (from another machine or roastery) to view it and compare with this machine’s batches.
+405	Đang đọc file…	Reading file…
+406	Không mở được file: 	Could not open the file: 
+407	Đồ thị mẻ rang: BT, ET, RoR và gas / gió / trống theo phút từ Charge	Roast chart: BT, ET, RoR and gas / air / drum by minute from Charge
+408	Tổng quan	Overview
+409	Tổng quan {n} mẻ trong khoảng lọc	Overview of {n} batches in the filter
+410	Đủ mốc	Complete
+411	Thời gian rang TB	Avg roast time
+412	Phát triển TB	Avg development
+413	Drop TB	Avg Drop
+414	RoR max TB	Avg RoR max
+415	Mẻ có điểm cần xem	Batches to check
+416	Hay gặp nhất	Most frequent
+417	Chưa có mẻ đủ mốc trong khoảng này.	No complete batch in this range.
+418	Không có	None
+419	mẻ	batches
+420	Mẻ đã lấy về web	Batches synced to the web
+421	Bảng mẻ đã dùng (chứa {n} mẻ)	Batch table used (holds {n} batches)
+422	Máy rang không cần web đang mở: panel ghi mọi mẻ vào thẻ nhớ; mở web lúc nào web cũng kéo đủ lịch sử về, mẻ mới nhất trước.	The roaster does not need the web open: the panel logs every batch to its memory card; whenever you open the web it pulls the full history, newest first.
+423	Còn {n} mẻ đang được lấy về…	{n} batches are still being fetched…
+424	Bảng mẻ trên thẻ nhớ sắp đầy — báo O Tesla để chép dữ liệu và làm trống thẻ.	The batch table on the memory card is almost full — contact O Tesla to archive the data and clear the card.
+425	Web đang lấy mẻ về rồi — chờ thêm chút.	The web is already fetching batches — please wait a moment.
+426	còn {n} mẻ đang lấy về từ thẻ nhớ	{n} more being fetched from the memory card
+427	Chưa có mốc Charge	No Charge mark
+428	Thời gian tính từ đầu bản ghi; chỉ số theo pha không tính được.	Time counts from the start of the log; phase figures cannot be computed.
+429	Mẻ chưa có Drop	Batch has no Drop
+430	Bản ghi dừng ở {cuoi} mà không có mốc Drop — có thể là mẻ thử, làm nóng, hoặc bị ngắt giữa chừng.	The log stops at {cuoi} without a Drop mark — a test run, preheat, or an interrupted batch.
+431	Không đánh giá phát triển cho mẻ này.	Development is not assessed for this batch.
+432	Chưa ghi mốc FCs (nổ 1)	No FCs (first crack) mark
+433	Không tính được % phát triển.	Development % cannot be computed.
+434	Bấm FCs trên panel lúc nghe nổ 1 để có số đánh giá.	Press FCs on the panel at first crack to get this figure.
+435	Phát triển ngắn: {pt} %	Short development: {pt} %
+436	Phát triển hơi ngắn: {pt} %	Slightly short development: {pt} %
+437	Phát triển {pt} % — trong khoảng tham khảo	Development {pt} % — within the reference range
+438	Phát triển hơi dài: {pt} %	Slightly long development: {pt} %
+439	Phát triển dài: {pt} %	Long development: {pt} %
+440	Sau FCs {dev}; khoảng tham khảo thường gặp 20–25 % (kinh nghiệm, không phải chuẩn).	After FCs {dev}; common reference range 20–25 % (experience, not a standard).
+441	Nếu vị chua gắt / mùi cỏ: tăng phát triển hữu ích bằng cách xử lý năng lượng sớm hơn trước FCs, không chỉ kéo dài cuối mẻ.	If sour / grassy: build useful development by managing energy earlier before FCs, not just by stretching the end.
+442	Đối chiếu màu hạt trong / ngoài và cupping trước khi chỉnh.	Check inner / outer bean colour and cupping before changing anything.
+443	Nếu vị phẳng / nướng: xem năng lượng cuối Maillard, tránh để mẻ lê sau FCs.	If flat / baked: look at energy late in Maillard; avoid dragging after FCs.
+444	Nguy cơ vị phẳng (baked): kiểm năng lượng trước FCs và mốc Drop.	Risk of a flat (baked) cup: check energy before FCs and the Drop point.
+445	Mẻ ngắn: {tong}	Short batch: {tong}
+446	Mẻ dài: {tong}	Long batch: {tong}
+447	Ngắn hơn 7 phút — tuỳ cỡ mẻ và máy.	Under 7 minutes — depends on batch size and machine.
+448	Dài hơn 18 phút — tuỳ cỡ mẻ và máy.	Over 18 minutes — depends on batch size and machine.
+449	RoR sụp quanh FCs (crash)	RoR crash around FCs
+450	RoR từ {tu} xuống {den} °C/ph lúc {t}.	RoR fell from {tu} to {den} °C/min at {t}.
+451	 Trước đó gas giảm {n} điểm quanh FCs.	 Gas was cut by {n} points around FCs.
+452	Hay gặp khi cắt gas sớm / mạnh hoặc đổi gió quanh FCs: thử giảm mức cắt hoặc dời thời điểm một bước.	Often from cutting gas early / hard or changing airflow around FCs: try a smaller cut or shift its timing one step.
+453	RoR bật lại sau FCs (flick)	RoR flick after FCs
+454	RoR từ đáy {tu} lên {den} °C/ph lúc {t}.	RoR rose from a low of {tu} to {den} °C/min at {t}.
+455	 Gas tăng {n} điểm trong pha phát triển.	 Gas was raised by {n} points during development.
+456	Hay do nhiệt tích trữ hoặc tăng gas muộn để chữa crash: xử lý năng lượng sớm hơn, bỏ lệnh tăng muộn.	Usually stored heat or a late gas increase to fix a crash: manage energy earlier, drop the late increase.
+457	RoR tăng lại giữa mẻ	RoR rises again mid-roast
+458	RoR tăng {tang} °C/ph trong khoảng 1,5 phút, quanh {t}.	RoR rose {tang} °C/min within about 1.5 minutes, around {t}.
+459	RoR giảm dần là điểm khởi đầu hữu ích — xem lệnh gas / gió ngay trước đó.	A declining RoR is a useful starting point — check the gas / air change just before.
+460	BT gần như đứng	BT nearly stalled
+461	RoR ≤ 0,5 °C/ph trong {dai} từ {t}.	RoR ≤ 0.5 °C/min for {dai} from {t}.
+462	Thiếu năng lượng kéo dài dễ làm vị phẳng (baked): tăng động lượng có kiểm soát trước chỗ hụt.	A long energy shortfall tends to bake the cup: add controlled momentum before the dip.
+463	RoR giảm đều, không crash / flick	RoR declines smoothly, no crash / flick
+464	Không thấy sụp quanh FCs, bật lại sau FCs hay tăng lại giữa mẻ.	No crash around FCs, no flick after FCs, no mid-roast rise.
+465	Mất số liệu {dai}	Data gap {dai}
+466	Khoảng trống bản ghi lúc {t}.	Gap in the log at {t}.
+467	Kiểm kết nối web ↔ panel hoặc thẻ nhớ.	Check the web ↔ panel link or the memory card.
+468	BT nhảy bất thường {nhay} °C	Abnormal BT jump {nhay} °C
+469	Lúc {t}, giữa hai mẫu gần nhau — không giống thay đổi nhiệt thật.	At {t}, between two close samples — not a real temperature change.
+470	Nghi đầu dò / dây / nhiễu: kiểm tra trước khi sửa profile.	Suspect the probe / wiring / noise: check before changing the profile.
+471	ET gần như không đổi ({et} °C)	ET almost constant ({et} °C)
+472	BT thay đổi nhiều nhưng ET đứng yên — đầu dò ET chưa nối hoặc hỏng.	BT changes a lot but ET stays put — the ET probe is unplugged or faulty.
+473	Kiểm tra đầu dò ET; số ET của mẻ này không dùng được.	Check the ET probe; this batch’s ET values are not usable.
+474	Phát triển ngắn	Short development
+475	Phát triển hơi ngắn	Slightly short development
+476	Phát triển hơi dài	Slightly long development
+477	Phát triển dài	Long development
+478	Mẻ ngắn	Short batch
+479	Mẻ dài	Long batch
+480	Mất số liệu	Data gap
+481	BT nhảy bất thường	Abnormal BT jump
+482	ET gần như không đổi	ET almost constant
+483	Gập {n} bản ghi ngắn	Fold {n} short records
+484	+ {n} bản ghi ngắn	+ {n} short records
+485	Không có mẻ hoàn chỉnh	No complete batch
+486	Mọi đường cong chung một thang: {a} phút · {b}–{c} °C	All curves share one scale: {a} min · {b}–{c} °C
+487	Lưu ảnh	Save image
+488	Lưu đồ thị + thông số mẻ thành ảnh PNG (gửi Zalo / email)	Save the chart + batch figures as a PNG (to send by chat / email)
+489	Đã lưu ảnh mẻ.	Batch image saved.
+490	tham khảo	ref.
+491	Ảnh tem	Stamp image
+492	Thời gian rang	Roast time
+493	Hồ sơ rang	Roast profile
+494	Mốc	Milestones
+495	gas / gió / trống: trung bình trong giai đoạn	gas / air / drum: average within the phase
+496	Tải ảnh	Download image
+497	Tạo ảnh tem đủ thông số mẻ để đăng Facebook / Zalo	Create a stamp image with all batch figures to post on Facebook / Zalo
+498	Đã chép ảnh tem — dán vào bài đăng là xong.	Stamp image copied — just paste it into your post.
+499	Nhấn giữ vào ảnh → Sao chép / Lưu ảnh / Chia sẻ	Press and hold the image → Copy / Save / Share
+500	Bấm chuột phải vào ảnh → Sao chép ảnh, hoặc tải về.	Right-click the image → Copy image, or download it.
+501	Không tạo được ảnh tem.	Could not create the stamp image.
+502	Không tạo được ảnh mẻ.	Could not create the batch image.

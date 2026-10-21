@@ -1,0 +1,630 @@
+1	MENUNGGU PENGESAHAN
+2	Pad nombor
+3	Mesin pemanggang sedia
+4	Sistem sedang dihidupkan
+5	Semua peranti OK - mesin pemanggang sedia
+6	Sistem dihidupkan semula
+7	Mod nyahpepijat aktif
+8	ID Modbus ditukar - perlu mula semula
+9	Kadar baud Modbus ditukar - perlu mula semula
+10	Kawalan PC (Artisan) aktif
+11	Kawalan PC dimatikan - kawalan kembali ke HMI
+12	Kad SD sedia
+13	Kad SD tiada atau tidak boleh dibaca
+14	Menyegerakkan jam masa nyata
+15	Mengimbas tarikh profil pada kad SD
+16	Arahan prapanas: dimulakan
+17	BT melebihi sasaran - menunggu sejuk
+18	Menyalakan penunu
+19	Penyalaan gagal - mencuba semula
+20	Penyalaan gagal selepas 3 cubaan
+21	Penunu menyala - isyarat api disahkan
+22	Memanaskan ke suhu sasaran
+23	Mengekalkan suhu sasaran
+24	3 min berlalu - BT di bawah sasaran
+25	Prapanas selesai - masa tamat
+26	Prapanas dibatalkan dari HMI
+27	Prapanas melebihi masa maksimum
+28	BT tidak naik selama 60 s sedangkan ET naik
+29	Sensor BT tidak bertindak balas selepas 120 s - periksa sekarang
+30	Aliran udara dikurangkan untuk mengekalkan haba (penunu maksimum)
+31	Aliran udara ditambah untuk membuang haba (penunu 0 %)
+32	BT melepasi sasaran semasa prapanas
+33	Jadual suap depan: tahap gas dipelajari untuk zon ini
+34	Jadual suap depan prapanas dimuat dari SD
+35	Jadual suap depan prapanas disimpan ke SD
+36	Dram sejuk dikesan (ET di bawah BT)
+37	Dram panas dikesan (ET di atas BT)
+38	Tindak balas penunu dipelajari untuk zon ini
+39	Penyejukan selesai - menyediakan penyalaan
+40	Menunggu ET dan BT menumpu selepas penyejukan
+41	Membersihkan kebuk pembakaran sebelum penyalaan
+42	Mod tepat: mengekalkan sasaran ±1 °C
+43	AMARAN: keadaan prapanas salah - nilai selamat dipaksa
+44	Api hilang semasa memanaskan - menyalakan semula
+45	AMARAN: BT / ET melonjak lebih 50 °C dalam 5 s
+46	Program pemanggangan sedia
+47	Menetapkan semula data untuk kelompok baharu
+48	Menunggu BT sejuk sebelum menyala semula
+49	Menunggu isyarat api
+50	Menunggu BT mencapai suhu charge
+51	Menunggu arahan charge
+52	Menunggu TP (charge ke TP)
+53	Menunggu DE (kekuningan)
+54	Menunggu FCs (retakan pertama)
+55	Fasa pembangunan bermula
+56	Menuang biji ke dulang penyejuk
+57	Penyejukan: pengacau dan kipas penyejuk berjalan
+58	Mengeluarkan biji dari dulang penyejuk
+59	Keadaan gelung 1
+60	Keadaan gelung 2
+61	Pemanggangan auto (profil) berjalan
+62	Pemanggangan manual (merakam) berjalan
+63	TP dicapai
+64	DE (kekuningan) dicapai
+65	FCs (retakan pertama) dicapai
+66	Drop dicapai
+67	Pintu charge dibuka
+68	Pintu charge ditutup
+69	Pintu dram dibuka
+70	Pintu dram ditutup
+71	Pintu dulang dibuka
+72	Pintu dulang ditutup
+73	Kalibrasi gas auto mengikut suhu
+74	Pengawal RoR melaraskan gas
+75	Pemasa pemanggangan bermula
+76	Pemanggangan selesai
+77	Memuat profil dari SD
+78	Profil dimuat
+79	Gagal memuat profil (fail rosak atau tiada)
+80	Menyimpan profil ke SD
+81	Profil disimpan
+82	Gagal menyimpan profil
+83	Memadam profil
+84	Profil dipadam
+85	Gagal memadam profil
+86	Memadam semua profil
+87	Log pemanggangan (CSV) bermula
+88	Menulis log pemanggangan (1 s)
+89	Log pemanggangan ditutup
+90	Jadual vakum dimuat (/pid_ff.txt)
+91	Jadual vakum disimpan (/pid_ff.txt)
+92	Jadual prapanas dimuat (/ph_ff.txt)
+93	Jadual prapanas disimpan (/ph_ff.txt)
+94	Slot profil dipilih
+95	Tarikh profil dihantar ke HMI
+96	Gagal memuat: tiada fail .csv atau .txt
+97	Pengawal vakum normal
+98	Udara +1 langkah (vakum terlalu rendah)
+99	Udara -1 langkah (vakum terlalu tinggi)
+100	Udara terus ke nilai jadual
+101	Jadual vakum: entri baharu dipelajari
+102	Jadual vakum: entri dikemas kini
+103	Jadual vakum penuh (50 entri)
+104	Penalaan auto vakum bermula
+105	Menunggu 15 s sebelum sapuan udara
+106	Menyapu udara 0-100 % setiap 1 %
+107	Penalaan vakum selesai - disimpan ke SD
+108	Penalaan vakum dibatalkan dari HMI
+109	Pengawal vakum ditetapkan semula (titik set berubah)
+110	Titik set vakum dihadkan 90-250 Pa
+111	Pengawal vakum dimatikan - kawalan udara terus
+112	Pengawal vakum hidup
+113	Arahan HMI: mula kelompok
+114	Arahan HMI: penunu hidup / mati
+115	Arahan HMI: charge
+116	Arahan HMI: drop
+117	Arahan HMI: kosongkan dulang
+118	Arahan HMI: penyejukan
+119	Arahan HMI: pemuat
+120	Arahan HMI: pemisah batu
+121	Arahan HMI: pembakar asap
+122	Arahan HMI: simpan profil
+123	Arahan HMI: prapanas
+124	Arahan PC: penyalaan
+125	Arahan PC: charge
+126	Arahan PC: drop
+127	Arahan PC: kosongkan dulang
+128	Arahan PC: penyejukan
+129	Titik set BT dikemas kini
+130	Titik set vakum dikemas kini
+131	Parameter ($M) ditukar
+132	Muat semula senarai profil diminta
+133	Geganti penunu hidup
+134	Geganti penunu mati
+135	Isyarat api disahkan
+136	Isyarat api hilang
+137	Gas meningkat (kadar dihadkan)
+138	Gas menurun (kadar dihadkan)
+139	Gas dihadkan oleh maksimum HMI
+140	Sumber gas: tombol manual
+141	Sumber gas: PC (Artisan)
+142	Sumber gas: profil auto
+143	Sumber gas: prapanas
+144	Geganti dram hidup
+145	Geganti dram mati
+146	Kelajuan dram dihantar ke penyongsang
+147	Sumber udara: tombol manual
+148	Sumber udara: PC (Artisan)
+149	Sumber udara: pengawal vakum
+150	Sumber udara: prapanas
+151	Pemasa tutup auto pintu charge berjalan
+152	Pemasa tutup auto pintu dram berjalan
+153	Pemasa tutup auto pintu dulang berjalan
+154	Penyejukan dan pengacau hidup
+155	Penyejukan dan pengacau mati
+156	Pemasa penyejukan berjalan
+157	Geganti pembakar asap hidup
+158	Geganti pembakar asap mati
+159	Tunda mula pembakar asap
+160	Silinder nyahcas panjang dibuka
+161	Silinder nyahcas panjang ditutup
+162	Pemuat hidup
+163	Pemuat mati
+164	Pemasa pemuat berjalan
+165	Kitaran pembersihan pemuat berjalan
+166	Pemisah batu hidup
+167	Pemisah batu mati
+168	Pemasa pemisah batu berjalan
+169	Pemuat auto sedia
+170	Pemuat auto berjalan
+171	Pemuat menunggu berat sasaran
+172	Pemuat: berat sasaran dicapai
+173	Pemuat: gagal atau tamat masa
+174	Isi auto tong hidup
+175	Isi auto tong mati
+176	Pemasa isi auto tong berjalan
+177	Data penimbang sah
+178	Data penimbang tidak sah (ralat bacaan)
+179	Penimbang negatif (sifar belum ditetapkan)
+180	Berat melebihi ambang tinggi
+181	Berat melebihi ambang sederhana
+182	Berat melebihi ambang rendah
+183	Berat dalam toleransi (tinggi)
+184	Berat dalam toleransi (sederhana)
+185	Berat dalam toleransi (rendah)
+186	BT normal
+187	ET normal
+188	BAHAYA: BT melebihi 250 °C - gas dimatikan
+189	BAHAYA: ET melebihi 350 °C - gas dimatikan
+190	Bacaan BT tidak sah (0 atau luar biasa)
+191	Bacaan ET tidak sah (0 atau luar biasa)
+192	Perbezaan BT / ET terlalu besar (sensor disyaki rosak)
+193	Vakum melebihi maksimum (maxPT)
+194	Vakum di bawah minimum (minPT)
+195	Dram menyerap haba (BT mendatar, ET naik)
+196	RoR BT terhenti
+197	BT melepasi sasaran semasa prapanas atau pemanggangan
+198	Kerosakan Modbus: HMI
+199	Kerosakan Modbus: sensor BT
+200	Kerosakan Modbus: sensor ET
+201	Kerosakan Modbus: penyongsang dram
+202	Kerosakan Modbus: penyongsang udara
+203	Kerosakan Modbus: modul geganti IO
+204	Kerosakan Modbus: sensor vakum
+205	Ralat CRC Modbus (gangguan talian)
+206	Tamat masa tindak balas Modbus
+207	Balasan Modbus dari ID salah
+208	Fungsi Modbus tidak disokong peranti
+209	Alamat daftar Modbus tidak sah
+210	Nilai data Modbus tidak sah
+211	Kerosakan dalaman peranti Modbus
+212	Arahan mula semula HMI gagal
+213	Gagal menulis kelajuan dram ke penyongsang
+214	Gagal menulis udara ke penyongsang
+215	Memeriksa sambungan HMI
+216	HMI bersambung
+217	HMI GAGAL - periksa kabel
+218	Memeriksa sensor BT
+219	Sensor BT bersambung
+220	Sensor BT GAGAL - periksa kabel RS485
+221	Memeriksa sensor ET
+222	Sensor ET bersambung
+223	Sensor ET GAGAL - periksa kabel RS485
+224	Memeriksa penyongsang udara
+225	Penyongsang udara bersambung
+226	Penyongsang udara GAGAL - periksa kabel RS485
+227	Memeriksa penyongsang dram
+228	Penyongsang dram bersambung
+229	Penyongsang dram GAGAL - periksa kabel RS485
+230	Memeriksa modul geganti IO
+231	Modul geganti IO bersambung
+232	Modul geganti IO GAGAL - periksa kabel RS485
+233	Memeriksa kad SD
+234	Kad SD OK
+235	Pengawal RoR tidak aktif
+236	Pengawal RoR aktif
+237	Gas naik untuk menaikkan RoR
+238	Gas turun untuk menurunkan RoR
+239	Menunggu stabil selepas gas ditukar
+240	ET mendahului BT (lengah biasa 5-15 s)
+241	RoR BT terhenti - gas ditambah
+242	Ramalan: BT akan melepasi sasaran
+243	RoR menurun - gas dikekalkan
+244	AMARAN: RoR BT jatuh mendadak
+245	Tahap gas dipelajari (dram sejuk) untuk zon ini
+246	Tahap gas dipelajari (dram panas) untuk zon ini
+247	Tindak balas penunu dikemas kini untuk zon ini
+248	Penyejukan: udara naik untuk membuang haba
+249	Penyejukan: udara turun (terlalu cepat sejuk)
+250	Pemanasan: gas naik (RoR terlalu perlahan)
+251	Pemanasan: gas turun (RoR terlalu laju)
+252	Pemanasan: kurangkan udara untuk mengekalkan haba (gas sudah maksimum)
+253	Pemanasan: tambah udara untuk membuang haba berlebihan (gas sudah 0 %)
+254	Kekal suhu: laraskan gas supaya BT stabil
+255	Kekal suhu: laraskan udara untuk membantu kestabilan
+256	BT stabil pada sasaran; merakam data
+257	Keadaan pengatur vakum disimpan sebelum prapanas
+258	Keadaan pengatur vakum dipulihkan selepas prapanas
+259	Gagal memuat profil: CHARGE BT tiada / tidak sah
+260	Gagal memuat profil: TP tiada
+261	Gagal memuat profil: DROP tiada atau pemanggangan terlalu singkat
+262	Gagal memuat profil: DROP BT tiada / tidak sah
+263	Gagal memuat profil: sifat profil TXT tidak sah
+264	PENGGERA KEBAKARAN: BT melebihi 250 °C - penunu dimatikan serta-merta
+265	BAHAYA: suhu di luar kawalan
+266	Kerosakan sistem gas - periksa injap dan saluran gas
+267	Kerosakan kritikal sensor BT - periksa atau ganti
+268	Kerosakan kritikal sensor ET - periksa atau ganti
+269	Kerosakan penyongsang dram - periksa kuasa dan sambungan
+270	Kerosakan penyongsang udara - periksa kuasa dan sambungan
+271	Kerosakan modul geganti IO - periksa kabel
+272	Kerosakan kad SD - periksa atau ganti kad
+273	Penyalaan penunu gagal 3 kali berturut-turut - periksa gas dan penunu
+274	Kerosakan kritikal pemuat auto
+275	Kerosakan sistem vakum - periksa sensor tekanan
+276	PENGGERA KEBAKARAN: BT naik lebih 500 °C/min - penunu dimatikan
+277	Menunggu api terlalu lama - gas diputuskan, kelompok dibatalkan
+278	TP terlepas - TP diambil dari titik terendah (anggaran)
+279	Pembangunan terlalu lama - periksa suhu drop
+280	Pintu drop tidak tertutup - berhenti, tiada charge baharu
+281	Prapanas berjalan - penalaan udara dibatalkan
+282	Jadual udara penuh - data sapuan tidak lengkap
+283	BT terhenti hampir suhu drop - menambah gas
+284	Gas maksimum, BT tidak naik - periksa gas / penunu, pertimbangkan drop manual
+285	Mesin belum ditetapkan - Pakar: Tetapan > Sistem > Mesin
+286	Tetapan mesin ditolak - tetapan lama dikekalkan
+287	Pemanggangan melebihi 50 min - profil hanya simpan 50 min pertama; AUTO tidak akan drop sendiri
+288	# = di luar julat dibenarkan
+289	--:-- dan --
+290	0 = tiada penyejukan automatik
+294	100 % = sama seperti profil
+297	2 Pakar · 1 Standard · 0 mati¶PIN 1000 ... 65535
+298	5 PIN salah - dikunci 30 s.
+299	Tanda # dalam kotak nilai bermaksud nilai tersimpan di luar julat dibenarkan. Ketik kotak dan masukkan nilai dalam julat di sebelahnya.
+300	Akaun
+301	Sahkan
+302	Kini
+303	Aktif
+304	Alamat mesin ini pada pautan PC (Artisan, OTL Roast Lab). Mesti sama seperti dalam perisian PC.
+305	Laras
+306	Selepas drop, pembakar asap terus berjalan selama ini untuk membakar baki asap, kemudian mati. 0 = mati sebaik drop.
+307	Selepas Mula, gas kekal mati sehingga BT turun sebanyak ini di bawah suhu charge. Kemudian penunu menyala semula dan memanaskan hingga charge.
+308	Pembakar asap
+309	Suhu hidup pembakar asap (°C)
+310	Pembakar asap selepas drop (s)
+311	Udara‖Air
+312	Udara mengikut titik set vakum (Pa)
+313	Penalaan auto PID udara
+314	Penalaan PID udara berjalan
+315	Sapuan udara menentukan parameter.
+316	Penggera
+317	semua
+318	Julat dibenarkan
+319	Julat dibenarkan 150 … 230 °C
+320	Julat dibenarkan 2 … 60 min
+321	Pada‖@
+322	Auto
+323	Bilangan ulangan kelompok auto
+324	Charge auto: pintu charge dibuka apabila BT dalam ± nilai ini daripada suhu charge. Lebih besar: charge lebih awal, kurang tepat.
+325	Had pembetulan gas auto selepas FCs (%)
+326	Had pembetulan gas auto sebelum DE (%)
+327	Had pembetulan gas auto DE ke FCs (%)
+328	Gas mati auto semasa drop / henti
+329	Pemuat auto
+330	Pemuatan auto
+331	PANGGANG AUTO
+332	Panggang auto sahaja
+333	Panggang AUTO sahaja. Apabila BT menyimpang daripada profil tersimpan, mesin menambah atau mengurangkan gas langkah demi langkah. Ini pembetulan terbesar dibenarkan sebelum DE (kekuningan). Lebih tinggi: mengikut lengkung lebih rapat, tetapi gas lebih berayun.
+334	Panggang AUTO dengan pemuat auto: bilangan kelompok dipanggang berturut-turut. Berkurang selepas setiap kelompok; pada 1 mesin berhenti selepas drop.
+335	Panggang auto ≥ 2 kelompok: muat selepas DE
+336	Kosongkan dulang auto selepas penyejukan
+337	Hidup auto sebelum dulang dikosongkan
+338	Hidup auto semasa pemanggangan
+339	Auto: mesin menetapkan gas, udara, dram
+340	Tambahan
+341	Peranti tambahan
+342	Tunggu pengesahan · kod
+343	Kembali
+344	Profil rosak
+345	Kelompok / profil
+346	Kelompok berjalan‖Kelompok aktif
+347	Data kelompok
+348	Kelompok selesai
+349	Kelompok berjalan: pilihan dikunci
+350	Di bawah minimum: urutan berhenti
+351	SAMBUNGAN PAPAN HILANG
+352	Pemerangan
+353	Fasa pemerangan.¶Pantau retakan pertama.
+354	Daftar bacaan BT / ET
+355	Titik set pengawal BT (°C)
+356	Daftar titik set BT
+358	Batal
+359	Tukar PIN saya
+360	Charge
+361	Tempoh pintu charge dibuka (s)
+362	Suhu charge
+363	Toleransi suhu charge (°C)
+364	Charge → DE
+365	Charge → Drop
+366	Carta
+367	Carta mula merakam sejurus sebelum charge.
+368	Kosongkan dulang¶sebelum kelompok seterusnya.
+369	Tutup
+370	Banding
+371	Tombol kawalan (VR)
+372	Kawalan pada HMI
+373	Penyejukan
+374	Kipas¶penyejuk
+375	Penyejukan selepas drop (s)
+376	Penyejukan dalam dulang.
+377	Tempoh pintu dulang dibuka (s)
+378	Penggera kritikal
+379	Semasa
+380	Kelompok semasa
+381	PIN semasa salah.
+382	Tarikh dan masa
+384	Padam
+385	Padam semua
+386	Padam semua profil?
+387	Padam profil?
+388	Memadam semua 30 profil dan nama.
+389	Pemisah batu
+390	Pemisah batu lebih awal (s)
+391	Masa jalan pemisah batu (s)
+392	PEMB
+393	Pembangunan
+394	Dipaparkan sehingga¶disahkan.
+395	Drop
+396	Pintu drop dibuka
+397	Dram
+398	Buka¶pintu dram
+399	Dram + kipas ekzos
+400	Tempoh pintu dram dibuka (s)
+401	Memanaskan dram.¶Tunggu arahan charge.
+402	Pengeringan‖Kering
+403	Fasa pengeringan.¶Jangan buka pintu.
+404	Semasa pemanggangan, pembakar asap hidup sendiri apabila BT mencapai suhu ini. Lebih rendah: asap dibakar lebih awal, lebih banyak gas digunakan.
+405	Penyejukan awal (°C)
+406	Masukkan PIN untuk mengendalikan mesin.
+407	Masukkan kod daripada OTL:
+409	Pakar
+410	PIN Pakar hilang?
+411	Modul geganti luaran
+413	FCs → Drop
+414	Masa tiupan pemuat (s)
+415	Retakan pertama.¶Kekal di mesin - drop hampir.
+416	Ada api
+417	Lupa PIN? Tanya pengurus anda.
+418	Gas
+419	Gas %
+420	Gas + udara
+421	Tahap gas semasa dram dipanaskan semula ke suhu charge. Lebih tinggi: tempoh antara kelompok lebih singkat, tetapi lebih mudah terlebih.
+422	Gas mati semasa drop¶dan semasa program henti
+423	Penurunan suhu untuk hidupkan semula gas (°C)‖Turun suhu hidup gas (°C)
+424	Gas akan mati
+425	Gas kekal HIDUP
+426	Injap gas
+427	Gas semasa memanaskan ke charge (%)
+428	Gas, udara, dram: kawalan manual.
+429	Gas, udara: automatik;¶dram: manual.
+430	Gas: kawalan automatik.
+431	Panduan
+432	Panduan · Charge, pemisah batu
+433	Panduan · Pengawal, penunu
+434	Panduan · Pintu, pembetulan gas
+435	Panduan · Penimbang dan pemuat
+436	Tahap haba
+437	Panaskan
+438	Kemajuan prapanas
+439	Panaskan
+440	Memanaskan dram
+441	Prapanas
+442	Sorok PIN
+443	Sejarah
+444	Tempoh pintu charge dibuka semasa biji jatuh ke dalam dram; kemudian tertutup sendiri. Terlalu singkat: biji tertinggal dalam corong. Terlalu lama: haba keluar melalui pintu terbuka.
+445	Tempoh pintu dulang penyejuk dibuka untuk menolak biji keluar; kemudian tertutup sendiri. Tetapkan cukup lama supaya pengacau mengosongkan seluruh dulang.
+446	Tempoh pemisah batu berjalan dalam urutan penyejukan; kemudian berhenti sendiri. 0 = pemisah batu tidak mula sendiri.
+447	Tempoh pintu dram dibuka semasa drop supaya semua biji jatuh ke dulang; kemudian tertutup sendiri. Terlalu singkat: biji tertinggal dalam dram dan hangus dalam kelompok seterusnya.
+448	I = hidup · O = mati
+449	Nyalakan
+450	Menyala‖Nyala
+451	Menyalakan penunu…
+452	Penyalaan gagal (kod 25).¶Periksa bekalan gas dan sensor api, kemudian mula semula prapanas.
+453	Penyalaan gagal - periksa bekalan gas
+454	Tombol
+455	Tombol rosak: guna butang +/− sekarang
+456	BAHASA
+457	Pembetulan gas terbesar dibenarkan selepas FCs, semasa pembangunan. Mesin membetulkan setiap 5 %. Nilai besar membenarkan gas melonjak di hujung pemanggangan; kekalkan rendah untuk penamat stabil.
+458	Pembetulan gas terbesar dibenarkan dari DE (kekuningan) ke FCs (retakan pertama). Naikkan jika pemanggangan sentiasa ketinggalan profil dalam fasa ini; turunkan jika gas terus naik turun.
+459	Dihadkan oleh bacaan penimbang
+460	Muat profil dalam Profil dahulu.
+461	Muatan setiap kelompok (kg)
+462	Dimuat
+463	Pemuat
+464	Pemuat berhenti pada berat ditetapkan
+465	Dikunci
+466	DIKUNCI
+467	Dikunci semasa kelompok berjalan
+468	Log keluar
+469	Masa terpanjang pemuat berjalan selepas dihidupkan; kemudian berhenti sendiri. Dalam pemuatan auto, berhenti kerana masa sebelum berat dicapai mencetuskan kerosakan pemuat. Tetapkan 0 tanpa had masa.
+470	Rendah - isi semula
+471	Mesin
+472	Mesin belum ditetapkan: Pakar buka Tetapan › Sistem › Mesin
+473	Urus
+474	Manual
+475	manual (°C)
+476	PANGGANG MANUAL
+477	Had gas maksimum (%)
+478	Baki berat minimum untuk dimuat (kg)
+479	Pengacau
+480	Modbus ID 7: dram / kipas, pengacau
+481	Daftar Modbus pengawal BT yang menerima titik set. Tetapan kilang: tukar hanya dengan manual pengawal.
+482	Daftar Modbus yang dibaca papan daripada pengawal suhu BT dan ET. Tetapan kilang: tukar hanya jika model pengawal bertukar.
+483	Perlu modul geganti luaran
+484	Baharu
+485	PIN baharu berbeza / terlalu pendek.
+486	Seterusnya
+487	Kelompok seterusnya mengikut profil dipilih.
+488	Tiada penggera kritikal¶menunggu pengesahan.
+489	Tiada api
+490	Tanpa tunggu isyarat api;¶had gas 50 %
+491	Tiada profil
+492	Tiada profil dimuat
+493	Tiada
+494	Belum dimuat
+495	Belum disimpan
+496	Tidak disimpan: pengacau perlu geganti
+497	Tidak disimpan: tiada tombol gas
+498	Tidak disimpan: hentikan mesin
+499	Nota
+500	Untuk penunu premix: pemanggangan tidak menunggu isyarat api dan gas dihadkan 50 %. Tetapkan mengikut penunu yang dipasang.
+501	Hidup: penunu mati semasa drop dan apabila program berhenti. Mati: api kekal menyala supaya dram kekal panas untuk kelompok seterusnya.
+502	Hidup: kipas ekzos melaras sendiri untuk mengekalkan titik set vakum (Pa) pada skrin operasi. Mati: kipas berjalan pada titik set udara %.
+503	Buka menu
+504	Buka prapanas
+505	Buka laporan
+506	Operasi
+507	Log operasi
+508	Operasi
+509	Kod OTL
+510	Melebihi 100 % = lebih lama
+511	Tulis ganti
+512	Tulis ganti profil?
+513	Tulis ganti memulakan kelompok sekarang.
+514	Laporan panel
+515	Menu sistem panel
+516	Parameter
+517	Kawalan PC
+518	Kadar baud Modbus PC
+519	ID hamba Modbus PC
+520	PC/aplikasi mengawal gas, udara, dram di luar Auto
+521	Fasa
+522	Fasa belum dicapai:
+523	PIN sudah digunakan.
+524	PIN ditukar.
+525	Pemulihan PIN - hubungi OTL
+526	Prapanas
+527	Masa prapanas (min)
+528	Prapanas
+529	Penunu premix
+530	Tekan Mula kelompok untuk bermula.
+531	Sensor tekanan + PID udara (penyongsang udara RS485 ID 5)
+532	Had bawah sensor tekanan (Pa)
+533	Had atas sensor tekanan (Pa)
+534	Profil
+535	profil
+536	Profil dibandingkan
+537	Profil
+538	Profil · Kelompok lwn profil
+539	Profil · hlm 1/3
+540	Profil · hlm 2/3
+541	Profil · hlm 3/3
+542	Kemajuan
+543	Membaca lajur %
+544	Sedia
+545	Sedia dipanggang
+546	Nilai resipi:¶mod Pakar sahaja.
+547	Nilai resipi: mod Pakar sahaja.
+548	Muat semula
+549	Ditolak: kekalkan seorang Pakar.
+550	Ditolak: PIN 1000 ... 65535.
+551	Ditolak: PIN sudah digunakan.
+552	Ulang
+553	Laporkan kod ini kepada OTL:
+554	Hidup semula apabila¶BT atau ET > 80 °C
+555	Log pemanggangan
+556	Peringkat pemanggangan
+557	Berjalan auto dalam urutan penyejukan
+558	Simpan
+559	Disimpan
+560	Penimbang
+561	Menskala injap gas: arahan gas 100 % hanya membuka injap hingga tahap ini. Dalam pemanggangan AUTO, had yang disimpan bersama profil terpakai jika lebih rendah.
+562	Kecerahan skrin
+563	Skrin dikunci
+564	Profil dipilih
+565	Geganti pengacau berasingan
+566	Akses servis diperlukan
+567	Set
+568	Tetapkan tarikh dan masa
+569	Titik set (SV) yang ditulis papan ke pengawal suhu BT dan dilaporkan ke perisian PC.
+570	Tetapan
+571	Tetapan ·¶Charge, pemisah batu
+572	Tetapan ·¶Pengawal, penunu
+573	Tetapan ·¶Pintu, pembetulan gas
+574	Tetapan · Akaun
+575	Tetapan · Mesin
+576	Tetapan · Prapanas
+577	Tetapan · Penimbang dan pemuat
+578	Tetapan · Sistem
+579	Tunjuk PIN
+580	Log masuk
+581	Kelajuan pautan PC. Mesti sama seperti dalam perisian PC. Tiada data pada PC selepas ditukar: mulakan semula mesin.
+582	Standard
+583	Mula kelompok
+584	Mula kelompok: prapanas berhenti, gas tidak berubah. Disekat semasa penalaan PID udara.
+585	Mula prapanas
+586	Mula penalaan
+587	Henti prapanas
+588	Henti program
+589	Henti penalaan
+590	Berhenti
+591	Berhenti pada berat¶sasaran atau masa
+592	Mencukupi
+593	Bertukar ke PANGGANG AUTO
+594	Bertukar ke PANGGANG MANUAL
+595	Sistem
+596	Jadual
+597	Masukkan PIN
+598	Sasaran
+599	Suhu sasaran (°C)
+600	PIN sementara (pengguna 1):
+601	PIN sementara - tukar sekarang.
+602	Tanda #
+603	Kelompok dirakam sebagai profil.
+604	Kipas penyejuk dan pengacau bermula sekian °C sebelum suhu drop, supaya dulang sudah meniup udara apabila biji tiba. 0 = mati.
+605	Pemisah batu bermula sekian saat sebelum masa penyejukan tamat, supaya berputar penuh apabila pintu dulang dibuka.
+606	Kelompok ini
+607	Ini tidak boleh dibatalkan.
+608	Kelompok manual ini disimpan di sini.
+609	Jumlah masa pemanggangan
+610	Buka¶pintu dulang
+611	Mod pengosongan dulang
+612	Cuba lagi dalam (s):
+613	Bawah 100 % = lebih singkat
+614	Dibuka. PIN sementara:
+615	Dikemas kini setiap saat¶semasa skrin ini dibuka.
+616	Pengguna
+617	Akaun pengguna dan kata laluan
+618	Senarai pengguna - Pakar sahaja
+619	Vakum
+620	Kawalan vakum
+621	Kawalan tekanan vakum
+622	Sah
+623	Lihat kelompok lepas
+624	Tunggu
+625	Berat pada penimbang (kg)
+626	Apabila pemuatan mencapai berat sasaran dan penimbang masih menunjukkan lebih daripada nilai ini, pemuat berhenti seperti biasa. Pada atau di bawahnya tong dianggap hampir kosong: pemuat terus meniup untuk membersihkan paip.
+627	Tanpa penimbang: berjalan¶mengikut saat ditetapkan
+628	Kod salah.
+629	PIN salah - cuba lagi.
+631	‹ Set
+632	Udara %
+635	Dram %
+637	Min
+638	Saat
+639	Prapanas
+640	Dram lebih panas daripada suhu charge.¶Gas dimatikan hingga BT sejuk, kemudian menyala semula.
+641	Dram menyejuk
+642	Dram lebih panas daripada charge.¶Gas dimatikan hingga sejuk.
+643	Data lama diganti hanya semasa charge.

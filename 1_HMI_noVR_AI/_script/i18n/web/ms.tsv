@@ -1,0 +1,487 @@
+1	Lompat ke skrin panel
+2	O Tesla · mesin panggang
+3	Menyambung…
+4	Rehat
+5	Hak kawalan panel
+6	Nilai langsung
+7	RoR °C/min
+8	Udara %
+9	Dram %
+10	Nilai langsung dan ringkasan
+11	Data mesin · 2 s
+12	Penggera terkini — buka senarai peristiwa
+13	Penggera
+14	Kelompok — buka senarai kelompok
+15	Kelompok terakhir
+16	Memanggang
+17	Pusingkan telefon ke sisi untuk skrin panel yang lebih besar.
+18	Skrin HMI mesin panggang
+19	Fungsi
+20	Kelompok
+21	Laporan
+22	Memori
+23	Peristiwa
+24	Tetapan
+25	Tutup
+26	Kawalan jauh dikunci di mesin
+27	Lihat sahaja
+28	Anda sedang mengawal
+29	Lepaskan
+30	Dikawal oleh {ai}
+31	Minta
+32	Tiada siapa mengawal
+33	 — klik skrin panel untuk mengambil kawalan
+34	 ({ai}). Selepas 2 minit tanpa input daripadanya, klik skrin panel memberi anda kawalan.
+35	Pakej log jejak (disulitkan)
+36	Muat turun pakej log disulitkan (.otllog)
+37	Satu fail berisi log peristiwa, log akses, ringkasan kelompok dan jadual kerosakan. Fail disulitkan: hanya O Tesla boleh membukanya.
+38	Api
+39	Ada api
+40	Tiada api
+41	Sambungan panel terputus
+42	Memanggang ·
+43	Sambungan web terputus
+44	Selepas Drop
+45	Pembangunan
+47	Pengeringan
+48	Sebelum Charge
+49	{n} penggera mesin belum dilihat
+50	Kad memori panel
+51	Peristiwa mesin
+52	Dari
+53	Hingga
+54	Julat pantas
+55	Hari ini
+56	7 hari
+57	30 hari
+58	Semua
+59	Dipanggang oleh
+60	Profil
+61	Berat hijau [kg]
+62	Berat panggang [kg]
+64	Corong
+65	Asal
+66	Proses
+67	Warna serbuk
+68	Ketumpatan [g/l]
+69	Nota
+70	tetap {kg}
+71	Cari kelompok
+72	Cari asal, profil, lot, nota…
+73	Tapis tahap panggang
+74	Semua tahap
+75	Tiada kelompok sepadan dengan penapis.
+76	Kosongkan penapis
+77	{a} / {b} kelompok
+78	Kosongkan
+79	Banding
+80	{n} kelompok dipilih
+81	{n} kelompok dipilih — pilih sekurang-kurangnya satu lagi
+82	Kopi hijau
+83	Kelompok ini
+84	Hasil
+85	Lot
+86	Tahun tuaian
+87	Kelembapan hijau [%]
+88	Saiz ayak
+89	Tujuan bancuhan
+90	Tahap panggang
+91	Suhu · kelembapan bilik
+92	Penyejukan [min]
+93	Kecacatan kelihatan
+94	Skor cupping
+95	Nota cupping
+96	espresso · penapis
+98	quaker · hangus permukaan · hujung hangus
+99	Mod
+100	Kesan automatik
+101	Automatik
+102	Manual
+103	Batal
+104	Simpan
+105	Butiran kelompok disimpan.
+106	Tidak dapat menyimpan:
+107	BT °C setiap minit dari Charge
+108	RoR BT °C/min
+109	Tidak dapat dibanding
+110	 (rujukan)
+111	Membanding {n} kelompok
+112	← Senarai kelompok
+113	Kelompok rujukan
+114	Kelompok
+115	FCs pada
+116	Drop pada
+117	Pemb. %
+118	Sisihan BT
+119	Penilaian
+120	Sisihan BT = punca min kuasa dua beza BT berbanding kelompok rujukan (60 s pertama diabaikan). Bawah 3 °C: hampir · 3–6: sedikit lari · atas 6: jauh lari (panduan).
+121	hampir
+122	sedikit lari
+123	jauh lari
+124	rujukan
+125	Pemb. {x}%
+126	kad memori
+127	Excel kelompok {x}
+128	Fail .alog kelompok {x}
+129	Banding
+130	Pilih kelompok {x} untuk dibanding
+131	Helaian
+132	Helaian panggang syarikat, kelompok {x}
+133	Isi
+134	Isi butiran kelompok {x}
+135	Padam kelompok {x}
+136	Tiada kelompok dalam julat ini.
+137	Banding {n} kelompok dipilih
+138	Banding kelompok dipilih
+139	{n} kelompok
+140	Padam kelompok {x}? (dipindah ke tong sampah, boleh dipulihkan)
+141	Kelompok dipindah ke tong sampah.
+142	Tidak dapat memadam:
+143	Excel kelompok ditapis
+144	Tunjuk {n} kelompok lagi (baki {k})
+145	Muat turun Excel
+146	Templat syarikat (sama seperti fail contoh 138_HMI)
+147	Laporan kelompok
+148	Senarai kelompok: masa drop, tanda Charge / TP / DE / FCs / Drop, masa panggang, % pembangunan, berat, Agtron, susut berat.
+149	Statistik penggera
+150	Setiap kerosakan / amaran: mula, tamat, penerangan, tindakan, kelas, kiraan.
+151	Tindakan operator
+152	Setiap perubahan gas / udara / dram (nilai lama → baharu) dan tekanan butang yang direkod firmware.
+153	Pemuat
+154	Setiap kitaran pemuat: masa muatan, kod tamat. Belum ada berat potong, jadi belum digred.
+155	Penyelenggaraan berkala
+156	Belum tersedia: mesin tidak mengira jam operasi motor. Pembilang telah dicadangkan dan menunggu kelulusan.
+157	Analisis lanjut
+158	Ringkasan kelompok: tanda, 3 fasa, RoR max, warna ambang, carta setiap kelompok, ulasan automatik.
+159	Tingkah laku pemanggang
+160	Bilangan dan saiz perubahan gas / udara / dram setiap fasa, reaksi selepas TP, tindakan skrin, konsistensi antara kelompok.
+161	Kerosakan mesin
+162	Kod kerosakan / amaran papan mengikut kiraan, pemanggang bertugas bagi setiap baris, statistik mengikut pemanggang / hari / jam / kelompok, serta log peristiwa penuh yang boleh ditapis.
+163	Arkib mingguan
+164	Nota
+165	Kad memori menyimpan {n} kelompok terkini (penimbal gelang): melebihi itu kelompok tertua ditulis ganti — kelompok yang sudah ditarik ke web kekal. Buka web untuk menariknya tepat pada masa.
+166	Padat
+167	Kad
+168	Paparan senarai
+169	Satu baris setiap kelompok — ▸ membuka kad penuh
+170	Satu kad penuh setiap kelompok (carta besar, tanda, sunting pantas)
+171	Buka .alog
+172	Banding ({n})
+173	Minggu {w}
+174	Log peristiwa
+175	Log akses web
+176	Setiap minggu web memulakan fail baharu; minggu lama kekal di sini dan boleh dimuat turun bila-bila masa.
+177	Belum ada minggu.
+178	Akaun dan operator
+179	Siapa log masuk / keluar di panel, PIN salah, dikunci, tukar PIN, dan siapa menekan Start untuk kelompok mana (mengikut PIN peribadi).
+180	Mencipta laporan…
+183	Pakej .alog (.zip)
+184	Buka mana-mana fail .alog (dari mesin atau kedai panggang lain) untuk melihat dan membandingnya dengan kelompok mesin ini — tiada yang disimpan di pelayan.
+185	Fail .alog mengandungi BT, ET, tanda Charge / DE / FCs / Drop dan peristiwa gas · udara · dram. Mana-mana perisian pembaca .alog boleh membukanya; gunakan sebagai profil latar untuk memanggang semula.
+186	Muat turun .zip kelompok ditapis
+187	Tiada kelompok.
+188	Membaca kad memori panel…
+189	Status
+190	Panel menulis setiap kelompok dan peristiwa ke USB pada skrin; web mengambilnya setiap 30 saat.
+191	Sedia
+192	Rosak
+193	Kelompok dalam kad
+194	Rekod (10 s/sampel)
+195	Peristiwa direkod
+196	Ambil sekarang
+197	Diambil {n} kelompok baharu, {k} peristiwa
+198	Ralat membaca kad memori — cuba lagi.
+199	Tapis jenis
+200	Kerosakan & amaran
+201	Tindakan
+202	Akaun
+203	Belum ada peristiwa.
+204	Kod {ma}
+205	Kritikal
+206	Peristiwa
+207	Tunjuk {n} peristiwa lagi
+208	Akses dalam rangkaian setempat
+209	Komputer lain membuka salah satu pautan ini:
+210	Akaun web
+211	Log masuk:
+212	kawalan — boleh klik panel
+213	lihat sahaja
+214	Satu akaun setiap orang; pentadbir mencipta / mengunci akaun dengan bao_ve.py pada komputer di sebelah mesin panggang.
+215	Log keluar
+216	Kebenaran klik panel
+217	Komputer ini:
+218	boleh klik
+219	Tetapan semasa:
+220	Tukar dalam fail cho_bam.txt di sebelah web (tat-ca / senarai IP / padam fail = hanya komputer di sebelah mesin panggang). Cipta akaun pertama dengan "bao_ve.py them" dan web bertukar ke log masuk mengikut orang.
+221	Alamat {ip} · data disimpan di
+222	Bahasa
+223	Untuk antara muka web ini. Skrin panel ada pilihan bahasa sendiri dalam Tetapan mesin.
+224	Tiada penggera.
+225	Belum ada kelompok.
+226	Drop {bt} °C · {t}
+227	Tiada tanda Drop
+228	Pembangunan {x} %
+229	hanya komputer di sebelah mesin panggang
+230	Memuatkan…
+231	Cuba lagi
+232	Tidak dapat memuatkan data — cuba lagi.
+233	Tidak dapat memuatkan data. Semak sambungan ke pelayan web dan cuba lagi.
+234	{n} kali berturut-turut, sejak {gio}
+235	{n} kali berturut-turut
+236	Mesin melaporkan:
+237	Palet arahan
+238	Cari kelompok (tarikh, profil, asal…) atau buka panel
+239	↑ ↓ pilih · Enter buka · Esc tutup
+240	Panel
+241	Tiada yang sepadan
+242	Tentang O Tesla · otlpro.com
+244	Buka otlpro.com
+245	Pejabat
+246	Kilang
+247	Telefon
+249	E-mel
+250	No. cukai
+251	Hubungi
+252	Mesin panggang dan perisian kawalan direka dan dibina oleh O Tesla di Vietnam.
+253	Semalam
+254	Tarikh tidak diketahui
+255	Tapis
+256	Tapis — {n} aktif
+257	Tahap panggang · kelompok rujukan · julat tarikh · rekod pendek
+258	Muat turun
+259	Satu baris setiap kelompok: tanda, masa, suhu, maklumat diisi
+260	BT, ET, tanda dan peristiwa gas · udara · dram — latar untuk panggang semula
+261	Lihat dan banding mana-mana fail .alog — tidak disimpan di pelayan
+262	Tersuai…
+263	Tunjuk
+264	Kelompok rujukan sahaja
+265	Termasuk rekod pendek
+266	Julat tarikh
+267	Rekod tanpa Drop, kurang daripada 1 minit (mula tidak sengaja, ujian mesin)
+268	Kosongkan semua penapis
+269	{n} rekod pendek (tanpa Drop, bawah 1 minit) dilipat dalam setiap hari
+270	Lihat
+271	Lihat lengkung panggang kelompok {x}
+272	Tiada Drop
+273	Tanda tidak lengkap
+274	{n} perlu disemak
+275	Panggang {t}
+276	Direkod {t}
+277	Belum ada data
+278	Kelompok {x}
+279	Fail .alog
+280	Tidak dapat memuatkan kelompok ini.
+281	Banding dengan
+282	Sebelum Charge
+283	Angka utama
+284	Analisis
+285	Tiga fasa
+286	Perubahan gas / udara / dram ({n})
+287	Ambang ialah pengalaman rujukan (nota O Tesla), bukan piawaian. Warna, susut berat dan cupping yang menentukan panggang yang baik.
+288	Isi butiran
+289	Helaian panggang
+290	Jumlah masa
+291	Lipat
+292	Lipat kelompok {x}
+293	Pilih untuk banding / guna templat
+294	Buka kad penuh kelompok {x}
+295	Buka kad penuh: carta besar, tanda, tahap panggang, nota, muat turun
+296	Skala sama untuk semua: {a} min · {b}–{c} °C
+297	Guna templat
+298	— pilih templat —
+299	Isi / sunting
+300	Ketik untuk sunting
+301	Isi daripada templat
+302	Padam templat
+303	Simpan sebagai templat
+304	Simpan medan Kopi hijau + Kelompok ini sebagai templat
+305	Nama templat, cth. Cau Dat Washed · lot 12
+306	Belum ada templat — cipta dalam "Isi / sunting" → Simpan sebagai templat
+307	Diisi daripada templat "{x}" — sunting jika perlu, kemudian ketik Simpan.
+308	Padam templat "{x}"? (kelompok yang menggunakannya tidak berubah)
+309	Templat dipadam.
+310	Taip nama templat dahulu.
+311	Templat "{x}" disimpan.
+312	Templat "{x}" digunakan — ketik mana-mana kotak untuk sunting.
+313	Guna templat "{x}" pada {n} kelompok dipilih? Medan dalam templat diganti; medan lain kekal.
+314	Templat "{x}" digunakan pada {n} kelompok.
+315	Pembangunan ΔBT
+317	RoR pada FCs
+318	RoR pada Drop
+319	ET pada Drop
+320	Purata gas
+321	Gas tertinggi
+322	Perubahan
+323	Susut berat
+324	Langkah sampel
+325	RoR daripada mesin
+326	RoR dikira web (ΔBT / 30 s)
+327	pada {t}
+328	ET − BT {x} °C
+329	gas {a} · udara {b} · dram {c}
+330	Semak
+331	OK
+332	Petua:
+333	Tanda tidak cukup untuk dibahagi tiga fasa.
+334	Fasa
+335	Dari
+336	Hingga
+337	Tempoh
+338	Masa
+339	Saluran
+340	Perubahan
+348	Gas
+349	Udara
+350	Dram
+351	min
+352	Gas %
+353	RoR BT
+354	Tiada perubahan direkod.
+355	Buka fail .alog
+356	Min
+357	Cerah
+358	Sederhana-cerah
+359	Sederhana
+360	Sederhana-gelap
+361	Gelap
+362	Menyimpan memerlukan hak kawalan (log masuk dengan akaun kawalan).
+363	Pemb. {x} mata
+364	BT Drop {x} °C
+365	vs rujukan {x}:
+366	Diubah
+367	Sunting nota
+368	Tahap panggang disimpan: {x}
+369	Tahap panggang dikosongkan.
+370	Ditetapkan sebagai rujukan — kelompok dengan profil sama kini menunjukkan bezanya.
+371	Rujukan dibuang.
+372	Apa yang diubah daripada kelompok sebelumnya
+373	cth. gas mula −5 %, charge +5 °C (ubah satu perkara setiap cubaan)
+374	rasa, warna, asap, insiden…
+375	Nota disimpan.
+376	Konsistensi mengikut profil
+377	(profil tidak diisi)
+378	Purata ± sisihan piawai kelompok lengkap dengan profil sama. ± kecil = panggang konsisten. Sebaran besar: semak prapanas, jeda antara kelompok, saiz kelompok dan lot biji.
+379	Maklumat kelompok
+380	Kelembapan hijau
+381	Ketumpatan
+382	Saiz kelompok
+383	daripada titik set mesin
+384	Jeda daripada kelompok sebelumnya
+385	Kelompok pertama syif
+386	Drop sebelumnya ke Charge ini
+387	Berat panggang
+388	Penyejukan
+389	Masih kurang daripada set data minimum:
+390	asal
+391	proses
+392	kelembapan hijau
+393	ketumpatan
+394	saiz kelompok
+395	susut berat (timbang sebelum / selepas)
+396	warna (Agtron / serbuk)
+397	cupping
+398	Lengkung sahaja tidak membuktikan kualiti — ketik kotak untuk mengisinya, atau guna templat di atas.
+399	Set data minimum kelompok ini lengkap.
+400	Pembangunan {t} · {p}%
+401	Charge {x} kg
+402	Susut berat {x}%
+403	Skala sama pada setiap kad: {a} min · {b}–{c} °C · RoR 0–{d}
+404	Ketik "Lihat" pada kelompok untuk melihat lengkung, angka dan analisisnya. Atau buka mana-mana fail .alog (dari mesin atau kedai panggang lain) untuk dibanding dengan kelompok mesin ini.
+405	Membaca fail…
+406	Tidak dapat membuka fail:
+407	Carta panggang: BT, ET, RoR dan gas / udara / dram setiap minit dari Charge
+408	Gambaran keseluruhan
+409	Gambaran {n} kelompok dalam penapis
+410	Lengkap
+411	Purata masa panggang
+412	Purata pembangunan
+413	Purata Drop
+414	Purata RoR max
+415	Kelompok perlu disemak
+416	Paling kerap
+417	Tiada kelompok lengkap dalam julat ini.
+418	Tiada
+419	kelompok
+420	Kelompok diselaraskan ke web
+421	Jadual kelompok digunakan (memuatkan {n} kelompok)
+422	Mesin panggang tidak perlukan web dibuka: panel merekod setiap kelompok ke kad memori; setiap kali web dibuka, seluruh sejarah ditarik, terbaharu dahulu.
+423	{n} kelompok masih diambil…
+424	Jadual kelompok dalam kad memori hampir penuh — hubungi O Tesla untuk mengarkib data dan mengosongkan kad.
+425	Web sedang mengambil kelompok — sila tunggu sebentar.
+426	{n} lagi sedang diambil daripada kad memori
+427	Tiada tanda Charge
+428	Masa dikira dari permulaan log; angka fasa tidak dapat dikira.
+429	Kelompok tiada Drop
+430	Log berhenti pada {cuoi} tanpa tanda Drop — ujian, prapanas atau kelompok terganggu.
+431	Pembangunan kelompok ini tidak dinilai.
+432	Tiada tanda FCs (retakan pertama)
+433	% pembangunan tidak dapat dikira.
+434	Tekan FCs pada panel ketika retakan pertama untuk mendapat angka ini.
+435	Pembangunan pendek: {pt} %
+436	Pembangunan agak pendek: {pt} %
+437	Pembangunan {pt} % — dalam julat rujukan
+438	Pembangunan agak panjang: {pt} %
+439	Pembangunan panjang: {pt} %
+440	Selepas FCs {dev}; julat rujukan biasa 20–25 % (pengalaman, bukan piawaian).
+441	Jika masam / berumput: bina pembangunan berguna dengan mengurus tenaga lebih awal sebelum FCs, bukan sekadar memanjangkan hujung.
+442	Semak warna dalam / luar biji dan cupping sebelum mengubah apa-apa.
+443	Jika hambar / baked: lihat tenaga di hujung Maillard; elakkan berlarutan selepas FCs.
+444	Risiko cawan hambar (baked): semak tenaga sebelum FCs dan titik Drop.
+445	Kelompok pendek: {tong}
+446	Kelompok panjang: {tong}
+447	Bawah 7 minit — bergantung pada saiz kelompok dan mesin.
+448	Atas 18 minit — bergantung pada saiz kelompok dan mesin.
+449	RoR jatuh mendadak sekitar FCs
+450	RoR jatuh dari {tu} ke {den} °C/min pada {t}.
+451	 Gas dikurangkan {n} mata sekitar FCs.
+452	Selalunya kerana memotong gas terlalu awal / kuat atau menukar udara sekitar FCs: potong lebih sedikit atau anjak satu langkah.
+453	RoR melonjak selepas FCs
+454	RoR naik dari paras rendah {tu} ke {den} °C/min pada {t}.
+455	 Gas dinaikkan {n} mata semasa pembangunan.
+456	Biasanya haba tersimpan atau gas dinaikkan lewat untuk membetulkan kejatuhan: urus tenaga lebih awal, buang kenaikan lewat.
+457	RoR naik semula di pertengahan panggang
+458	RoR naik {tang} °C/min dalam kira-kira 1.5 minit, sekitar {t}.
+459	RoR yang menurun ialah titik mula yang baik — semak perubahan gas / udara sejurus sebelumnya.
+460	BT hampir terhenti
+461	RoR ≤ 0.5 °C/min selama {dai} dari {t}.
+462	Kekurangan tenaga yang lama cenderung membuat rasa baked: tambah momentum terkawal sebelum menurun.
+463	RoR menurun lancar, tiada jatuh / lonjakan
+464	Tiada jatuh sekitar FCs, tiada lonjakan selepas FCs, tiada kenaikan di pertengahan panggang.
+465	Jurang data {dai}
+466	Jurang dalam log pada {t}.
+467	Semak sambungan web ↔ panel atau kad memori.
+468	Lonjakan BT luar biasa {nhay} °C
+469	Pada {t}, antara dua sampel berdekatan — bukan perubahan suhu sebenar.
+470	Syak probe / pendawaian / gangguan: semak sebelum menukar profil.
+471	ET hampir tetap ({et} °C)
+472	BT berubah banyak tetapi ET tidak bergerak — probe ET tercabut atau rosak.
+473	Semak probe ET; nilai ET kelompok ini tidak boleh digunakan.
+474	Pembangunan pendek
+475	Pembangunan agak pendek
+476	Pembangunan agak panjang
+477	Pembangunan panjang
+478	Kelompok pendek
+479	Kelompok panjang
+480	Jurang data
+481	Lonjakan BT luar biasa
+482	ET hampir tetap
+483	Lipat {n} rekod pendek
+484	+ {n} rekod pendek
+485	Tiada kelompok lengkap
+486	Semua lengkung satu skala: {a} min · {b}–{c} °C
+487	Simpan imej
+488	Simpan carta + angka kelompok sebagai PNG (untuk dihantar melalui chat / e-mel)
+489	Imej kelompok disimpan.
+490	ruj.
+491	Imej setem
+492	Masa panggang
+493	Profil panggang
+494	Tanda penting
+495	gas / udara / dram: purata dalam fasa
+496	Muat turun imej
+497	Cipta imej setem dengan semua angka kelompok untuk dikongsi di Facebook / Zalo
+498	Imej setem disalin — tampal sahaja dalam hantaran anda.
+499	Tekan lama imej → Salin / Simpan / Kongsi
+500	Klik kanan imej → Salin imej, atau muat turun.
+501	Tidak dapat mencipta imej setem.
+502	Tidak dapat mencipta imej kelompok.

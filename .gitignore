@@ -12,3 +12,13 @@ NAP-CAI-NAY_*.dpa
 **/R0-*-ZOOM*.dpa.v28.json
 **/nap/T-R0-*.dpa
 **/nap/T-R0-*.dpa.v28.json
+# Ban dung trung gian (vd R0-1021-Z65b.dpa = ZOOM chua Z64) cung mang so bi mat (21/10/2026)
+**/R0-*-Z[0-9]*.dpa
+**/R0-*-Z[0-9]*.dpa.v28.json
+# Phong CAT tu phong Microsoft (JhengHei / YaHei / Yu Gothic / Malgun) — khong duoc phan phoi lai; dung lai bang
+# _script/ui_phong_rieng.py (21/10/2026)
+1_HMI_noVR_AI/_script/fonts/
+# Tep xuat / bao cao sinh tu i18n (dung lai bang i18n_xuat_*.py, ui_da_ngon_ngu.py)
+1_HMI_noVR_AI/_script/i18n/BAN-DICH-*
+1_HMI_noVR_AI/_script/i18n/bao_cao_*.tsv
+1_HMI_noVR_AI/_script/i18n/cau_goc.json
