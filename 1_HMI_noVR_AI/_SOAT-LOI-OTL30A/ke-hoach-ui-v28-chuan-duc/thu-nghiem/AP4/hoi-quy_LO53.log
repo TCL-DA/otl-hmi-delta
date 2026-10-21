@@ -1,0 +1,34 @@
+BUILD {"build": "F:\\Project\\112_Quanly\\mcp-dpa\\emu\\builds\\T-R0-1010-LO53", "cache": false, "loi_cau_truc": null, "sap_khi_dong": false}
+##### thu_khoi_820_emu.py
+KET QUA khoi 820: 5/5 dat
+##### thu_giai_thich_emu.py
+KET QUA giai thich: 5/5 dat
+##### thu_phu_tro_emu.py
+KET QUA phu tro: 13/13 dat
+##### do tre nut (board ao TRUOC khi sua)
+    if rl(khoa) == gia_tri:
+       ^^^^^^^^
+  File "F:\Project\100_OTL_06ALS - CMS - Cacao\tools\fw_sim\do_tre_nut.py", line 38, in rl
+    return E.fw_cmd('status')['rl'][khoa]
+           ^^^^^^^^^^^^^^^^^^
+  File "F:\Project/112_Quanly/mcp-dpa\t_emu.py", line 258, in fw_cmd
+    raise RuntimeError("board ảo chưa chạy (emu_start firmware=true)")
+RuntimeError: board ảo chưa chạy (emu_start firmware=true)
+##### do tre nut (board ao SAU khi sua)
+    if rl(khoa) == gia_tri:
+       ^^^^^^^^
+  File "F:\Project\100_OTL_06ALS - CMS - Cacao\tools\fw_sim\do_tre_nut.py", line 38, in rl
+    return E.fw_cmd('status')['rl'][khoa]
+           ^^^^^^^^^^^^^^^^^^
+  File "F:\Project/112_Quanly/mcp-dpa\t_emu.py", line 258, in fw_cmd
+    raise RuntimeError("board ảo chưa chạy (emu_start firmware=true)")
+RuntimeError: board ảo chưa chạy (emu_start firmware=true)
+##### thu_web_nhat_ky_emu.py
+KET QUA web nhat ky: 4/4 dat
+##### thu_tai_khoan_emu.py
+KET QUA tai khoan PIN: 70/70 dat
+##### thu_tk_khoa_that_emu.py
+LOI K2 sau 150 s còn khoá, đồng hồ còn ~150 s — 0
+LOI K3 giữa chừng PIN đúng vẫn bị chặn — 1
+KET QUA khoa that: 4/6 dat
+##### XONG

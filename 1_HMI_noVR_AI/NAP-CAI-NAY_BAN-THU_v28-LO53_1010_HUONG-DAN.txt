@@ -1,0 +1,67 @@
+NAP-CAI-NAY_BAN-THU_v28-LO53_1010.dpa — BẢN THỬ TRÊN BÀN (board + panel DOP-110WS + lò ảo PC), dựng 10/10/2026 tối
+=============================================================================================================
+
+DÙNG CHO: bàn thử board + panel thật + lò ảo (lo_nhiet.py). Có bảng Modbus TCP rộng + 3 ô cho lò ảo (relay gas / START /
+làm nóng). KHÔNG phải bản giao máy khách (bản phát hành: _SOAT-LOI-OTL30A\...\AP4\R0-1010-ZOOM53.dpa).
+Nguồn dựng: OTL-30A-AI-1009-v28-R0.dpa -> _script\ui_zoom.py (ZOOM53) -> ban_thu_lo.py (LO53). Chưa commit.
+Bản trước: NAP-CAI-NAY_BAN-THU_v28-LO50_1010 (kèm tệp hướng dẫn riêng, giữ nguyên để tra lại các đợt LO32..LO50).
+
+LÀM Ở NHÀ, CHƯA CHẠY TRÊN PANEL THẬT. Mọi thứ dưới đây đã thử trên máy mô phỏng (HMIApp + board ảo); mục "CẦN SOI TRÊN
+PANEL THẬT" ở cuối là những chỗ máy mô phỏng không cho biết được.
+
+LO53 CÓ GÌ MỚI SO VỚI LO50
+--------------------------
+1) DỜI CẢ KHỐI Ô NỘI BỘ  $600..$699  ->  $820..$919  (cộng 220)
+   Vì sao: board ghi bảng ngày giờ 30 hồ sơ vào $600..$809 (lúc khởi động, lúc bấm "Làm mới", mỗi lần cửa xả đóng) -> đè lên
+   ô của giao diện; ngược lại giao diện ghi số liệu vào đó nên màn Hồ sơ hiện ngày giờ rác (vd "01/88/57 86:86").
+   Nay giao diện KHÔNG còn ghi / đọc ô nào trong $600..$699 (bước dựng tự dừng nếu còn sót một chỗ).
+   - Ô đánh dấu  $819 = 820  : bản mới thì ô này bằng 820; bản cũ là 0 (hoặc không đọc được).
+   - Web 6081 (đã sửa + đã bật lại): tự đọc $819 mỗi lần nối panel -> chạy được với CẢ bản HMI cũ lẫn mới, không phải chỉnh gì.
+   - lo_nhiet.py, rang_that.py, chay_nhieu_me.py, thu_tai_khoan_panel.py: cũng tự chọn khối theo $819.
+   - Ô của lò ảo trên bản thử: $650 / $651 / $652  ->  $870 / $871 / $872 (lo_nhiet tự đổi theo).
+   - Bảng Modbus TCP của bản PHÁT HÀNH: $300 × 100 · $500 × 16 · $819 × 29 ($819 đánh dấu + $820..$847) · $M32.
+
+2) Ô CUỐI THANH DƯỚI = Ô NHÓM "PHỤ TRỢ"  (trước là "Buồng đốt khói")
+   - Chạm ô "Phụ trợ" -> bảng "Thiết bị phụ trợ" mọc lên ngay trên ô đó với 3 công tắc lớn:
+        Hút liệu  ·  Buồng đốt khói  ·  Tách đá          (I = bật, O = tắt — cùng kiểu công tắc ở màn Cài đặt)
+   - Ô nhóm lúc bảng mở đổi thành ô trắng "× Đóng": chạm lần nữa để đóng. Bảng KHÔNG tự đóng theo giờ.
+   - Ba khối vuông trên ô nhóm = ba thiết bị theo đúng thứ tự: khối ĐỎ ĐẶC = đang chạy, khối viền xám rỗng = tắt
+     -> không mở bảng cũng biết cái nào đang bật.
+   - 7 ô lệnh còn lại (Lệnh gas, Nạp liệu, Mở cửa trống, Mở cửa xả khay, Quạt làm nguội, Tay đảo) vẫn bấm được khi bảng mở.
+   - Bảng che nút Manual / Bắt đầu mẻ lúc đang mở: chạm vào bảng KHÔNG lọt xuống hai nút đó (đã thử cả giữ 1,6 giây).
+   - Đang ở Cài đặt mà chạm "Phụ trợ": máy đóng Cài đặt, về màn Vận hành rồi mở bảng.
+   - Thợ (công nhân) dùng được như chủ xưởng. Hai công tắc Hút liệu / Tách đá ở màn Cài đặt vẫn giữ.
+
+3) 4 MÀN "GIẢI THÍCH" THÔNG SỐ CÀI ĐẶT
+   - Mỗi trang Thông số có thêm nút "Giải thích" (dấu ?) ở hàng đầu:
+        Mở cửa, bù gas · Nạp, khói, tách đá · Điều khiển, đầu đốt · Cân và hút liệu
+   - Màn giải thích xếp thẻ ĐÚNG VỊ TRÍ của thông số trên trang đó; mỗi thẻ nói thông số điều khiển gì, đặt cao / thấp thì sao.
+     26 thông số + 1 thẻ giải nghĩa dấu "#". Nội dung soạn từ firmware; không ghi trị mặc định (mỗi máy một khác).
+   - "Quay lại" về đúng trang vừa rời; "Vận hành" về màn rang. Đủ tiếng Việt + tiếng Anh.
+   - Tiêu đề 3 trang thông số nay xuống hai dòng ("Cài đặt · / Mở cửa, bù gas") để nhường chỗ cho nút mới.
+
+KIỂM TRÊN MÁY MÔ PHỎNG (HMIApp, chạm thật trên bản biên dịch bằng DIAScreen)
+   Bản LO53: khối $820 5/5 · Giải thích 5/5 · Phụ trợ 13/13 · web đọc nhật ký qua HMIApp 4/4 · tài khoản PIN 70/70
+             · khoá PIN tự mở sau 30 s 6/6
+             · thẻ tiến trình 9/9 · phông Cài đặt 13/13
+             · ngôn ngữ 7/7 · chạm-ẩn thợ 7/7 · lộ PIN 9/9 · làm nóng 5/5 · màn thợ 10/10
+   Web 6081 pytest 43/43 (5 ca mới: bản HMI cũ bảng rộng, cũ bảng hẹp, bản mới, nạp bản mới khi web đang chạy, HMI mới
+   chưa kịp ghi ô đánh dấu).
+   Bài thử mới nằm ở AP4: thu_khoi_820_emu.py · thu_phu_tro_emu.py · thu_giai_thich_emu.py  (chạy: python <bài> <build> <thư mục ảnh>)
+
+CẦN SOI TRÊN PANEL THẬT (máy mô phỏng không cho biết)
+   a) Màn Cảnh báo: mở bảng Phụ trợ -> bảng cảnh báo phía dưới có vẽ đè lên bảng không.
+   b) Bảng Phụ trợ đang mở trên màn rang: số BT / gas… phía dưới đổi liên tục có vẽ lòi lên bảng không.
+   c) Chạm vào hàng chữ "Thiết bị phụ trợ" (nằm đè lên nút Bắt đầu mẻ): KHÔNG được bắt đầu mẻ.
+   d) Màn Hồ sơ: bấm "Làm mới" -> ngày giờ hết số rác.
+   e) Web 6081: nạp xong vẫn có số liệu (nếu trống: chờ 30 giây, web tự dò lại khối).
+   f) Một mẻ rang trọn vẹn có quay phim (LO50 cũng chưa rang trọn mẻ).
+
+LƯU Ý KHI NẠP: panel khởi động lại -> board mất Modbus vài chục giây -> có thể hiện cảnh báo 403 (board tự cắt gas khi mất
+kết nối — chốt an toàn của firmware, tự nhả khi kết nối lại). Không phải lỗi của bản HMI.
+Nạp DIAScreen xong chờ ~2 phút rồi mới chụp VNC / đọc TCP (đụng sớm là báo "Abnormal SIZE information returned by HMI").
+
+FIRMWARE (việc riêng, KHÔNG nằm trong file .dpa này): repo 100_OTL_06ALS đã sửa cho nút lệnh -> relay nhanh hơn
+(rwHMI_Fast: đọc riêng khối nút 3 lượt / vòng + đổi relay ngay sau khi đọc). Build đạt (RAM 73,0 %, Flash 40,8 %), CHƯA nạp
+board. Đo trên board ảo (96 lần bấm): trung bình 93 -> 22 ms, lớn nhất 154 -> 41 ms; trên board thật vòng quét dài hơn nên
+phải đo lại (bật enDebug xem dòng profiler, ô FAST). Bản HMI này chạy được với cả firmware cũ lẫn mới.
