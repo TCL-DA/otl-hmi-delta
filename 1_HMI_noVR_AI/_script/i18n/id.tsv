@@ -628,3 +628,21 @@
 641	Drum mendingin
 642	Drum lebih panas dari charge.¶Gas mati sampai dingin.
 643	Data lama diganti hanya saat charge.
+644	Pengaturan ·¶Sangrai otomatis, keamanan
+645	Koreksi drop sesuai waktu (°C)
+646	Kunci drop otomatis setelah charge (s)
+647	Peringatan development (%)
+648	Batas waktu pemanasan (s)
+649	Waktu stabil pemanasan (s)
+650	Rentang tahan pemanasan (°C)
+651	Tambahan pintu baki manual (s)
+652	Tunggu pintu drum tertutup (s)
+653	Panduan · Sangrai otomatis, keamanan
+654	Sangrai otomatis, DEV > 3 menit: batch terlambat lebih dari 15 s dari profil di-drop lebih rendah (lebih awal) sebesar ini; lebih cepat, lebih tinggi. Menjaga warna Agtron. 0 = mati.
+655	Selama waktu ini setelah charge, tidak ada drop otomatis atau pendinginan awal. Mencegah profil suhu drop rendah langsung drop. 0 = 120 s.
+656	Buzzer dan peringatan sekali per batch saat development melewati porsi waktu sangrai ini. Hanya peringatan: tidak drop sendiri. 0 = 30 %.
+657	Setpoint pemanasan naik dari BT awal ke target dalam waktu ini. Lebih pendek: api lebih kuat di awal. 0 = 180 s.
+658	Setelah pemanasan menahan suhu, waktu stabil ini dilewati sebelum kestabilan dinilai (cek auto-tune PID). 0 = 45 s.
+659	Dalam target ± rentang ini pemanasan beralih ke menahan. Di atas target + rentang saat mulai, didinginkan dulu. 0 = 3,0 °C.
+660	Pengosongan baki manual: pintu baki yang dibuka tangan menutup setelah waktu pengosongan ditambah nilai ini; buzzer 5 s sebelumnya. 0 = tanpa tambahan.
+661	Setelah drop, jika pintu drum masih terbuka selama ini, silinder dianggap macet: mesin berhenti dan tidak charge. 0 = 60 s.

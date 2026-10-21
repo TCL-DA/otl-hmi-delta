@@ -629,3 +629,21 @@
 641	Refroid. tambour
 642	Tambour plus chaud que la charge.¶Gaz coupé jusqu'au refroidissement.
 643	Anciennes données remplacées à la charge.
+644	Réglages ·¶Torréfaction auto, sécurité
+645	Ajust. vidage selon le temps (°C)
+646	Blocage vidage auto après charge (s)
+647	Alerte développement (%)
+648	Délai de préchauffe (s)
+649	Stabilisation préchauffe (s)
+650	Bande de maintien préchauffe (°C)
+651	Trappe bac manuelle, ajout (s)
+652	Attente fermeture porte tambour (s)
+653	Aide · Torréfaction auto, sécurité
+654	Torréfaction auto, DEV > 3 min : un lot en retard de plus de 15 s sur le profil vide plus bas (plus tôt) de cette valeur ; en avance, plus haut. Garde la couleur Agtron. 0 = arrêt.
+655	Pendant ce temps après la charge, pas de vidage auto ni de refroidissement anticipé. Évite qu'un profil à vidage bas vide aussitôt. 0 = 120 s.
+656	Alarme et avertissement une fois par lot quand le développement dépasse cette part du temps de torréfaction. Avertissement seul : jamais de vidage auto. 0 = 30 %.
+657	La consigne de préchauffe monte du BT de départ à la cible sur ce temps. Plus court : chauffe plus fort au début. 0 = 180 s.
+658	Une fois la préchauffe en maintien, ce temps de stabilisation est ignoré avant de juger la stabilité (contrôle auto-réglage PID). 0 = 45 s.
+659	Dans cible ± cette bande, la préchauffe passe en maintien. Au-dessus de cible + bande au départ, elle refroidit d'abord. 0 = 3,0 °C.
+660	Bac en vidage manuel : une trappe de bac ouverte à la main se ferme après la durée de vidage du bac plus cette valeur ; alarme 5 s avant. 0 = sans ajout.
+661	Après le vidage, si la porte du tambour reste ouverte aussi longtemps, le vérin est considéré bloqué : la machine s'arrête et ne charge pas. 0 = 60 s.

@@ -628,3 +628,21 @@
 641	Pinapalamig ang drum
 642	Mas mainit ang drum kaysa charge.¶Patay ang gas hanggang lumamig.
 643	Papalitan lang ang lumang data sa charge.
+644	Settings ·¶Auto roast, kaligtasan
+645	Drop trim ayon sa oras (°C)
+646	Lock ng auto drop matapos ang charge (s)
+647	Babala sa development (%)
+648	Deadline ng preheat (s)
+649	Settle time ng preheat (s)
+650	Hold band ng preheat (°C)
+651	Dagdag sa manual na pinto ng tray (s)
+652	Hintay pagsara ng pinto ng drum (s)
+653	Gabay · Auto roast, kaligtasan
+654	Auto roast, DEV lampas 3 min: batch na lampas 15 s ang huli sa profile ay dina-drop nang mas mababa (mas maaga); kung mas mabilis, mas mataas. Pinapanatili ang kulay Agtron. 0 = off.
+655	Sa tagal na ito matapos ang charge, walang auto drop o maagang paglamig. Pinipigil ang mababang drop temperature na mag-drop agad. 0 = 120 s.
+656	Buzzer at babala minsan bawat batch kapag lumampas ang development sa bahaging ito ng roast time. Babala lang: hindi kusang nagda-drop. 0 = 30 %.
+657	Tumataas ang setpoint ng preheat mula sa simulang BT hanggang target sa loob ng oras na ito. Mas maikli: mas malakas na apoy sa simula. 0 = 180 s.
+658	Kapag naka-hold na ang preheat, nilalaktawan ang settle time na ito bago husgahan ang katatagan (PID auto-tune check). 0 = 45 s.
+659	Sa loob ng target ± band na ito, lilipat ang preheat sa hold. Kung lampas sa target + band sa simula, magpapalamig muna. 0 = 3.0 °C.
+660	Manual na pag-alis sa tray: ang pinto ng tray na binuksan ng kamay ay sasara pagkatapos ng discharge time dagdag ito; buzzer 5 s bago. 0 = walang dagdag.
+661	Pagkatapos ng drop, kung bukas pa ang pinto ng drum nang ganito katagal, ituturing na naipit ang silindro: titigil ang makina at hindi magcha-charge. 0 = 60 s.

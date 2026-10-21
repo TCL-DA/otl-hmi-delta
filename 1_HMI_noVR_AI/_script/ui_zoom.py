@@ -980,6 +980,8 @@ def lam(src, out):
     print('Z63 the rong theo num: %s' % TN.dung(kit))
     import ui_sua_soat as SS             # Z66 (21/10): sửa lỗi soát tính năng panel thật (xoá hồ sơ, 'Trước', ô cảnh báo…) — TRƯỚC Z64
     print('Z66 sua loi soat panel that: %s' % SS.dung(kit))
+    import ui_trang_rang_tu_dong as Z68   # Z68 (21/10): trang Cài đặt 'Rang tự động, an toàn' $M54..$M61 (màn 39) — TRƯỚC Z64
+    print('Z68 trang rang tu dong: %s' % Z68.dung(kit))
     import ui_chon_ngon_ngu as CNN       # Z65 (21/10): cửa sổ chọn 14 ngôn ngữ có cờ (màn 37 từ 15, màn 38 từ 1) — TRƯỚC Z64
     print('Z65 chon ngon ngu: %s' % CNN.dung(kit))
     kiem_nen_man_phu(kit)

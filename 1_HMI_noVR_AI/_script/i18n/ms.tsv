@@ -628,3 +628,21 @@
 641	Dram menyejuk
 642	Dram lebih panas daripada charge.¶Gas dimatikan hingga sejuk.
 643	Data lama diganti hanya semasa charge.
+644	Tetapan ·¶Panggang auto, keselamatan
+645	Pelarasan drop ikut masa (°C)
+646	Kunci drop auto selepas charge (s)
+647	Amaran pembangunan (%)
+648	Had masa prapanas (s)
+649	Masa stabil prapanas (s)
+650	Julat tahan prapanas (°C)
+651	Tambahan pintu dulang manual (s)
+652	Tunggu pintu dram tertutup (s)
+653	Panduan · Panggang auto, keselamatan
+654	Panggang auto, DEV > 3 minit: kelompok lewat lebih 15 s daripada profil di-drop lebih rendah (lebih awal) sebanyak ini; lebih cepat, lebih tinggi. Kekalkan warna Agtron. 0 = mati.
+655	Dalam tempoh ini selepas charge, tiada drop auto atau penyejukan awal. Elak profil suhu drop rendah terus drop. 0 = 120 s.
+656	Pembaz dan amaran sekali setiap kelompok apabila pembangunan melebihi bahagian masa panggang ini. Amaran sahaja: tidak drop sendiri. 0 = 30 %.
+657	Titik set prapanas naik dari BT mula ke sasaran dalam masa ini. Lebih pendek: api lebih kuat pada awal. 0 = 180 s.
+658	Selepas prapanas menahan suhu, masa stabil ini dilangkau sebelum kestabilan dinilai (semakan auto-tune PID). 0 = 45 s.
+659	Dalam sasaran ± julat ini prapanas beralih ke tahan. Melebihi sasaran + julat semasa mula, ia menyejuk dahulu. 0 = 3.0 °C.
+660	Pengosongan dulang manual: pintu dulang yang dibuka tangan tertutup selepas masa pengosongan tambah nilai ini; pembaz 5 s sebelum. 0 = tiada tambahan.
+661	Selepas drop, jika pintu dram masih terbuka selama ini, silinder dianggap tersekat: mesin berhenti dan tidak charge. 0 = 60 s.

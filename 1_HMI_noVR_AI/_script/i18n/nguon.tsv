@@ -642,3 +642,21 @@ so	ho	rong	cao	co	en	vi
 641	chu	408	60	40	Drum cooling	Chờ lồng nguội
 642	chu	400	60	20	Drum is hotter than charge.¶Gas is off until it cools.	Lồng nóng hơn nhiệt nạp.¶Máy tắt gas chờ nguội.
 643	chu	380	24	16	Old data is replaced only at charge.	Dữ liệu cũ chỉ bị thay khi nạp hạt.
+644	chu	248	70	22	Settings ·¶Auto roast, safety	Cài đặt ·¶Rang tự động, an toàn
+645	chu	302	22	16	Drop trim by roast time (°C)	Bù nhiệt xả theo thời gian (°C)
+646	chu	302	22	16	Auto drop lockout after charge (s)	Khoá tự xả sau khi nạp (s)
+647	chu	302	22	16	Development warning (%)	Ngưỡng cảnh báo phát triển (%)
+648	chu	302	22	16	Preheat deadline (s)	Hạn đạt nhiệt làm nóng (s)
+649	chu	302	22	16	Preheat settle time (s)	Thời gian ổn định làm nóng (s)
+650	chu	302	22	16	Preheat hold band (°C)	Dải giữ nhiệt làm nóng (°C)
+651	chu	302	22	16	Manual tray door extra (s)	Cửa xả khay mở tay thêm (s)
+652	chu	302	22	16	Drum door close wait (s)	Chờ cửa trống đóng (s)
+653	chu	528	70	22	Guide · Auto roast, safety	Giải thích · Rang tự động, an toàn
+654	chu	302	92	16	Auto roast, DEV over 3 min: a batch over¶15 s behind the profile drops this much¶lower (earlier); ahead, this much higher.¶Keeps Agtron colour. 0 = off.	Rang tự động, DEV quá 3 phút: mẻ¶chậm hơn mẫu quá 15 s thì xả thấp hơn¶(sớm hơn) đúng số này, nhanh hơn thì¶xả cao hơn. Giữ màu Agtron. 0 = tắt.
+655	chu	302	92	16	For this long after charge the machine¶does not auto drop or start early¶cooling. Stops a low drop temperature¶from dropping at once. 0 = 120 s.	Trong khoảng này sau khi nạp, máy¶không tự xả, không bật làm nguội sớm.¶Chặn hồ sơ nhiệt xả thấp xả ngay khi¶vừa đổ hạt. 0 = 120 s.
+656	chu	302	92	16	Buzzer and warning once per batch¶when development passes this share of¶the roast time. Warning only: never¶drops by itself. 0 = 30 %.	Kêu chuông và báo một lần mỗi mẻ khi¶thời gian phát triển vượt tỉ lệ này của¶thời gian rang. Chỉ cảnh báo, máy¶không tự xả. 0 = 30 %.
+657	chu	302	92	16	The preheat setpoint ramps from the¶start BT to the target over this time.¶Shorter: fires harder at first. 0 = 180 s.	Điểm đặt làm nóng đi dần từ BT lúc bắt¶đầu tới nhiệt đích trong thời gian này.¶Ngắn hơn: đốt mạnh hơn lúc đầu.¶0 = 180 s.
+658	chu	302	92	16	Once the preheat is holding, this¶settling time is skipped before hold¶stability is judged (PID auto-tune check).¶0 = 45 s.	Sau khi làm nóng chuyển sang giữ¶nhiệt, bỏ qua khoảng ổn định này rồi¶mới chấm độ ổn định (kiểm tự dò PID).¶0 = 45 s.
+659	chu	302	92	16	Within target ± this band the preheat¶switches to holding. Above target +¶band at start, it cools first. 0 = 3.0 °C.	BT trong đích ± dải này thì làm nóng¶chuyển sang giữ nhiệt. Lúc bắt đầu cao¶hơn đích + dải thì chờ nguội trước.¶0 = 3,0 °C.
+660	chu	302	92	16	Tray mode cooling only: a tray door¶opened by hand closes after the tray¶discharge time plus this; buzzer 5 s¶before. 0 = no extra.	Khi xả khay để tay: cửa khay mở tay tự¶đóng sau thời gian xả khay cộng thêm¶số này, còi báo trước 5 s. 0 = không¶cộng thêm.
+661	chu	302	92	16	After drop, if the drum door is still open¶this long the cylinder counts as stuck:¶the machine stops and will not charge.¶0 = 60 s.	Sau khi xả, cửa trống còn mở quá thời¶gian này thì coi như xi-lanh kẹt: máy¶dừng, không nạp mẻ sau. 0 = 60 s.

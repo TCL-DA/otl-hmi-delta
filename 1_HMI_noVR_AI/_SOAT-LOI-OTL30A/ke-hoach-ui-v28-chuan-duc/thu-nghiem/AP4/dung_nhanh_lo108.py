@@ -90,6 +90,8 @@ def lam(src, out):
     print('goi y do thi $815: %d man' % goi_y(kit))
     import ui_sua_soat as SS
     print('Z66: %s' % SS.dung(kit))
+    import ui_trang_rang_tu_dong as Z68     # 21/10 (LO111): trang 'Rang tự động, an toàn' $M54..$M61 + mặc định lần đầu
+    print('Z68: %s' % Z68.dung(kit))
     import ui_doi_khoi as DK0
     print('Z40 gac: %d o' % DK0.kiem_sach(kit))
     import ui_da_ngon_ngu as DNN

@@ -628,3 +628,21 @@
 641	Chłodzenie bębna
 642	Bęben cieplejszy niż załadunek.¶Gaz wył., aż ostygnie.
 643	Stare dane zastąpione dopiero przy załadunku.
+644	Ustawienia ·¶Prażenie auto, bezpieczeństwo
+645	Korekta zrzutu wg czasu (°C)
+646	Blokada auto zrzutu po załadunku (s)
+647	Ostrzeżenie rozwoju (%)
+648	Limit czasu nagrzewania (s)
+649	Stabilizacja nagrzewania (s)
+650	Pasmo utrzymania nagrzewania (°C)
+651	Dodatek ręcznej klapy sita (s)
+652	Czekanie na zamknięcie bębna (s)
+653	Pomoc · Prażenie auto, bezpieczeństwo
+654	Prażenie auto, DEV > 3 min: partia spóźniona ponad 15 s względem profilu zrzuca o tyle niżej (wcześniej), szybsza — wyżej. Utrzymuje kolor Agtron. 0 = wył.
+655	Przez ten czas po załadunku brak auto zrzutu i wczesnego chłodzenia. Chroni przed natychmiastowym zrzutem przy niskiej temp. zrzutu. 0 = 120 s.
+656	Brzęczyk i ostrzeżenie raz na partię, gdy rozwój przekroczy ten udział czasu prażenia. Tylko ostrzeżenie: brak auto zrzutu. 0 = 30 %.
+657	Zadana nagrzewania rośnie od BT startowej do celu przez ten czas. Krócej: mocniejsze grzanie na początku. 0 = 180 s.
+658	Po przejściu nagrzewania w utrzymanie ten czas stabilizacji jest pomijany przed oceną stabilności (kontrola auto-strojenia PID). 0 = 45 s.
+659	W zakresie cel ± to pasmo nagrzewanie przechodzi w utrzymanie. Powyżej cel + pasmo na starcie najpierw chłodzi. 0 = 3,0 °C.
+660	Ręczny wysyp z sita: klapa otwarta ręcznie zamyka się po czasie wysypu plus tej wartości; brzęczyk 5 s wcześniej. 0 = bez dodatku.
+661	Po zrzucie, jeśli drzwi bębna są otwarte tak długo, siłownik uznaje się za zablokowany: maszyna staje i nie ładuje. 0 = 60 s.
