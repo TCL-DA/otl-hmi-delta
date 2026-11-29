@@ -12,10 +12,10 @@ firmware + HMI + hướng dẫn, kèm bảng tra `00_DOC-TRUOC_BANG-MAY.md`.
 | `2_HMI-110CS_30kg_M06-anh-Hieu` | M06 — 30 kg anh Hiếu | DOP-110CS | v3.14.0 (21/10, chưa thử, chưa giao) |
 | `3_HMI-110CS_6kg_M07-anh-Vu` | M07 — 6 kg Philippines (anh Vũ) | DOP-110CS | HMI cũ OTL-06-ALS-0426 |
 | `5_HMI-110CS_30kg_BaLan` | Ba Lan LvS — 30 kg | DOP-110CS | v3.10.4 (đã gửi khách 29/10) |
-| `6_HMI-110WS_30kg_cacao-010626` | 30 kg cacao seri 010626 | DOP-110WS | v28.113.1 (đồ thị giãn ở phút 20 — 28/11, chưa nạp; máy đang chạy v28.113) |
-| `7_HMI-110CS_6kg_M10-Ca-Ke` | M10 — 6 kg Cà Kể | DOP-110CS | v28.114.6 (= v28.114.4 + đồ thị giãn ở phút 20 — 28/11, chưa nạp; panel chắc chắn có v28.114.2) |
-| `8_HMI-110WS_MayDien-VX4` | Máy rang điện VX4 | DOP-110WS | v28.99.1 (đồ thị giãn ở phút 20 — 28/11, chưa nạp; đang chạy v28.99) |
-| `9_HMI-110CS_15kg_M11-Philippines` | M11 — 15 kg OTL-15 AUTO (dự án 47) | DOP-110CS | v28.114.5 (không USB, nút đèn CH8, ô trống max rpm, đồ thị giãn ở phút 20 — 28/11, chưa nạp) |
+| `6_HMI-110WS_30kg_cacao-010626` | 30 kg cacao seri 010626 | DOP-110WS | v28.113.2 (đồ thị giãn ở phút 20 + preheat "Còn lại" — 29/11, chưa nạp; máy đang chạy v28.113) |
+| `7_HMI-110CS_6kg_M10-Ca-Ke` | M10 — 6 kg Cà Kể | DOP-110CS | v28.114.8 (= v28.114.4 + đồ thị giãn ở phút 20 + preheat "Còn lại" — 29/11, chưa nạp; panel chắc chắn có v28.114.2) |
+| `8_HMI-110WS_MayDien-VX4` | Máy rang điện VX4 | DOP-110WS | v28.99.2 (đồ thị giãn ở phút 20 + preheat "Còn lại" — 29/11, chưa nạp; đang chạy v28.99) |
+| `9_HMI-110CS_15kg_M11-Philippines` | M11 — 15 kg OTL-15 AUTO (dự án 47) | DOP-110CS | v28.114.7 (không USB, nút đèn CH8, ô trống max rpm, đồ thị giãn ở phút 20, preheat "Còn lại" — 29/11, chưa nạp; panel có thể đang chạy v28.114.5 nạp 28/11) |
 
 `1_HMI_noVR_AI` là **xưởng làm** HMI v28 (bản thử, bản trung gian, script) — không lấy file nạp máy khách ở đó.
 
