@@ -1,19 +1,21 @@
-# M11 — MÁY DỰ ÁN 47 — 15 kg OTL-15 AUTO (seri 061126), Philippines — 28/11/2026
+# M11 — MÁY DỰ ÁN 47 — 15 kg OTL-15 AUTO (seri 061126), Philippines — cập nhật 30/11/2026
 
-Firmware **v3.15.3** env `may15kg` — commit `e9d63c3`, tag `v3.15.3` (repo 100, nhánh feat/roast-lab-datasource, đã đẩy
-GitHub) · HMI **v28.114.7** (110CS không USB + nút đèn CH8 + ô trống max rpm + đồ thị giãn ở phút rang 20 + preheat "Còn lại mm:ss").
-Bản HMI đã nạp lên panel 28/11 là **v28.114.5** (chưa có ô còn lại preheat) — v28.114.7 CHƯA NẠP.
+Firmware **v3.15.4** env `may15kg` — commit `a8a940e`, tag `v3.15.4` (repo 100, nhánh feat/roast-lab-datasource, đã đẩy
+GitHub) · HMI **v28.114.8** (110CS không USB + nút đèn CH8 + ô trống max rpm + preheat "Còn lại mm:ss" + đồ thị giãn
+24 → 25 phút lúc rang 20:00 + 3 trục số °C / RoR / giờ rang, trục giờ LUÔN hiện + `$M51` = 0 → 15 phút + áp hút 50..200 Pa).
 
-## Trạng thái nạp (28/11/2026)
-- Firmware: **ĐÃ NẠP 16:38**, ST-Link, Verified OK.
-- HMI: nạp qua USB (DIAScreen hiện cửa sổ — chủ máy đồng ý). Panel nâng firmware 1.0128-7 → 1.0144-5, truyền
-  16:47–17:00, rớt USB 17:00:24 — **chưa xác nhận đã lên panel** (nhìn panel: màn PIN / "Drum light" trong Auxiliary).
+## Trạng thái nạp
+- Firmware v3.15.4: **ĐÃ NẠP 29/11 15:52**, ST-Link, Verified OK, đọc lại flash trùng từng byte. Bản v3.15.3 đọc ra trước khi
+  nạp lưu ở kho `43_Update_CMS_26\291126_M11-15kg-Philippines_v3.15.4\BAN-CU-tren-board_v3.15.3_doc-ra-291126_256KB.bin`.
+- HMI v28.114.8: chủ máy tự nạp 29/11 (bản trục giờ). Bản áp hút 50..200 Pa (`2CC42062…`) mở sẵn DIAScreen 30/11 — chủ máy bấm
+  Download. Nạp USB: `AP4\mo_dia_usb.py <file>` rồi bấm Download tay (panel firmware 1.0144: lệnh ngoài chỉ biên dịch).
+- Artisan qua WiFi: module wifi vào mạng xưởng, Artisan Modbus TCP cổng 8899, slave 1, 57600 8N1 phía máy rang (29/11).
 - Module relay ngoài Waveshare 8 kênh: đã đúng ID 7 / 38400 (`_tool_cau_hinh_relay_waveshare.py COM7` để dò lại).
 
 | File | SHA-256 |
 |---|---|
-| `CMS_15_2026_Update_v3.15.3_M11-Philippines_V400_Vacuum_Loader_IO-den8.bin` | `C3D06D9BDCF730547F1F94BAC6DBF47CB02EAED9D2EC3229D86EF0F76A5C2E08` |
-| `HMI_M11-Philippines_15kg_DOP-110CS_v28.114.7-khongUSB-den8-rpm-conlai_291126.dpa` | `DCD9699257CE079F2066E7F61D368242F80A3491DFEB53274FF866E28C284638` |
+| `1_FIRMWARE_CMS_15_2026_Update_v3.15.4_M11-Philippines_V400_Vacuum_Loader_IO-den8.bin` | `5AE6DF058598A66566D9A2D6785B41C0A4093E24077E0F576A60E40A85D498BA` |
+| `NAP-CAI-NAY_M11-Philippines_15kg_HMI-110CS_v28.114.8-khongUSB-den8-rpm-conlai-truc_291126.dpa` | `2CC4206283B4B4FA3498E39AE27C2E538218B043000AB77935EE4B28015C806B` |
 | `BAN-CU-tren-board_doc-ra-281126_256KB.bin` (bản 23 KB có trên board trước khi nạp) | `C8FCE4A745C2F2C4BEFCD8ACCAA2A2999F43CCD2F6923955D9444C3E7F1FB513` |
 
 Mã nguồn: `ma-nguon_firmware_v3.15.3_*.zip` + `MA-NGUON_v3.15.3.md` (dựng lại từ zip TRÙNG TỪNG BYTE).
