@@ -1,0 +1,10 @@
+LIBRARY otlKernelWin.dll
+EXPORTS
+    "?COMM_Create@@YAHPAIHPAU__CommConfig@@PAUpdaMessageQueue@@@Z" = shim_create
+    "?COMM_ReadData@@YAHIPAEIPAI@Z" = shim_read
+    "?COMM_WriteData@@YAHIPAEIPAII@Z" = shim_write
+    "?COMM_Release@@YAHI@Z" = shim_release
+    "?sc_getTimeStamp@@YAKXZ" = fwd_sc_getTimeStamp
+    sc_sleep = fwd_sc_sleep
+    "?sc_setPriority@@YAHIHPAX@Z" = fwd_sc_setPriority
+    "?sc_createThread2@@YAPAVHMIThread@@PBDP6AXPAX@ZII1I@Z" = fwd_sc_createThread2

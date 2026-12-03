@@ -1,0 +1,6 @@
+LIBRARY otl_link.dll
+EXPORTS
+    read_command = px_read_command
+    write_command = px_write_command
+    force_command = px_force_command
+    get_DLL_version = px_get_DLL_version
