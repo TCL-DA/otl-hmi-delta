@@ -16,6 +16,7 @@ firmware + HMI + hướng dẫn, kèm bảng tra `00_DOC-TRUOC_BANG-MAY.md`.
 | `7_HMI-110CS_6kg_M10-Ca-Ke` | M10 — 6 kg Cà Kể | DOP-110CS | v28.114.9 (= v28.114.4 + đồ thị giãn ở phút 20 lên 25 phút + 3 trục số + preheat "Còn lại" — 29/11, chưa nạp; panel chắc chắn có v28.114.2) |
 | `8_HMI-110WS_MayDien-VX4` | Máy rang điện VX4 | DOP-110WS | v28.99.3 (đồ thị giãn ở phút 20 lên 25 phút + 3 trục số + preheat "Còn lại" — 29/11, chưa nạp; đang chạy v28.99) |
 | `9_HMI-110CS_15kg_M11-Philippines` | M11 — 15 kg OTL-15 AUTO (dự án 47) | DOP-110CS | v28.114.8 (không USB, nút đèn CH8, ô trống max rpm, đồ thị giãn ở phút 20 lên 25 phút + 3 trục số, "Gas stays ON", preheat "Còn lại" — 29/11, chưa nạp; panel có thể đang chạy v28.114.5 nạp 28/11) |
+| `10_HMI-110CS_15kg_M12-Malaysia` | M12 — 15 kg OTL-15 AUTO, y chang M11 | DOP-110CS | v28.114.8 (trùng từng byte M11; chủ máy báo đã nạp 03/12) |
 
 `1_HMI_noVR_AI` là **xưởng làm** HMI v28 (bản thử, bản trung gian, script) — không lấy file nạp máy khách ở đó.
 
