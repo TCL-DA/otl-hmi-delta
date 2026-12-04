@@ -49,8 +49,13 @@ end
 O_MA_CU = '$943'
 CHOT_CU = ['IF {Link2}1@W40041 >= 401', 'IF {Link2}1@W40041 <= 414', '$990 = {Link2}1@W40041', 'ENDIF', 'ENDIF',
            'IF {Link2}1@W40041 == 417', '$990 = {Link2}1@W40041', 'ENDIF']
+MA_KHONG_CHOT = 409      # 06/11/2026 (chủ máy: "không có SD/USB thì HMI vẫn chạy bình thường, không báo lỗi"):
+# 409 'SD card fault' nằm giữa dải 401…414 nên bị chốt vào $990 -> huy hiệu đỏ + 'CHỜ XÁC NHẬN' trên máy KHÔNG lắp thẻ nhớ,
+# thợ phải bấm xác nhận mỗi lần bật máy. Thẻ SD hỏng chỉ mất chỗ lưu hồ sơ, không phải lỗi an toàn như cắt gas / kẹt cửa xả,
+# nên hạ xuống mức thường: vẫn vào bảng cảnh báo và nhật ký (dòng 011 / 409 giữ nguyên), chỉ không chốt chờ xác nhận.
 CHOT_MOI = ['IF {Link2}1@W40041 != %s' % O_MA_CU, '%s = {Link2}1@W40041' % O_MA_CU,
-            'IF %s >= 401' % O_MA_CU, 'IF %s <= 414' % O_MA_CU, '$990 = %s' % O_MA_CU, 'ENDIF', 'ENDIF',
+            'IF %s >= 401' % O_MA_CU, 'IF %s <= 414' % O_MA_CU, 'IF %s != %d' % (O_MA_CU, MA_KHONG_CHOT),
+            '$990 = %s' % O_MA_CU, 'ENDIF', 'ENDIF', 'ENDIF',
             'IF %s == 417' % O_MA_CU, '$990 = %s' % O_MA_CU, 'ENDIF', 'ENDIF']
 
 

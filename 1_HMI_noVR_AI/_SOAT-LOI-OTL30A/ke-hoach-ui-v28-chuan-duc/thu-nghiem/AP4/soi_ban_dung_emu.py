@@ -176,5 +176,14 @@ try:
     kiem('H0 mép trái tấm che không lộ viền / chữ', len(lo) == 0, lo[:6])
     tuong_phan('e_ho_so_tho', 6)
 finally:
+    # 06/11/2026 (chu may: "lúc nào vừa mở máy lên cũng lỗi 414"): bài này GHI $990 = 414 để thử ô cảnh báo,
+    # trạng thái mô phỏng được lưu lại nên lần mở sau panel ảo hiện ngay huy hiệu 414 như máy đang lỗi.
+    # Dọn ô chốt cảnh báo + mã cũ + pha chớp trước khi tắt, để bản mô phỏng mở lên là sạch.
+    try:
+        for _o, _v in (('$990', 0), ('$943', 0), ('$991', 0), ('$817', 0)):
+            E.emu_write(_o, [_v])
+        time.sleep(1)
+    except Exception as _e:
+        print('khong don duoc o canh bao: %s' % _e, flush=True)
     E.emu_stop()
     print('KET QUA soi ban dung: %d/%d dat' % (sum(KQ), len(KQ)), flush=True)

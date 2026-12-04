@@ -733,3 +733,78 @@ Chỉ ghi khi có lệnh "làm".
 ## Codex review G2 — 05/10/2026
 
 Chủ máy yêu cầu thực hiện review đã bàn giao. **G2 CHƯA ĐẠT**: 8 mục CX-01…08 về bộ gác, liên động và độ tin cậy test. Chạy lại 58/58 đơn vị, 8/8 dựng, 9/9 biên dịch/lint, 17/17 HMIApp; B0 33/33 khớp. 11 ca DPA đối kháng và 4 probe bổ sung lưu riêng. Không sửa mã sản phẩm/nạp/commit/mở AP3/quyết ĐNTĐ. [Báo cáo Codex](bao-cao/G2_phan-hoi-Codex_2026-10-05.md).
+
+## 06/11/2026 — cắt 14 → 7 ngôn ngữ (LO113), máy mới
+
+Lệnh chủ máy: *"quá nhiều ngôn ngữ là không tốt, nên loại bỏ bớt"* → *"ok làm đi"*.
+
+**Giữ 7 khe:** 0 EN · 1 VI · 2 AR (khách Dubai) · 3 PL (khách Ba Lan) · 4 FIL (khách PH) · 5 ID · 6 MS (Hisbrew).
+**Bỏ 7:** fr, ko, km, th, zh_TW, zh_CN, ja — không có khách, và là toàn bộ chỗ cần phông cắt `OTL TC/SC/JP/KR` + Leelawadee.
+
+| Việc | Chỗ sửa |
+|---|---|
+| Bảng khe Z64 | `_script/ui_da_ngon_ngu.py` `LANGS` (5 khe thêm); `MACRO_MOI` nay tính `len(LANGS)+2` thay vì hằng `>= 14` |
+| Lưới cờ Z65 | `_script/ui_chon_ngon_ngu.py` `DS` 7 dòng; `COT` 5 → 4, mỗi hàng tự căn giữa theo số ô của hàng (4 + 3) |
+| Z67 | `_script/ui_sua_soat.py` `SO_NGON` lấy theo Z64 (trước là hằng 14) |
+| Dịch thiếu | `i18n/{pl,fil,id,ms}.tsv` thêm câu 634 "Config" (`Konfig.` / `Config` / `Konfigurasi` / `Konfigurasi`). 12 câu "thiếu" còn lại là `°C` / dải số — đúng là không dịch |
+| Bản dựng | `AP4/R0-1106-ZOOM113-NN7.dpa` (ui_zoom.py từ `OTL-30A-AI-1009-v28-R0.dpa`), bản bàn thử `AP4/nap/T-R0-1106-LO113.dpa` |
+
+Số đo: Z64 `tran: 0`, `thieu` chỉ còn 12 câu °C mỗi tiếng · Z65 `o: 7` · `.dpa` 2,24 → **1,81 MB** · gói biên dịch
+LO103 (14 tiếng) 3,2 MB → **LO113 2,6 MB** · biên dịch DIAScreen 1.9 sạch, không hộp lỗi.
+
+**Máy mới (04/11) thiếu đồ nghề — đã vá:**
+- **Chưa cài phông Noto Sans** (cả bộ v28 đo chữ bằng nó) → mọi lần dựng chết `OSError: cannot open resource`.
+  Đã tải bản tĩnh notofonts (Regular + Bold) và cài máy-rộng vào `C:\Windows\Fonts`.
+- Phông cắt `OTL TC/SC/JP/KR` **không còn trên máy** → mở bản 14 tiếng, DIAScreen báo
+  *"The default font style for Multi-language settings is not supported"*. Bản 7 tiếng không cần chúng nữa.
+- `mcp-dpa/emu/dia_compile.py` + `emu/otl_emu.py` ghim cứng `DIAScreen 1.8` → nay tự dò bản cao nhất (máy chỉ có **1.9.0.13**).
+  ⚠ `emu/dia_download.py` (nạp panel qua mạng) **còn ghim 1.8** + kiểm `HMIPackages_1.8.0.xml` — phải vá khi cắm panel.
+- `t_emu.emu_shot` hay trả **tờ trắng** (cửa sổ chưa vẽ) → bài soi điểm ảnh kết luận sai; nay chụp lại tới khi ảnh có điểm tối.
+
+**Mã 414 hiện ngay khi mở máy ảo** (chủ máy báo 06/11): KHÔNG phải lỗi bản dựng — `soi_ban_dung_emu.py` ghi `$990 = 414`
+để thử ô cảnh báo rồi **không dọn**, trạng thái mô phỏng lưu lại nên lần mở sau panel ảo hiện huy hiệu 414.
+Đã thêm bước dọn `$990/$943/$991/$817` ở `finally`. Mở sạch kiểm lại: cả 4 ô = 0, huy hiệu hiện `0`.
+
+**Đã soi mắt (mô phỏng):** màn 38 lưới 7 cờ hai hàng căn giữa, tên bản ngữ đúng; tiếng Ả Rập **nối chữ + phải sang trái**
+đúng trên màn vận hành; tiếng Ba Lan đủ dấu, không cắt chữ, không chồng.
+
+**CÒN LẠI:** chưa nạp panel — máy mới **không có cổng Ethernet nào link up** (chỉ Wi-Fi + VMware), panel bàn thử chưa cắm.
+Bài `soi_ban_dung_emu` trên máy này **chập chờn** (26–27/31, mỗi lượt lỗi một mục khác do nhịp chụp); riêng 2 mục tương phản
+`Gas stays ON` 2,43 : 1 là **lỗi cũ** — bản LO103 (14 tiếng) cũng 29/31 đúng hai mục đó.
+
+## 06/11/2026 (chiều) — nạp máy 30 kg cacao + ZOOM114 (SD/USB) + bản 110CS cho hôm sau
+
+**Đã nạp thật:**
+- **HMI**: `ZOOM113-NN7` (7 ngôn ngữ) -> panel DOP-110WS `169.254.237.215`, truyền 228 s. Panel chạy,
+  huy hiệu cảnh báo 0, số liệu board lên màn (No flame, cân, Drum) ⇒ board ↔ HMI thông.
+  Panel đã ĐỔI IP link-local (không còn `.116.153`) — phải thêm địa chỉ 169.254.x cho card mạng PC rồi
+  để DIAScreen "Automatic search" tự dò. `dia_download` nay in ra cả bảng HMI Selection khi không thấy IP mong đợi.
+- **Firmware**: `pio run -e genericSTM32F103RC` SUCCESS — RAM **83,1 %** (40.840/49.152 B), Flash **43,5 %**
+  (114.060/262.144 B); nạp bằng OpenOCD, `Verified OK`. ST-Link V2 (0483:3748) firmware V2J37S7, Vtarget 3,27 V.
+
+**Hai bẫy của máy mới khi nạp firmware (ghi để khỏi mò lại):**
+1. Gói `framework-arduinoststm32 @ 4.21001.250617` **đã bị gỡ khỏi registry PlatformIO** (API trả "Version not found").
+   Dựng lại từ nguồn gốc stm32duino tag **2.10.1** (commit `8e173d62`), đặt version đúng, chép vào `~/.platformio/packages`.
+   ⚠ Phải tạo thêm `.piopm` trong thư mục gói, không có thì PlatformIO coi như chưa cài và lại đi tải.
+2. `pio run -t upload` chết: *"Debug adapter doesn't support 'hla_swd' transport"*. OpenOCD mới (tool-openocd 3.1200.7)
+   đổi `interface/stlink.cfg` sang driver `st-link` dapdirect, không còn `hla_swd` mà PlatformIO vẫn truyền cờ đó.
+   Cách nạp được: gọi thẳng `openocd -f interface/stlink.cfg -c "transport select swd" -f target/stm32f1x.cfg
+   -c "program {firmware.elf} verify reset; shutdown;"`. (Hoặc dùng `interface/stlink-hla.cfg` nếu ST-Link quá cũ.)
+
+**ZOOM114 — "không có SD/USB thì HMI vẫn chạy bình thường" (lệnh chủ máy 06/11):**
+- Thủ phạm: mã **409 "SD card fault"** nằm giữa dải 401…414 nên macro đồng hồ chốt vào `$990` ⇒ máy KHÔNG lắp thẻ
+  bật lên là huy hiệu đỏ + "CHỜ XÁC NHẬN". Nay `ui_cho_lua.CHOT_MOI` thêm `IF $943 != 409` (đã kiểm trong file dựng,
+  macro dòng 165). Mã 409 vẫn vào bảng cảnh báo + nhật ký — chỉ thôi chốt. Dòng cảnh báo `$990 = 409` (số 284) thành
+  không bao giờ kích, để nguyên cho khỏi động vào bộ gác / test L45.
+- Lua `lua_ghi_me_usb`: bỏ vòng chờ USB **10 s mỗi lần bật máy**, nay 1 s + tự thử lại mỗi 30 s (`khoiTaoEM`,
+  `demThuLai`). ⚠ Chuỗi dựng lấy Lua TỪ FILE R0 rồi vá bằng chuỗi (`ui_zoom.lua_moi`) — sửa tệp `AP4/lua_ghi_me_usb.lua`
+  KHÔNG tự vào bản dựng; phải thêm cặp vá (`USB_CU/USB_MOI`, `USB_CU2/USB_MOI2`) trong `ui_zoom.py`.
+
+**Bản cho hôm sau — chủ máy: "mai nạp vô DOP-110CS":**
+`nap/NAP-PANEL_30kg-cacao_110CS_ZOOM114-NN7_261106.dpa` (+ `_HUONG-DAN.txt`): đổi model sang **DOP-110CS**
+(ModelName 268505090), `dpa_validate` ok 34 màn repack trùng byte, **biên dịch DIAScreen 1.9 sạch 14 s**.
+⛔ 110CS KHÔNG có cổng mạng ⇒ `nap_panel.py mang` (Ethernet) dùng không được, phải nạp qua **cáp USB**:
+Environment -> USB -> Download. Chưa viết bộ nạp USB tự động.
+
+Chưa commit: `_script/ui_cho_lua.py`, `_script/ui_zoom.py`, `AP4/lua_ghi_me_usb.lua`, `emu/dia_download.py`,
+`emu/dia_compile.py`, `emu/otl_emu.py`, `t_emu.py`.

@@ -509,6 +509,30 @@ def so_canh_bao_trang(kit):
     return n
 
 
+# Z69 (06/11/2026, chủ máy: "không có SD/USB thì HMI vẫn chạy bình thường, không báo lỗi"): Lua nguồn chờ USB tới 10 s MỖI lần
+# bật máy — máy không cắm thẻ thì lần nào cũng đứng 10 s. Nay chờ 1 s rồi chạy tiếp, và TỰ THỬ LẠI mỗi 30 s trong vòng lặp
+# (cắm USB giữa chừng vẫn nhận, không phải khởi động lại). Bản gốc để đối chiếu: thu-nghiem/AP4/lua_ghi_me_usb.lua.
+USB_CU = ('local okInit = false\n'
+          'for lan = 1, 40 do                          -- cho USB san sang (toi 10 s)\n'
+          '    okInit = thu(function()\n')
+USB_MOI = ('local function khoiTaoEM()\n'
+           '    return thu(function()\n')
+USB_CU2 = ('    end)\n'
+           '    if okInit then break end\n'
+           '    sys.Sleep(250)\n'
+           'end\n')
+USB_MOI2 = ('    end)\n'
+            'end\n'
+            '\n'
+            'local okInit = false\n'
+            'local demThuLai = 0\n'
+            'for lan = 1, 4 do                           -- 06/11: cho 1 s thoi, khong cam the thi khong dung may\n'
+            '    okInit = khoiTaoEM()\n'
+            '    if okInit then break end\n'
+            '    sys.Sleep(250)\n'
+            'end\n')
+
+
 def lua_moi(cu):
     import ui_doi_khoi as DK0            # Z40: Lua của nguồn R0 còn đọc $600..$626 -> dời +220 (rd / wr) trước khi ghép
     s, _n = DK0.doi_lua(cu.decode('utf-8'))
@@ -526,7 +550,11 @@ def lua_moi(cu):
                 '            end\n'
                 '        elseif nhip >= 4 then giayMoi = true end\n'
                 '        if giayMoi then\n'
-                '            nhip = 0\n')
+                '            nhip = 0\n'
+                '            if not okInit then       -- Z69: chua co USB thi thu lai moi 30 s, khong lam cham vong lap\n'
+                '                demThuLai = demThuLai + 1\n'
+                '                if demThuLai >= 30 then demThuLai = 0; okInit = khoiTaoEM() end\n'
+                '            end\n')
     import ui_tai_khoan as TK                                   # Z16: Lua tài khoản PIN (khoá 5 phút, mã gọi OTL)
     them_tk = TK.lua(os.environ.get('OTL_MAY', 'BAN-THU-0910'))
     import ui_tho as TH                                         # Z19: Lua màn thợ (giai đoạn rang + mức 0..5)
@@ -537,6 +565,7 @@ def lua_moi(cu):
     import ui_cho_lua as CLU             # Z53: đếm ngược chờ lửa trong viên lửa ô Lệnh gas
     them_tk += '\n' + LUA_NHAY_CB + '\n' + LUA_DEM_NGUOC + '\n' + IPW.LUA_IP + '\n' + CLU.LUA_CHO_LUA
     for cu_, moi_ in VONG_TOM_TAT + (
+            (USB_CU, USB_MOI), (USB_CU2, USB_MOI2),
             (nhip_cu, nhip_moi), ('        phucVu()\n', '        phucVu()\n        doThi()\n        taiKhoan()\n        thoView()\n'
                                   '        phaView()\n        nhayCanhBao()\n        demNguoc()\n        ipWeb()\n        choLua()\n'),
             ('\nwhile true do\n', '\n' + them + '\n' + them_tk + '\nlocal sCu = coTick and sys.GetTick() or 0\nwhile true do\n')):

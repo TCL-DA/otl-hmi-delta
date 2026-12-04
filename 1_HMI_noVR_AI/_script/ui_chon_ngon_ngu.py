@@ -4,7 +4,7 @@
 
   · Màn 37 (mở từ màn khoá 15, quay về 15) và màn 38 (mở từ Cài đặt 1, quay về 1): chép khung đầu màn 9 (tiêu đề + nút quay về),
     BỎ mọi nút chuyển màn khác — màn 37 mở khi CHƯA đăng nhập, không được thành cửa sau vào máy.
-  · 14 ô 192 × 126 (5 cột × 3 hàng, thứ tự = khe ngôn ngữ của Z64): đèn đọc WORD $M1535 14 trạng thái (trạng thái = khe đang chọn
+  · 14 ô 192 × 126 (5 cột × 3 hàng, thứ tự = khe ngôn ngữ của Z64): đèn đọc WORD $M1535 đủ trạng thái (trạng thái = khe đang chọn
     -> ô đảo màu than đá + dấu ✓; còn lại mặt trắng) + nút 'ghi hằng số' 1.7 vô hình ghi $M1535 = khe. Bấm là đổi ngôn ngữ ngay,
     ô sáng theo; nút quay về để về màn cũ.
   · Màn 15 / màn 1: công tắc VI | EN của Z26 -> MỘT nút hiện ngôn ngữ đang chọn (cờ + tên bản ngữ; màn 1 gọn: cờ + mã) mở cửa sổ.
@@ -29,23 +29,17 @@ MAN_MAU = '9'
 MAN = {'37': '15', '38': '1'}          # màn chọn -> màn quay về
 CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
 FONT = NN.FONT
-DS = (  # khe, mã cờ, tên bản ngữ, tên tiếng Anh, mã gọn, phông bản ngữ
+DS = (  # khe, mã cờ, tên bản ngữ, tên tiếng Anh, mã gọn, phông bản ngữ  — 06/11/2026: cắt 14 -> 7 (xem Z64)
     (0, 'uk', 'English', 'English', 'EN', 'Noto Sans'),
     (1, 'vn', 'Tiếng Việt', 'Vietnamese', 'VI', 'Noto Sans'),
-    (2, 'fr', 'Français', 'French', 'FR', 'Noto Sans'),
-    (3, 'ae', 'العربية', 'Arabic', 'AR', 'Segoe UI'),
-    (4, 'pl', 'Polski', 'Polish', 'PL', 'Noto Sans'),
-    (5, 'kr', '한국어', 'Korean', 'KO', 'Malgun Gothic'),
-    (6, 'kh', 'ភាសាខ្មែរ', 'Khmer', 'KM', 'Leelawadee UI'),
-    (7, 'ph', 'Filipino', 'Filipino', 'FIL', 'Noto Sans'),
-    (8, 'th', 'ภาษาไทย', 'Thai', 'TH', 'Leelawadee UI'),
-    (9, 'tw', '繁體中文', 'Chinese (Traditional)', '繁中', 'Microsoft JhengHei UI'),
-    (10, 'cn', '简体中文', 'Chinese (Simplified)', '简中', 'Microsoft YaHei UI'),
-    (11, 'id', 'Bahasa Indonesia', 'Indonesian', 'ID', 'Noto Sans'),
-    (12, 'my', 'Bahasa Melayu', 'Malay', 'MS', 'Noto Sans'),
-    (13, 'jp', '日本語', 'Japanese', 'JA', 'Yu Gothic UI'),
+    (2, 'ae', 'العربية', 'Arabic', 'AR', 'Segoe UI'),
+    (3, 'pl', 'Polski', 'Polish', 'PL', 'Noto Sans'),
+    (4, 'ph', 'Filipino', 'Filipino', 'FIL', 'Noto Sans'),
+    (5, 'id', 'Bahasa Indonesia', 'Indonesian', 'ID', 'Noto Sans'),
+    (6, 'my', 'Bahasa Melayu', 'Malay', 'MS', 'Noto Sans'),
 )
-X0, Y0, O_W, O_H, KHE_X, KHE_Y, COT = 8, 96, 192, 126, 12, 12, 5
+X0, Y0, O_W, O_H, KHE_X, KHE_Y, COT = 8, 96, 192, 126, 12, 12, 4
+MAN_W = 1024          # mỗi hàng tự căn giữa theo số ô của chính hàng đó (7 ô = 4 + 3)
 CO_W, CO_H = 84, 56
 NEN, VIEN, CHON = '#FFFFFF', T.DA_VIEN, T.CHU_2
 
@@ -368,8 +362,10 @@ def man_chon(kit, sid, ve_ve, mau_ghi):
     kit.hop(sid, i_td, (106, 8, 500, 78))
     kit.text(sid, i_td, en='LANGUAGE', vi='NGÔN NGỮ')
     for khe in range(len(DS)):
-        x = X0 + (khe % COT) * (O_W + KHE_X)
-        y = Y0 + (khe // COT) * (O_H + KHE_Y)
+        i_hang = khe // COT
+        n_hang = min(COT, len(DS) - i_hang * COT)                      # số ô của hàng này (hàng cuối có thể thiếu)
+        x = (MAN_W - (n_hang * O_W + (n_hang - 1) * KHE_X)) // 2 + (khe % COT) * (O_W + KHE_X)
+        y = Y0 + i_hang * (O_H + KHE_Y)
         den = kit.them_den(sid, O_NN)
         kit.hop(sid, den, (x, y, x + O_W, y + O_H))
         # 13/14 trạng thái của một ô là CÙNG mặt thường -> một ảnh dùng chung (đo LO105: màn 37 mang 197 ảnh, nay 28)

@@ -25,6 +25,15 @@ pid = D.dia_pids()[0]
 m = D.loaded_window(pid)
 w = A.ControlFromHandle(m)
 nut = w.ButtonControl(Name="Download All Data", searchDepth=6)
+if not nut.Exists(2):
+    # DIAScreen vừa mở đứng ở thẻ ribbon 'General' — nút Download nằm ở thẻ 'Project' (chỉ có trong cây UIA khi thẻ đó mở)
+    the = w.TabItemControl(Name="Project", searchDepth=6)
+    if the.Exists(3):
+        # 10/11: SelectionItemPattern.Select() báo xong mà ribbon MFC KHÔNG chuyển thẻ -> dùng MSAA DefaultAction 'Switch'
+        the.GetLegacyIAccessiblePattern().DoDefaultAction()
+        log("chọn thẻ ribbon 'Project' (DoDefaultAction)")
+        time.sleep(1.5)
+    nut = w.ButtonControl(Name="Download All Data", searchDepth=6)
 if not nut.Exists(3):
     raise SystemExit("không thấy nút Download All Data")
 n0 = len(D.output_messages(pid))

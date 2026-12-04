@@ -28,18 +28,14 @@ from ui_kit_v28 import W
 HERE = os.path.dirname(os.path.abspath(__file__))
 I18N = os.path.join(HERE, 'i18n')
 LANGS = (  # khe, mã file, tên bản ngữ, tên tiếng Anh, phông (None = giữ phông khe 0 — chữ Latin)
-    (2, 'fr', 'Français', 'French', None),
-    (3, 'ar', 'العربية', 'Arabic', 'Segoe UI'),
-    (4, 'pl', 'Polski', 'Polish', None),
-    (5, 'ko', '한국어', 'Korean', 'OTL KR'),         # phông Hán / Hàn / Nhật = bản CẮT của ui_phong_rieng.py (gói nạp 71 -> ~10 MB)
-    (6, 'km', 'ភាសាខ្មែរ', 'Khmer', 'Leelawadee UI'),
-    (7, 'fil', 'Filipino', 'Filipino', None),
-    (8, 'th', 'ภาษาไทย', 'Thai', 'Leelawadee UI'),
-    (9, 'zh_TW', '繁體中文', 'Chinese (Traditional)', 'OTL TC'),
-    (10, 'zh_CN', '简体中文', 'Chinese (Simplified)', 'OTL SC'),
-    (11, 'id', 'Bahasa Indonesia', 'Indonesian', None),
-    (12, 'ms', 'Bahasa Melayu', 'Malay', None),
-    (13, 'ja', '日本語', 'Japanese', 'OTL JP'),
+    # 06/11/2026 (L.. "loại bỏt"): cắt 14 -> 7 thứ tiếng. Giữ tiếng có khách thật: Ả Rập (Dubai), Ba Lan,
+    # Filipino (khách PH), Indonesia, Malaysia (Hisbrew). Bỏ fr, ko, km, th, zh_TW, zh_CN, ja — không khách nào,
+    # và bỏ luôn 4 phông cắt OTL TC/SC/JP/KR (phần nặng nhất của gói nạp). Bản dich cũ vẫn còn trong i18n/.
+    (2, 'ar', 'العربية', 'Arabic', 'Segoe UI'),
+    (3, 'pl', 'Polski', 'Polish', None),
+    (4, 'fil', 'Filipino', 'Filipino', None),
+    (5, 'id', 'Bahasa Indonesia', 'Indonesian', None),
+    (6, 'ms', 'Bahasa Melayu', 'Malay', None),
 )
 KHONG_CACH = {'zh_TW', 'zh_CN', 'ja'}          # ngắt được giữa hai chữ Hán / kana
 FD = 'C:/Windows/Fonts/'
@@ -59,7 +55,8 @@ for _ho in ('TC', 'SC', 'JP', 'KR'):                     # phông cắt OTL (ui_
 CO_MIN = 12
 CO_MIN_NHAN = 10   # nhãn một từ trong ô hẹp (vd 'Air' 30 px)
 TXT = rb'=\d+\r\n((?:(?!\r\n)[\s\S])*)'
-MACRO_CU, MACRO_MOI = 'IF $M1535 >= 2', 'IF $M1535 >= 14'
+MACRO_CU = 'IF $M1535 >= 2'
+MACRO_MOI = 'IF $M1535 >= %d' % (len(LANGS) + 2)   # 2 khe san co (EN, VI) + so khe them
 
 
 # ------------------------------------------------------------------ câu dịch

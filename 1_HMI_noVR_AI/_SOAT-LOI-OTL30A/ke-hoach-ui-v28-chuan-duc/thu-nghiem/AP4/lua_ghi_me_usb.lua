@@ -51,9 +51,8 @@ local function luuDem()
     emW(3, math.floor(nrec / 65536))
 end
 
-local okInit = false
-for lan = 1, 40 do                          -- cho USB san sang (toi 10 s)
-    okInit = thu(function()
+local function khoiTaoEM()
+    return thu(function()
         if emR(0) ~= 0x4F54 then
             emW(0, 0x4F54); emW(1, 1); emW(2, 0); emW(3, 0); emW(4, 0); emW(5, 0)
         end
@@ -63,6 +62,15 @@ for lan = 1, 40 do                          -- cho USB san sang (toi 10 s)
         khoiDong = emR(5) + 1
         emW(5, khoiDong)
     end)
+end
+
+-- 06/11/2026 (chu may: "khong co SD/USB thi HMI van chay binh thuong, khong bao loi"): truoc day cho USB toi 10 s
+-- MOI lan bat may, may khong cam the thi lan nao cung dung 10 s. Nay cho 1 s; khong thay thi chay tiep va TU THU LAI
+-- moi 30 s -> cam USB vao luc may dang chay van nhan, khong phai khoi dong lai.
+local okInit = false
+local demThuLai = 0
+for lan = 1, 4 do
+    okInit = khoiTaoEM()
     if okInit then break end
     sys.Sleep(250)
 end
@@ -171,6 +179,10 @@ while true do
         nhip = nhip + 1
         if nhip >= 4 then                    -- 4 x 250 ms = 1 giay
             nhip = 0
+            if not okInit then               -- chua co USB: thu lai moi 30 s (cam vao giua chung van nhan)
+                demThuLai = demThuLai + 1
+                if demThuLai >= 30 then demThuLai = 0; okInit = khoiTaoEM() end
+            end
             if dangMe then
                 tMe = tMe + 1
                 if choDong > 0 then

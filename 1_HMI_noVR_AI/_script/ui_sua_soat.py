@@ -36,7 +36,7 @@ MAN_O_CB = ('2', '6', '12', '13')
 O_CB = (912, 13, 98, 30)               # đèn $991.0 của ô mã cảnh báo (ui_g4e.o_canh_bao)
 NUT_CB_DOCK = (208, 522, 86, 70)
 GHI_DE = ('Old data is replaced only at charge.', 'Dữ liệu cũ chỉ bị thay khi nạp hạt.')
-SO_NGON = 14
+SO_NGON = len(__import__('ui_da_ngon_ngu').LANGS) + 2   # 06/11/2026: theo Z64 (2 khe san co + so khe them), truoc la 14 co dinh
 MAC_DINH = re.compile(r'^([A-Za-z][A-Za-z &]*_\d{1,4}|Goto (config |profile )?screen( \d+)?|Home screen)$', re.I)
 
 
